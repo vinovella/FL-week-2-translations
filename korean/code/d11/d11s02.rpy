@@ -26,7 +26,7 @@ translate korean d11s02_08e721f5:
 translate korean d11s02_b00602d2:
 
     # mc "I'm going to go sit with Kevin. It seems like we barely see each other these days."
-    mc "난 케빈이랑 앉을게. 요즘은 제대로 보지도 못해서."
+    mc "난 케빈이랑 앉을게. 요즘은 얼굴 보기도 힘들어서."
 
 # game/code/d11/d11s02.rpy:43
 translate korean d11s02_351d3e61:
@@ -38,19 +38,19 @@ translate korean d11s02_351d3e61:
 translate korean d11s02_5923cb9c:
 
     # mct "Weird. No Min today? She's always the first one here. Eager to learn, or just to show off how much she knows."
-    mct "이상하네. 오늘은 민이 없네? 배우는 데 열심인 건지, 아니면 그냥 자기가 얼마나 많이 아는지 뽐내려고 하는 건진 몰라도, 항상 맨 앞줄에 앉는데."
+    mct "이상하네. 오늘은 민이 없네? 항상 민이 제일 먼저 오는데. 배우는 데 열심인 건지, 자기가 얼마나 많이 아는지 뽐내려는 건지는 몰라도 말이지."
 
 # game/code/d11/d11s02.rpy:48
 translate korean d11s02_170c8c70:
 
     # mc "Stacy is meeting us for lunch? {w}Awesome. See you both then."
-    mc "스테이시가 점심 같이 먹는데? {w}훌륭하네. 그럼 그때 봐."
+    mc "스테이시가 점심 같이 먹는데? {w}좋네. 그럼 그때 봐."
 
 # game/code/d11/d11s02.rpy:51
 translate korean d11s02_b00602d2_1:
 
     # mc "I'm going to go sit with Kevin. It seems like we barely see each other these days."
-    mc "난 케빈이랑 앉을게. 요즘은 제대로 보지도 못했어."
+    mc "난 케빈이랑 앉을게. 요즘은 얼굴 보기도 힘들어서."
 
 # game/code/d11/d11s02.rpy:53
 translate korean d11s02_351d3e61_1:
@@ -68,31 +68,31 @@ translate korean d11s02_7be43e8f:
 translate korean d11s02_170c8c70_1:
 
     # mc "Stacy is meeting us for lunch? {w}Awesome. See you both then."
-    mc "스테이시가 점심 같이 먹는데? {w}훌륭하네. 그럼 그때 봐."
+    mc "스테이시가 점심 같이 먹는데? {w}좋네. 그럼 그때 봐."
 
 # game/code/d11/d11s02.rpy:62
 translate korean d11s02_21ef555e:
 
     # mc "Hey Kev - how's my bro from another mo'?"
-    mc "야 케브. 우리 동생, 잘 지냈냐?"
+    mc "야, 케브. 우리 새끼, 잘 지냈냐?"
 
 # game/code/d11/d11s02.rpy:66
 translate korean d11s02_136be5a9:
 
     # kb "[mcname], you sly dog. I'm surprised you can even move after yesterday!"
-    kb "[mcname], 이 음흉한 새끼. 어제 그렇게 하고서 걸을 수 있다는 게 놀랍다!"
+    kb "[mcname], 이 능글맞은 새끼야. 어제 그렇게 하고서 걸을 수 있다는 게 놀랍다!"
 
 # game/code/d11/d11s02.rpy:68
 translate korean d11s02_35ab8f09:
 
     # mc "How's that?"
-    mc "뭐 그렇게까지 호들갑이야?"
+    mc "그게 무슨 소리야?"
 
 # game/code/d11/d11s02.rpy:70
 translate korean d11s02_baca4730:
 
     # kb "Seemed like you were drowning in pussy. Viagra has side effects, ya'know?"
-    kb "보지를 흠뻑 젖게 했잖냐. 비아그라는 부작용 있는 거알지?"
+    kb "보지에 빠져 죽겠더라. 비아그라는 부작용 있는 거 알지?"
 
 # game/code/d11/d11s02.rpy:72
 translate korean d11s02_b4a6fabe:
@@ -104,7 +104,7 @@ translate korean d11s02_b4a6fabe:
 translate korean d11s02_bc9fdddc:
 
     # kb "You should be on one of those cereal boxes. Charming & Lucky or something."
-    kb "시리얼 박스에 얼굴이라도 박으셔야겠네. 상자엔 매력과 행운 같은 글자도 박고 말이야."
+    kb "시리얼 상자에 얼굴 박으셔야겠네. 상자엔 호랑이 기운 같은 거라도 적어 넣고 말이야."
 
 # game/code/d11/d11s02.rpy:77
 translate korean d11s02_4e3eb2a5:
@@ -122,7 +122,7 @@ translate korean d11s02_79c1dbd4:
 translate korean d11s02_ccffe6f9:
 
     # kb "Then we saw your performance, and damn - you are a Sex God, you know that?"
-    kb "근데 우리가 그 광경을 본 거야. 젠장, 너 무슨 섹스 신 같더라?"
+    kb "근데 우리가 그 광경을 본 거야. 젠장, 너 무슨 섹스의 신 같더라?"
 
 # game/code/d11/d11s02.rpy:84
 translate korean d11s02_bb54adc5:
@@ -134,19 +134,19 @@ translate korean d11s02_bb54adc5:
 translate korean d11s02_cc438063:
 
     # kb "Chloe, of course. She wants to see you again sometime."
-    kb "클로이랑이지, 당연히. 클로이가 가끔은 너 보고 싶다더라고."
+    kb "클로이랑이지, 당연히. 클로이가 언제 한번 또 보고 싶다던데."
 
 # game/code/d11/d11s02.rpy:89
 translate korean d11s02_df2f2f6c:
 
     # mc "Why am I not surprised?"
-    mc "내가 왜 놀랍지도 않지?"
+    mc "하나도 안 놀랍네."
 
 # game/code/d11/d11s02.rpy:91
 translate korean d11s02_21d13bc6:
 
     # kb "Because you're a Sex God!"
-    kb "당연히 네가 섹스 신이라서 그렇지!"
+    kb "그야 네가 섹스의 신이라서 그렇지!"
 
 # game/code/d11/d11s02.rpy:92
 translate korean d11s02_ac2d29b7:
@@ -158,7 +158,7 @@ translate korean d11s02_ac2d29b7:
 translate korean d11s02_8ef41c97:
 
     # kb "Then I saw your performance, and damn{w} - you are a Sex God, you know that?"
-    kb "근데 그 광경을 본 거야. 그리고 젠장,{w} 너 무슨 섹스 신 같더라?"
+    kb "근데 그 광경을 본 거야. 그리고 젠장,{w} 너 무슨 섹스의 신 같더라?"
 
 # game/code/d11/d11s02.rpy:96
 translate korean d11s02_e0544c1b:
@@ -194,13 +194,13 @@ translate korean d11s02_045742a3:
 translate korean d11s02_0f09f092:
 
     # mc "Dude, who was keeping you up?"
-    mc "자식아, 누가 잠 못자게 하던?"
+    mc "자식아, 누가 잠 못 자게 만들기라도 하냐?"
 
 # game/code/d11/d11s02.rpy:109
 translate korean d11s02_4cf36f49:
 
     # kb "Praying to the porcelain goddess. I think I drank too much."
-    kb "도자기 같은 피부를 가진 여신님한테 기도라도 해야겠네. 어제 너무 마셔서 그런가 봐."
+    kb "변기 여신님 붙잡고 기도 올리면서 내 속에 든 걸 모조리 보여 드렸거든. 어제 너무 마셔서 그런가 봐."
 
 # game/code/d11/d11s02.rpy:112
 translate korean d11s02_d75af604:
@@ -212,13 +212,13 @@ translate korean d11s02_d75af604:
 translate korean d11s02_a86ca51f:
 
     # kb "How'd you do it?"
-    kb "너 어떻게 그런 거야?"
+    kb "넌 어떻게 한 거야?"
 
 # game/code/d11/d11s02.rpy:116
 translate korean d11s02_c17ef8ec:
 
     # mc "What's that?"
-    mc "그러다니 뭘?"
+    mc "어떻게 하다니 뭘?"
 
 # game/code/d11/d11s02.rpy:119
 translate korean d11s02_60ca8c66:
@@ -248,31 +248,31 @@ translate korean d11s02_7e02bf55:
 translate korean d11s02_62bb9945:
 
     # fl "Come one, come all"
-    fl "하나씩, 모두 모여"
+    fl "누구든 오라, 모두 오라"
 
 # game/code/d11/d11s02.rpy:131
 translate korean d11s02_d04bbb39:
 
     # fl "In a circle big or small"
-    fl "큰 원이든 작은 원이든"
+    fl "크든 작든 둥글게 모여"
 
 # game/code/d11/d11s02.rpy:132
 translate korean d11s02_56a13d45:
 
     # fl "Self serve or find a friend"
-    fl "스스로 하든 아니면 친구를 찾든"
+    fl "혼자 하든 친구를 부르든"
 
 # game/code/d11/d11s02.rpy:133
 translate korean d11s02_0b99ec8a:
 
     # fl "The important thing is the meal's end."
-    fl "중요한 건 식사를 마치는 것."
+    fl "중요한 건 끝까지 먹는 것."
 
 # game/code/d11/d11s02.rpy:134
 translate korean d11s02_e65f7a46:
 
     # fl "Fetish of the Day - Cum garnish."
-    fl "오늘의 페티시. 정액 고명."
+    fl "오늘의 페티시 - 정액 고명."
 
 # game/code/d11/d11s02.rpy:136
 translate korean d11s02_a022017a:
@@ -284,25 +284,25 @@ translate korean d11s02_a022017a:
 translate korean d11s02_b9f111d5:
 
     # mc "Huh. That's an... interesting challenge."
-    mc "허. 이거 참... 흥미로운 도전이네."
+    mc "허. 이거 참... 흥미로운 도전인걸."
 
 # game/code/d11/d11s02.rpy:141
 translate korean d11s02_71777a26:
 
     # kb "It's not so bad. There have been tougher challenges."
-    kb "엄청 나쁘진 않지. 이거보다 더 어려운 도전도 있었으니까."
+    kb "그렇게 나쁘진 않지. 이것보다 더 어려운 도전도 있었으니까."
 
 # game/code/d11/d11s02.rpy:143
 translate korean d11s02_98626d25:
 
     # kb "Yeah, but do you remember last Thursday? At least it's not enema."
-    kb "맞다, 지난주 목요일 기억하지? 적어도 관장은 아니잖아."
+    kb "참, 지난주 목요일 기억하지? 적어도 관장은 아니네."
 
 # game/code/d11/d11s02.rpy:145
 translate korean d11s02_e1a76e20:
 
     # kb "Could be worse. At least you don't have to DIY."
-    kb "더 나쁠 수도 있어. 최소한 직접 만들어서 먹을 필욘 없잖아."
+    kb "정도면 다행이지. 적어도 직접 만들어서 먹을 필욘 없잖아."
 
 # game/code/d11/d11s02.rpy:148
 translate korean d11s02_6a81eda9:
@@ -326,7 +326,7 @@ translate korean d11s02_c8ffdf13:
 translate korean d11s02_c5cb2ffc:
 
     # mct "awwww Skeet skeet skeet skeet."
-    mct "어우우우우 떡 쳐 떡 쳐 떡 쳐 떡 쳐."
+    mct "어우우우우 싸 싸 싸 싸."
 
 # game/code/d11/d11s02.rpy:182
 translate korean d11s02_a7992be4:
@@ -338,19 +338,19 @@ translate korean d11s02_a7992be4:
 translate korean d11s02_c0029e2c:
 
     # mct "Not on a chip, not in a dip."
-    mct "찍먹도 아니고, 부먹도 아냐."
+    mct "과자에 찍어서도 아니고, 소스에 비벼서도 아니고."
 
 # game/code/d11/d11s02.rpy:187
 translate korean d11s02_d992ef21:
 
     # mct "I don't even like \"Limp Bizkit\"."
-    mct "\"이 뭐시기 탄\"은 좋아하지도 않으니까, 꼭 먹을 필욘 없지."
+    mct "\"림프 비스킷\"은 좋아하지도 않는데. 비스킷 찍어 먹는다고 흐물거리는 것도 싫고."
 
 # game/code/d11/d11s02.rpy:191
 translate korean d11s02_dcfa8045:
 
     # kb "Strong enough for a man, but made for a woman."
-    kb "이 탈취제는 남성에게 너무 강할지도 모릅니다. 여성을 위해 만들어졌기 때문이죠."
+    kb "이 탈취제는 남자에게도 충분히 효과적이지만, 여자를 위해 만들어졌습니다."
 
 # game/code/d11/d11s02.rpy:193
 translate korean d11s02_05500ff6:
@@ -362,7 +362,7 @@ translate korean d11s02_05500ff6:
 translate korean d11s02_9ee15366:
 
     # kb "Just something in the air. Took me a while to place the scent."
-    kb "다들 뭔가 꿍꿍가 있잖아. 분위기를 맡아 보라구."
+    kb "그냥 뭔가 냄새가 나서. 여기 분위기 좀 직접 느껴 보라고."
 
 # game/code/d11/d11s02.rpy:196
 translate korean d11s02_b8de06d3:
@@ -386,7 +386,7 @@ translate korean d11s02_be341467:
 translate korean d11s02_f2ca3c0c:
 
     # mc "Well, I didn't get back to my dorm yet. I made due with what I had."
-    mc "음, 아직 기숙사 방에 가질 못했으니까. 입었던 거 그대로 입고 있고 있는 거지."
+    mc "음, 아직 기숙사에 못 가서. 입었던 거 그대로 입었지."
 
 # game/code/d11/d11s02.rpy:204
 translate korean d11s02_1aca5ac4:
@@ -398,7 +398,7 @@ translate korean d11s02_1aca5ac4:
 translate korean d11s02_f6412ed2:
 
     # mc "Oh. I guess I forgot to turn it in last night."
-    mc "아. 어제 돌려 주는 걸 까먹었어."
+    mc "아. 어젯밤에 반납하는 걸 까먹었나 봐."
 
 # game/code/d11/d11s02.rpy:210
 translate korean d11s02_c4b46220:
@@ -410,19 +410,19 @@ translate korean d11s02_c4b46220:
 translate korean d11s02_e929e133:
 
     # mc "Guess who missed out a free tracker?"
-    mc "추적기가 그리운 사람이라도 있나 봐?"
+    mc "공짜 추적기 놓친 사람이 누구게?"
 
 # game/code/d11/d11s02.rpy:218
 translate korean d11s02_ed7a75f8:
 
     # kb "You know, Chloe is interested..."
-    kb "알잖아, 클로이가 관심이 있으니까..."
+    kb "알잖냐, 클로이가 관심 있어 하니까..."
 
 # game/code/d11/d11s02.rpy:220
 translate korean d11s02_2659894c:
 
     # mct "In everyone and everything. Still, I need another fuck."
-    mct "아무리 많이 한다지만, 한 번 더 박고 싶어지네."
+    mct "클로이가 모든 사람, 모든 일에 관심이 있겠지. 뭐, 나도 박을 사람은 필요하니까."
 
 # game/code/d11/d11s02.rpy:225
 translate korean d11s02_75b51a8b:
@@ -458,7 +458,7 @@ translate korean d11s02_c0480290:
 translate korean d11s02_766ffb19:
 
     # kb "Wow. You're joking, right?"
-    kb "워어. 농담 하는 거지?"
+    kb "워어. 농담하는 거지?"
 
 # game/code/d11/d11s02.rpy:237
 translate korean d11s02_2deaf1dd:
@@ -476,7 +476,7 @@ translate korean d11s02_6465145d:
 translate korean d11s02_bf1ee777:
 
     # kb "Heads up. Min's coming this way."
-    kb "머리 들어. 민이 이쪽으로 온다."
+    kb "조심해. 민이 이쪽으로 온다."
 
 # game/code/d11/d11s02.rpy:247
 translate korean d11s02_37558c78:
@@ -500,13 +500,13 @@ translate korean d11s02_aae4c5ce:
 translate korean d11s02_770d9825:
 
     # mct "Still, maybe I shouldn't have fucked her in front of everyone during the main event."
-    mct "설상가상으로 본 행사 중엔 사람 다 보는 앞에서 나랑 떡을 쳤으니."
+    mct "아이고, 본 행사 때 사람들 다 보는 앞에서 민이랑 떡을 치지 말았어야 했나."
 
 # game/code/d11/d11s02.rpy:257
 translate korean d11s02_ec28bd90:
 
     # mes "Hey [mcname] & Kevin. Would you mind scooching over a seat so I can have the aisle?"
-    mes "안녕, [mcname] 그리고 케빈. 앉으려고 하는데, 괜찮다면 옆으로 가 줄 수 있겠니?"
+    mes "안녕, [mcname] 그리고 케빈. 나 여기 앉으려고 하는데, 괜찮다면 옆으로 가 줄 수 있겠니?"
 
 # game/code/d11/d11s02.rpy:261
 translate korean d11s02_bdc6c613:
@@ -518,13 +518,13 @@ translate korean d11s02_bdc6c613:
 translate korean d11s02_8bd6b68d:
 
     # mc "Unless you want to sit in my lap."
-    mc "내 무릎에 앉고 싶진 않은가 봐."
+    mc "내 무릎에 앉고 싶은 게 아니라면 옆에 앉아야겠네."
 
 # game/code/d11/d11s02.rpy:266
 translate korean d11s02_de9591d7:
 
     # mes "Not quite what I had in mind. {w}Not during class, anyway."
-    mes "따로 생각해 둔 게 있긴 해. {w}그래도, 수업 중엔 안 돼."
+    mes "그건 생각도 안 했는데. {w}적어도 수업 중엔 할 일은 아니잖니."
 
 # game/code/d11/d11s02.rpy:269
 translate korean d11s02_08bce44a:
@@ -548,13 +548,13 @@ translate korean d11s02_7144ce4a:
 translate korean d11s02_230fdb06:
 
     # mc "So, we're just your rebound aisle?"
-    mc "그러면 우리 줄에 앉는 다른 이유는 없고?"
+    mc "그러면 우리 줄로 갈아탄 다른 이유는 없고?"
 
 # game/code/d11/d11s02.rpy:279
 translate korean d11s02_f863fe12:
 
     # mes "More like I realized this aisle is much better than the front row in every way."
-    mes "이 줄이 앞 줄보다 모든 의미에서 다 낫다는 걸 깨달았다고 해 둘게."
+    mes "이 줄이 앞줄보다 모든 의미에서 더 낫다는 걸 깨달았다고 해 둘지."
 
 # game/code/d11/d11s02.rpy:282
 translate korean d11s02_6abed58a:
@@ -608,19 +608,19 @@ translate korean d11s02_8e287b19:
 translate korean d11s02_28af0a1b:
 
     # rn "Beuller?"
-    rn "뷔얼러?"
+    rn "뷸러?"
 
 # game/code/d11/d11s02.rpy:299
 translate korean d11s02_a2df19e1:
 
     # "5 eternities later"
-    "5 영원 이후"
+    "영겁의 시간이 다섯 번 흐른 뒤"
 
 # game/code/d11/d11s02.rpy:302
 translate korean d11s02_044d285f:
 
     # mct "Oh praise and glory, class is finally over."
-    mct "오 찬양과 영광이라, 드디어 수업이 끝났다네."
+    mct "오, 찬양과 영광이라, 드디어 수업이 끝났다네."
 
 # game/code/d11/d11s02.rpy:305
 translate korean d11s02_7475961d:
@@ -716,7 +716,7 @@ translate korean d11s02_2b5cf851:
 translate korean d11s02_03ab5706:
 
     # mesfl "Let's not talk about her right now."
-    mesfl "지금은 걔에 관해 이야기하지 않겠어."
+    mesfl "지금은 걔 얘긴 하지 말자."
 
 # game/code/d11/d11s02.rpy:345
 translate korean d11s02_965b8b47:
@@ -728,7 +728,7 @@ translate korean d11s02_965b8b47:
 translate korean d11s02_4f0593af:
 
     # mesfl "Let's not talk about him either."
-    mesfl "걔 이야기도 하지 않겠어."
+    mesfl "걔 얘기도 하지 말고."
 
 # game/code/d11/d11s02.rpy:348
 translate korean d11s02_0d5900ed:
@@ -740,7 +740,7 @@ translate korean d11s02_0d5900ed:
 translate korean d11s02_1d8e111f:
 
     # mesfl "You know, Antony was a great fuck, but last night Squizzle found something even better."
-    mesfl "너도 알 거야. 앤토니는 대단한 자식이었지만, 어제 밤 스퀴즐이 더 나은 물건을 찾았다는 걸."
+    mesfl "있잖아, 앤토니는 잠자리 상대로는 훌륭했지만, 어젯밤 스퀴즐이 그보다 더 나은 물건을 찾았거든."
 
 # game/code/d11/d11s02.rpy:353
 translate korean d11s02_3812ec01:
@@ -770,19 +770,19 @@ translate korean d11s02_05977308:
 translate korean d11s02_2dc7eb8f:
 
     # mct "I know I need to fuck 20 people, but fuck that game right now."
-    mct "20명이랑 박이야 돼고, 망할 놈의 도전도 해야 돼고. 그게 문제지."
+    mct "사람이 먼저지 게임 때문에 20명이랑 떡 치는 게 먼저냐."
 
 # game/code/d11/d11s02.rpy:364
 translate korean d11s02_616980be:
 
     # mc "This is important. I'm serious."
-    mc "중요한 일이야. 나 진지하게 묻는 거라고."
+    mc "나랑 진지하게 이야기 좀 하자고."
 
 # game/code/d11/d11s02.rpy:365
 translate korean d11s02_0f8415c3:
 
     # mes "Do you think I'm playing around? Antony and I broke up last night."
-    mes "내가 바람 피우고 싶어서 이러는 거라고 생각해? 앤토니랑 난 어젯밤에 깨졌어."
+    mes "내가 장난치는 걸로 보여? 앤토니랑 난 어젯밤에 깨졌어."
 
 # game/code/d11/d11s02.rpy:366
 translate korean d11s02_f709eb9e:
@@ -794,7 +794,7 @@ translate korean d11s02_f709eb9e:
 translate korean d11s02_dc53d513:
 
     # mes "Now you're rejecting me too? This isn't good for my self image."
-    mes "이제 너까지 날 거부하는 거야? 이런 일은 자존감에 좋지 않다구."
+    mes "이제 너까지 날 거부하는 거야? 이러면 내 자존감에 좋지 않다고."
 
 # game/code/d11/d11s02.rpy:371
 translate korean d11s02_cfa57957:
@@ -830,13 +830,13 @@ translate korean d11s02_f6691097:
 translate korean d11s02_182aecd9:
 
     # mes "I'm not sure that's what I need right now."
-    mes "그 말이 지금 당장 듣고 싶은 말인지 모르겠다."
+    mes "그 말이 지금 내가 당장 듣고 싶은 말인지 모르겠어."
 
 # game/code/d11/d11s02.rpy:387
 translate korean d11s02_87c30772:
 
     # mc "I can understand that. {w}I have needs too. I need to know Min, not just fuck around with Squizzle."
-    mc "그런 마음이 들어도 이해해. {w}나도 말해 줬으면 하는 게 있어. 민에 대해 말해 줬으면 해. 난 그냥 스퀴즐이랑 장난 치는 걸 원하는 게 아냐."
+    mc "이해해. {w}나한테도 듣고 싶은 말이 있어. 난 스퀴즐이랑 시시덕거리는 게 아니라 민을 알고 싶어."
 
 # game/code/d11/d11s02.rpy:390
 translate korean d11s02_b8824d4a:
@@ -854,7 +854,7 @@ translate korean d11s02_6645dfc0:
 translate korean d11s02_245a526e:
 
     # mes "I didn't really consider... {w}Squizzle just seemed so safe."
-    mes "정말 생각해 본 적도 없는데... {w}그래, 스퀴즐은 정말 편했어."
+    mes "거기까진 생각을 못 했어... {w}스퀴즐은 그냥 너무 안전해 보였거든."
 
 # game/code/d11/d11s02.rpy:397
 translate korean d11s02_c47caa20:
@@ -878,13 +878,13 @@ translate korean d11s02_f05ced4f:
 translate korean d11s02_24bfca1b:
 
     # mes "I'm sorry. I've botched everything up."
-    mes "미안해. 내가 분위기 망쳐 버렸지."
+    mes "미안해. 내가 전부 망쳐 버렸네."
 
 # game/code/d11/d11s02.rpy:403
 translate korean d11s02_29bbf171:
 
     # mc "It's okay. I'm listening."
-    mc "괜찮아. 말해도 돼."
+    mc "괜찮아. 다 들을게."
 
 # game/code/d11/d11s02.rpy:406
 translate korean d11s02_6912186a:
@@ -896,13 +896,13 @@ translate korean d11s02_6912186a:
 translate korean d11s02_b2d49175:
 
     # mc "I don't need to hear anything. Just whatever you need to unburden yourself by telling someone else."
-    mc "모두 말할 필욘 없어. 그저 다른 사람한테 말하면 마음속 짐을 덜 수 있는 걸 말하면 돼."
+    mc "꼭 나한테 말하지 않아도 돼. 그냥 네 마음속 짐을 덜 수 있게 누구한테든 말해야 한다는 거지."
 
 # game/code/d11/d11s02.rpy:410
 translate korean d11s02_17b4c5f0:
 
     # mes "Like what?"
-    mes "예를 들면 뭐?"
+    mes "예를 들면 뭘?"
 
 # game/code/d11/d11s02.rpy:412
 translate korean d11s02_6cd8888a:
@@ -914,25 +914,25 @@ translate korean d11s02_6cd8888a:
 translate korean d11s02_1e1d10ae:
 
     # mes "Because of Antony. We would be passionate and together, and then he would cheat on me."
-    mes "앤토니 때문에. 우린 격하게 함께 하다가도, 걔가 바람을 피우곤 했어."
+    mes "앤토니 때문에. 우린 열정적으로 함께 하다가도, 걔가 바람을 피우곤 했어."
 
 # game/code/d11/d11s02.rpy:415
 translate korean d11s02_13d8872b:
 
     # mes "We'd break up. We'd be unhappy. We'd get back together for a while. Then he'd cheat on me again."
-    mes "우린 깨졌어. 둘 다 행복하지 않았지. 다시 합쳤지만. 걔가 또 바람을 피웠어."
+    mes "우리는 헤어지고. 불행해지고. 좀 지나서 다시 합치고. 그러다 또 걔가 바람을 피우고."
 
 # game/code/d11/d11s02.rpy:418
 translate korean d11s02_300e47b4:
 
     # mes "This Fetish Locator thing seemed like such a good opportunity."
-    mes "이 페티시 로케이터 일은 좋은 구실처럼 보였어."
+    mes "이 페티시 로케이터라는 건 정말 좋은 기회처럼 보였어."
 
 # game/code/d11/d11s02.rpy:419
 translate korean d11s02_a86d1ae7:
 
     # mes "Mr.D1cky could fuck anything he wanted, and Squizzle could focus on the daily challenges."
-    mes "미스터 ㄷ1키는 자기가 섹스로 하고 싶은 건 전부 했어, 그리고 스퀴즐은 일일 도전에 집중했지."
+    mes "미스터 ㄷ1키는 원하는 건 뭐든 박을 수 있고, 스퀴즐은 일일 도전에만 집중하면 되니까."
 
 # game/code/d11/d11s02.rpy:420
 translate korean d11s02_f810a0b4:
@@ -974,7 +974,7 @@ translate korean d11s02_ac2b6558:
 translate korean d11s02_7fbb97ce:
 
     # mc "You do realize that no one else is anywhere near as competitive as you are."
-    mc "그렇게 경쟁적으로 굴면 주변에 남는 사람이 없을 거야."
+    mc "너만큼 승부욕 강한 사람은 아무도 없다는 거, 너도 알걸."
 
 # game/code/d11/d11s02.rpy:435
 translate korean d11s02_4dbcae06:
@@ -992,7 +992,7 @@ translate korean d11s02_16cf9a8a:
 translate korean d11s02_685bcc2e:
 
     # mes "My brother is the C.E.O. of his own company, and a Vice President at one of our father's companies."
-    mes "오빠는 자기 회사의 사장으로 있고 우리 아버지 그룹의 부사장이야."
+    mes "오빠는 자기 회사를 차려서 대표로 있고, 아버지 회사 중 한 곳의 부사장이기도 해."
 
 # game/code/d11/d11s02.rpy:441
 translate korean d11s02_1521dae2:
@@ -1010,19 +1010,19 @@ translate korean d11s02_dcdac24d:
 translate korean d11s02_55ed42cd:
 
     # mes "You shouldn't. He's worked hard for decades to become..."
-    mes "진짜야. 수십 년 동안 각고의 노력을 한 끝에..."
+    mes "설마가 아냐. 수십 년을 노력해서 지금의..."
 
 # game/code/d11/d11s02.rpy:447
 translate korean d11s02_e955763d:
 
     # mc "To become what?"
-    mc "끝에?"
+    mc "지금의 뭐?"
 
 # game/code/d11/d11s02.rpy:449
 translate korean d11s02_6db0455f:
 
     # mes "I don't think there's a word for it. {w}Godlike?"
-    mes "적절한 단어가 안 떠오르네. {w}전능해졌다?"
+    mes "마땅한 말이 없네. {w}전능해졌다?"
 
 # game/code/d11/d11s02.rpy:451
 translate korean d11s02_2779853b:
@@ -1058,7 +1058,7 @@ translate korean d11s02_4e6ac679:
 translate korean d11s02_82358055:
 
     # mes "He broke up with me in a text message. You believe that? I can't believe I ever saw anything in such a weak person."
-    mes "문자로 헤여졌어. 믿어져? 나란 년은 뭐가 좋다고 그런 잡스런 놈한테 빠졌을까. 병신 같은 년."
+    mes "문자로 헤어졌어. 믿어져? 나란 년은 뭐가 좋다고 그런 잡스런 놈한테 빠졌을까. 병신 같은 년."
 
 # game/code/d11/d11s02.rpy:466
 translate korean d11s02_dd16e008:
@@ -1070,7 +1070,7 @@ translate korean d11s02_dd16e008:
 translate korean d11s02_8579ef0c:
 
     # mes "Well, yeah. It's what I deserve. {w}He was a weak piece of shit who kept cheating on me and finally ended hiding behind a phone without even using his voice."
-    mes "음, 그래도 싸. 사실이니까. {w}그 새끼는 계속 파람을 피우더니, 마지막에는 직접 보고 말하지도 않고 폰 뒤에 숨어서 끝을 내는 개자식이고."
+    mes "뭐, 그렇지. 난 그래도 싸니까. {w}그 새끼는 계속 바람이나 피우더니, 마지막에는 직접 보고 말하지도 않고 폰 뒤에 숨어서 끝을 내는 개자식이고."
 
 # game/code/d11/d11s02.rpy:470
 translate korean d11s02_9ece899b:
@@ -1082,13 +1082,13 @@ translate korean d11s02_9ece899b:
 translate korean d11s02_a9047516:
 
     # mes "What does that say about me? That I could be such a poor judge of character and settle for such a cheap pile of crap?"
-    mes "왜 그랬던 걸까? 사람 보는 눈에 문제가 있는 걸까? 나한텐 그런 졸렬한 쓰레기 자식으로 충분했던 걸까?"
+    mes "왜 그랬던 걸까? 사람 보는 눈에 문제가 있는 걸까? 난 그런 졸렬한 쓰레기 자식으로 충분했던 걸까?"
 
 # game/code/d11/d11s02.rpy:474
 translate korean d11s02_a4d1d345:
 
     # mc "Sounds like we've got a lot of luggage to unpack."
-    mc "풀어놓을 마음의 짐에 많은 것 같네."
+    mc "풀어놔야 할 마음의 짐이 한둘이 아닌 것 같네."
 
 # game/code/d11/d11s02.rpy:477
 translate korean d11s02_397dc51d:
@@ -1136,7 +1136,7 @@ translate korean d11s02_f71aa26f:
 translate korean d11s02_e8d8f60b:
 
     # mc "I don't want to piss around with Squizzle. I want to get to know Min."
-    mc "난 스퀴즐을 함부러 다루고 싶은 게 아냐. 민을 알고 싶은 거지."
+    mc "난 스퀴즐이랑 시시덕거리고 싶은 게 아냐. 민을 알고 싶은 거지."
 
 # game/code/d11/d11s02.rpy:498
 translate korean d11s02_5b5e374e:
@@ -1154,7 +1154,7 @@ translate korean d11s02_68a4eef8:
 translate korean d11s02_fb64773a:
 
     # mc "Look, if I wasn't already dating Lydia, I'd be lucky to snatch up Min while I could."
-    mc "만약에 내가 리디아랑 만나고 있지 않았다면, 기회가 있을 때 민이랑 함께할 기회를 가졌을 거야."
+    mc "있잖아, 내가 리디아랑 사귀는 중만 아니었어도, 기회 있을 때 민을 잡았을 거야. 그럼 대박이니까."
 
 # game/code/d11/d11s02.rpy:516
 translate korean d11s02_90f2c4a0:
@@ -1184,13 +1184,13 @@ translate korean d11s02_2c1078db:
 translate korean d11s02_97d9537e:
 
     # mc "Well, he's hurting like that now. Maybe he didn't realize how important you are to him before."
-    mc "이제 걔가 그런 기분을 느끼고 있을 거야. 이제야 네가 얼마나 자기한테 중요했는지 알게 되었겠지."
+    mc "이제 걔가 그런 기분을 느끼고 있을 거야. 네가 자기한테 얼마나 중요한 사람인지 전엔 몰랐던 걸지도 모르지."
 
 # game/code/d11/d11s02.rpy:524
 translate korean d11s02_3a758626:
 
     # mc "He would be a complete idiot if he didn't forgive you and take you back."
-    mc "네가 용서하고 다시 받아 준다면, 앤토니는 완전한 머저리보다 나은 인간이 될 기회를 주는 거야."
+    mc "널 용서하고 다시 받아 주지 않는다면 걘 완전한 머저리인 거고."
 
 # game/code/d11/d11s02.rpy:527
 translate korean d11s02_e4c868b7:
@@ -1214,7 +1214,7 @@ translate korean d11s02_8293b49a:
 translate korean d11s02_9ca4e96f:
 
     # mes "Yeah, that's probably for the best right now."
-    mes "응, 지금은 생각하는 게 좋을 거 같아."
+    mes "응, 지금은 고민해 보는 게 좋을 거 같아."
 
 # game/code/d11/d11s02.rpy:539
 translate korean d11s02_63b12483:
@@ -1244,13 +1244,13 @@ translate korean d11s02_22a1bd36:
 translate korean d11s02_ae4bb4cd:
 
     # mc "I hope to hear from you soon."
-    mc "소식 기다릴게."
+    mc "연락 기다릴게."
 
 # game/code/d11/d11s02.rpy:552
 translate korean d11s02_0214f207:
 
     # mes "I... {w}I don't think you'll have to wait very long."
-    mes "오래... {w}오래 기다릴 필욘 없을 거야."
+    mes "오래... {w}오래 기다릴 필요는 없을 거야."
 
 # game/code/d11/d11s02.rpy:557
 translate korean d11s02_a2df19e1_1:
@@ -1262,7 +1262,7 @@ translate korean d11s02_a2df19e1_1:
 translate korean d11s02_044d285f_1:
 
     # mct "Oh praise and glory, class is finally over."
-    mct "오 찬양과 영광이라, 수업이 드디어 끝났으니."
+    mct "오, 찬양과 영광이라, 드디어 수업이 끝났다네."
 
 # game/code/d11/d11s02.rpy:563
 translate korean d11s02_548dc3b2:
@@ -1328,25 +1328,25 @@ translate korean d11s02_209000ac:
 translate korean d11s02_389f9e77:
 
     # mc "Ha!{w} Nothing like that."
-    mc "하!{w} 그런 이야기 아니였어."
+    mc "하!{w} 그런 거 아니었어."
 
 # game/code/d11/d11s02.rpy:613
 translate korean d11s02_5b7aaafb:
 
     # mc "Heya Terrell. How's life treating you?"
-    mc "야, 테럴. 요즘 기분 좀 어떠냐?"
+    mc "야, 테럴. 요즘 어떻게 살고 있냐?"
 
 # game/code/d11/d11s02.rpy:616
 translate korean d11s02_da1969eb:
 
     # tr "Like it caught me in bed with its wife."
-    tr "간통하다가 걸린 것 기분인데."
+    tr "간통하다가 걸린 것처럼 살고 있는데."
 
 # game/code/d11/d11s02.rpy:619
 translate korean d11s02_08520540:
 
     # mc "Sounds shitty, but that's a good comeback."
-    mc "좆 같겠네, 그래도 대답 좋네."
+    mc "좆 같겠네, 그래도 대답은 잘하네."
 
 # game/code/d11/d11s02.rpy:620
 translate korean d11s02_139dbcdc:
@@ -1376,19 +1376,19 @@ translate korean d11s02_27d6a438:
 translate korean d11s02_889acdb5:
 
     # tr "I can understand that. You had your hands full last night."
-    tr "이해해. 어젯밤 일로 머리가 가득 찼겠지."
+    tr "이해해. 어젯밤엔 손이 빌 새가 없었을 테니까."
 
 # game/code/d11/d11s02.rpy:630
 translate korean d11s02_48fb43e9:
 
     # mc "You know what they say, \"More than a handful is a waste.\""
-    mc "너도 알겠지만 이런 말이 있잖아, \"달아나는 노루 보다가 잡은 토끼 놓친다.\""
+    mc "이런 말이 있잖냐, \"한 손에 꽉 차면 충분하고, 넘치면 낭비다.\""
 
 # game/code/d11/d11s02.rpy:632
 translate korean d11s02_6e7c2b13:
 
     # tr "Ha! {w}I wouldn't mind getting my hands around Maria's waist."
-    tr "하! {w}마리아라면 노루라면 토끼 정돈 놓쳐도 괜찮을 건 같은데."
+    tr "하! {w}난 마리아의 허리라면 두 손 넘치게 감싸 쥐어도 괜찮은데."
 
 # game/code/d11/d11s02.rpy:635
 translate korean d11s02_32b8021a:
@@ -1400,7 +1400,7 @@ translate korean d11s02_32b8021a:
 translate korean d11s02_fccc4876:
 
     # mct "Huh. I don't know Terrell that well."
-    mct "허. 테럴은 잘 알지도 못하는데."
+    mct "허. 테럴을 잘 알지도 못하는데."
 
 # game/code/d11/d11s02.rpy:637
 translate korean d11s02_574f07ba:
@@ -1412,7 +1412,7 @@ translate korean d11s02_574f07ba:
 translate korean d11s02_1e6093a9:
 
     # mct "... or a nerdy guy who plays it cool sometimes."
-    mct "... 가끔 멋진 척하는 따분한 녀석인지 모르겠단 말야."
+    mct "...가끔 멋지게 보이는 진따 녀석인지 모르겠단 말야."
 
 # game/code/d11/d11s02.rpy:641
 translate korean d11s02_be21e205:
@@ -1424,7 +1424,7 @@ translate korean d11s02_be21e205:
 translate korean d11s02_e85c472f:
 
     # tr "Dude, don't be like that. {w}I mean, yeah, you're right."
-    tr "자식아, 그런 거 아냐. {w}그러니까, 그래, 네가 맞아."
+    tr "야, 그런 식으로 말하지 마. {w}뭐, 그래, 그렇긴 한데."
 
 # game/code/d11/d11s02.rpy:644
 translate korean d11s02_553839d6:
@@ -1448,7 +1448,7 @@ translate korean d11s02_4a7d44c2:
 translate korean d11s02_ee10c282:
 
     # mct "I mean, I do have that damn challenge. Maybe I could get Maria and someone else in the deal..."
-    mct "그러니까, 그 좆 같은 도전이 있잖아. 마리아나 다른 사람을 쓸 수 있다면..."
+    mct "그러니까, 그 좆 같은 도전이 있잖아. 이 거래로 마리아에 다른 사람까지 딸 수 있지 않을까..."
 
 # game/code/d11/d11s02.rpy:652
 translate korean d11s02_39b0c8fb:
@@ -1490,7 +1490,7 @@ translate korean d11s02_423c4291:
 translate korean d11s02_3031ed06:
 
     # mc "I'll tell you what. If you can arrange someone for me, I'll talk to Maria for you."
-    mc "말 좀 하자. 나한테 사람을 대 줄 수 있다면, 마리아한테 네 이야기 해 볼게."
+    mc "이렇게 하자. 네가 나한테 사람을 하나 대 준다고 하면, 내가 마리아한테 네 얘길 해 볼게."
 
 # game/code/d11/d11s02.rpy:670
 translate korean d11s02_2e858d5c:
@@ -1502,19 +1502,19 @@ translate korean d11s02_2e858d5c:
 translate korean d11s02_cb6d1795:
 
     # mc "Not my problem. If you want me to try, then-"
-    mc "그건 내 사정 아니고. 내한테 말이라도 해 보게 하려면-"
+    mc "그건 내 사정 아니고. 나한테 말이라도 해 보게 하려면-"
 
 # game/code/d11/d11s02.rpy:675
 translate korean d11s02_fa428fe5:
 
     # tr "I forgot you were a business major. {w}Alright, you drive a hard bargain, but-"
-    tr "경영학 전공인 거 까먹고 있었네. {w}알겠어, 내가 손해이긴 한데, 그래도-"
+    tr "경영학 전공인 거 까먹고 있었네. {w}알겠어, 빡세게 나오긴, 그래도-"
 
 # game/code/d11/d11s02.rpy:677
 translate korean d11s02_dab18eff:
 
     # mc "Really? I thought we'd have to negotiate and compromise."
-    mc "정말? 협상이랑 타렵을 해야 할 거라고 생각했는데."
+    mc "정말? 협상이랑 타협을 해야 할 거라고 생각했는데."
 
 # game/code/d11/d11s02.rpy:680
 translate korean d11s02_2ea66bcf:
@@ -1526,13 +1526,13 @@ translate korean d11s02_2ea66bcf:
 translate korean d11s02_c3f31933:
 
     # mc "Awesome. Next time I get the chance, I'll talk to Maria."
-    mc "훌륭하네. 다음에 기회 있을 때, 마리아한테 이야기해 볼게."
+    mc "끝내주는데. 다음에 기회 있을 때, 마리아한테 이야기해 볼게."
 
 # game/code/d11/d11s02.rpy:685
 translate korean d11s02_8eddca73:
 
     # tr "I probably won't be able to arrange anything for you until the weekend."
-    tr "주말이나 되야 약속 잡을 수 있을 거야."
+    tr "주말이나 돼야 약속 잡을 수 있을 거야."
 
 # game/code/d11/d11s02.rpy:687
 translate korean d11s02_d0d94cf0:
@@ -1562,7 +1562,7 @@ translate korean d11s02_1552eed8:
 translate korean d11s02_30b49ab3:
 
     # tr "True that! You sly dog."
-    tr "그렇지! 얍삽한 자식."
+    tr "그렇네! 이 능글맞은 녀석아."
 
 # game/code/d11/d11s02.rpy:704
 translate korean d11s02_03bbe631:
@@ -1622,7 +1622,7 @@ translate korean d11s02_5311e148:
 translate korean d11s02_770c2aa7:
 
     # mc "You gonna be alright?"
-    mc "너 괜찬냐?"
+    mc "너 괜찮겠냐?"
 
 # game/code/d11/d11s02.rpy:726
 translate korean d11s02_5b99e36f:
@@ -1670,19 +1670,19 @@ translate korean d11s02_ef92f3f0:
 translate korean d11s02_0135bd55:
 
     # mc "She's just figuring some stuff out right now, and I'd rather not mess with her."
-    mc "마리아는 지금 뭘 알려고 하는 중이고, 나는 그걸 방해하고 싶지 않아."
+    mc "마리아는 지금 자기 문제를 정리하는 중이고, 나는 그걸 방해하고 싶지 않아."
 
 # game/code/d11/d11s02.rpy:750
 translate korean d11s02_02c5c5bd:
 
     # tr "Yeah, but just a word from you and-"
-    tr "알겠어, 그런데 너 전에 말은-"
+    tr "알겠어, 그래도 네가 한마디만 해 주면-"
 
 # game/code/d11/d11s02.rpy:754
 translate korean d11s02_8c7cbe1a:
 
     # mc "I've made up my mind."
-    mc "결정했어."
+    mc "난 맘 굳혔어."
 
 # game/code/d11/d11s02.rpy:756
 translate korean d11s02_54cedf16:
@@ -1726,5 +1726,5 @@ translate korean strings:
 
     # game/code/d11/d11s02.rpy:654
     old "Decline. I want nothing more to do with Maria or Terrell"
-    new "거절한다. 더 이상 마리아나 테럴에 상관하고 싶지 않다"
+    new "거절한다. 마리아나 테럴과는 더 이상 엮이고 싶지 않다"
 
