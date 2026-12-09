@@ -14,13 +14,13 @@ translate korean d13s04_5a84671c:
 translate korean d13s04_4efbc804:
 
     # nk "I missed my period."
-    nk "나 월경이 멈췄어."
+    nk "나 생리가 안 왔어."
 
 # game/code/d13/d13s04.rpy:17
 translate korean d13s04_bdf56a62:
 
     # mc "You're pregnant?! How is that possible?!"
-    mc "임신하신 거에요?! 어떻게 된 거에요?!"
+    mc "임신하신 거예요?! 어떻게 된 거예요?!"
 
 # game/code/d13/d13s04.rpy:20
 translate korean d13s04_f872f69a:
@@ -32,7 +32,7 @@ translate korean d13s04_f872f69a:
 translate korean d13s04_b24737bb:
 
     # nk "I know you said that you'd be there if I'm pregnant, but..."
-    nk "내 임신했다면 네가 함께 하겠다고 한 건 알지만..."
+    nk "내가 임신했다면 네가 함께하겠다고 한 건 알지만..."
 
 # game/code/d13/d13s04.rpy:23
 translate korean d13s04_de31ed5c:
@@ -50,7 +50,7 @@ translate korean d13s04_8a340642:
 translate korean d13s04_bbf075d9:
 
     # nk "I'm not saying we have to start dating or get married."
-    nk "우리가 만나길 시작해야 한다거나 결혼해야 한다고 말하려는 게 아냐."
+    nk "우리가 사귀어야 한다거나 결혼해야 한다는 말은 아냐."
 
 # game/code/d13/d13s04.rpy:30
 translate korean d13s04_ce718a68:
@@ -68,7 +68,7 @@ translate korean d13s04_59927b5b:
 translate korean d13s04_9d8b36ae:
 
     # mc "I'll always be there for my child. No matter what happens between you and me."
-    mc "항상 우리 아이 곁에 있을 거에요. 우리 사이에 무슨 일이 있어도요."
+    mc "항상 우리 아이 곁에 있을 거예요. 우리 사이에 무슨 일이 있어도요."
 
 # game/code/d13/d13s04.rpy:42
 translate korean d13s04_0d9f0442:
@@ -80,7 +80,7 @@ translate korean d13s04_0d9f0442:
 translate korean d13s04_5bb4e25c:
 
     # mc "Why are we even talking about this? You don't even know if you are pregnant."
-    mc "왜 이 이야길 꺼낸 거에요? 아직 임신인지 아닌지 모르잖아요."
+    mc "왜 이 이야길 꺼낸 거예요? 아직 임신인지 아닌지 모르잖아요."
 
 # game/code/d13/d13s04.rpy:51
 translate korean d13s04_2c9d89e8:
@@ -92,13 +92,13 @@ translate korean d13s04_2c9d89e8:
 translate korean d13s04_bf0ba403:
 
     # mc "You're not pregnant. Stop stressing about this."
-    mc "임신 아닐 거에요. 그만 걱정하라구요."
+    mc "임신 아닐 거예요. 그만 걱정하라구요."
 
 # game/code/d13/d13s04.rpy:56
 translate korean d13s04_fefe7f82:
 
     # nk "And if I am?"
-    nk "그래서 내가 임신했다면?"
+    nk "그래도 임신했다면?"
 
 # game/code/d13/d13s04.rpy:59
 translate korean d13s04_3101b44d:
@@ -116,7 +116,7 @@ translate korean d13s04_0bc69401:
 translate korean d13s04_cfe54c37:
 
     # nk "My period is probably just late this month."
-    nk "생리가 늦어진 걸 수도 있어."
+    nk "이번 달엔 그냥 생리가 늦는 걸 수도 있어."
 
 # game/code/d13/d13s04.rpy:66
 translate korean d13s04_ba6c78af:
@@ -128,13 +128,13 @@ translate korean d13s04_ba6c78af:
 translate korean d13s04_0f773217:
 
     # nk "At least you didn't try to kill me and throw my body in the boiler of a large building."
-    nk "적어도 날 죽인 다음 큰 건물 화로에 던질 생각은 안하는 모양이니까."
+    nk "적어도 날 죽여서 큰 건물 보일러에 처넣을 생각은 안 하는 모양이니까."
 
 # game/code/d13/d13s04.rpy:71
 translate korean d13s04_0bb7ff1c:
 
     # mc "What? Why would you even say that?"
-    mc "뭐라구요? 그런 말은 왜 하는 거에요?"
+    mc "뭐라구요? 그런 말은 왜 하는 거예요?"
 
 # game/code/d13/d13s04.rpy:74
 translate korean d13s04_fdbc5db7:
@@ -146,7 +146,7 @@ translate korean d13s04_fdbc5db7:
 translate korean d13s04_745d6e0e:
 
     # mc "Great film. I never read the book. Sounds like I don't want to, now."
-    mc "영화는 훌륭했는데. 책은 읽어 본 적이 없어요. 이젠 읽고 싶은 생각도 달아났지만요."
+    mc "영화는 훌륭했죠. 책은 읽어 본 적이 없어요. 이젠 읽고 싶은 생각도 달아났지만요."
 
 # game/code/d13/d13s04.rpy:80
 translate korean d13s04_fc38cb29:
@@ -158,7 +158,7 @@ translate korean d13s04_fc38cb29:
 translate korean d13s04_dbda74e1:
 
     # mc "It's okay. You should get some rest. I can tell this has been stressing you out."
-    mc "괜찮아요. 노라 좀 쉬어야 해요. 이 일로 너무 걱정해서 그런가 보네요."
+    mc "괜찮아요. 좀 쉬셔야겠어요. 이 일로 스트레스를 많이 받으신 것 같아요."
 
 # game/code/d13/d13s04.rpy:86
 translate korean d13s04_03544b9d:
@@ -170,7 +170,7 @@ translate korean d13s04_03544b9d:
 translate korean d13s04_6bea0022:
 
     # nk "... [mcname]."
-    nk "... [mcname]."
+    nk "...[mcname]."
 
 # game/code/d13/d13s04.rpy:92
 translate korean d13s04_6e9977d0:
@@ -218,19 +218,19 @@ translate korean d13s04_f73b67e3:
 translate korean d13s04_790a145f:
 
     # mc "Nah, it's more of a...{w} fetish party."
-    mc "아뇨, 그런 파티는 아니고...{w} 페티시 파티 같은 거에요."
+    mc "아뇨, 그런 파티는 아니고...{w} 페티시 파티 같은 거예요."
 
 # game/code/d13/d13s04.rpy:115
 translate korean d13s04_1dd374bf:
 
     # nk "Interesting. {w}So, not the type of party you want me to advertise."
-    nk "흥미롭네. {w}그러면 나한테 알리고 싶은 종류의 파티는 아니란 말이군."
+    nk "흥미롭네. {w}그럼 내가 가게에서 홍보해 줬으면 하는 종류의 파티는 아니라는 말이군."
 
 # game/code/d13/d13s04.rpy:118
 translate korean d13s04_a5a85d2e:
 
     # mc "Ha! No, I doubt you'll want to put posters in your window for this."
-    mc "하! 맞아요. 파티를 알리는 전단을 유리창에 붙이고 싶지는 않으실 거에요."
+    mc "하! 맞아요. 파티를 알리는 전단을 유리창에 붙이고 싶지는 않으실 거예요."
 
 # game/code/d13/d13s04.rpy:120
 translate korean d13s04_ddad4cc0:
@@ -242,7 +242,7 @@ translate korean d13s04_ddad4cc0:
 translate korean d13s04_4af3cc0d:
 
     # mc "I think so.{w}.. Could be better.{w}.. Why?"
-    mc "그렇죠.{w}.. 더 열심히 할 수 있겠만요.{w}.. 왜 그러세요?"
+    mc "그런 것 같아요.{w}.. 더 잘할 수도 있겠지만요.{w}.. 왜 그러세요?"
 
 # game/code/d13/d13s04.rpy:126
 translate korean d13s04_ee3846a8:
@@ -290,7 +290,7 @@ translate korean d13s04_c1421692:
 translate korean d13s04_57184c13:
 
     # mc "You're welcome."
-    mc "전 신경 안 쓰셔도 돼요."
+    mc "천만에요. 다 제 덕이죠."
 
 # game/code/d13/d13s04.rpy:150
 translate korean d13s04_786688c8:
@@ -308,7 +308,7 @@ translate korean d13s04_a84b824b:
 translate korean d13s04_799f8bb3:
 
     # arj "Hey [mcname]! How did it go?"
-    arj "안녕, [mcname]! 일은 잘 됐어?"
+    arj "안녕, [mcname]! 일은 잘됐어?"
 
 # game/code/d13/d13s04.rpy:174
 translate korean d13s04_57d03c04:
@@ -350,13 +350,13 @@ translate korean d13s04_29123668:
 translate korean d13s04_a11e9a3d:
 
     # arj "Oh, yeah. I was thinking about that too. We can discuss it later."
-    arj "아, 맞다. 생각해 둔 게 있어. 나중에 이야기하자구."
+    arj "아, 맞다. 생각해 둔 게 있어. 이건 나중에 이야기해."
 
 # game/code/d13/d13s04.rpy:192
 translate korean d13s04_20b996aa:
 
     # arj "Maybe tomorrow. I was thinking we could do some painting at Stacy's apartment."
-    arj "내일 즈음. 스테이시 집에 페인트칠도 해야겠다고 생각하던 참이니까."
+    arj "내일쯤. 스테이시 집에 페인트칠을 좀 하면 어떨까 생각하던 참이니까."
 
 # game/code/d13/d13s04.rpy:195
 translate korean d13s04_6baf2196:
@@ -374,7 +374,7 @@ translate korean d13s04_6188cf68:
 translate korean d13s04_6ed7b084:
 
     # sy "Oh, you're going to love this party. We've got everything figured out."
-    sy "아, 이 파티가 정말 마음에 들 거야. 우리가 전부 계산 끝냈거든."
+    sy "아, 이 파티 진짜 마음에 들 거야. 우리가 계획을 세워 놨거든."
 
 # game/code/d13/d13s04.rpy:205
 translate korean d13s04_a31340dd:
@@ -392,13 +392,13 @@ translate korean d13s04_65b0551e:
 translate korean d13s04_acaac211:
 
     # sy "Oh, yeah. {w}There is that one tiny, minuscule, insignificant, little detail."
-    sy "아, 그렇지. {w}아주 작고, 미시적이며, 중요하지 않은, 조그만 세부 사항이 남았어."
+    sy "아, 그렇지. {w}아주 쪼끄맣고, 티끌만 하고, 하찮은, 자잘한 문제가 딱 하나 남았어."
 
 # game/code/d13/d13s04.rpy:212
 translate korean d13s04_d421ff47:
 
     # arj "Yeah, just that little detail."
-    arj "그래, 바로 그 조그만 세부 사항."
+    arj "그래, 바로 그 자잘한 문제."
 
 # game/code/d13/d13s04.rpy:214
 translate korean d13s04_87b0663c:
@@ -458,7 +458,7 @@ translate korean d13s04_2662c732:
 translate korean d13s04_fba1ad39:
 
     # sy "My apartment is waaay too small."
-    sy "내 아파트는 훨씬 더 너무 작지."
+    sy "내 아파트는 너어어무 작지."
 
 # game/code/d13/d13s04.rpy:242
 translate korean d13s04_1ff06f6e:
@@ -476,7 +476,7 @@ translate korean d13s04_3b4113ec:
 translate korean d13s04_dbd16495:
 
     # lc "Hey Love! {w}Sorry, I hope I'm not interrupting."
-    lc "안녕, 내 사랑! {w}미안, 내가 방해한 아니길 바라."
+    lc "안녕, 내 사랑! {w}미안, 내가 방해한 건 아니었으면 좋겠네."
 
 # game/code/d13/d13s04.rpy:251
 translate korean d13s04_5a86862f:
@@ -566,13 +566,13 @@ translate korean d13s04_23bf3c86:
 translate korean d13s04_2f48a677:
 
     # mc "Well, I have [fl_w2_sex_count] so far, and I'm trying to get to 20."
-    mc "음, 지금까지 [fl_w2_sex_count]명이랑 했으니까, 여기에 20명이 되게 사람을 더 불러야 하겠지."
+    mc "음, 지금까지 [fl_w2_sex_count]명이랑 했으니까, 여기에 맞춰서 20명이 되게 사람을 더 불러야 하겠지."
 
 # game/code/d13/d13s04.rpy:297
 translate korean d13s04_f46a6094:
 
     # arj "Plus the people we invite will probably invite others."
-    arj "거기에 초대한 사람들도 부를 사람들도 고려해야 하고."
+    arj "게다가 우리가 초대한 사람들이 또 다른 사람을 데려올 테고."
 
 # game/code/d13/d13s04.rpy:299
 translate korean d13s04_bf80a9a1:
@@ -602,7 +602,7 @@ translate korean d13s04_2437f9b6:
 translate korean d13s04_acfe5d17:
 
     # arj "Squizzle did."
-    arj "스퀴즐은 자기 집이 크니까."
+    arj "그건 스퀴즐이 한 거지."
 
 # game/code/d13/d13s04.rpy:312
 translate korean d13s04_1a9a3ace:
@@ -632,7 +632,7 @@ translate korean d13s04_795b2b81:
 translate korean d13s04_6fe4c93c:
 
     # sy "What? {w}Why?"
-    sy "뭐라구? {w}왜 해외에 계시는대?"
+    sy "뭐라구? {w}왜 해외에 계시는데?"
 
 # game/code/d13/d13s04.rpy:324
 translate korean d13s04_bfaca2e3:
@@ -656,13 +656,13 @@ translate korean d13s04_277e0274:
 translate korean d13s04_2c2ece36:
 
     # lc "Oh, [mcname], that reminds me. You're meeting with Min today."
-    lc "아, [mcname], 민 하니까 생각났네. 오늘 민이랑 만나 봐."
+    lc "아, [mcname], 민 하니까 생각났네. 너 오늘 민이랑 만나기로 했어."
 
 # game/code/d13/d13s04.rpy:335
 translate korean d13s04_160cc547:
 
     # mc "I am?"
-    mc "오늘?"
+    mc "내가?"
 
 # game/code/d13/d13s04.rpy:337
 translate korean d13s04_51cee952:
@@ -746,7 +746,7 @@ translate korean d13s04_63f63eaa:
 translate korean d13s04_5c0f7898:
 
     # sy "Get over it. I like your girlfriend now."
-    sy "견디셔. 이제 난 네 여자 친구를 좋아하니까."
+    sy "그냥 받아들여. 이제 난 네 여자 친구가 더 좋거든."
 
 # game/code/d13/d13s04.rpy:375
 translate korean d13s04_edf1e998:
@@ -770,7 +770,7 @@ translate korean d13s04_791d989c:
 translate korean d13s04_7b6e9e56:
 
     # lc "She's a firecracker. {w}It's Stacy, right?"
-    lc "정말 폭발적인 걸. {w}스테이지, 맞지?"
+    lc "정말 톡톡 튀는 애네. {w}스테이지, 맞지?"
 
 # game/code/d13/d13s04.rpy:384
 translate korean d13s04_4692c7e2:
@@ -824,7 +824,7 @@ translate korean d13s04_95979cca:
 translate korean d13s04_00605d87:
 
     # sy "Oh! Can we come over this afternoon to set up?"
-    sy "아! 점심에 준비하러 들러도 돼?"
+    sy "아! 오늘 오후에 준비하러 가도 돼?"
 
 # game/code/d13/d13s04.rpy:409
 translate korean d13s04_36ad216f:
