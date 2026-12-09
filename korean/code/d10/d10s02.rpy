@@ -662,7 +662,7 @@ translate korean d10s02_for_points_c45552ed:
 translate korean d10s02_for_points_e76191df:
 
     # mc "Fair enough... {w}What about bagpiping?"
-    mc "잘 알았어... {w}백파이핑(bagpiping)은 어때?"
+    mc "잘 알았어... {w}백파이핑은 어때?"
 
 # game/code/d10/d10s02.rpy:295
 translate korean d10s02_for_points_aa8f9493:
@@ -836,7 +836,7 @@ translate korean d10s02_end_6c7c79c9:
 translate korean d10s02_end_424dadf4:
 
     # mc "I never would have imagined that about you."
-    mc "네가 그러고 싶을 줄은 상상도 못했는데."
+    mc "네가 그러고 싶을 줄은 상상도 못 했는데."
 
 # game/code/d10/d10s02.rpy:370
 translate korean d10s02_end_81141d6e:
