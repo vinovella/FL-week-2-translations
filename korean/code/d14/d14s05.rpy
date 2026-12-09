@@ -80,19 +80,19 @@ translate korean d14s05_e6cdb3de:
 translate korean d14s05_44f6d2b0:
 
     # mc "Just, wow. This house is amazing."
-    mc "그냥 와라는 말밖에 안 나와. 이 집은 놀라워."
+    mc "그냥 와라는 소리밖에 안 나와. 이 집 진짜 끝내준다."
 
 # game/code/d14/d14s05.rpy:53
 translate korean d14s05_b3b3554e:
 
     # lc "You've barely seen it."
-    lc "보여 줄 게 한참은 더 있는 걸."
+    lc "보여 줄 게 한참은 더 있는걸."
 
 # game/code/d14/d14s05.rpy:55
 translate korean d14s05_1465c05b:
 
     # mc "Who has an aquarium?"
-    mc "누가 집에 이런 수조관을 가지고 있겠냐구?"
+    mc "누가 집에 이런 수족관을 두고 살겠어?"
 
 # game/code/d14/d14s05.rpy:58
 translate korean d14s05_b309ddd4:
@@ -110,7 +110,7 @@ translate korean d14s05_00567153:
 translate korean d14s05_792be192:
 
     # mc "I can't even imagine."
-    mc "난 상상도 못하겠어."
+    mc "난 상상도 못 하겠어."
 
 # game/code/d14/d14s05.rpy:65
 translate korean d14s05_25e6dac0:
@@ -134,7 +134,7 @@ translate korean d14s05_7bf5934c:
 translate korean d14s05_f2342ad3:
 
     # arj "Stacy and I know exactly what you should wear. We have an outfit all picked out for you."
-    arj "스테이시랑 내가 생각해 둔 게 있어. 널 위해 직접 골랐다구."
+    arj "스테이시랑 내가 생각해 둔 게 있어. 널 위해 직접 골랐지."
 
 # game/code/d14/d14s05.rpy:75
 translate korean d14s05_54955c87:
@@ -200,7 +200,7 @@ translate korean d14s05_54d59d47:
 translate korean d14s05_526fb8df:
 
     # mc "Hahahahaha dammit why"
-    mc "하하하하하 망할 왜"
+    mc "하하하하하 대체 왜"
 
 # game/code/d14/d14s05.rpy:129
 translate korean d14s05_162c1c95:
@@ -290,7 +290,7 @@ translate korean d14s05_c0b4bab4:
 translate korean d14s05_a61db8e3:
 
     # sy "You never could defeat me!"
-    sy "난 절대 이길 수 없어!"
+    sy "넌 날 절대 못 이겨!"
 
 # game/code/d14/d14s05.rpy:181
 translate korean d14s05_9bed48ba:
@@ -422,7 +422,7 @@ translate korean d14s05_cedaf02d:
 translate korean d14s05_55310c42:
 
     # mc "Seriously?"
-    mc "진심으로?"
+    mc "진심이야?"
 
 # game/code/d14/d14s05.rpy:247
 translate korean d14s05_f7b13844:
@@ -524,7 +524,7 @@ translate korean d14s05_96602c49:
 translate korean d14s05_f99bf874:
 
     # aw "Stacy... Stacy... Stacy... {w}The one in the elf outfit at Min's last Party?"
-    aw "스테이시... 스테이시... 스테이시... {w}지난 번 민네 파티에서 요정 옷을 입었던 걔?"
+    aw "스테이시... 스테이시... 스테이시... {w}지난번 민네 파티에서 요정 옷을 입었던 걔?"
 
 # game/code/d14/d14s05.rpy:309
 translate korean d14s05_b7739786:
@@ -536,7 +536,7 @@ translate korean d14s05_b7739786:
 translate korean d14s05_80a810e6:
 
     # aw "I'm going to check out the pool first, but hopefully I can spend some time with them later."
-    aw "난 수영장부터 확인하러 갈게. 나중엔 스테이시 군, 아니면 스테이시 양 하고도 시간을 보내면 좋겠네."
+    aw "난 수영장부터 확인하러 갈게. 나중엔 스테이시 군, 아니면 스테이시 양하고도 시간을 보내면 좋겠네."
 
 # game/code/d14/d14s05.rpy:314
 translate korean d14s05_f661beb5:
@@ -554,7 +554,7 @@ translate korean d14s05_8f2bef25:
 translate korean d14s05_155100be:
 
     # mc "I guess Allison is very cautious about her pronouns."
-    mc "앨리슨은 호칭을 매우 주의깊게 쓰나 본데."
+    mc "앨리슨은 호칭을 매우 주의 깊게 쓰나 본데."
 
 # game/code/d14/d14s05.rpy:323
 translate korean d14s05_a226eaf4:
@@ -614,7 +614,7 @@ translate korean d14s05_6c5de8f6:
 translate korean d14s05_d23b1e0d:
 
     # mes "Cool! {w}I'll find her, and then we've got a surprise for you."
-    mes "멋지네! {w}난 가서 리디아 찾아 볼게, 기대해 우리가 깜짝 선물을 준비했으니까."
+    mes "멋지네! {w}난 가서 리디아 찾아볼게, 기대해 우리가 깜짝 선물을 준비했으니까."
 
 # game/code/d14/d14s05.rpy:355
 translate korean d14s05_592a17f3:
@@ -626,19 +626,19 @@ translate korean d14s05_592a17f3:
 translate korean d14s05_1adebd95:
 
     # mc "She's still with Antony, right?"
-    mc "아직 민이랑 안토니랑 사귀나?"
+    mc "아직 민이랑 앤토니랑 사귀나?"
 
 # game/code/d14/d14s05.rpy:360
 translate korean d14s05_e2a087ec:
 
     # arj "So far. {w}It's hard to tell with them, but I think they're still together."
-    arj "지금까지는 그럴 거야. {w}걔들이랑 이야기한 적은 거의 없진 하지만, 아직 사귀고 있긴 할걸."
+    arj "아직까지는. {w}그 둘이 아픙로 어떻게 될지 알 수는 없지만, 여전히 사귀는 것 같긴 해."
 
 # game/code/d14/d14s05.rpy:363
 translate korean d14s05_6c37a3ca:
 
     # mes "Hey there! AmRose, [mcname], how's it going?"
-    mes "잘 있었어! 앰로즈, [mcname], 잘 지냈어?"
+    mes "잘 있었니! 앰로즈, [mcname], 잘 지냈어?"
 
 # game/code/d14/d14s05.rpy:368
 translate korean d14s05_0b4419c4:
@@ -662,13 +662,13 @@ translate korean d14s05_8950faaa:
 translate korean d14s05_676b763f:
 
     # arj "Well, I doubt we could... {w}I wouldn't call this party \"competition\"."
-    arj "음, 우리가 이 파티에... {w}\"경쟁\"이라고 할 만한 건 준비하진 않아서."
+    arj "음, 내가 보기엔... {w}\"경쟁\"이라고 하기엔 좀 그런 거 같은데."
 
 # game/code/d14/d14s05.rpy:378
 translate korean d14s05_cba05aeb:
 
     # mes "Sure, sure. {w}It's just that Lydia and I always compete, and now she's throwing a Fetish Locator party..."
-    mes "그래, 그렇지. {w}리디아랑 난 항상 경쟁을 하니까, 그리고 이제 리디아가 페티시 로케이터 파티를 열게..."
+    mes "그래, 그렇지. {w}리디아랑 난 늘 경쟁하는 사이라서, 이번엔 리디아가 페티시 로케이터 파티를 열게 되었으니..."
 
 # game/code/d14/d14s05.rpy:381
 translate korean d14s05_1344a73f:
@@ -680,7 +680,7 @@ translate korean d14s05_1344a73f:
 translate korean d14s05_35edd8d3:
 
     # mes "Good. Lydia will need all the help she can get if she's going to beat one of my parties."
-    mes "좋아. 내가 연 파티 중 하나라도 이겨 보려면 도움이라는 도움은 다 받아야겠지."
+    mes "좋아. 내가 연 파티 중 하나라도 이겨 보려면 도움이란 도움은 다 받아야겠지."
 
 # game/code/d14/d14s05.rpy:385
 translate korean d14s05_0af72c33:
@@ -704,7 +704,7 @@ translate korean d14s05_2bfa6ba2:
 translate korean d14s05_a83d819a:
 
     # mes "See you later."
-    mes "있다 봐."
+    mes "이따 봐."
 
 # game/code/d14/d14s05.rpy:399
 translate korean d14s05_3825efb2:
@@ -734,25 +734,25 @@ translate korean d14s05_5e5f6cd8:
 translate korean d14s05_b60c0e24:
 
     # mc "Not at all. Hi Iona, or would you prefer Supernova?"
-    mc "전혀 아니야. 안녕 아이오나, 슈퍼노바라고 부를 편이 좋을까?"
+    mc "전혀. 안녕, 아이오나. 아니면 슈퍼노바라고 부르는 편이 좋을까?"
 
 # game/code/d14/d14s05.rpy:411
 translate korean d14s05_81c3d62d:
 
     # arj "Hey! Yeah, we were just talking about... are you trying to hide your identity?"
-    arj "안녕! 그렇지, 우리 방금 네 이야길 하고 있었는데... 다른 사람들한테 누구인지 모르게 하려구?"
+    arj "안녕! 그렇지, 우리 방금 네 이야길 하고 있었는데... 다른 사람들한테 누구인지 모르게 하려고?"
 
 # game/code/d14/d14s05.rpy:414
 translate korean d14s05_e52116c3:
 
     # ir "Huh? Oh, am I the only one in costume? I thought this was a fetish party."
-    ir "엉? 아, 설마 나만 가장 의상 입은 거야? 페티시 파티라고 생각해서 입었던 건데."
+    ir "엉? 아, 설마 나만 코스튬 입은 거야? 페티시 파티라고 해서 입고 온 건데."
 
 # game/code/d14/d14s05.rpy:417
 translate korean d14s05_b6d80ffe:
 
     # ir "I guess I can get rid of this."
-    ir "난 벗어도 괜찮긴 해."
+    ir "이거 벗어도 괜찮긴 한데."
 
 # game/code/d14/d14s05.rpy:420
 translate korean d14s05_5c3a0622:
@@ -770,7 +770,7 @@ translate korean d14s05_795ad831:
 translate korean d14s05_cce19689:
 
     # mc "You can wear anything you want, even nothing at all."
-    mc "입고 싶은 옷은 아무 거나 상관없어, 태어날 때부터 입고 있던 옷이 좋으면 그걸로도 괜찮고."
+    mc "입고 싶은 옷은 아무거나 상관없어, 태어날 때부터 입고 있던 옷이 좋으면 그걸로도 괜찮고."
 
 # game/code/d14/d14s05.rpy:428
 translate korean d14s05_20fada42:
@@ -824,19 +824,19 @@ translate korean d14s05_0f5b85b1:
 translate korean d14s05_8fe96207:
 
     # arj "No! Of course not. {w}You gotta get your twenty."
-    arj "아니! 당연히 없지. {w}나중에 20달러 받아 가."
+    arj "아니! 당연히 없지. {w}20명은 채워야지."
 
 # game/code/d14/d14s05.rpy:451
 translate korean d14s05_c04593bd:
 
     # mc "It just sounded- {w}Nevermind."
-    mc "꼭 내가 못할 거라고- {w}됐다."
+    mc "그냥 말투가 좀- {w}아니다, 됐어."
 
 # game/code/d14/d14s05.rpy:454
 translate korean d14s05_6ee48eb4:
 
     # mc "Not yet. She resisted my charms."
-    mc "아직 못했어. 내 매력에 저항하더라구."
+    mc "아직 못 했어. 내 매력에 저항하더라."
 
 # game/code/d14/d14s05.rpy:457
 translate korean d14s05_734ee6c4:
@@ -902,7 +902,7 @@ translate korean d14s05_0d0ce497:
 translate korean d14s05_55b20205:
 
     # mc "Relax, Oliver. Head inside, mingle, get something to drink. It's just a party."
-    mc "마음 편히 있어, 올리버. 안으로 들어가서, 어울리고, 뭐라도 좀 마시구. 그냥 파티니까."
+    mc "마음 편히 있어, 올리버. 안으로 들어가서, 어울리고, 뭐라도 좀 마셔. 그냥 파티니까."
 
 # game/code/d14/d14s05.rpy:490
 translate korean d14s05_3acee13a:
@@ -914,7 +914,7 @@ translate korean d14s05_3acee13a:
 translate korean d14s05_82281536:
 
     # op "[mcname], when you get a moment, can you find me? There's something I need to talk to you about."
-    op "[mcname] 형, 시간 있으실 때, 절 보러 와 주시겠어요? 말씀 드리고 싶은 게 있어서요."
+    op "[mcname] 형, 시간 있으실 때, 절 보러 와 주시겠어요? 말씀드리고 싶은 게 있어서요."
 
 # game/code/d14/d14s05.rpy:495
 translate korean d14s05_3f196f8d:
@@ -926,7 +926,7 @@ translate korean d14s05_3f196f8d:
 translate korean d14s05_7fa6fac0:
 
     # op "Good, good."
-    op "다행이네, 다행이에요."
+    op "다행이다, 다행이에요."
 
 # game/code/d14/d14s05.rpy:501
 translate korean d14s05_f95c9f51:
@@ -944,7 +944,7 @@ translate korean d14s05_b85746b1:
 translate korean d14s05_914f416a:
 
     # arj "You need to fuck as many people as possible."
-    arj "가능한 많은 사람이랑 해야 하잖아."
+    arj "가능한 한 많은 사람이랑 해야 하잖아."
 
 # game/code/d14/d14s05.rpy:509
 translate korean d14s05_f7b1469f:
@@ -980,7 +980,7 @@ translate korean d14s05_8a6d1f11:
 translate korean d14s05_524f854b:
 
     # mc "Well, we'll see how it goes."
-    mc "글쎄, 어떻게 되나 보자구."
+    mc "글쎄, 어떻게 되나 보자."
 
 # game/code/d14/d14s05.rpy:525
 translate korean d14s05_598ebc2e:
@@ -1034,7 +1034,7 @@ translate korean d14s05_b84addcc:
 translate korean d14s05_74df96a7:
 
     # mc "Um, hey Hana. I'm [mcname]. I think I've seen you around campus."
-    mc "음, 안녕, 하나. 난 [mcname] 영이야. 학교 근처에서 본 적 있지."
+    mc "음, 안녕, 하나. 난 [mcname] 영이야. 학교에서 오가다 본 것 같은데."
 
 # game/code/d14/d14s05.rpy:549
 translate korean d14s05_04a9f118:
@@ -1046,7 +1046,7 @@ translate korean d14s05_04a9f118:
 translate korean d14s05_40ab65ce:
 
     # hr "What are you talking about? We had lunch on Friday."
-    hr "무슨 소리를 하는 거야? 우림 금요일에 같이 점심 먹었잖아."
+    hr "너 무슨 소리를 하는 거야? 우리 금요일에 같이 점심 먹었잖아."
 
 # game/code/d14/d14s05.rpy:554
 translate korean d14s05_7c110ccf:
@@ -1058,7 +1058,7 @@ translate korean d14s05_7c110ccf:
 translate korean d14s05_a8f8001e:
 
     # mct "Ah, crap. I'm really not good at this spy stuff."
-    mct "아, 젠장. 이 첩자 노릇은 정말 못해 먹겠다니까."
+    mct "아, 젠장. 난 첩자 노릇엔 정말 소질이 없다니까."
 
 # game/code/d14/d14s05.rpy:558
 translate korean d14s05_90fb96ff:
@@ -1148,7 +1148,7 @@ translate korean d14s05_84d7720b:
 translate korean d14s05_dd99bb2d:
 
     # pw "[mcname] thinks I'm an exhibitionist who likes showing off my body."
-    pw "[mcname] 얜 내가 노출증라고 생각해. 자기 몸을 드러내기 좋아한다고 보는 거지."
+    pw "[mcname] 얜 내가 노출증이라고 생각해. 몸을 드러내길 좋아한다고 보는 거지."
 
 # game/code/d14/d14s05.rpy:605
 translate korean d14s05_9555bc89:
@@ -1220,25 +1220,25 @@ translate korean d14s05_9409dafa:
 translate korean d14s05_74674fe4:
 
     # arj "Yeah, she's here to serve lunch... you know her?"
-    arj "응, 접대를 맡기로 했어... 아는 애지?"
+    arj "응, 점심 서빙을 맡기로 했어... 아는 애야?"
 
 # game/code/d14/d14s05.rpy:645
 translate korean d14s05_a65df7bc:
 
     # sb "Hello [mcname], I bet you weren't expecting to see me again."
-    sb "안녕, [mcname]. 널 다시 보게 될 일은 없을 거라고 생각했는데."
+    sb "안녕, [mcname]. 날 다시 보게 될 줄은 몰랐지?"
 
 # game/code/d14/d14s05.rpy:648
 translate korean d14s05_5efbb4a8:
 
     # mc "Not so soon, at least. Of course, it's a pleasure to-"
-    mc "나도 이렇게 빨리 볼 줄은 몰랐네. 그건 그렇고, 반가워-"
+    mc "이렇게 빨리 볼 줄은 몰랐네. 그건 그렇고, 반가워-"
 
 # game/code/d14/d14s05.rpy:651
 translate korean d14s05_a675b1b4:
 
     # sb "And you must be the Lydia I've heard so much about."
-    sb "그리고 얘가 그 유명한 리디아란 말이지."
+    sb "그리고 네가 말로만 듣던 그 리디아구나."
 
 # game/code/d14/d14s05.rpy:654
 translate korean d14s05_c8042840:
@@ -1268,7 +1268,7 @@ translate korean d14s05_50a9c614:
 translate korean d14s05_25804387:
 
     # arj "Iona should be behind the bar to your right. She'll have all the food and instructions."
-    arj "아이오나는 오른편 바에 있어. 걔한테 음식이랑 방법을 부탁하면 돼."
+    arj "아이오나는 오른편 바에 있을 거야. 음식이랑 안내 사항은 걔가 다 갖고 있어."
 
 # game/code/d14/d14s05.rpy:668
 translate korean d14s05_0e354d27:
@@ -1280,7 +1280,7 @@ translate korean d14s05_0e354d27:
 translate korean d14s05_57ce03e3:
 
     # arj "Feel free to stick around and have some fun after lunch is over."
-    arj "점심 끝나면 마음껏 돌아다녀도 돼. 파티를 즐기라구."
+    arj "점심 끝나면 마음껏 돌아다녀도 돼. 파티를 즐기라고."
 
 # game/code/d14/d14s05.rpy:673
 translate korean d14s05_177d552d:
@@ -1292,7 +1292,7 @@ translate korean d14s05_177d552d:
 translate korean d14s05_6c59692c:
 
     # arj "Go right ahead. Just wash off the chlorine before lunch."
-    arj "오른쪽으로 가. 점심 점엔 염소 씻어 내구."
+    arj "그럼, 얼마든지. 점심 전엔 염소 물만 씻어 내."
 
 # game/code/d14/d14s05.rpy:679
 translate korean d14s05_696114e5:
@@ -1310,7 +1310,7 @@ translate korean d14s05_0cb48644:
 translate korean d14s05_4338e593:
 
     # mc "No sorta about it. {w}She's a straight up prostitute."
-    mc "그런 종류가 아니야. {w}말그대로 매춘을 한다는 거지."
+    mc "그런 종류가 아니야. {w}말 그대로 매춘을 한다는 거지."
 
 # game/code/d14/d14s05.rpy:686
 translate korean d14s05_cdee45ec:
@@ -1334,13 +1334,13 @@ translate korean d14s05_bc8b2f36:
 translate korean d14s05_4b3fb7c3:
 
     # mc "Yeah, that whore Pete was fucking who stole Stacy's luggage? She literally is a whore."
-    mc "그래, 피트랑 떡을 치고 스테이시 짐을 훔쳤던 그 창녀 기억하지? 말그대로 그 창녀가 진짜 창녀라는 거지."
+    mc "그래, 피트랑 떡을 치고 스테이시 짐을 훔쳤던 그 창녀 기억하지? 말 그대로 그 창녀가 진짜 창녀라는 거지."
 
 # game/code/d14/d14s05.rpy:696
 translate korean d14s05_cf382400:
 
     # arj "And that was Samiya?! The same girl who's serving lunch today?!"
-    arj "사미야가 쟤라고?! 오늘 점심 접대를 맡은 애랑 같은 애라는 거야?!"
+    arj "쟤가 사미야라고?! 오늘 점심 서빙 맡은 애가?!"
 
 # game/code/d14/d14s05.rpy:698
 translate korean d14s05_a87a337b:
@@ -1388,7 +1388,7 @@ translate korean d14s05_7ecb52a3:
 translate korean d14s05_5694380a:
 
     # cl "Hey... you. Great hair. I always wanted to be a redhead."
-    cl "안녕... 너도. 머리 멋진데. 항상 빨강 머리가 되고 싶었는데."
+    cl "안녕... 너도. 머리 멋진데. 나도 늘 빨강 머리가 되고 싶었는데."
 
 # game/code/d14/d14s05.rpy:722
 translate korean d14s05_8616faea:
@@ -1418,13 +1418,13 @@ translate korean d14s05_9b1160db:
 translate korean d14s05_86d6cd65:
 
     # arj "I wish! It's such a pleasure to finally meet you in person."
-    arj "그랬으면 좋았을 텐데! 마침내 널 직접 보게 되나니 정말 기뻐."
+    arj "그랬으면 좋았을 텐데! 드디어 직접 만나다니 정말 기뻐."
 
 # game/code/d14/d14s05.rpy:737
 translate korean d14s05_52bb0e13:
 
     # cl "I guess so. Do you have a pen? I guess you want me to sign something."
-    cl "그런 거 같네. 펜 있니? 사인 해 줬으면 하는 눈친데."
+    cl "그런 거 같네. 펜 있니? 사인해 줬으면 하는 눈친데."
 
 # game/code/d14/d14s05.rpy:739
 translate korean d14s05_d4b98aa6:
@@ -1490,7 +1490,7 @@ translate korean d14s05_f3d3b5ba:
 translate korean d14s05_b806b732:
 
     # mc "Wednesday night. {w}I still need to fuck her to get to 20."
-    mc "수요일 밤에 한 거니까. {w}20명이 채우려면 쟤랑도 해야지."
+    mc "수요일 밤에 한 거니까. {w}20명을 채우려면 쟤랑 또 해야지."
 
 # game/code/d14/d14s05.rpy:771
 translate korean d14s05_ff1f22da:
@@ -1520,7 +1520,7 @@ translate korean d14s05_53532c25:
 translate korean d14s05_6eb6527d:
 
     # arj "Fine, it is just the heat..."
-    arj "괜찮아, 그냥 열이..."
+    arj "괜찮아, 그냥 더워서..."
 
 # game/code/d14/d14s05.rpy:798
 translate korean d14s05_74a47a3c:
@@ -1658,7 +1658,7 @@ translate korean d14s05_5a349ac1:
 translate korean d14s05_14d87c34:
 
     # jf "Oh good. It shouldn't take me too long to get into costume and get in place."
-    jf "아, 다행이다. 의상 입고 자리 잡는데 시간 많이 안 걸리겠네."
+    jf "아, 다행이다. 의상 입고 자리 잡는 데 시간 많이 안 걸리겠네."
 
 # game/code/d14/d14s05.rpy:864
 translate korean d14s05_1b643e3f:
@@ -1694,7 +1694,7 @@ translate korean d14s05_f7847f38:
 translate korean d14s05_823511a3:
 
     # mc "She doesn't just do pony-themed consumes. She likes science fiction and fantasy too."
-    mc "말 같은 의상만 좋아하는 게 아냐. 공상 과학이나 환상 쪽도 좋아해."
+    mc "조랑말 의상만 입는 게 아냐. 공상 과학이나 판타지 쪽도 좋아해."
 
 # game/code/d14/d14s05.rpy:881
 translate korean d14s05_839dbb7f:
@@ -1718,7 +1718,7 @@ translate korean d14s05_38e2be11:
 translate korean d14s05_77a2f0fb:
 
     # mc "She was all Sithed out when I came down her throat. I'm pretty sure I was the first guy to do that."
-    mc "입으로 했을 땐 시스 의상이었지. 입으로 하는 건 나랑 하면서 처음 해 봤을 걸."
+    mc "입으로 했을 땐 시스 의상이었지. 입으로 하는 건 나랑 하면서 처음 해 봤을걸."
 
 # game/code/d14/d14s05.rpy:891
 translate korean d14s05_2bb1f103:
@@ -1748,7 +1748,7 @@ translate korean d14s05_11cfe30a:
 translate korean d14s05_9d8f1889:
 
     # arj "Seriously?"
-    arj "진심으로?"
+    arj "진짜?"
 
 # game/code/d14/d14s05.rpy:903
 translate korean d14s05_3cf6059b:
@@ -1784,7 +1784,7 @@ translate korean d14s05_01406b3d:
 translate korean d14s05_22eabf9a:
 
     # arj "If you want it, it's yours. No bet needed."
-    arj "하고 싶으면 너도 엉덩이 걸어. 꼭 걸진 않아도 돼."
+    arj "네가 원하면 그냥 줄게. 내기 같은 거 없이도."
 
 # game/code/d14/d14s05.rpy:918
 translate korean d14s05_ffe7c7f6:
@@ -1820,13 +1820,13 @@ translate korean d14s05_9aa9dc13:
 translate korean d14s05_9ae30c0b:
 
     # dd "Just a lot of clean fun, and some dirty. Girlfriend knows what I'm talking about."
-    dd "깨끗한 즐거움 잔뜩이랑 너저분한 즐거운 조금이랑. 여자 친구라면 내가 무슨 말하는지 잘 알거야."
+    dd "건전한 재미 잔뜩이랑, 야한 재미 조금. 얘는 내 말 무슨 뜻인지 알 거야."
 
 # game/code/d14/d14s05.rpy:937
 translate korean d14s05_a244c70f:
 
     # arj "Hell yes, I do. You're ready for the rumble?"
-    arj "당연하지. 흔들 준비 됐어?"
+    arj "당연하지. 한판 붙을 준비는 됐어?"
 
 # game/code/d14/d14s05.rpy:940
 translate korean d14s05_285c2965:
@@ -1886,7 +1886,7 @@ translate korean d14s05_a188e005:
 translate korean d14s05_5e035e25:
 
     # dd "You bet your ass he's going to love it!"
-    dd "네가 정말 좋아할 거라는 데 앰로즈 엉덩이를 걸게!"
+    dd "당연하지, 쟤가 완전 좋아할 거야!"
 
 # game/code/d14/d14s05.rpy:965
 translate korean d14s05_e6d7755a:
@@ -1916,7 +1916,7 @@ translate korean d14s05_f0f903bc:
 translate korean d14s05_9e78792a:
 
     # dd "Tell you later. Right now I need a dip in the pool and then to find your opponent."
-    dd "나중에 말해 줄게. 지금은 수영장에 몸 좀 담구고 상대나 찾아 봐야겠다."
+    dd "나중에 말해 줄게. 지금은 수영장에 몸 좀 담그고, 네 상대도 찾아봐야겠다."
 
 # game/code/d14/d14s05.rpy:978
 translate korean d14s05_5f1fab88:
@@ -1958,7 +1958,7 @@ translate korean d14s05_8a2e14d5:
 translate korean d14s05_5b6f9b70:
 
     # arj "I promise that no matter what happens, you'll be involved in some hardcore fucking."
-    arj "무슨 일을 하든 간에, 넌 노골적인 섹스를 하게 될 거야."
+    arj "약속하는데, 무슨 일이 있어도 넌 화끈한 섹스를 하게 될 거야."
 
 # game/code/d14/d14s05.rpy:995
 translate korean d14s05_e2d570c6:
@@ -1982,13 +1982,13 @@ translate korean d14s05_96f9670f:
 translate korean d14s05_fcef64cf:
 
     # lc "I'm not sure I was really necessary, but you're welcome, I guess."
-    lc "내가 정말 필요했는진 모르겠지만, 천만해."
+    lc "내가 정말 필요했는진 모르겠지만, 뭐, 천만에."
 
 # game/code/d14/d14s05.rpy:1019
 translate korean d14s05_0a1d5042:
 
     # sy "You were absolutely necessary and amazingly helpful."
-    sy "정말 절대적으로 필요했지. 놀랄 정도로 도움이 됐구."
+    sy "정말 절대적으로 필요했지. 놀랄 정도로 도움이 됐어."
 
 # game/code/d14/d14s05.rpy:1022
 translate korean d14s05_d1b2c5d5:
@@ -2018,7 +2018,7 @@ translate korean d14s05_efc88d1f:
 translate korean d14s05_e320ae89:
 
     # arj "I think all the guests have arrived. There might be one or two stragglers."
-    arj "한두 명 더 올 순 있겠지만, 왠만한 손님은 다 온 거 같아."
+    arj "한두 명 더 올 순 있겠지만, 웬만한 손님은 다 온 거 같아."
 
 # game/code/d14/d14s05.rpy:1035
 translate korean d14s05_dfb9b54c:
@@ -2030,13 +2030,13 @@ translate korean d14s05_dfb9b54c:
 translate korean d14s05_2bb4f063:
 
     # lc "[mcname], I need you."
-    lc "[mcname], 같이할 일이 있어."
+    lc "[mcname], 네가 필요해."
 
 # game/code/d14/d14s05.rpy:1042
 translate korean d14s05_b91821f6:
 
     # mc "Tell me something I don't know. {w}What for?"
-    mc "기꺼이 할게. {w}무슨 일인데?"
+    mc "그거야 나도 잘 알지. {w}뭐 때문에?"
 
 # game/code/d14/d14s05.rpy:1044
 translate korean d14s05_f70cc4be:
@@ -2060,7 +2060,7 @@ translate korean d14s05_462f897d:
 translate korean d14s05_5b9756a9:
 
     # mc "Well, I'll catch up with you later. I just need to talk to her about something."
-    mc "그러면, 이따 보자구. 난 리디아랑 할 이야기가 있어서."
+    mc "그러면, 이따 보자. 난 할 이야기가 있어서."
 
 # game/code/d14/d14s05.rpy:1055
 translate korean d14s05_b0e140ae:
