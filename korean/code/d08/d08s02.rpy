@@ -110,7 +110,7 @@ translate korean d08s02_76080da4:
 translate korean d08s02_02295805:
 
     # sy "Sure. It's in my bedroom."
-    sy "그럼. 내 침실에 있는 걸."
+    sy "그럼. 내 침실에 있는데."
 
 # game/code/d08/d08s02.rpy:57
 translate korean d08s02_8450eb49:
@@ -260,7 +260,7 @@ translate korean d08s02_019f8827:
 translate korean d08s02_213757b7:
 
     # arj "I can't even imagine."
-    arj "상상도 못하겠다."
+    arj "상상도 못 하겠다."
 
 # game/code/d08/d08s02.rpy:124
 translate korean d08s02_d6a708f5:
@@ -356,7 +356,7 @@ translate korean d08s02_85d124a2:
 translate korean d08s02_33bab2a0:
 
     # sy "Oh yeah. It had a bit of everything."
-    sy "당연하지! 무슨 종합선물세트처럼 온갖 게 다 들어있었는걸."
+    sy "당연하지! 무슨 종합선물세트처럼 온갖 게 다 들어있었지."
 
 # game/code/d08/d08s02.rpy:161
 translate korean d08s02_60652925:
