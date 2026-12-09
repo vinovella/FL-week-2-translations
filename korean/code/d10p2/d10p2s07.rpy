@@ -20,13 +20,13 @@ translate korean d10p2s07_8a119c7a:
 translate korean d10p2s07_2aa117b6:
 
     # mc "Actually, now that I've got you alone... {w}You used to date Lyssa, right?"
-    mc "생각지도 못하게 너랑 둘이 있게 되었네... {w}리사랑 만났었었지?"
+    mc "있잖아, 마침 둘만 있게 됐으니까 말인데... {w}너 리사랑 사귀었었지?"
 
 # game/code/d10p2/d10p2s07.rpy:23
 translate korean d10p2s07_f857cff3:
 
     # aw "I don't know if you'd call it \"dating\", but yeah, we used to do stuff together."
-    aw "어떤 의미로 \"만났다\"고 하는 건지는 모르겠지만, 맞아, 이런저런 일을 함께했었지."
+    aw "어떤 의미로 \"사귀었다\"고 하는 건지는 모르겠지만, 맞아, 이런저런 일을 함께했었지."
 
 # game/code/d10p2/d10p2s07.rpy:26
 translate korean d10p2s07_d1c8ab6c:
@@ -38,7 +38,7 @@ translate korean d10p2s07_d1c8ab6c:
 translate korean d10p2s07_fe22efca:
 
     # aw "A physical relationship, sure. Lyssa needed a fuckbuddy, and I was always D.T.F."
-    aw "육체적으로 교제했다는 의미면, 맞아. 리사는 박을 상대가 필요했고, 나는 섹스를 좋아하니까."
+    aw "육체적으로 교제했다는 의미면, 맞아. 리사는 박을 상대가 필요했고, 난 언제든 할 준비가 돼 있었으니까."
 
 # game/code/d10p2/d10p2s07.rpy:30
 translate korean d10p2s07_ffe7c7f6:
@@ -50,7 +50,7 @@ translate korean d10p2s07_ffe7c7f6:
 translate korean d10p2s07_d94e4566:
 
     # aw "Well, I'm always down to fuck her.{w} Actually, I'm almost always down to fuck, but it really depends on the person."
-    aw "음, 리사랑 섹스하는 건 항상 좋았어.{w} 사실 난 섹스를 좋아하지만, 상대는 가리거든."
+    aw "뭐, 리사랑이라면 난 언제든 오케이야.{w} 사실 거의 누구하고든 오케이긴 한데, 그래도 상대에 따라 다르지."
 
 # game/code/d10p2/d10p2s07.rpy:34
 translate korean d10p2s07_6de3ad40:
@@ -146,7 +146,7 @@ translate korean d10p2s07_e21f7721:
 translate korean d10p2s07_cc2f422e:
 
     # aw "Second, even if I wanted to I don't have the right plumbing to pursue Lyssa romantically."
-    aw "두 번째로, 내가 리사랑 사귀고 싶었다고 하더라도 나한텐 맞는 배관이 없었거든."
+    aw "두 번째로, 내가 리사랑 사귀고 싶다 해도, 나한텐 맞는 배관이 없거든."
 
 # game/code/d10p2/d10p2s07.rpy:71
 translate korean d10p2s07_8a340642:
@@ -158,7 +158,7 @@ translate korean d10p2s07_8a340642:
 translate korean d10p2s07_9321549e:
 
     # aw "Sexually, she's a pansexual switch. {w}Romantically, she's only interested in men."
-    aw "섹스에 있어선 리사는 범성애에 공수 만능이지. {w}하지만, 연애에 있어선 남자한테만 관심이 있어."
+    aw "섹스에 있어선 리사는 범성애에 스위치야. {w}하지만, 연애에 있어선 남자한테만 관심이 있어."
 
 # game/code/d10p2/d10p2s07.rpy:76
 translate korean d10p2s07_3d6a041a:
@@ -176,25 +176,25 @@ translate korean d10p2s07_f388eed8:
 translate korean d10p2s07_3bc69c2c:
 
     # aw "She wants to be seen in public as an elegant, powerful, successful woman on the arm of a man who knows how to treat her right..."
-    aw "공적인 상황에서 리사는 자길 제대로 대할 줄 아는 남자 팔에 안긴 우아하고 강력하며 성공적인 여성으로 보이고 싶어해..."
+    aw "공적인 상황에서 리사는 자길 제대로 대할 줄 아는 남자 팔에 안긴 우아하고 당당하고 성공한 여성으로 보이고 싶어 해..."
 
 # game/code/d10p2/d10p2s07.rpy:83
 translate korean d10p2s07_21c4a84e:
 
     # aw "... while in private she wants to have bruised knees from sucking her husband's cock and letting him fuck her ass anytime he wants."
-    aw "... 그치만 사적으론 자기 무릎에 멍이 들든 말든 남편이 원할 땐 언제든지 자지를 빨아 주고 엉덩이를 대 주길 바라는 거야."
+    aw "...그치만 둘만 있을 땐 남편 자지를 빠느라 무릎에 멍이 들고, 남편이 원할 때면 언제든 엉덩이를 대 주고 싶어 하는 거지."
 
 # game/code/d10p2/d10p2s07.rpy:85
 translate korean d10p2s07_16753499:
 
     # mc "Wow. That's really something... {w}Anything else I should know?"
-    mc "와아. 정말 대단한데... {w}내가 알아 둬어야 하는 게 또 있을까?"
+    mc "와아. 정말 대단한데... {w}내가 알아 둬야 할 게 또 있어?"
 
 # game/code/d10p2/d10p2s07.rpy:88
 translate korean d10p2s07_717fad5f:
 
     # aw "I don't think she's sexually attracted to me anymore."
-    aw "리사는 더 이상 나한테 성적인 매력을 느끼지 못할 거야."
+    aw "리사는 이제 나한테 성적으로 끌리지 않는 것 같아."
 
 # game/code/d10p2/d10p2s07.rpy:90
 translate korean d10p2s07_2876efd9:
@@ -206,7 +206,7 @@ translate korean d10p2s07_2876efd9:
 translate korean d10p2s07_247e7de0:
 
     # aw "Relationships change. {w}Lyssa thinks of people in categories."
-    aw "관계가 변했으니까. {w}리사는 사람을 분류해서 대해."
+    aw "관계는 변하는 거니까. {w}리사는 사람을 분류해서 대해."
 
 # game/code/d10p2/d10p2s07.rpy:94
 translate korean d10p2s07_3413daba:
@@ -230,7 +230,7 @@ translate korean d10p2s07_d4451d95:
 translate korean d10p2s07_8c45047a:
 
     # aw "One day we went out clothes shopping together, trying on sexy outfits to take off each other."
-    aw "언제 리사랑 옷을 사러 간 적이 있어, 서로 옷을 벗겨 주며 섹시한 옷을 입어 봤지."
+    aw "한번은 리사랑 같이 옷을 사러 갔는데, 나중에 서로 벗겨 줄 섹시한 옷들을 입어 봤거든."
 
 # game/code/d10p2/d10p2s07.rpy:99
 translate korean d10p2s07_ae5adbbd:
@@ -242,7 +242,7 @@ translate korean d10p2s07_ae5adbbd:
 translate korean d10p2s07_a75cd861:
 
     # aw "Once that happened... {w}Well, we've never taken those sexy outfits off each other."
-    aw "그렇게 되고 나니... {w}음, 더 이상 섹시한 옷을 벗길 일도 없게 된 거야."
+    aw "그렇게 되고 나니... {w}음, 그 섹시한 옷을 서로 벗겨 준 적은 결국 한 번도 없게 된 거지."
 
 # game/code/d10p2/d10p2s07.rpy:102
 translate korean d10p2s07_80652ecb:
@@ -254,7 +254,7 @@ translate korean d10p2s07_80652ecb:
 translate korean d10p2s07_0df2618b:
 
     # aw "I wouldn't mind fucking her again - or getting fucked by her again - but I take what comes."
-    aw "나는 다시 리사랑 박고 박히는 사이가 되도 괜찮지만, 지금 관계로도 만족해."
+    aw "리사랑 다시 박고 박히는 사이가 돼도 괜찮지만, 난 어떻게 흘러가든 그대로 받아들여."
 
 # game/code/d10p2/d10p2s07.rpy:106
 translate korean d10p2s07_2486b9f5:
@@ -302,7 +302,7 @@ translate korean d10p2s07_5c3d3258:
 translate korean d10p2s07_d8e5c245:
 
     # aw "Well, obviously we're going to fuck — not here, though."
-    aw "흠, 우리가 한 판 벌이게 될 거 같은데. 여기에선 아니겠지만."
+    aw "흠, 분명 우리가 한 판 벌이게 될 거 같은데. 여기에선 아니겠지만."
 
 # game/code/d10p2/d10p2s07.rpy:128
 translate korean d10p2s07_28fc3cea:
@@ -326,7 +326,7 @@ translate korean d10p2s07_e97abbe2:
 translate korean d10p2s07_bb037ac8:
 
     # mct "Right, I almost forgot about that. It's only the main reason that I'm here."
-    mct "맞다, 그 얘길 잊고 있었네. 맞아 그게 파티에 온 이유지."
+    mct "맞다, 깜빡할 뻔했네. 그게 내가 온 제일 큰 이유가 바로 그거인데."
 
 # game/code/d10p2/d10p2s07.rpy:140
 translate korean d10p2s07_dbaf2224:
@@ -356,7 +356,7 @@ translate korean d10p2s07_cad731fe:
 translate korean d10p2s07_b667a6a5:
 
     # mc "Congrats! {w}Hmm, I doubt I came more than any other guy, though."
-    mc "축하해! {w}흐으음, 그런데 내가 다른 남자애보다 많이 간 건 아닌 거 같은데."
+    mc "축하해! {w}흐음, 그런데 내가 다른 남자애들보다 많이 싼 것 같진 않은데."
 
 # game/code/d10p2/d10p2s07.rpy:152
 translate korean d10p2s07_34971ded:
@@ -374,7 +374,7 @@ translate korean d10p2s07_20126545:
 translate korean d10p2s07_a46a9088:
 
     # aw "Don't sell yourself short, sexy. {w}You're hot as fuck, and I want to get screwed by you tonight."
-    aw "자길 과소평가하지 말라구, 섹시 남. {w}넌 존나게 핫 하니까, 그래서 오늘 밤은 너한테 박히고 싶어."
+    aw "스스로를 너무 낮추지 마, 섹시한 자기야. {w}넌 존나 핫하고, 난 오늘 밤 너한테 박히고 싶거든."
 
 # game/code/d10p2/d10p2s07.rpy:159
 translate korean d10p2s07_066ac5f7:
@@ -398,7 +398,7 @@ translate korean d10p2s07_be633724:
 translate korean d10p2s07_d413636d:
 
     # aw "Ha! I wish!{w} Nah, nobody will be able to see us up there except the Party guests."
-    aw "하! 그랬으면 좋겠다!{w} 아냐, 파티 참석자말곤 못 봐."
+    aw "하! 그랬으면 좋겠다!{w} 아냐, 파티 참석자 말곤 못 봐."
 
 # game/code/d10p2/d10p2s07.rpy:168
 translate korean d10p2s07_29ded0a3:
@@ -416,7 +416,7 @@ translate korean d10p2s07_c0630f9c:
 translate korean d10p2s07_e94f3e75:
 
     # mc "Oiled & lubed? {w}Wait, you're not planning on pegging me, are you?!"
-    mc "기름이랑 윤활제? {w}잠깐, 너 나한테 페깅(pegging) 할 생각은 아니지?!"
+    mc "기름이랑 윤활제? {w}잠깐, 너 나한테 페깅(pegging)할 생각은 아니지?!"
 
 # game/code/d10p2/d10p2s07.rpy:175
 translate korean d10p2s07_2b32b51f:
@@ -446,7 +446,7 @@ translate korean d10p2s07_841bb39c:
 translate korean d10p2s07_f4bfb45f:
 
     # mc "I mean, I'm more into invading asses, than being ass invaded!"
-    mc "그러니까, 난 엉덩이를 습격하는 게 더 좋아, 내 엉덩이가 습격 당하는 것보다!"
+    mc "그러니까, 난 엉덩이를 습격하는 게 더 좋아, 내 엉덩이가 습격당하는 것보다!"
 
 # game/code/d10p2/d10p2s07.rpy:188
 translate korean d10p2s07_6998b1a5:
@@ -476,7 +476,7 @@ translate korean d10p2s07_b5be729e:
 translate korean d10p2s07_e87f3ed9:
 
     # aw "When we enter, we will both be wearing just our masks - although maybe I should be wearing high heels."
-    aw "입장할 때, 우리 모두 가면을 쓰고 있는 거야. 힐은 신어야 할지 모르겠네."
+    aw "입장할 땐 둘 다 가면만 쓰고 있는 거야. 아, 나는 하이힐 정도는 신는 게 좋으려나."
 
 # game/code/d10p2/d10p2s07.rpy:204
 translate korean d10p2s07_e8648018:
@@ -488,7 +488,7 @@ translate korean d10p2s07_e8648018:
 translate korean d10p2s07_498c040f:
 
     # aw "I'll hold my hands behind my back, and you can drag me in on a leash."
-    aw "내 손은 등 뒤로 묶고, 넌 가죽끈으로 날 당기면서 입장해."
+    aw "난 손을 등 뒤로 모으고 있을 테니까, 넌 목줄을 잡고 날 끌고 들어가."
 
 # game/code/d10p2/d10p2s07.rpy:208
 translate korean d10p2s07_04fd2c72:
@@ -506,7 +506,7 @@ translate korean d10p2s07_3b70e269:
 translate korean d10p2s07_8af37878:
 
     # aw "You present me to the audience, then have your way with me."
-    aw "넌 관객에게 날 소개하고, 그 다음엔 날 마음대로 해."
+    aw "관객들한테 날 선보이고, 그다음엔 마음대로 해."
 
 # game/code/d10p2/d10p2s07.rpy:213
 translate korean d10p2s07_a00becc9:
@@ -530,7 +530,7 @@ translate korean d10p2s07_1c467b6e:
 translate korean d10p2s07_168723dc:
 
     # aw "No, it's not about that. {w}It just plays better for the audience. They'll want to see you ejaculate."
-    aw "아니, 피임 때문에 그런 건 아냐. {w}관객한테 잘 보이려고 하는 거니까. 관객은 사정하는 걸 보고 싶어해."
+    aw "아니, 피임 때문에 그런 건 아냐. {w}관객한테 잘 보이려고 하는 거니까. 관객은 네가 싸는 걸 보고 싶어 하거든."
 
 # game/code/d10p2/d10p2s07.rpy:222
 translate korean d10p2s07_7e1955a7:
@@ -548,7 +548,7 @@ translate korean d10p2s07_209352df:
 translate korean d10p2s07_b26fce90:
 
     # mc "Kinda. I wasn't really aware of it at the time. I was just fucking someone and didn't notice someone else was in the room."
-    mc "그런 적이 있다고 할 수 있지. 의식하고 한 짓은 아니었지만. 다른 사람이 방에 있는 걸 의식하지 못 하고 떡 친적 있어."
+    mc "그런 적이 있다고 할 수 있지. 의식하고 한 짓은 아니었지만. 떡 치느라 방에 다른 사람이 있는 줄도 몰랐던 적은 있어."
 
 # game/code/d10p2/d10p2s07.rpy:229
 translate korean d10p2s07_5867839d:
@@ -572,13 +572,13 @@ translate korean d10p2s07_1befe32d:
 translate korean d10p2s07_4bf06118:
 
     # mc "You mean, like when a teacher singles you out in class and you can feel everyone watching you?"
-    mc "그러니까, 선생님이 날 고르면 교실에 있는 모든 얘들이 날 보게 될 때의 그 느낌 말하는 거야?"
+    mc "그러니까, 선생님이 날 고르면 교실에 있는 얘들이 전부 날 쳐다볼 때 느낌 말하는 거야?"
 
 # game/code/d10p2/d10p2s07.rpy:239
 translate korean d10p2s07_6ac379f5:
 
     # aw "Exactly. {w}There's that electric feeling. Your skin gets warm and blood rushes everywhere."
-    aw "그거야. {w}전기가 오르는 느낌이 들지. 피부는 따뜻해지고 피는 온몸에 쏫구쳐."
+    aw "그거야. {w}전기가 오르는 느낌이 들지. 피부는 따뜻해지고 피는 온몸으로 솟구쳐."
 
 # game/code/d10p2/d10p2s07.rpy:240
 translate korean d10p2s07_cb69e669:
@@ -656,13 +656,13 @@ translate korean d10p2s07_ff57599d:
 translate korean d10p2s07_66ba84de:
 
     # aw "Do what gives you pleasure, and let me worry about making it look good to the audience."
-    aw "날 기쁘게 할 만한 일을 하면 돼, 관객 앞에서 멋지게 보이는 건 내가 걱정할 테니까."
+    aw "넌 네가 즐거운 걸 하면 돼. 관객한테 멋지게 보이는 건 내가 신경 쓸 테니까."
 
 # game/code/d10p2/d10p2s07.rpy:267
 translate korean d10p2s07_c3694256:
 
     # aw "I'll guide you, and if you get too far out of line - You know my safeword, right?"
-    aw "내가 널 안내할 거야, 선을 넘는 거 같으면... 내 안전어는 알지?"
+    aw "내가 널 인도할 거야, 선을 넘는 거 같으면... 내 안전어는 알지?"
 
 # game/code/d10p2/d10p2s07.rpy:270
 translate korean d10p2s07_65accbef:
@@ -674,7 +674,7 @@ translate korean d10p2s07_65accbef:
 translate korean d10p2s07_62b33f4c:
 
     # aw "Cool, if there's a problem I'll use my safeword."
-    aw "멋져, 문제가 생기면 안전어를 쓸 거야."
+    aw "좋아, 문제가 생기면 안전어를 쓸게."
 
 # game/code/d10p2/d10p2s07.rpy:273
 translate korean d10p2s07_4cc780f4:
@@ -704,7 +704,7 @@ translate korean d10p2s07_6776cdbc:
 translate korean d10p2s07_e1fefc02:
 
     # mct "Huh, I might be able to learn a bit more about her family... and those family problems affecting her."
-    mct "허, 앨리슨 가족에 관해서 또 알게 되었네... 가족 문제도 그렇고."
+    mct "흠, 앨리슨 가족에 대해 좀 더 알 수 있을지도 모르겠네... 앨리슨을 힘들게 하는 가족 문제에 대해서도."
 
 # game/code/d10p2/d10p2s07.rpy:281
 translate korean d10p2s07_c99d89db:
@@ -722,19 +722,19 @@ translate korean d10p2s07_ac662ce2:
 translate korean d10p2s07_0f256e6a:
 
     # mc "I guess that explains why you're such a good athlete."
-    mc "네가 훌륭한 운동 선수인 이유가 설명이 되네."
+    mc "네가 그렇게 운동을 잘하는 이유가 있었네."
 
 # game/code/d10p2/d10p2s07.rpy:288
 translate korean d10p2s07_ef1a5c50:
 
     # aw "Maybe, I guess. {w}Anyway, when I was little I would run around the house as this blur of hair would look like..."
-    aw "그래서 그럴 수도 있지. {w}아무튼, 어릴 땐 이 머리처럼 휘날리면서 집 주변을 뛰어다녔어..."
+    aw "그래서 그럴 수도 있지. {w}아무튼, 어릴 땐 머리카락만 휙휙 보일 만큼 집 안을 뛰어다녔는데, 그게 꼭..."
 
 # game/code/d10p2/d10p2s07.rpy:290
 translate korean d10p2s07_4570a276:
 
     # mc "Like a red rocket. Gotcha."
-    mc "붉은 로켓처럼 말이지. 알겠어."
+    mc "붉은 로켓처럼 보였단 말이지. 딱 알겠네."
 
 # game/code/d10p2/d10p2s07.rpy:292
 translate korean d10p2s07_a1d9c805:
@@ -752,7 +752,7 @@ translate korean d10p2s07_798f67cb:
 translate korean d10p2s07_1872b78e:
 
     # aw "Uh, yeah. {w}Cancer. He didn't see me graduate or get to college."
-    aw "응, 그랬지. {w}암 때문에 돌아가셔 더 이상 부르진 못하지만. 아빤 내가 졸업하는 것도 대학교에 들어가는 것도 못 봤어."
+    aw "응, 그랬지. {w}암이 문제였어. 아빤 내가 졸업하는 것도, 대학에 가는 것도 못 보셨지."
 
 # game/code/d10p2/d10p2s07.rpy:298
 translate korean d10p2s07_adebe108:
@@ -770,13 +770,13 @@ translate korean d10p2s07_b0d6deb7:
 translate korean d10p2s07_cd637188:
 
     # mc "Yeah. {w}Fuck cancer."
-    mc "그래. {w}좆 같은 암."
+    mc "그래. {w}좆같은 암."
 
 # game/code/d10p2/d10p2s07.rpy:304
 translate korean d10p2s07_489cb874:
 
     # aw "Indeed. {w}Fuck cancer."
-    aw "맞아. {w}좆 같은 암."
+    aw "맞아. {w}좆같은 암."
 
 # game/code/d10p2/d10p2s07.rpy:306
 translate korean d10p2s07_bf49ebbb:
@@ -800,7 +800,7 @@ translate korean d10p2s07_2cb53b1c:
 translate korean d10p2s07_e0b5529a:
 
     # aw "Anyway, sorry. {w}I didn't mean to bring down the room."
-    aw "아무튼, 미안해. {w}이 방에서 꺼낼 만할 화제는 아니었는데."
+    aw "아무튼, 미안해. {w}분위기 가라앉히려던 건 아니었는데."
 
 # game/code/d10p2/d10p2s07.rpy:313
 translate korean d10p2s07_3d369976:
@@ -824,7 +824,7 @@ translate korean d10p2s07_08d6e8da:
 translate korean d10p2s07_5d37e166:
 
     # aw "Give me a few minutes. I'm going to go powder my nose and lube my ass."
-    aw "잠깐만. 코에 분칠 좀 하고 엉덩이에 윤활제도 발라야겠어."
+    aw "잠깐만. 닌 화장 좀 고치고 엉덩이에 윤활제도 발라야겠어."
 
 # game/code/d10p2/d10p2s07.rpy:320
 translate korean d10p2s07_430592a7:
@@ -836,5 +836,5 @@ translate korean d10p2s07_430592a7:
 translate korean d10p2s07_aa77db00:
 
     # mct "Well, I guess I best get ready."
-    mct "흠, 나도 준비해야겠지."
+    mct "흠, 나도 준비해야겠네."
 
