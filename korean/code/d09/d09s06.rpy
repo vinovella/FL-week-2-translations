@@ -134,7 +134,7 @@ translate korean replay_d09s06_b8584585:
 translate korean replay_d09s06_022e449e:
 
     # mesfl "Help me. I can't think straight!"
-    mesfl "나 좀 도와줘. 제대로 생각도 못하겠어!"
+    mesfl "나 좀 도와줘. 제대로 생각도 못 하겠어!"
 
 # game/code/d09/d09s06.rpy:70
 translate korean replay_d09s06_19a37822:
