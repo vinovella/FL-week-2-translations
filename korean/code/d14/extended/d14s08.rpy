@@ -8,7 +8,7 @@ translate korean d14s08_383c46ec:
 translate korean d14s08_efe6a39f:
 
     # pw "When marimba rhythms start to play..."
-    pw "마림바 동률이 들리기 시작하면..."
+    pw "마림바 선율이 들리기 시작하면..."
 
 # game/code/d14/extended/d14s08.rpy:67
 translate korean d14s08_fafeaaac:
@@ -62,13 +62,13 @@ translate korean d14s08_1be789f9:
 translate korean d14s08_edfea39e:
 
     # pw "You, me, Nora. {w}I was reminiscing on the last time we were together."
-    pw "너, 나, 노라. {w}우리가 함께 했던 때를 회상하고 있었지."
+    pw "너, 나, 노라. {w}우리가 함께했던 때를 회상하고 있었지."
 
 # game/code/d14/extended/d14s08.rpy:96
 translate korean d14s08_4f856137:
 
     # mc "When we turned the tables on you, blindfolded you, and had our way with you?"
-    mc "우리가 판을 뒤집어서, 너한테 안대를 씌우고, 우리 식대로 너한테 했을 때?"
+    mc "우리가 판을 뒤집어서, 너한테 안대를 씌우고 우리 마음대로 했을 때?"
 
 # game/code/d14/extended/d14s08.rpy:99
 translate korean d14s08_1b249965:
@@ -86,7 +86,7 @@ translate korean d14s08_c58f23d1:
 translate korean d14s08_8785df74:
 
     # pw "I meant that you should try it sometime, but yeah - that experience was delightful."
-    pw "너도 해 보란 소리였어. 그치만, 그래, 그때 경험은 기뻤어."
+    pw "너도 한번 해 보라는 소리였어. 그래도, 응, 그때 정말 좋았어."
 
 # game/code/d14/extended/d14s08.rpy:106
 translate korean d14s08_979d4a00:
@@ -110,7 +110,7 @@ translate korean d14s08_1182b7b5:
 translate korean d14s08_adf73ebb:
 
     # mc "Categorization and classification allow humans to organize things, objects, and ideas that exist around them and simplify their understanding of the world."
-    mc "범주와 분류는 인간이 자신이 인지하는 사물, 대상, 사상을 조직화할 수 있게 해 줘. 그렇게 해서 세상을 이해하게 쉽게 만들어 주지."
+    mc "범주화와 분류는 인간이 주변의 사물, 대상, 관념을 정리할 수 있게 해 줘. 그렇게 해서 세상을 이해하기 쉽게 만들어 주지."
 
 # game/code/d14/extended/d14s08.rpy:118
 translate korean d14s08_17b6765c:
@@ -128,19 +128,19 @@ translate korean d14s08_72eb4bc5:
 translate korean d14s08_42fb7f6f:
 
     # mc "Polly enjoys being dominant and submissive, so I guess that makes her a switch."
-    mc "폴리는 지배하는 것도 지배 당하는 것도 좋아해. 그런 점을 보면 양쪽 다 가능하단 소리겠지."
+    mc "폴리는 지배하는 것도 지배당하는 것도 좋아해. 그런 점을 보면 양쪽 다 가능하단 소리겠지."
 
 # game/code/d14/extended/d14s08.rpy:127
 translate korean d14s08_b599eb24:
 
     # pw "Or it just makes her Polly. Polly enjoys sex roleplay and BDSM stuff, but it's a rare treat, not a regular meal."
-    pw "다르게 생각해 보면, 이런 점이 폴리를 폴리로 만드는 거야. 폴리는 역할극이 있는 성교, BDSM 행위를 좋아하지. 이런 게 드문 취향인 걸 고려하면, 평범한 취향은 아니야."
+    pw "아니면 그냥 폴리라서 그런 거고. 폴리는 역할극 섹스나 BDSM 같은 것도 좋아해. 그래도 그건 가끔 먹는 별미지, 매일 먹는 밥은 아니야."
 
 # game/code/d14/extended/d14s08.rpy:129
 translate korean d14s08_4573ec95:
 
     # pw "I guess I'm an exhibitionist - like you say. Being naked, fucking in public... That's my favorite thing. I could do that everyday all day."
-    pw "네 말처럼 노출증이 있다고 할 수 있겠네. 난 벗는 거, 공공 장소에서 박는 거... 그런 거 좋아해. 매일 할 수 있을 정도로."
+    pw "네 말처럼 노출증이 있다고 할 수 있겠네. 난 벗는 거, 공공장소에서 박는 거... 그런 거 좋아해. 매일 할 수 있을 정도로."
 
 # game/code/d14/extended/d14s08.rpy:132
 translate korean d14s08_cb01c49c:
@@ -152,7 +152,7 @@ translate korean d14s08_cb01c49c:
 translate korean d14s08_27d252f1:
 
     # pw "It's just really liberating. {w}I don't really want to control someone nor be controlled."
-    pw "정말 해방되는 느낌이 드니까. {w}실은 난 다른 사람을 통제하는 것도 통제 받는 것도 좋아하지 않아."
+    pw "정말 해방되는 느낌이 드니까. {w}실은 난 다른 사람을 통제하는 것도 통제받는 것도 좋아하지 않아."
 
 # game/code/d14/extended/d14s08.rpy:138
 translate korean d14s08_d9af6597:
@@ -170,7 +170,7 @@ translate korean d14s08_8f468400:
 translate korean d14s08_3297a8e2:
 
     # mc "I'm not sure if that's the same for Nora. She seems REALLY into the BDSM lifestyle."
-    mc "노라도 같은진 모르겠다. 노라는 정말 BDSM에 꽂힌 모양이든데."
+    mc "노라도 그런진 모르겠다. 노라는 BDSM에 진짜 제대로 꽂힌 것 같던데."
 
 # game/code/d14/extended/d14s08.rpy:147
 translate korean d14s08_fa4dc77f:
@@ -182,7 +182,7 @@ translate korean d14s08_fa4dc77f:
 translate korean d14s08_96c9484f:
 
     # mc "I think she really likes you, and she doesn't seem to have a problem being on display and fucking with all those windows in her café."
-    mc "노라는 널 정말 좋아하는 것 같아. 내보여도 전혀 문제 없는 것 같던데. 그리고 자기 가게 창을 가리지도 않고 해댔잖아."
+    mc "노라는 널 정말 좋아하는 것 같아. 내보여도 전혀 문제없는 것 같던데. 그리고 자기 가게 창을 가리지도 않고 해댔잖아."
 
 # game/code/d14/extended/d14s08.rpy:153
 translate korean d14s08_b46d8a6b:
@@ -194,7 +194,7 @@ translate korean d14s08_b46d8a6b:
 translate korean d14s08_73a0bb09:
 
     # mc "But she prefers cock to pussy?{w} So, your strap-on will get well used. She likes you."
-    mc "그치만 노라가 보지보다 자지를 좋아한다고?{w} 그럼 네 스트랩-온이 자주 쓰이겠네. 노라는 널 좋아해."
+    mc "그치만 노라가 보지보다 자지를 좋아한다고?{w} 그럼 네 스트랩온이 자주 쓰이겠네. 노라는 널 좋아해."
 
 # game/code/d14/extended/d14s08.rpy:159
 translate korean d14s08_dfb102b4:
@@ -224,19 +224,19 @@ translate korean d14s08_3d6a041a:
 translate korean d14s08_978f5dd3:
 
     # pw "I mean, I know I asked you for help with Nora, but..."
-    pw "그래, 노라랑 잘 되게 도와 달라고 부탁하긴 했지만..."
+    pw "그래, 노라랑 잘되게 도와 달라고 부탁하긴 했지만..."
 
 # game/code/d14/extended/d14s08.rpy:174
 translate korean d14s08_de3342bf:
 
     # mc "I don't know if I would call it asking - it was more like an ultimatum."
-    mc "부탁이라기 보단 최후통첩에 가까웠지."
+    mc "부탁이라기보단 최후통첩에 가까웠지."
 
 # game/code/d14/extended/d14s08.rpy:175
 translate korean d14s08_bd1eba6a:
 
     # mc "But yeah, goal achieved. I figured you would want me to slowly exit and leave you two to your own fun."
-    mc "그래도 맞지. 목표는 달성됐어. 이젠 내가 천천히 빠져 나가고 둘이서 즐거운 시간을 보내길 바란다고 생각했는데."
+    mc "그래도 맞지. 목표는 달성됐어. 이젠 내가 천천히 빠지고 둘이서 즐거운 시간을 보내길 바란다고 생각했는데."
 
 # game/code/d14/extended/d14s08.rpy:178
 translate korean d14s08_28af41a8:
@@ -278,7 +278,7 @@ translate korean d14s08_1e200323:
 translate korean d14s08_5c112b78:
 
     # pw "In fact... I think that Nora has feelings for you as well.{w}.. Just like I do."
-    pw "실은... 노라가 너한테 감정이 있는 거 같아.{w}.. 나처럼 말야."
+    pw "실은... 노라가 너한테 감정이 있는 거 같아.{w}.. 나처럼 말이야."
 
 # game/code/d14/extended/d14s08.rpy:195
 translate korean d14s08_4608fffd:
@@ -296,25 +296,25 @@ translate korean d14s08_aed4e959:
 translate korean d14s08_1db5dd21:
 
     # pw "Think about spending time with us as more than just fuckbuddies and sexfriends."
-    pw "그냥 단순히 떡 벗이니 섹스 친구니 하는 같은 관계가 아니라, 그 이상의 관계가 돼서 우리와 함께 시간을 보내는 일에 대해서 잘 생각해 봐."
+    pw "그냥 떡친구니 섹스 파트너니 하는 관계 말고, 그 이상으로 우리랑 함께 지내는 걸 생각해 봐."
 
 # game/code/d14/extended/d14s08.rpy:201
 translate korean d14s08_53bae068:
 
     # pw "Like, going on dates. Maybe working a shift with us at the coffee shop. That sort of thing."
-    pw "예를 들어, 데이트도 하고. 커피숍에서 교대로 일도 하고. 그런 관계."
+    pw "그러니까, 데이트도 하고. 커피숍에서 우리랑 같이 일도 해 보고. 그런 거."
 
 # game/code/d14/extended/d14s08.rpy:203
 translate korean d14s08_6bdbf871:
 
     # mc "Like a real relationship? Doing a threesome of dating each other?"
-    mc "진짜 관계 말하는 거야? 서로 만나면서 셋이서 하는?"
+    mc "진짜 연애 말하는 거야? 셋이서 서로 사귀는?"
 
 # game/code/d14/extended/d14s08.rpy:206
 translate korean d14s08_a7ad44a7:
 
     # pw "All that stupid old shit. Love letters and sonnets. Sharing a soda pop down at the 1950's diner...with both of us."
-    pw "등신 같은 구닥다리 이야기 있잖아. 연애 편지나 연애시. 1950년대 식당에서 탄산 음료를 나누어 마시는... 노라와 나와 너와."
+    pw "등신 같은 구닥다리 이야기 있잖아. 연애편지나 연애시. 1950년대 식당에서 탄산음료를 나누어 마시는... 노라와 나와 너와."
 
 # game/code/d14/extended/d14s08.rpy:207
 translate korean d14s08_1910a953:
@@ -332,7 +332,7 @@ translate korean d14s08_12813a78:
 translate korean d14s08_b203b4d8:
 
     # pw "I don't want an answer now. Not even today. Think about it. Sleep on it."
-    pw "지금 답을 달라는 게 아냐. 오늘 중으로 답을 달라는 소리도 아니고. 생각해 봐. 자면서도."
+    pw "지금 답을 달라는 게 아냐. 오늘 안에 달라는 것도 아니고. 생각해 봐. 하룻밤 자면서 곰곰이."
 
 # game/code/d14/extended/d14s08.rpy:216
 translate korean d14s08_a33465a8:
@@ -362,19 +362,19 @@ translate korean d14s08_fa091ead:
 translate korean d14s08_86087b74:
 
     # mc "I don't know what those feelings are yet. Fuckbuddies, friends-with-benefits, maybe something more than friendship."
-    mc "아직 이 감정이 정확히 뭔진 모르겠어. 떡 벗이니, 하룻밤 이익을 함께하는 친구니, 그런 무슨 친구니 하는 관계에서 갖는 감정이 아니라, 그 이상의 감정 같아."
+    mc "아직 이 감정이 정확히 뭔진 모르겠어. 떡친구일 수도 있고, 섹스도 하는 친구일 수도 있고, 어쩌면 우정 이상일 수도 있고."
 
 # game/code/d14/extended/d14s08.rpy:228
 translate korean d14s08_65d3d366:
 
     # mc "I guess it happened while I decided to go quid-pro-quo with you."
-    mc "너한테 되갚아 주겠다고 결정하면서 생긴 감정 같아."
+    mc "너랑 퀴드 프로 쿼로 가기로 했을 때 생긴 감정 같아."
 
 # game/code/d14/extended/d14s08.rpy:230
 translate korean d14s08_0f4bff77:
 
     # mc "I guess it happened when I decided to blackmail you."
-    mc "널 협박하겠다고 마음 먹으면서 생긴 감정 같아."
+    mc "널 협박하겠다고 마음먹으면서 생긴 감정 같아."
 
 # game/code/d14/extended/d14s08.rpy:234
 translate korean d14s08_41565680:
@@ -392,7 +392,7 @@ translate korean d14s08_1d85cf58:
 translate korean d14s08_cdbfabd7:
 
     # mc "No, I did already. Don't you remember? When I told you I would continue to help you, but only if-"
-    mc "아니. 이미 했어. 기억 안 나? 내가 널 계속 돕기로 했을 때-"
+    mc "아니, 이미 했지. 기억 안 나? 계속 도와주겠지만 대신 조건이 있다고 했을 때-"
 
 # game/code/d14/extended/d14s08.rpy:241
 translate korean d14s08_a562b012:
@@ -404,13 +404,13 @@ translate korean d14s08_a562b012:
 translate korean d14s08_f36e5aec:
 
     # mc "Exactly."
-    mc "정확해."
+    mc "바로 그거야."
 
 # game/code/d14/extended/d14s08.rpy:246
 translate korean d14s08_7f751769:
 
     # pw "I really want more of that."
-    pw "사실 그 이상을 원했어."
+    pw "그런 거, 정말 더 하고 싶어."
 
 # game/code/d14/extended/d14s08.rpy:249
 translate korean d14s08_ee87e6f3:
@@ -476,7 +476,7 @@ translate korean d14s08_2356750b:
 translate korean d14s08_eeb53afb:
 
     # pw "Please, [mcname], will you dominate me like your submissive slut?"
-    pw "제발, [mcname] 님, 이 순종적인 걸레를 지배해 주시겠습니까?"
+    pw "제발, [mcname]님, 이 순종적인 걸레를 지배해 주시겠습니까?"
 
 # game/code/d14/extended/d14s08.rpy:281
 translate korean d14s08_22bfbf76:
@@ -518,7 +518,7 @@ translate korean replay_d14s08_d8ccf91a:
 translate korean replay_d14s08_fa67de22:
 
     # mc "I'm going to make you cum harder than you've ever cum before."
-    mc "내가 이제껏 경험했던 거 보다 더 강렬하게 싸게 해 줄게."
+    mc "네가 이제껏 느껴 본 것보다 더 강렬하게 가게 해 줄게."
 
 # game/code/d14/extended/d14s08.rpy:315
 translate korean replay_d14s08_e5852777:
@@ -614,7 +614,7 @@ translate korean replay_d14s08_0ba79793:
 translate korean replay_d14s08_4c141973:
 
     # mc "I'm going to fuck you until I cum and then keep going."
-    mc "내가 쌀 때까지 박고 또 박아 주겠어."
+    mc "내가 쌀 때까지 박고, 싼 다음에도 계속 박아 주겠어."
 
 # game/code/d14/extended/d14s08.rpy:423
 translate korean replay_d14s08_bd5d0931:
@@ -680,19 +680,19 @@ translate korean replay_d14s08_2b3f45f9:
 translate korean replay_d14s08_b018c251:
 
     # pw "Holy Fuckmonster!!! {w}What is that?"
-    pw "세상에 씨발 괴물 자식아!!! {w}방금 뭐였어?"
+    pw "세상에 씨발 괴물 좆같은!!! {w}방금 뭐였어?"
 
 # game/code/d14/extended/d14s08.rpy:519
 translate korean replay_d14s08_ed908f4c:
 
     # mc "What is that, SIR."
-    mc "주인님은 어디있어."
+    mc "주인님은 어디 있어."
 
 # game/code/d14/extended/d14s08.rpy:522
 translate korean replay_d14s08_2dca2341:
 
     # pw "What are you fucking me with, sir?!"
-    pw "날 가지고 지금 씨발 뭐 하는 거냐니까, 주인님?!"
+    pw "대체 지금 씨발 뭘로 박고 있는 거냐니까, 주인님?!"
 
 # game/code/d14/extended/d14s08.rpy:525
 translate korean replay_d14s08_46e71cda:
@@ -716,13 +716,13 @@ translate korean replay_d14s08_e2750a96:
 translate korean replay_d14s08_c3c5ad5d:
 
     # pw "Fucking Hellmouth Cornholes!!! {w}Sir, what are you doing?!"
-    pw "씨발 지옥 아가리 같은 콩 주머니!!! {w}주인님, 너 뭐한 거야?!"
+    pw "씨발, 지옥 아가리 같은 똥구멍!!! {w}주인님, 너 뭐한 거야?!"
 
 # game/code/d14/extended/d14s08.rpy:542
 translate korean replay_d14s08_0ba88048:
 
     # mc "I'm fisting your ass."
-    mc "엉덩이에 피스팅(fisting) 한 건데."
+    mc "엉덩이에 피스팅을 한 건데."
 
 # game/code/d14/extended/d14s08.rpy:546
 translate korean replay_d14s08_2caa3131:
@@ -752,7 +752,7 @@ translate korean replay_d14s08_766ef26f_1:
 translate korean replay_d14s08_c897ddd7:
 
     # pw "PLEASE SIR! KEEP GOING! PLEASE FUCK ME!!!"
-    pw "제발 주인님! 계속해! 제발 날 박아 달라고!!!"
+    pw "제발요 주인님! 계속해! 제발 날 박아 달라고!!!"
 
 # game/code/d14/extended/d14s08.rpy:584
 translate korean replay_d14s08_74f8bad5:
@@ -824,7 +824,7 @@ translate korean d14s08_end_a832b55e:
 translate korean d14s08_end_14fad4a1:
 
     # mct "Huh. It looks like Allison kept swimming through all that."
-    mct "허. 이 꼴을 보고도 앨리슨을 계속 수영을 한 모양인데."
+    mct "허. 이 난리 통에도 앨리슨은 계속 수영을 한 모양이네."
 
 # game/code/d14/extended/d14s08.rpy:634
 translate korean d14s08_end_854d64cd:
@@ -836,7 +836,7 @@ translate korean d14s08_end_854d64cd:
 translate korean d14s08_end_1eaac3be:
 
     # mct "I can't believe that nobody saw or heard us."
-    mct "아무도 우릴 보지도 듣지도 못한 게 놀라울 정도구만."
+    mct "아무도 우릴 보지도 듣지도 못한 게 놀라운걸."
 
 # game/code/d14/extended/d14s08.rpy:640
 translate korean d14s08_end_e6a83b9b:
