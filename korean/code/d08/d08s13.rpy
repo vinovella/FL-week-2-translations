@@ -656,7 +656,7 @@ translate korean d08s13_good_2f02183f:
 translate korean d08s13_good_5fb021fa:
 
     # mc "I hadn't even thought of that. Good to know."
-    mc "그 점은 생각도 못했네요. 잘 알겠어요."
+    mc "그 점은 생각도 못 했네요. 잘 알겠어요."
 
 # game/code/d08/d08s13.rpy:306
 translate korean d08s13_good_4938d1ff:
