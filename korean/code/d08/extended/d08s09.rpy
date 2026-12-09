@@ -500,7 +500,7 @@ translate korean replay_d08s09_30d47b7b:
 translate korean replay_d08s09_f4d83ad5:
 
     # jf "Of course! I couldn't have bought all the materials and props if he didn't. That is why my reputation is so important. People trust me to deliver the goods and I do."
-    jf "그래! 선불로 받지 않았으면 재료나 소품은 사지도 못했을 거야. 그래서 내 이름값이 중요한 거라구. 사람들은 내가 물건을 제대로 납품할 거라고 믿고, 난 실제로 그 믿음에 부응해."
+    jf "그래! 선불로 받지 않았으면 재료나 소품은 사지도 못했을 거야. 그래서 내 이름값이 중요한 거야. 사람들은 내가 물건을 제대로 납품할 거라고 믿고, 난 실제로 그 믿음에 부응해."
 
 # game/code/d08/extended/d08s09.rpy:313
 translate korean replay_d08s09_9250fede:
