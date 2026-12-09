@@ -56,7 +56,7 @@ translate korean d11s05_9580ec53:
 translate korean d11s05_6bff88dd:
 
     # mct "MissingVixens? The hell does that even mean?"
-    mct "미씽빅슨스? 사라진 암여우들이란 뜻이잖아. 도대체 씨발 이게 왜 비밀번호인 거야?"
+    mct "미씽빅슨스? 사라진 암여우들? 대체 무슨 뜻이야?"
 
 # game/code/d11/d11s05.rpy:65
 translate korean d11s05_6ce2c0c1:
@@ -86,13 +86,13 @@ translate korean d11s05_52670fa9:
 translate korean d11s05_f94b4ed4:
 
     # mct "Guess he likes getting off to other people's sexual escapades then, heh."
-    mct "다른 사람들 성적 일탈 행위 보는 걸 좋아하나 본데, 헤."
+    mct "남들 성적 일탈을 반찬 삼아 딸치는 걸 좋아하나 본데, 헤."
 
 # game/code/d11/d11s05.rpy:132
 translate korean d11s05_f41a9575:
 
     # mct "*Relieved sigh* Well, on one hand, Pete most likely isn't the head honcho of Fetish Locator."
-    mct "*안도하는 한숨* 흠, 피트가 페티시 로케이터의 주동자는 아닐 가능성이 높아."
+    mct "*안도하는 한숨* 흠, 일단 피트가 페티시 로케이터의 주동자는 아닐 가능성이 높아."
 
 # game/code/d11/d11s05.rpy:133
 translate korean d11s05_711685eb:
@@ -104,13 +104,13 @@ translate korean d11s05_711685eb:
 translate korean d11s05_85a198be:
 
     # mct "On the other hand, this is now a dead end."
-    mct "그렇다는 건, 이제 막다른 골목이라는 뜻인데."
+    mct "그렇다는 건, 이제 막다른 골목이라는 거고."
 
 # game/code/d11/d11s05.rpy:137
 translate korean d11s05_c886b2f9:
 
     # mct "Hana's entire investigation is pretty much null and void at this point."
-    mct "이 시점에 하나의 조사 전체가 무로 돌아가는군."
+    mct "이러면 하나의 조사 전체가 사실상 헛수고가 되는 셈이군."
 
 # game/code/d11/d11s05.rpy:140
 translate korean d11s05_791d313d:
@@ -128,7 +128,7 @@ translate korean d11s05_b2e3d1d1:
 translate korean d11s05_783527c4:
 
     # mct "I don't want to believe it, but maybe he's good at covering his tracks?"
-    mct "이렇게 생각하긴 어렵지만, 피트 녀석이 자기 흔적을 잘 숨긴 거면?"
+    mct "믿기는 어렵지만, 피트가 흔적을 잘 지운 거라면?"
 
 # game/code/d11/d11s05.rpy:145
 translate korean d11s05_780ad7ac:
@@ -182,7 +182,7 @@ translate korean d11s05_81302c02:
 translate korean d11s05_43bb9795:
 
     # mct "I'll have an answer either way."
-    mct "어찌되든 답은 나와."
+    mct "어찌 되든 답은 나와."
 
 # game/code/d11/d11s05.rpy:163
 translate korean d11s05_ff53b3b1:
@@ -200,19 +200,19 @@ translate korean d11s05_f77136f4:
 translate korean d11s05_10e272df:
 
     # mct "I would be fucking over my friend big time if he turns out to be innocent."
-    mct "피트가 무고하다면 내 친구를 완전히 엿 먹이는 거잖아."
+    mct "피트가 결백한 걸로 밝혀지면 내가 친구를 아주 제대로 엿 먹이는 꼴인데."
 
 # game/code/d11/d11s05.rpy:175
 translate korean d11s05_74ad775a:
 
     # mc "I can't."
-    mc "못해."
+    mc "못 하겠어."
 
 # game/code/d11/d11s05.rpy:177
 translate korean d11s05_b0ad562e:
 
     # mct "I've already betrayed him enough as is."
-    mct "이미 충분히 배신했어."
+    mct "지금 한 걸로도 충분히 배신했잖아."
 
 # game/code/d11/d11s05.rpy:179
 translate korean d11s05_68abdbfc:
@@ -224,13 +224,13 @@ translate korean d11s05_68abdbfc:
 translate korean d11s05_f5abed2d:
 
     # mct "...\"Welcome to the Fetish Locator VIP Program!\""
-    mct "...\"VIP 계획에 어서오세요!\""
+    mct "...\"페티시 로케이터 VIP 계획에 어서 오세요!\""
 
 # game/code/d11/d11s05.rpy:187
 translate korean d11s05_1aed24ed:
 
     # mct "...\"Welcome to the Fetish Locator Retention Program!\""
-    mct "...\"페티시 로케이터 유지 계획에 어서오세요!\""
+    mct "...\"페티시 로케이터 유지 계획에 어서 오세요!\""
 
 # game/code/d11/d11s05.rpy:190
 translate korean d11s05_cb745021:
@@ -242,7 +242,7 @@ translate korean d11s05_cb745021:
 translate korean d11s05_5bdbe7be:
 
     # mct "...I need to call Hana."
-    mct "... 하나한테 연락해야 돼."
+    mct "...하나한테 연락해야 돼."
 
 # game/code/d11/d11s05.rpy:199
 translate korean d11s05_a341148f:
@@ -302,13 +302,13 @@ translate korean d11s05_b7a240ef:
 translate korean d11s05_82bead1d:
 
     # mc "So, uh... I just wanted to ask if you would be down to go on a date with me?"
-    mc "그래서, 어... 그래서 물어보고 싶어지더라. 나랑 데이트할래?"
+    mc "그래서, 어... 그냥 물어보고 싶었는데, 나랑 데이트할래?"
 
 # game/code/d11/d11s05.rpy:236
 translate korean d11s05_c61a710f:
 
     # hr "Oh, wow! Just like that? I like a direct guy."
-    hr "오, 와아! 그냥 이렇게 묻는 거야? 난 똑 부러지는 녀석이 좋더라."
+    hr "오, 와아!그냥 이렇게 대뜸? 난 직설적인 남자가 좋더라."
 
 # game/code/d11/d11s05.rpy:239
 translate korean d11s05_07e72b60:
@@ -380,7 +380,7 @@ translate korean d11s05_72c709fe:
 translate korean d11s05_00d4535c:
 
     # mct "Guess I'll go see how Am's doing in the mean time then."
-    mct "그러면 그 사이에 앰이 뭘 하나 보러 갈까."
+    mct "그럼 그사이에 앰은 어떻게 지내나 보러 갈까."
 
 translate korean strings:
 
