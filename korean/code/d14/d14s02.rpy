@@ -8,7 +8,7 @@ translate korean d14s02_2affa5f6:
 translate korean d14s02_7241afa2:
 
     # mct "Fuck... That...must've been a nightmare."
-    mct "씨발... 이거... 분명히 악몽이네."
+    mct "씨발... 방금 그건... 악몽이었나 보네."
 
 # game/code/d14/d14s02.rpy:55
 translate korean d14s02_b8e4bcfb:
@@ -86,13 +86,13 @@ translate korean d14s02_4e0439b2:
 translate korean d14s02_6869e014:
 
     # mc "Tells me that I'm gonna fail the challenge, and that the only way to win is to not play."
-    mc "그리고 내가 도전에서 실패할 거라고 말했어, 이기는 유일은 방법은 이 게임의 판 위에서 놀아나지 않는 거라고 하더라."
+    mc "그리고 내가 도전에서 실패할 거라고 하더라. 이기는 유일한 방법은 아예 게임을 안 하는 거라나."
 
 # game/code/d14/d14s02.rpy:108
 translate korean d14s02_09cd86e6:
 
     # mc "And then she's like \"Well I'm gonna take it first muahaha!\" and then brings out this huge fuck off pair of scissors from God knows where and goes to chop off my dick."
-    mc "그러더니 \"이런 내가 가장 먼저 이걸 챙기게 됐잖아 음화하하하!\" 하는 식으로 말했어. 그리곤 어디에선가 존나게 큰 가위를 꺼내더니 내 좆을 자르려고 했지."
+    mc "그러더니 \"그럼 내가 먼저 가져가 주지, 음화하하하!\" 하는 식으로 말했어. 그리곤 어디에선가 존나게 큰 가위를 꺼내더니 내 좆을 자르려고 했지."
 
 # game/code/d14/d14s02.rpy:110
 translate korean d14s02_bf7c2b0c:
@@ -116,13 +116,13 @@ translate korean d14s02_bf497e3c:
 translate korean d14s02_8d34cb43:
 
     # arj "Wow, maybe you really {i}are{/i} into getting your dick chopped then."
-    arj "와아, 정말 좆 잘리는 거에 {i}정말{/i} 신경이 쓰이나 보구나."
+    arj "와아, 좆 잘리는 게 {i}정말{/i} 신경 쓰이나 보구나."
 
 # game/code/d14/d14s02.rpy:121
 translate korean d14s02_ed215e22:
 
     # mc "God help me if I am."
-    mc "그럴 일 없게 하늘에 빌고 싶을 정도지."
+    mc "그럴 일 없게 하늘에 빌고 싶을 정도로."
 
 # game/code/d14/d14s02.rpy:132
 translate korean d14s02_6c8f1ad2:
@@ -146,13 +146,13 @@ translate korean d14s02_0b0dce0a:
 translate korean d14s02_fe55c6b1:
 
     # arj "I know! I'm sorry. I got a little carried away."
-    arj "그러니까 말야! 미안해. 내가 좀 정신이 나갔었나 봐."
+    arj "그러니까! 미안해. 내가 좀 정신이 나갔었나 봐."
 
 # game/code/d14/d14s02.rpy:144
 translate korean d14s02_6c8f0924:
 
     # mc "Am, I don't think there's a man in this world that'd complain about getting a morning handjob from his..."
-    mc "앰, 그런 말 마. 이 세상에서 아침에 핸드잡 받는 걸로 불평하는 남자는 없다구. 그것도 자기..."
+    mc "앰, 그런 말 마. 이 세상에서 아침에 핸드잡 받는 걸로 불평하는 남자는 없어. 그것도 자기..."
 
 # game/code/d14/d14s02.rpy:148
 translate korean d14s02_b94d020a:
@@ -194,13 +194,13 @@ translate korean d14s02_713874f7:
 translate korean d14s02_55bf0109:
 
     # arj "Come on, let's go."
-    arj "자, 가자구."
+    arj "자, 가자."
 
 # game/code/d14/d14s02.rpy:166
 translate korean d14s02_4e29c4cd:
 
     # mc "*Chuckles* Alright, alright."
-    mc "*빙그레* 알겠어, 알겠다구."
+    mc "*낄낄* 알겠어, 알겠다고."
 
 # game/code/d14/d14s02.rpy:181
 translate korean d14s02_cecb5b06:
@@ -212,7 +212,7 @@ translate korean d14s02_cecb5b06:
 translate korean d14s02_004e09b7:
 
     # arj "Could I perhaps offer you some sweet and sensual morning relie— *Yelps*"
-    arj "내가 달고 감각적인 아침을 선사해 주고 싶은데— *비명*"
+    arj "내가 달고 감각적인 아침을 선사해 주고 싶은데— *꺅*"
 
 # game/code/d14/d14s02.rpy:192
 translate korean d14s02_3ab71ba1:
@@ -236,7 +236,7 @@ translate korean d14s02_24b782c0:
 translate korean d14s02_5602733c:
 
     # arj "Hey, we're gonna get this prize. And you're gonna complete your challenge."
-    arj "있잖아, 우리가 상을 받게 될 거야. 그리고 네 도전도 끝낼 거구."
+    arj "있잖아, 우리가 상을 받게 될 거야. 그리고 네 도전도 끝낼 거야."
 
 # game/code/d14/d14s02.rpy:200
 translate korean d14s02_9f898f54:
@@ -278,13 +278,13 @@ translate korean d14s02_4f6ba3d5:
 translate korean d14s02_c68fce0b:
 
     # arj "Oh God, *Moans and heaves* I— I'm gonna cum, [mcname]."
-    arj "아 세상에, *신음과 헐떡임* 나— 나 쌀 거 같아, [mcname]."
+    arj "아 세상에, *신음과 헐떡임* 나— 나 갈 거 같아, [mcname]."
 
 # game/code/d14/d14s02.rpy:282
 translate korean d14s02_9d111146:
 
     # arj "Please let me cum, [mcname]!"
-    arj "제발 싸게 해 줘, [mcname]!"
+    arj "제발 가게 해 줘, [mcname]!"
 
 # game/code/d14/d14s02.rpy:294
 translate korean d14s02_c673fa81:
@@ -320,7 +320,7 @@ translate korean d14s02_42f1cdda:
 translate korean d14s02_9fde74e2:
 
     # sy "If you two don't get a move on, I'll jump in there with you."
-    sy "너희 둘 안 비키면, 내가 사이로 들어간다."
+    sy "너희 둘 빨리 안 나오면, 나도 거기 같이 들어간다."
 
 # game/code/d14/d14s02.rpy:313
 translate korean d14s02_11055b29:
@@ -356,19 +356,19 @@ translate korean d14s02_c1e1bd05:
 translate korean d14s02_8d968972:
 
     # sy "I'm really sorry that's the best my brother can do, Am."
-    sy "우리 오빠가 할 수 있는 게 이래서 참 유감이야, 앰."
+    sy "우리 오빠가 할 수 있는 게 이래서 정말 미안해, 앰."
 
 # game/code/d14/d14s02.rpy:336
 translate korean d14s02_f052696e:
 
     # sy "I'm really sorry that's the best he can do, Am."
-    sy "얘가 할 수 있는 게 이래서 참 유감이야, 앰."
+    sy "얘가 할 수 있는 게 이래서 정말 미안해, 앰."
 
 # game/code/d14/d14s02.rpy:339
 translate korean d14s02_10f8986b:
 
     # sy "You wasted time {i}and{/i} you failed to show her a good time. I expect more from you, come on now."
-    sy "시간만 낭비했잖아. {i}게다가{/i} 앰한테 좋은 시간을 선사해 주지도 못했고. 더 잘해야지, 힘 좀 써 보라구."
+    sy "시간만 낭비했잖아. {i}게다가{/i} 앰한테 좋은 시간을 선사해 주지도 못했고. 더 잘해야지, 힘 좀 써 봐."
 
 # game/code/d14/d14s02.rpy:342
 translate korean d14s02_9240574e:
@@ -380,7 +380,7 @@ translate korean d14s02_9240574e:
 translate korean d14s02_8d82db7a:
 
     # sy "I {i}could{/i} and I just might if you keep that up."
-    sy "난 {i}잘할 수 있거든{/i} 그리고 본방에선 확실히 잘할 테고."
+    sy "난 {i}잘할 수 있거든{/i}. 계속 그렇게 나오면 진짜로 보여 줄지도 몰라."
 
 # game/code/d14/d14s02.rpy:347
 translate korean d14s02_20d73784:
@@ -398,13 +398,13 @@ translate korean d14s02_6c11442f:
 translate korean d14s02_2307653f:
 
     # sy "In and out in 5 minutes top 'cause, unlike you, I have a work ethic and a desire to not let your dick get cut off by some app."
-    sy "5분이면 뚝딱이지. 전 아저씨랑 다르거든요. 무슨 앱 때문에 좆 털릴 위기인 사람을 돕겠다는 투철한 직업 의식과 바람이 있답니다."
+    sy "5분이면 뚝딱이지. 전 아저씨랑 다르거든요. 무슨 앱 때문에 좆 털릴 위기인 사람을 돕겠다는 투철한 직업의식과 의지가 있답니다."
 
 # game/code/d14/d14s02.rpy:356
 translate korean d14s02_df770e8e:
 
     # sy "In and out in 5 minutes top 'cause, unlike you, I have a work ethic and a desire to win this thing."
-    sy "5분이면 뚝딱이지. 전 아저씨랑 다르거든요. 이 일을 쟁취하겠다는 투철한 직업 직업 의식과 바람이 있답니다."
+    sy "5분이면 뚝딱이지. 전 아저씨랑 다르거든요. 이번 일을 꼭 따내겠다는 투철한 직업의식과 의지가 있답니다."
 
 # game/code/d14/d14s02.rpy:359
 translate korean d14s02_8c917a70:
