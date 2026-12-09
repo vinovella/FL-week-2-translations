@@ -2,7 +2,7 @@
 translate korean d10p2s03_eac2f02e:
 
     # mc "...Why's it so quiet?"
-    mc "... 왜 이렇게 조용하지?"
+    mc "...왜 이렇게 조용하지?"
 
 # game/code/d10p2/d10p2s03.rpy:57
 translate korean d10p2s03_4e85cb4d:
@@ -74,7 +74,7 @@ translate korean d10p2s03_e0f3c600:
 translate korean d10p2s03_917120b5:
 
     # mc "Well, both preferably, but if I have to pick one, I guess I'll go with experience first, question later."
-    mc "글쌔, 둘 다 하고 싶긴 한데, 하나만 골라야 한다면, 먼저 해 보고, 질문은 나중에 할래."
+    mc "글쎄, 둘 다 하고 싶긴 한데, 하나만 골라야 한다면, 먼저 해 보고, 질문은 나중에 할래."
 
 # game/code/d10p2/d10p2s03.rpy:90
 translate korean d10p2s03_a0460789:
@@ -110,25 +110,25 @@ translate korean d10p2s03_532d0773:
 translate korean d10p2s03_31638d12:
 
     # amfl "Come, release your soul, and let it wander."
-    amfl "와서, 영혼을 풀어내, 그 영혼으로 방황하라."
+    amfl "오라, 영혼을 풀어놓고 떠돌게 하라."
 
 # game/code/d10p2/d10p2s03.rpy:103
 translate korean d10p2s03_000a051e:
 
     # mct "Is he is gonna fucking baptize me?"
-    mct "씨발 세례라도 하려는 거야?"
+    mct "씨발 세례라도 해 주려는 거야?"
 
 # game/code/d10p2/d10p2s03.rpy:105
 translate korean d10p2s03_dbf8ba02:
 
     # amfl "Release your hold on this world."
-    amfl "이 세계에 대한 집착을 벗어 던져라."
+    amfl "이 세계에 대한 집착을 벗어던져라."
 
 # game/code/d10p2/d10p2s03.rpy:106
 translate korean d10p2s03_4e7876f4:
 
     # amfl "Free yourself."
-    amfl "자신을 해방하라."
+    amfl "스스로를 해방하라."
 
 # game/code/d10p2/d10p2s03.rpy:114
 translate korean d10p2s03_29a7f001:
@@ -188,7 +188,7 @@ translate korean d10p2s03_6b40ae3a:
 translate korean d10p2s03_50063e57:
 
     # mc "Where the fuck am I!?"
-    mc "씨발 내가 어디에 있는 거야!?"
+    mc "씨발 여기가 어디야!?"
 
 # game/code/d10p2/d10p2s03.rpy:164
 translate korean d10p2s03_d9519e9b:
@@ -260,13 +260,13 @@ translate korean d10p2s03_1f49ecf8:
 translate korean d10p2s03_7648c431:
 
     # tm "Ah-uh!"
-    tm "아-어!"
+    tm "어허!"
 
 # game/code/d10p2/d10p2s03.rpy:209
 translate korean d10p2s03_ab927c03:
 
     # mc "Well... I think I'd be fine with just having fun."
-    mc "흠... 그냥 재미만 보는 건 괜찮겠지"
+    mc "흠... 그냥 재미만 보는 것도 나쁘지 않겠지."
 
 # game/code/d10p2/d10p2s03.rpy:212
 translate korean d10p2s03_28e9f6d7:
@@ -302,13 +302,13 @@ translate korean d10p2s03_33151b97:
 translate korean d10p2s03_be4e3129:
 
     # tm "Just go with it, baby!"
-    tm "그냥 즐겨, 자기!"
+    tm "그냥 즐겨, 자기야!"
 
 # game/code/d10p2/d10p2s03.rpy:245
 translate korean d10p2s03_5f42a18f:
 
     # tm "Oh God, yes!"
-    tm "오 세상에, 그래!"
+    tm "오, 세상에, 그래!"
 
 # game/code/d10p2/d10p2s03.rpy:251
 translate korean d10p2s03_53d3cd71:
@@ -320,13 +320,13 @@ translate korean d10p2s03_53d3cd71:
 translate korean d10p2s03_5b6951ee:
 
     # tm "God... I can feel you all the way..."
-    tm "세상에... 사방에서 네가 느껴져..."
+    tm "세상에... 끝까지 다 느껴져..."
 
 # game/code/d10p2/d10p2s03.rpy:267
 translate korean d10p2s03_156642a9:
 
     # mct "What the fuck is happening!?"
-    mct "씹 무슨 일이 일어나느 거야!?"
+    mct "씨발 이게 무슨 일이야!?"
 
 # game/code/d10p2/d10p2s03.rpy:275
 translate korean d10p2s03_22a09868:
@@ -356,13 +356,13 @@ translate korean d10p2s03_8f16add8:
 translate korean d10p2s03_9d306309:
 
     # tm "*Content sigh*"
-    tm "*만족한 탄성*"
+    tm "*만족에 찬 탄성*"
 
 # game/code/d10p2/d10p2s03.rpy:295
 translate korean d10p2s03_d32fa665:
 
     # tm "That was nice.{w} But I better get cleaned up."
-    tm "좋았어.{w} 그치만 씻으러 가야 돼서."
+    tm "좋았어.{w} 그치만 씻으러 가 봐야겠다."
 
 # game/code/d10p2/d10p2s03.rpy:298
 translate korean d10p2s03_b21e32a1:
@@ -380,13 +380,13 @@ translate korean d10p2s03_699878f6:
 translate korean d10p2s03_8b56008a:
 
     # mc "*Gasps*"
-    mc "*숨이 막힘*"
+    mc "*헉*"
 
 # game/code/d10p2/d10p2s03.rpy:329
 translate korean d10p2s03_0a972ed9:
 
     # mc "*Heaves* What the *Heaves* fuck *Heaves* was that!?"
-    mc "*크게 숨을 내쉼* 이거 뭐 *크게 숨을 내쉼* 씨발 *크게 숨을 내쉼* 뭐였던 거야!?"
+    mc "*헉* 이거 뭐 *헉* 씨발 *헉* 뭐였던 거야!?"
 
 # game/code/d10p2/d10p2s03.rpy:333
 translate korean d10p2s03_ca7e65c6:
@@ -398,7 +398,7 @@ translate korean d10p2s03_ca7e65c6:
 translate korean d10p2s03_668d52f4:
 
     # tm "Oops, sorry. Missed a bit."
-    tm "이런, 미안. 남긴 부분이 있었네."
+    tm "이런, 미안. 한 군데 놓쳤네."
 
 # game/code/d10p2/d10p2s03.rpy:338
 translate korean d10p2s03_ac9640b6:
@@ -410,5 +410,5 @@ translate korean d10p2s03_ac9640b6:
 translate korean d10p2s03_12bcd7f9:
 
     # tm "{i}That{/i}, well... Can't tell. It's a secret."
-    tm "{i}이건{/i}, 참... 말하면 안 되지. 비밀이니까."
+    tm "{i}그건{/i}, 참... 말하면 안 되지. 비밀이니까."
 
