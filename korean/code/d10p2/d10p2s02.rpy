@@ -38,7 +38,7 @@ translate korean d10p2s02_e024a92a:
 translate korean d10p2s02_94fed64c:
 
     # "{color=#374980}???{/color}" "I'm so drunk I don't know if I want to fuck your cunt or piss in your throat."
-    "{color=#374980}???{/color}" "겁나게 취해서 네 씹을 박고 싶은 건지, 네 목구멍에 오줌을 갈기고 싶은지도 모르겠고."
+    "{color=#374980}???{/color}" "겁나게 취해서 네 씹에 박고 싶은 건지, 네 목구멍에 오줌을 갈기고 싶은 건지도 모르겠고."
 
 # game/code/d10p2/d10p2s02.rpy:23
 translate korean d10p2s02_f70a6396:
@@ -50,7 +50,7 @@ translate korean d10p2s02_f70a6396:
 translate korean d10p2s02_29a87e2d:
 
     # "{color=#374980}???{/color}" "Pumping deep with some kind of liquid."
-    "{color=#374980}???{/color}" "깊숙이 쑤셔서 물이란 물은 다 퍼내는 거야."
+    "{color=#374980}???{/color}" "깊숙이 쑤셔 넣고 뭐라도 잔뜩 쏟아붓는 거지."
 
 # game/code/d10p2/d10p2s02.rpy:27
 translate korean d10p2s02_0aab0a84:
@@ -62,7 +62,7 @@ translate korean d10p2s02_0aab0a84:
 translate korean d10p2s02_0c7356f6:
 
     # irfl "I'm going to do you a favor. {w}I'm going to let you walk away right now before I break something."
-    irfl "한 번은 봐줄게. {w}어디 아작 안 해고 자기 발로 직접 나갈 수 있게 해 주겠다고."
+    irfl "한 번은 봐 줄게. {w}내가 뭐 하나 부러뜨리기 전에 지금 당장 제 발로 걸어 나가게 봐 주겠다고."
 
 # game/code/d10p2/d10p2s02.rpy:33
 translate korean d10p2s02_38176240:
@@ -74,7 +74,7 @@ translate korean d10p2s02_38176240:
 translate korean d10p2s02_4742fbc9:
 
     # "{color=#374980}???{/color}" "I'm going to do you a favor, and let you cum before I get started."
-    "{color=#374980}???{/color}" "나도 한 번은 봐줄 테니까, 내가 시동 걸리기 전에 잘 적셔 두셔."
+    "{color=#374980}???{/color}" "나도 한 번은 봐줄 테니까, 본격적으로 하기 전에 너부터 가게 해 줄게."
 
 # game/code/d10p2/d10p2s02.rpy:36
 translate korean d10p2s02_c9dad38c:
@@ -98,13 +98,13 @@ translate korean d10p2s02_7496471a:
 translate korean d10p2s02_49866edb:
 
     # "{color=#374980}???{/color}" "And when you're wet and ready..."
-    "{color=#374980}???{/color}" "그렇지 축축해서 준비가 되면..."
+    "{color=#374980}???{/color}" "그리고 네가 흠뻑 젖어서 준비가 되면..."
 
 # game/code/d10p2/d10p2s02.rpy:46
 translate korean d10p2s02_4b6d1b61:
 
     # irfl "Rutabaga."
-    irfl "순무."
+    irfl "루타바가."
 
 # game/code/d10p2/d10p2s02.rpy:47
 translate korean d10p2s02_7eac653c:
@@ -116,7 +116,7 @@ translate korean d10p2s02_7eac653c:
 translate korean d10p2s02_ad96c68c:
 
     # irfl "My safe word is \"rutabaga\". Get away from me right the fuck now you asshole."
-    irfl "내 안전어가 \"순무\"거든. 씨발 병신아 나한테서 당장 떨어져라."
+    irfl "내 안전어가 \"루타바가\"거든. 씨발 병신아 나한테서 당장 떨어져라."
 
 # game/code/d10p2/d10p2s02.rpy:50
 translate korean d10p2s02_be59095b:
@@ -134,19 +134,19 @@ translate korean d10p2s02_20ff0610:
 translate korean d10p2s02_63dd4e71:
 
     # mct "Hana would want me to intervene..."
-    mct "하나가 이런 상황에 끼어들라고 했지..."
+    mct "하나라면 내가 끼어들길 바랐겠지..."
 
 # game/code/d10p2/d10p2s02.rpy:55
 translate korean d10p2s02_81cc2467:
 
     # mct "... yet this girl didn't seem to want a protector..."
-    mct "... 그치만 얜 자길 지켜 줄 사람은 필요하지 않다고 했는데..."
+    mct "...그치만 얜 자길 지켜 줄 사람 따윈 원하지 않는 것 같았는데..."
 
 # game/code/d10p2/d10p2s02.rpy:56
 translate korean d10p2s02_53796b42:
 
     # mct "... but she did already used her safe word."
-    mct "... 벌써 자기 안전어도 말했잖아."
+    mct "...그리고 벌써 자기 안전어를 말했잖아."
 
 # game/code/d10p2/d10p2s02.rpy:59
 translate korean d10p2s02_2fa3fcbf:
@@ -176,7 +176,7 @@ translate korean d10p2s01_intervene_cf7c95b5:
 translate korean d10p2s01_intervene_537746cb:
 
     # irfl "Fun for who, asshole?!"
-    irfl "누가 재미있는데, 병신아?!"
+    irfl "난 재미없거든, 병신아?!"
 
 # game/code/d10p2/d10p2s02.rpy:81
 translate korean d10p2s01_intervene_0cf82127:
@@ -194,7 +194,7 @@ translate korean d10p2s01_intervene_91d8a70c:
 translate korean d10p2s01_intervene_827731e3:
 
     # irfl "Yeah. No thanks to you."
-    irfl "그래. 안 고맙다."
+    irfl "그래. 너 덕분은 아니지만."
 
 # game/code/d10p2/d10p2s02.rpy:89
 translate korean d10p2s01_intervene_d3fdf7c0:
@@ -218,7 +218,7 @@ translate korean d10p2s01_intervene_2b7d2e32:
 translate korean d10p2s01_intervene_1d40ff77:
 
     # irfl "If you want a drink go to the correct side of the bar."
-    irfl "술 마시고 싶으면 제대로 앉으시지."
+    irfl "술 마시고 싶으면 바 건너편으로 가시지."
 
 # game/code/d10p2/d10p2s02.rpy:98
 translate korean d10p2s01_intervene_9b230d62:
@@ -266,19 +266,19 @@ translate korean d10p2s01_intervene_b688999f:
 translate korean d10p2s01_intervene_59bf7922:
 
     # irfl "Either way you're shit out of luck."
-    irfl "어떻게 만들든 간에 너한텐 망할 놈의 운이 없겠네."
+    irfl "어느 쪽이든 넌 꽝이야."
 
 # game/code/d10p2/d10p2s02.rpy:121
 translate korean d10p2s01_intervene_c5059461:
 
     # mc "Sorry, did I piss you off somehow?"
-    mc "미안한데, 내가 널 화나게 한 거야?"
+    mc "미안한데, 내가 뭐 기분 상하게 한 거라도 있어?"
 
 # game/code/d10p2/d10p2s02.rpy:124
 translate korean d10p2s01_intervene_1e9abfba:
 
     # irfl "I can handle myself. I don't need some douchebag to rescue me."
-    irfl "내가 직접 처리할 수 있었어. 날 구해 줄 등신은 필욘 없었다고."
+    irfl "내 앞가림은 내가 알아서 해. 구해 주겠다고 설치는 등신 따윈 필요 없다고."
 
 # game/code/d10p2/d10p2s02.rpy:127
 translate korean d10p2s01_intervene_10830140:
@@ -290,13 +290,13 @@ translate korean d10p2s01_intervene_10830140:
 translate korean d10p2s01_intervene_47b34c46:
 
     # irfl "No? You weren't the guy I saw outside the changing rooms? The one she asked to look after me?"
-    irfl "아니라고? 그 옷 가게 탈의실 밖에 있던 녀석이 너 아냐? 하나가 내 뒤 봐 달라고 한 게 너 맞지?"
+    irfl "아니라고? 탈의실 밖에서 본 게 너 아냐? 하나가 날 좀 챙겨 달라고 부탁한 자식이 너잖아?"
 
 # game/code/d10p2/d10p2s02.rpy:133
 translate korean d10p2s01_intervene_210ea22d:
 
     # mc "Sure, but that's not why I got involved."
-    mc "맞아, 하지만 그래서 끼어 든 건 아냐."
+    mc "맞아, 하지만 그래서 끼어든 건 아냐."
 
 # game/code/d10p2/d10p2s02.rpy:136
 translate korean d10p2s01_intervene_2046af5c:
@@ -308,7 +308,7 @@ translate korean d10p2s01_intervene_2046af5c:
 translate korean d10p2s01_intervene_bf1c39d8:
 
     # mc "Seriously. I just did what anyone would do."
-    mc "진심으로 하는 말인데. 다른 사람들도 했을 일을 한 거 뿐이야."
+    mc "진짜야. 누구라도 했을 일을 한 것뿐이야."
 
 # game/code/d10p2/d10p2s02.rpy:142
 translate korean d10p2s01_intervene_acff4c12:
@@ -320,19 +320,19 @@ translate korean d10p2s01_intervene_acff4c12:
 translate korean d10p2s01_intervene_8b72cdde:
 
     # mc "Rode in like a knight in one of those storybooks."
-    mc "동화책에선 기사가 말을 타고 등장하잖아."
+    mc "동화책 속 기사처럼 말 타고 달려오는 거지."
 
 # game/code/d10p2/d10p2s02.rpy:151
 translate korean d10p2s01_intervene_28aa6083:
 
     # irfl "Rescued the damsel in distress?"
-    irfl "역경에 빠진 공주님을 구하는 이야기 말이지?"
+    irfl "그래서 곤경에 빠진 아가씨를 구했다?"
 
 # game/code/d10p2/d10p2s02.rpy:154
 translate korean d10p2s01_intervene_6e6867d5:
 
     # mc "Exactly. Like Luke and Han saving the Princess."
-    mc "그거야. 루크랑 한이 레아 공주를 지키잖아."
+    mc "바로 그거야. 루크랑 한이 레아 공주를 구하러 가는 것처럼."
 
 # game/code/d10p2/d10p2s02.rpy:157
 translate korean d10p2s01_intervene_f958a248:
@@ -344,7 +344,7 @@ translate korean d10p2s01_intervene_f958a248:
 translate korean d10p2s01_intervene_0b4db2a1:
 
     # mc "True that. I got your back, you got mine."
-    mc "바로 그렇지. 난 네 등을 봐 주고, 넌 내 등을 봐 줬지."
+    mc "맞는 말이야. 내가 네 뒤를 지켜 주면, 너도 내 뒤를 지켜 주는 거지."
 
 # game/code/d10p2/d10p2s02.rpy:161
 translate korean d10p2s01_intervene_6df6e941:
@@ -368,7 +368,7 @@ translate korean d10p2s01_intervene_b5bcbf82:
 translate korean d10p2s01_intervene_ece910e5:
 
     # mc "I rescued that dumb drunk from the hole he was digging himself into."
-    mc "내가 구한 건 그 술취한 등신이였어. 그 인간 자기 무덤을 파고 있었잖아."
+    mc "내가 구해 준 건 그 술 취한 등신이야. 제 무덤을 제가 파고 있었잖아."
 
 # game/code/d10p2/d10p2s02.rpy:174
 translate korean d10p2s01_intervene_43bf6d27:
@@ -380,19 +380,19 @@ translate korean d10p2s01_intervene_43bf6d27:
 translate korean d10p2s01_intervene_6f9537d7:
 
     # mc "Serious as a heart attack. You would have broken more than his heart if I hadn't stepped in and gotten involved."
-    mc "심장마비가 오는 것 같았다니까. 내가 끼어들지 않았으면 네가 그 인간 심장이든 뭐든 다 박살냈을 거 아냐."
+    mc "존나게 진지하게 말하는 거야. 내가 안 끼어들었으면 네가 그 인간 마음만이 아니라 다른 것도 부셨을 테니까."
 
 # game/code/d10p2/d10p2s02.rpy:180
 translate korean d10p2s01_intervene_0f042d6f:
 
     # irfl "Well, there's some truth to that at least."
-    irfl "흥, 적어도 진실이 있긴 하네."
+    irfl "뭐, 그 말엔 일리가 좀 있네."
 
 # game/code/d10p2/d10p2s02.rpy:186
 translate korean d10p2s01_watch_88b1fe9e:
 
     # mct "I know it's probably the wrong thing to do, but let's see what happens."
-    mct "보고만 있는 게 잘 하는 짓은 아니지만, 일이 어떻게 되는지 지켜보자."
+    mct "가만히 보고만 있는 게 잘하는 짓은 아니겠지만, 일단 일이 어떻게 흘러가나 보자."
 
 # game/code/d10p2/d10p2s02.rpy:189
 translate korean d10p2s01_watch_2123ac37:
@@ -422,25 +422,25 @@ translate korean d10p2s01_watch_3247af26:
 translate korean d10p2s01_watch_6a464a83:
 
     # irfl "You've got a choice, fuckface. {w}Listen to your options carefully."
-    irfl "선택지를 줬잖아, 좆만아. {w}이번엔 지문을 잘 듣고 고르렴."
+    irfl "선택권을 주지, 좆만아. {w}선택지 잘 들어."
 
 # game/code/d10p2/d10p2s02.rpy:200
 translate korean d10p2s01_watch_c61e0bdd:
 
     # irfl "Option 1: I break your arm."
-    irfl "선택지 1: 내가 네 팔을 부러뜨린다."
+    irfl "선택지 일: 내가 네 팔을 부러뜨린다."
 
 # game/code/d10p2/d10p2s02.rpy:202
 translate korean d10p2s01_watch_cc193bf3:
 
     # irfl "Option 2: I break your wrist."
-    irfl "선택지 2: 내가 네 손목을 부러뜨린다."
+    irfl "선택지 이: 내가 네 손목을 부러뜨린다."
 
 # game/code/d10p2/d10p2s02.rpy:204
 translate korean d10p2s01_watch_ec270053:
 
     # irfl "Option 3: I break your fingers."
-    irfl "선택지 3: 내가 네 손가락을 몇 개 부러뜨린다."
+    irfl "선택지 삼: 내가 네 손가락들을 부러뜨린다."
 
 # game/code/d10p2/d10p2s02.rpy:207
 translate korean d10p2s01_watch_ff07fd79:
@@ -476,7 +476,7 @@ translate korean d10p2s01_watch_4ecfcb1b:
 translate korean d10p2s01_watch_9783aee4:
 
     # irfl "Now get the fuck out of here."
-    irfl "씨발 이제 껴져라."
+    irfl "씨발 이제 꺼져라."
 
 # game/code/d10p2/d10p2s02.rpy:223
 translate korean d10p2s01_watch_3b01f811:
@@ -488,13 +488,13 @@ translate korean d10p2s01_watch_3b01f811:
 translate korean d10p2s01_watch_988aec13:
 
     # irfl "You want some more?"
-    irfl "더 해 주면 좋겠어?"
+    irfl "더 해 줄까?"
 
 # game/code/d10p2/d10p2s02.rpy:228
 translate korean d10p2s01_watch_3fbde455:
 
     # "{color=#374980}???{/color}" "Fuck you. {w}I'm leaving you dumb slut whore."
-    "{color=#374980}???{/color}" "엿 먹어. {w}너 같은 멍청한 걸레 창녀는 사양이야."
+    "{color=#374980}???{/color}" "엿이나 먹어. {w}간다, 이 멍청한 걸레 창녀야."
 
 # game/code/d10p2/d10p2s02.rpy:231
 translate korean d10p2s01_watch_d974a0b8:
@@ -512,7 +512,7 @@ translate korean d10p2s01_watch_ae5c39e5:
 translate korean d10p2s01_watch_f4d49f10:
 
     # mc "Holy shitfucks."
-    mc "세상에 망할 씹."
+    mc "와, 씨발 미쳤다."
 
 # game/code/d10p2/d10p2s02.rpy:238
 translate korean d10p2s01_watch_3c84e996:
@@ -530,7 +530,7 @@ translate korean d10p2s01_watch_3ab06e34:
 translate korean d10p2s01_watch_e0649255:
 
     # irfl "And what about you? {w}You just like to watch?"
-    irfl "넌 어떤데? {w}그냥 보고 있으려고 했던 거야?"
+    irfl "그럼 넌? {w}하는 것보다 보는 게 좋은가 봐?"
 
 # game/code/d10p2/d10p2s02.rpy:245
 translate korean d10p2s01_watch_05500ff6:
@@ -542,7 +542,7 @@ translate korean d10p2s01_watch_05500ff6:
 translate korean d10p2s01_watch_557c0d5e:
 
     # irfl "Poor little girl getting her twat fingered against her will and you just stand there watching?"
-    irfl "가련하고 귀여운 소녀가 원하지도 않았는데 소중이에 손가락이 닿았어. 그런데 넌 그걸 지켜만 보고 있었던 거야?"
+    irfl "가련하고 귀여운 여자애가 원하지도 않았는데 소중이에 손가락이 쑤셔졌어. 그런데 넌 그걸 지켜만 보고 있었던 거야?"
 
 # game/code/d10p2/d10p2s02.rpy:249
 translate korean d10p2s01_watch_acda7c71:
@@ -566,13 +566,13 @@ translate korean d10p2s01_watch_f42664c6:
 translate korean d10p2s01_watch_820d9fba:
 
     # irfl "I'm just glad you didn't get involved - on his side or mine."
-    irfl "도리어 네가 끼어들지 않아서 기뻐. 저 인간 편도 아니고 내 편도 아니고."
+    irfl "그냥 네가 끼어들지 않아서 다행이야. 저 인간 편으로든 내 편으로든."
 
 # game/code/d10p2/d10p2s02.rpy:260
 translate korean d10p2s01_watch_a793b845:
 
     # mc "How glad?"
-    mc "알마나 기쁜데?"
+    mc "얼마나 기쁜데?"
 
 # game/code/d10p2/d10p2s02.rpy:263
 translate korean d10p2s01_watch_dd0a6444:
@@ -590,7 +590,7 @@ translate korean d10p2s01_watch_f4a22172:
 translate korean d10p2s01_watch_816330c8:
 
     # irfl "Yeah, but I know the difference between a good drink and a great drink."
-    irfl "맞아, 하지만 나한텐 좋은 술과 엄청난 술을 분간할 수는 지식이 있거든."
+    irfl "맞아, 하지만 난 좋은 술이랑 끝내주는 술을 구별할 줄 알거든."
 
 # game/code/d10p2/d10p2s02.rpy:272
 translate korean d10p2s01_watch_33b372a9:
@@ -614,7 +614,7 @@ translate korean d10p2s01_end_6bb3ef10:
 translate korean d10p2s01_end_4d1d4185:
 
     # irfl "Fucker got behind the bar and fingered me while I told him to fuck off."
-    irfl "머저리가 바 뒤로 들어와서, 내가 꺼지라고 했는데도 손가락을 대더라."
+    irfl "그 머저리가 바 안쪽으로 들어와서, 꺼지라고 하는데도 손가락으로 쑤셔 댔어."
 
 # game/code/d10p2/d10p2s02.rpy:289
 translate korean d10p2s01_end_b627dc1f:
@@ -644,13 +644,13 @@ translate korean d10p2s01_end_81b964e8:
 translate korean d10p2s01_end_947da040:
 
     # mct "Shit. Lydia said that Min would overreact if she knew what Jerome did last week."
-    mct "망할. 제롬이 지난주에 한 짓을 알게 되면 민이 과민 반응할 거라고 리디아가 했었는데."
+    mct "젠장. 지난주에 제롬이 한 짓을 알면 민이 과하게 반응할 거라고 리디아가 그랬는데."
 
 # game/code/d10p2/d10p2s02.rpy:300
 translate korean d10p2s01_end_ee3b28c3:
 
     # mc "That guy who was following Lydia around last week?"
-    mc "그 자식 지난 주에 리디아 따라다니던 걔지?"
+    mc "지난주에 리디아 따라다니던 그 자식 말이지?"
 
 # game/code/d10p2/d10p2s02.rpy:303
 translate korean d10p2s01_end_72e0eeb7:
@@ -662,7 +662,7 @@ translate korean d10p2s01_end_72e0eeb7:
 translate korean d10p2s01_end_38a6fc25:
 
     # mct "Then again, maybe I want her to overreact and end that fucker for good."
-    mct "그러면 이번에 또 그런 거네, 민이 과민 반응하면 좋겠는데. 그 머저리 자식 인생 종 치게."
+    mct "하긴, 민이 제대로 과민 반응해서 저 새끼를 아주 끝장내 주는 편이 나을지도."
 
 # game/code/d10p2/d10p2s02.rpy:308
 translate korean d10p2s01_end_8a019f0f:
@@ -674,7 +674,7 @@ translate korean d10p2s01_end_8a019f0f:
 translate korean d10p2s01_end_459f105a:
 
     # irfl "Looks like someone is going to find out the worst ways an anal hook can be used."
-    irfl "후장 고리를 사용하는 최악의 방법을 찾아낸 사람이 있는 모양인 걸."
+    irfl "후장 고리가 쓰일 수 있는 최악의 방법을 누가 몸소 알게 될 모양이네."
 
 # game/code/d10p2/d10p2s02.rpy:314
 translate korean d10p2s01_end_05e3be0d:
@@ -728,7 +728,7 @@ translate korean d10p2s01_end_672e3beb:
 translate korean d10p2s01_end_998a3404:
 
     # irfl "Do you want to go stop her?"
-    irfl "내가 가서 말려야 하나?"
+    irfl "가서 말릴래?"
 
 # game/code/d10p2/d10p2s02.rpy:341
 translate korean d10p2s01_end_7f08e5f1:
@@ -788,7 +788,7 @@ translate korean d10p2s01_end_3dfbff10:
 translate korean d10p2s01_end_4c5aa766:
 
     # mc "I don't understand... {w}Why not?"
-    mc "이율 모르겠다... {w}왜 안 되는 거야?"
+    mc "이해가 안 되네... {w}왜 안 되는데?"
 
 # game/code/d10p2/d10p2s02.rpy:386
 translate korean d10p2s01_end_76f8d18a:
@@ -806,37 +806,37 @@ translate korean d10p2s01_end_253c92a0:
 translate korean d10p2s01_end_4e80e348:
 
     # irfl "Refresh my memory{w} - which one of us got molested?"
-    irfl "기억을 더듬어 볼까{w} - 우리 중 성추행 당한 사람이 누구더라?"
+    irfl "다시 한번 말해 볼래?{w} 우리 중에 성추행당한 게 누구지?"
 
 # game/code/d10p2/d10p2s02.rpy:392
 translate korean d10p2s01_end_8de90664:
 
     # irfl "Just let me enjoy my drink."
-    irfl "그냥 내가 즐기게 둬라."
+    irfl "그냥 술 좀 즐기게 둬라."
 
 # game/code/d10p2/d10p2s02.rpy:396
 translate korean d10p2s01_end_bdc713ec:
 
     # mct "I wasn't expecting heroic applause, but...{w} she's treating me like a jerk."
-    mct "영웅의 등장을 환영하는 건 기대하지도 않았지만...{w} 얜 날 얼간이 취급하네."
+    mct "영웅 대접까지 바란 건 아니지만...{w} 날 무슨 얼간이 취급하네."
 
 # game/code/d10p2/d10p2s02.rpy:398
 translate korean d10p2s01_end_58f6decd:
 
     # mc "I... {w}I guess I'll just leave you to it."
-    mc "난... {w}즐기시게 나는 가야겠네."
+    mc "난... {w}혼자 즐기시게 가야겠네."
 
 # game/code/d10p2/d10p2s02.rpy:405
 translate korean d10p2s01_end_b2d86e39:
 
     # irfl "You sure you don't just like watching women get harassed?"
-    irfl "너 정말로 괴롭힘 당하는 여자 보는 걸 좋아하는 건 아니지?"
+    irfl "너 진짜 여자가 추행당하는 꼴 보는 걸 좋아하지는 않지?"
 
 # game/code/d10p2/d10p2s02.rpy:408
 translate korean d10p2s01_end_0a73aa7b:
 
     # mc "Honestly, my blood is boiling."
-    mc "솔직히 나도 피가 끓지."
+    mc "솔직히, 나도 피가 거꾸로 솟지."
 
 # game/code/d10p2/d10p2s02.rpy:409
 translate korean d10p2s01_end_66ccc53e:
@@ -848,7 +848,7 @@ translate korean d10p2s01_end_66ccc53e:
 translate korean d10p2s01_end_8d8db5cd:
 
     # mc "... I wish I had strangled the life out of that motherfucker myself."
-    mc "... 내 손으로 직접 그 씹새끼 목을 졸라 버렸으면 좋겠다니까."
+    mc "...내 손으로 직접 그 씹새끼 목을 졸라 죽여 버렸으면 좋았을 텐데."
 
 # game/code/d10p2/d10p2s02.rpy:414
 translate korean d10p2s01_end_1422b0d5:
@@ -860,7 +860,7 @@ translate korean d10p2s01_end_1422b0d5:
 translate korean d10p2s01_end_9bf7899e:
 
     # mc "Damn. {w}That's some good shit."
-    mc "젠장. {w}이거 정말 물건인데."
+    mc "캬. {w}이거 진짜 물건인데."
 
 # game/code/d10p2/d10p2s02.rpy:426
 translate korean d10p2s01_end_1f779ffb:
@@ -872,7 +872,7 @@ translate korean d10p2s01_end_1f779ffb:
 translate korean d10p2s01_end_ebfd5839:
 
     # irfl "Rotten Little Bastard - Coosa Cut Bourbon."
-    irfl "썩을 작은 종자 - 쿠사 컷 버번."
+    irfl "로튼 리틀 배스터드 - 쿠사 컷 버번."
 
 # game/code/d10p2/d10p2s02.rpy:428
 translate korean d10p2s01_end_61a50450:
@@ -884,13 +884,13 @@ translate korean d10p2s01_end_61a50450:
 translate korean d10p2s01_end_bf2eef07:
 
     # mc "So, I shouldn't ask for another."
-    mc "그러면, 다른 걸 바라면 안 되겠네."
+    mc "그럼 한 잔 더 달라고 하면 안 되겠네."
 
 # game/code/d10p2/d10p2s02.rpy:434
 translate korean d10p2s01_end_4f882407:
 
     # irfl "You might want to sip this one."
-    irfl "이 한 잔 홀짝이는 걸로도 다른 술은 필요 없을 거야."
+    irfl "그러니까 이건 홀짝홀짝 아껴 마시는 게 좋을걸."
 
 translate korean strings:
 
