@@ -20,49 +20,49 @@ translate korean d13s08_f4b6de02:
 translate korean d13s08_94abc458:
 
     # mc "Well this is a nice surprise and yeah."
-    mc "흠 이거 꽤 좋은 깜짝 선물이네요. 네, 깨어 있어요."
+    mc "이거 뜻밖이라 반갑네요. 네, 깨어 있어요."
 
 # game/code/d13/d13s08.rpy:79
 translate korean d13s08_a11c53db:
 
     # vw "Sorry I haven't msged or called. Been busy. You know how it is."
-    vw "그동안 문자나 전화 못해서 미안해. 요즘 바빠서. 이 일이라는 게 이렇네."
+    vw "그동안 문자나 전화 못 해서 미안해. 요즘 바빴어. 다들 그렇잖니."
 
 # game/code/d13/d13s08.rpy:81
 translate korean d13s08_2bca3cee:
 
     # vw "But I finally got some time for myself. And I was thinking about you..."
-    vw "드디어 내 시간이 생겼어. 그래서 네 생각이 나더라구..."
+    vw "드디어 내 시간이 생겼어. 그래서 네 생각이 나더라..."
 
 # game/code/d13/d13s08.rpy:85
 translate korean d13s08_02077cfb:
 
     # mc "Thinking about me? In what way?"
-    mc "제 생각 했어요? 어떤 생각?"
+    mc "제 생각을 했어요? 어떤 식으로요?"
 
 # game/code/d13/d13s08.rpy:87
 translate korean d13s08_2a611ffd:
 
     # vw "You know in what way."
-    vw "네가 아는 그 생각."
+    vw "네가 아는 그런 식으로."
 
 # game/code/d13/d13s08.rpy:89
 translate korean d13s08_22fff191:
 
     # mc "I really don't. Mind showing me?"
-    mc "전 정말 모르겠는걸요. 직접 나한테 보여 줄래요?"
+    mc "전 정말 모르겠는걸요. 직접 보여 줄래요?"
 
 # game/code/d13/d13s08.rpy:92
 translate korean d13s08_3b5efa6d:
 
     # vw "That answer your question?"
-    vw "보여 주면 바로 답이 되겠어?"
+    vw "이제 답이 됐니?"
 
 # game/code/d13/d13s08.rpy:101
 translate korean d13s08_bd3febe1:
 
     # vw "That's like 3 pics now. And I haven't gotten anything."
-    vw "지금은 세 장뿐이야. 더는 없어."
+    vw "벌써 세 장째야. 근데 난 아무것도 못 받았잖아."
 
 # game/code/d13/d13s08.rpy:103
 translate korean d13s08_fd709ec6:
@@ -80,7 +80,7 @@ translate korean d13s08_4f1c2783:
 translate korean d13s08_d59e72da:
 
     # vw "...Really?"
-    vw "... 정말?"
+    vw "...정말?"
 
 # game/code/d13/d13s08.rpy:110
 translate korean d13s08_56c3991c:
@@ -134,7 +134,7 @@ translate korean d13s08_2bf3d221:
 translate korean replay_d13s08_3b807e11:
 
     # vw "Hey! That was fast."
-    vw "이런! 빨리 왔구나."
+    vw "어머! 빨리 왔네."
 
 # game/code/d13/d13s08.rpy:143
 translate korean replay_d13s08_620be02f:
@@ -146,7 +146,7 @@ translate korean replay_d13s08_620be02f:
 translate korean replay_d13s08_3bbefbb6:
 
     # vw "Oh...? Did I now?"
-    vw "아...? 내가 그랬나?"
+    vw "아...? 내가 그랬니?"
 
 # game/code/d13/d13s08.rpy:148
 translate korean replay_d13s08_01cd2091:
@@ -158,7 +158,7 @@ translate korean replay_d13s08_01cd2091:
 translate korean replay_d13s08_58e2e3f7:
 
     # mc "Did you take it off of Lyssa's hands or something?"
-    mc "리사 씨한테서 받아 내기라도 하신 거에요?"
+    mc "리사 씨한테서 넘겨받기라도 하신 거예요?"
 
 # game/code/d13/d13s08.rpy:153
 translate korean replay_d13s08_55d1b046:
@@ -170,19 +170,19 @@ translate korean replay_d13s08_55d1b046:
 translate korean replay_d13s08_c88c4c44:
 
     # vw "Uhm, no actually. It's just that...{w} someone I know goes to UNI, and I wanted to try and be a bit closer to her."
-    vw "으흠, 그런 건 아니야. 그냥...{w} 아는 사람이 대학에 다니는데, 그 애랑 좀 친해지고 싶어서."
+    vw "으흠, 그런 건 아니야. 그냥...{w} 아는 애가 대학에 다니는데, 그 애 가까이 있고 싶어서."
 
 # game/code/d13/d13s08.rpy:157
 translate korean replay_d13s08_18e420fa:
 
     # vw "You know how it is."
-    vw "어떻게 된 건지 알겠지."
+    vw "그런 거 있잖니."
 
 # game/code/d13/d13s08.rpy:159
 translate korean replay_d13s08_5007d489:
 
     # mc "Huh... {w}Does Lyssa know that you are here?"
-    mc "허... {w}리사 씨는 버네사가 여기에 있는 건 알아요?"
+    mc "허... {w}여기 계신 거 리사 씨는 알아요?"
 
 # game/code/d13/d13s08.rpy:161
 translate korean replay_d13s08_dfb8fbb7:
@@ -194,7 +194,7 @@ translate korean replay_d13s08_dfb8fbb7:
 translate korean replay_d13s08_45079d88:
 
     # vw "I'm not {i}living{/i} here exactly, but I come around from time to time."
-    vw "정확하게 말하면 여기 {i}사는 건{/i} 아니구, 가끔 들린다고 할까."
+    vw "정확히 말하면 여기 {i}사는 건{/i} 아니고, 가끔 들른다고 할까."
 
 # game/code/d13/d13s08.rpy:164
 translate korean replay_d13s08_4eb8f5c1:
@@ -242,13 +242,13 @@ translate korean replay_d13s08_0ac048f6:
 translate korean replay_d13s08_aa66f391:
 
     # vw "*Moans loudly*"
-    vw "*야한 신음*"
+    vw "*큰 신음*"
 
 # game/code/d13/d13s08.rpy:231
 translate korean replay_d13s08_738c17b2:
 
     # vw "That felt...{i}amazing{/i}."
-    vw "엄청...{i} 기분 좋았어{/i}."
+    vw "엄청...{i}기분 좋았어{/i}."
 
 # game/code/d13/d13s08.rpy:234
 translate korean replay_d13s08_cdb73e21:
@@ -266,7 +266,7 @@ translate korean replay_d13s08_2b35b6fe:
 translate korean replay_d13s08_30dfdb87:
 
     # vw "*Yelps*"
-    vw "*비명*"
+    vw "*꺅*"
 
 # game/code/d13/d13s08.rpy:245
 translate korean replay_d13s08_9ce8e223:
@@ -290,7 +290,7 @@ translate korean replay_d13s08_4c40fc1f:
 translate korean replay_d13s08_224b8caa:
 
     # mc "*Heaves* I'm—I'm gonna cum!"
-    mc "*헐떡임* 나—나 쌀 것 같아요!"
+    mc "*헐떡임* 저—저 쌀 것 같아요!"
 
 # game/code/d13/d13s08.rpy:330
 translate korean replay_d13s08_2cea94af:
@@ -302,7 +302,7 @@ translate korean replay_d13s08_2cea94af:
 translate korean replay_d13s08_ca59ba21:
 
     # vw "*Heaves* You came so deep it isn't even coming out!"
-    vw "*헐떡임* 얼마나 깊이 쌌으면 흘러나오지 않네!"
+    vw "*헐떡임* 얼마나 깊이 쌌으면 흘러나오지도 않네!"
 
 # game/code/d13/d13s08.rpy:359
 translate korean replay_d13s08_cd7b9221:
@@ -314,7 +314,7 @@ translate korean replay_d13s08_cd7b9221:
 translate korean replay_d13s08_ffa75ef2:
 
     # mc "Care to do something about that?"
-    mc "어디에 해 주면 좋겠어요?"
+    mc "그럼 이걸 어떻게 좀 해 주실래요?"
 
 # game/code/d13/d13s08.rpy:367
 translate korean replay_d13s08_49fcbc43:
@@ -326,13 +326,13 @@ translate korean replay_d13s08_49fcbc43:
 translate korean replay_d13s08_8a3f22cf:
 
     # mc "*Chuckles* You have amazing feet, but uh, I think the moment for that is gone."
-    mc "*빙그레* 버네사는 발이 참 예뻐요, 그치만 어, 풀린 거 같은데요."
+    mc "*낄낄* 발이 참 예쁘시긴 한데, 어, 그럴 때는 이미 지난 것 같은데요."
 
 # game/code/d13/d13s08.rpy:373
 translate korean replay_d13s08_92898c6c:
 
     # vw "Humor me."
-    vw "농담은 참."
+    vw "그래도 한번 맞춰 줘 봐."
 
 # game/code/d13/d13s08.rpy:390
 translate korean replay_d13s08_8d9f4c4b:
@@ -368,7 +368,7 @@ translate korean replay_d13s08_cf50f081:
 translate korean replay_d13s08_8cf50076:
 
     # mc "What.{w}..why did you make me cum in your shoe?"
-    mc "이런.{w}.. 왜 신발에 싸게 한 거에요?"
+    mc "이런.{w}.. 왜 신발에 싸게 한 거예요?"
 
 # game/code/d13/d13s08.rpy:432
 translate korean replay_d13s08_29b2f384:
@@ -398,13 +398,13 @@ translate korean replay_d13s08_24eb40e5:
 translate korean replay_d13s08_14419f37:
 
     # vw "I wonder... What should I do with the shoe?"
-    vw "어떻하지... 이 신발 어떻게 해야 할까?"
+    vw "어떡하지... 이 신발 어떻게 해야 할까?"
 
 # game/code/d13/d13s08.rpy:449
 translate korean replay_d13s08_b2b9e19d:
 
     # mc "What do you mean?"
-    mc "무슨 소리에요?"
+    mc "무슨 소리예요?"
 
 # game/code/d13/d13s08.rpy:451
 translate korean replay_d13s08_f3a7ca12:
@@ -428,13 +428,13 @@ translate korean replay_d13s08_5dbd124c:
 translate korean replay_d13s08_cf2b7a7a:
 
     # vw "You're right. Dried cum is not gonna be easy to get out anyway."
-    vw "네가 맞아. 마른 정액은 쉽게 지워지지도 않으니까."
+    vw "네 말이 맞아. 정액이 마르면 쉽게 지워지지도 않을 테니까."
 
 # game/code/d13/d13s08.rpy:465
 translate korean replay_d13s08_1d1f43be:
 
     # mc "Keep it like that. I want you to walk around wearing my cum."
-    mc "이렇게 둬요. 내 정액에 덮힌 채로 돌아다니면 좋겠어요."
+    mc "그대로 둬요. 제 정액이 묻은 채로 돌아다니셨으면 좋겠어요."
 
 # game/code/d13/d13s08.rpy:467
 translate korean replay_d13s08_0b80278e:
@@ -446,7 +446,7 @@ translate korean replay_d13s08_0b80278e:
 translate korean replay_d13s08_9de02cc0:
 
     # vw "You really did a number on me."
-    vw "정말 한 건했네."
+    vw "날 완전히 녹초로 만들어 놨네."
 
 # game/code/d13/d13s08.rpy:472
 translate korean replay_d13s08_203dc8bf:
@@ -464,7 +464,7 @@ translate korean replay_d13s08_8353165b:
 translate korean replay_d13s08_ab277d43:
 
     # vw "You're too damn slick for your own good, young man."
-    vw "이 청년 보게. 너무 잘난 척하는 거 아니니."
+    vw "이 청년 좀 보게. 그렇게 능구렁이처럼 굴다간 언젠가 큰코다쳐."
 
 # game/code/d13/d13s08.rpy:479
 translate korean replay_d13s08_1b18d17e:
@@ -494,7 +494,7 @@ translate korean d13s08_telescope_ac3386a1:
 translate korean d13s08_telescope_d84295e7:
 
     # mct "Have I seen this room somewhere? Seems to be familiar."
-    mct "저 방 눈에 어디서 본 거 같은데? 눈에 익는단 말야."
+    mct "저 방 어디서 본 거 같은데? 눈에 익어."
 
 # game/code/d13/d13s08.rpy:526
 translate korean d13s08_telescope_16e91caf:
@@ -542,7 +542,7 @@ translate korean strings:
 
     # game/code/d13/d13s08.rpy:455
     old "Have her clean it"
-    new "치우게 한다"
+    new "닦게 한다"
 
     # game/code/d13/d13s08.rpy:455
     old "Have her wear it later"
