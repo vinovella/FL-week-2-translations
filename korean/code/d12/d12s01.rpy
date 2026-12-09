@@ -2,7 +2,7 @@
 translate korean d12s01_43701264:
 
     # "Friday.{w} Day-12."
-    "금요일.{w} 12일차."
+    "금요일.{w} 12일 차."
 
 # game/code/d12/d12s01.rpy:74
 translate korean d12s01_f746af8f:
@@ -26,7 +26,7 @@ translate korean d12s01_f1b6e695:
 translate korean d12s01_80ddb740:
 
     # fl "Lady parts only. No bonus points for distance."
-    fl "여성 전용. 거리에 따른 추가 점수 없음."
+    fl "여성 신체 한정. 거리에 따른 추가 점수 없음."
 
 # game/code/d12/d12s01.rpy:83
 translate korean d12s01_eb882746:
@@ -50,7 +50,7 @@ translate korean d12s01_890e4839:
 translate korean d12s01_cc6d8384:
 
     # mc "Where are my clothes? What is today?"
-    mc "내 옷 어디에 있어? 오늘 뭐 들어야 하더라?"
+    mc "내 옷 어디 있어? 오늘 무슨 요일이지?"
 
 # game/code/d12/d12s01.rpy:110
 translate korean d12s01_471ad49c:
@@ -68,7 +68,7 @@ translate korean d12s01_dd1c268b:
 translate korean d12s01_01a599df:
 
     # mc "Thanks for letting me sleep, but I wish you had told me that sooner."
-    mc "자게 둬서 고마워. 그래도 미리 알려 줬으면 좋잖아."
+    mc "자게 둬서 고마워. 그래도 좀 더 빨리 말해 주지 그랬어."
 
 # game/code/d12/d12s01.rpy:117
 translate korean d12s01_032063ca:
@@ -110,13 +110,13 @@ translate korean d12s01_d778ae26:
 translate korean d12s01_1a843fa8:
 
     # mc "Oh. {w}That's very responsible of you."
-    mc "아. {w}엄청 성실한 걸."
+    mc "아. {w}엄청 성실한걸."
 
 # game/code/d12/d12s01.rpy:135
 translate korean d12s01_845b7c89:
 
     # arj "You're going to love it. {w}We're just figuring out her outfit now."
-    arj "집에 하는 운동이 네 마음에도 들 거야. {w}아깐 걔 옷 고르고 있었어."
+    arj "너도 마음에 들어 할 거야. {w}지금 걔 옷 고르는 중이거든."
 
 # game/code/d12/d12s01.rpy:137
 translate korean d12s01_fcc9012d:
@@ -128,7 +128,7 @@ translate korean d12s01_fcc9012d:
 translate korean d12s01_65bb26c9:
 
     # mc "What is the deal with you two?"
-    mc "둘이서 무슨 일이라도 있던 거야?"
+    mc "너희 둘은 대체 무슨 사이야?"
 
 # game/code/d12/d12s01.rpy:142
 translate korean d12s01_7ff55a29:
@@ -140,7 +140,7 @@ translate korean d12s01_7ff55a29:
 translate korean d12s01_0993dee3:
 
     # mc "Exactly what I mean. Half the time you can't stand her. The other half she's following you around like a puppy."
-    mc "그게 의문이야. 넌 마리아를 견디지 못하잖아. 그냥 네 꽁무니를 따라다니는 개 취급을 한다구."
+    mc "그 친구 같단 사이를 모르겠다는 거야. 너희 사이를 보면 절반은 네가 걜 못 견뎌 하고, 나머지 절반은 걔가 강아지처럼 네 꽁무니를 따라다니잖아."
 
 # game/code/d12/d12s01.rpy:147
 translate korean d12s01_6200e3e4:
@@ -158,25 +158,25 @@ translate korean d12s01_55730db4:
 translate korean d12s01_8e1f940a:
 
     # arj "Oh hell no. I don't think she even thinks that."
-    arj "아, 망할 아냐. 마리아도 그렇게 생각하진 않을 걸."
+    arj "에이, 전혀. 걔도 그런 생각은 안 할걸."
 
 # game/code/d12/d12s01.rpy:155
 translate korean d12s01_9a4c0782:
 
     # arj "She's just... I dunno... {w}She lusts after me, but more than that she's a follower."
-    arj "마리아는 그냥... 모르겠네... {w}나한테 욕정을 갖고 있긴 하지만, 걘 그 이상으로 추종자 성향이 있어."
+    arj "마리아는 그냥... 모르겠네... {w}날 욕망하긴 하는데, 그보다 걘 추종자야."
 
 # game/code/d12/d12s01.rpy:157
 translate korean d12s01_53f2c681:
 
     # mc "A follower?"
-    mc "추종자라고?"
+    mc "추종자?"
 
 # game/code/d12/d12s01.rpy:159
 translate korean d12s01_b9524fe9:
 
     # arj "Some people lead, some people are just part of the group, and some people are followers. Maria is a follower."
-    arj "어떤 사람은 이끌고, 어떤 사람은 집단의 일부분일 뿐이고, 어떤 사람은 추종자야. 마리아는 그 추종자지."
+    arj "어떤 사람은 이끌고, 어떤 사람은 집단의 일부분일 뿐이고, 어떤 사람은 추종자라는 거지. 그리고 마리아는 그 추종자고."
 
 # game/code/d12/d12s01.rpy:162
 translate korean d12s01_c3243810:
@@ -200,7 +200,7 @@ translate korean d12s01_35ab8f09:
 translate korean d12s01_dcb5316b:
 
     # arj "Well, you know. I'm yours. You're my master, and I'll do anything you want."
-    arj "흠, 너도 알잖아. 넌 네 거야. 넌 내 주인님이고, 난 주인님이 원하는 건 뭐든지 하지."
+    arj "뭐, 너도 알잖아. 난 네 거야. 넌 내 주인님이고, 난 주인님이 원하는 건 뭐든 하고."
 
 # game/code/d12/d12s01.rpy:170
 translate korean d12s01_716019b8:
@@ -242,19 +242,19 @@ translate korean d12s01_80604e21:
 translate korean d12s01_093f0831:
 
     # mc "So, you'll do anything for me, and she'll do anything I want?"
-    mc "그러니가, 넌 날 위해서 뭐든지 할 거니까, 마리아도 내가 원하는 건 뭐든지 할 거란 소리야?"
+    mc "그러니까, 넌 날 위해서 뭐든 하고, 마리아도 내가 원하는 건 뭐든 한다는 소리야?"
 
 # game/code/d12/d12s01.rpy:189
 translate korean d12s01_50fa55c3:
 
     # arj "Well, she'll do anything I want. I haven't convinced her to do anything you want yet."
-    arj "마리아는 내가 바라는 건 뭐든지 하긴 할 거야. 하라고 설득해 본 적은 아직 없지만."
+    arj "마리아는 내가 바라는 건 뭐든지 하긴 할 거야. 아직 뭘 하라고 설득해 본 적은 없지만."
 
 # game/code/d12/d12s01.rpy:190
 translate korean d12s01_5cc418b2:
 
     # arj "But, anything you want her to do, I'll be happy to tell her to do for me."
-    arj "그래도 네가 원하는 거라면, 마리아한테 해 달라고 말해 볼게."
+    arj "그래도 네가 걔한테 시키고 싶은 게 있으면, 날 위해 해 달라고 걔한테 말해 줄게."
 
 # game/code/d12/d12s01.rpy:193
 translate korean d12s01_7129dea6:
@@ -296,7 +296,7 @@ translate korean d12s01_0e77e11d:
 translate korean d12s01_dcdac24d:
 
     # mc "I doubt it."
-    mc "잘 모르겠어."
+    mc "그렇지는 않을걸."
 
 # game/code/d12/d12s01.rpy:209
 translate korean d12s01_e643b409:
@@ -308,7 +308,7 @@ translate korean d12s01_e643b409:
 translate korean d12s01_1b23596c:
 
     # mc "You mean, does she know that I've been doing fetish things with other women?"
-    mc "네 말은 내가 다른 여성들과 페티시 로케이터 관련한 일을 해 왔다는 걸 리디아가 알고 있냐는 말이야?"
+    mc "그러니까, 내가 다른 여자들이랑 페티시 관련된 짓을 하고 다닌 걸 리디아가 아느냐는 말이야?"
 
 # game/code/d12/d12s01.rpy:212
 translate korean d12s01_afe62041:
@@ -356,7 +356,7 @@ translate korean d12s01_ed666fc8:
 translate korean d12s01_0e82bcc3:
 
     # mc "You mean like how you've involved Stacy?"
-    mc "스테이시랑 준비하는 그 일이랑 관련된 거야?"
+    mc "네가 스테이시를 끌어들인 것처럼 말이야?"
 
 # game/code/d12/d12s01.rpy:232
 translate korean d12s01_aa67627f:
@@ -386,13 +386,13 @@ translate korean d12s01_4df3657c:
 translate korean d12s01_cda9ed9b:
 
     # arj "If I were your girlfriend I would want to know.{w}.. and help you in any way that I could."
-    arj "내가 네 여자 친구라면 무슨 일인지 알고 싶을 거야.{w}.. 그리고 자기가 할 수 있는 선에서 널 돕겠지."
+    arj "내가 네 여자 친구라면 무슨 일인지 알고 싶을 거야.{w}.. 그리고 내가 할 수 있는 건 뭐든 해서 널 도울 거고."
 
 # game/code/d12/d12s01.rpy:244
 translate korean d12s01_ee90289a:
 
     # arj "If I were your real girlfriend I would want to know.{w}.. and help you in any way that I could."
-    arj "내가 네 진짜 여자 친구라면 무슨 일인지 알고 싶을 거야.{w}.. 그리고 자기가 할 수 있는 선에서 널 돕겠지."
+    arj "내가 네 진짜 여자 친구라면 무슨 일인지 알고 싶을 거야.{w}.. 그리고 내가 할 수 있는 건 뭐든 해서 널 도울 거고."
 
 # game/code/d12/d12s01.rpy:246
 translate korean d12s01_b6c71e76:
@@ -416,7 +416,7 @@ translate korean d12s01_d846ad9b:
 translate korean d12s01_2a88f511:
 
     # arj "Okay. Just don't wait too long."
-    arj "알겠어. 너무 기다리게 하진 마."
+    arj "알겠어. 너무 오래 미루지는 마."
 
 # game/code/d12/d12s01.rpy:253
 translate korean d12s01_522253b5:
@@ -428,13 +428,13 @@ translate korean d12s01_522253b5:
 translate korean d12s01_33def34f:
 
     # arj "Anyway. How many women do you think you could... ya'know, for this challenge?"
-    arj "아무튼. 몇 명이랑 할 수 있을거 같아... 알잖아, 이번 도전 관련해서?"
+    arj "아무튼. 몇 명이랑 할 수 있을 거 같아... 알잖아, 이번 도전 건으로 말이야?"
 
 # game/code/d12/d12s01.rpy:258
 translate korean d12s01_c8bd53e1:
 
     # mc "I was thinking about that yesterday. I only came up with [d11s01_pfucks]."
-    mc "어제 한 거까지 생각해 보면, 한 [d11s01_pfucks]명까지는 될 수 있을 거 같아."
+    mc "어제 세어 봤는데. [d11s01_pfucks]명밖에 안 될 거 같더라."
 
 # game/code/d12/d12s01.rpy:262
 translate korean d12s01_83991a96:
@@ -452,19 +452,19 @@ translate korean d12s01_11f60e5c:
 translate korean d12s01_26337c55:
 
     # mc "I'm pretty sure I only counted two of the three people I got fucks for yesterday."
-    mc "어제 세 명이서 한 걸 두 명으로 떡 친 걸로 계산한 거지만."
+    mc "어제 상대한 세 명 중에 두 명만 쳐서 말이야."
 
 # game/code/d12/d12s01.rpy:267
 translate korean d12s01_1ad2d2e7:
 
     # arj "You fucked three people yesterday?!"
-    arj "어제 세 명이서 떡을 쳤다고?!"
+    arj "어제 세 명이랑 떡을 쳤다고?!"
 
 # game/code/d12/d12s01.rpy:269
 translate korean d12s01_dc740ee5:
 
     # mc "Yes. First I had a threesome with-"
-    mc "응. 처음 세 명이서 했는데-"
+    mc "응. 처음엔 셋이서 했는데-"
 
 # game/code/d12/d12s01.rpy:271
 translate korean d12s01_6b43d660:
@@ -554,13 +554,13 @@ translate korean d12s01_6604131b:
 translate korean d12s01_9e0cd0fa:
 
     # arj "What about that woman with the purple hair? I think her name is Lyssa?"
-    arj "보라색 머리를 한 여성 분은 어때? 리사라는 분이었지?"
+    arj "보라색 머리 그 사람은 어때? 이름이 리사였나?"
 
 # game/code/d12/d12s01.rpy:313
 translate korean d12s01_2a7fadef:
 
     # mc "Probably. We've been having some fun together."
-    mc "가능은 할 걸. 같이 재미 좀 봐 왔으니까."
+    mc "가능은 할 거야. 같이 재미 좀 봐 왔으니까."
 
 # game/code/d12/d12s01.rpy:315
 translate korean d12s01_e15a70a6:
@@ -572,7 +572,7 @@ translate korean d12s01_e15a70a6:
 translate korean d12s01_23e71312:
 
     # mc "Yeah, she and I have been intimate on several occasions."
-    mc "응, 몇 번 사적인 관계를 갖기도 했어."
+    mc "응, 몇 번 관계를 갖기도 했어."
 
 # game/code/d12/d12s01.rpy:320
 translate korean d12s01_464bb6a6:
@@ -590,7 +590,7 @@ translate korean d12s01_7cf3277a:
 translate korean d12s01_f473ab2c:
 
     # arj "Wow, okay. So, would you say that she's likely for this challenge?"
-    arj "와아, 알겠어. 그래서, 이번 도전 도와줄 거 같아?"
+    arj "와아, 알겠어. 그래서, 이번 도전 상대로도 가능할 것 같아?"
 
 # game/code/d12/d12s01.rpy:328
 translate korean d12s01_c951392b:
@@ -602,7 +602,7 @@ translate korean d12s01_c951392b:
 translate korean d12s01_97eeb6c7:
 
     # arj "So, we're going to need to find more women you can fuck."
-    arj "그러니 너랑 할 사람을 더 찾아야 돼."
+    arj "그러니 너랑 할 여자를 더 찾아야 돼."
 
 # game/code/d12/d12s01.rpy:334
 translate korean d12s01_9c31bece:
@@ -620,7 +620,7 @@ translate korean d12s01_135ca930:
 translate korean d12s01_4b61fe43:
 
     # mc "No. I didn't realize we could do that."
-    mc "아니. 할 수 있는지도 몰랐는 걸."
+    mc "아니. 할 수 있는지도 몰랐는걸."
 
 # game/code/d12/d12s01.rpy:339
 translate korean d12s01_840d1e48:
@@ -638,7 +638,7 @@ translate korean d12s01_c56d29b1:
 translate korean d12s01_f93a2a65:
 
     # mct "Hmm. I wonder if AmRose did that while she was under the table when I was having lunch with Lydia."
-    mct "으으음. 리디아랑 같이 점심 먹고 있을 때 앰로즈가 탁상 아래에서 신속 도전을 켰던 건가 궁금한데."
+    mct "으으음. 리디아랑 같이 점심 먹고 있을 때 앰로즈가 테이블 밑에서 신속 도전을 켰던 건가 싶은데."
 
 # game/code/d12/d12s01.rpy:344
 translate korean d12s01_c403c60a:
@@ -710,7 +710,7 @@ translate korean d12s01_fc1200af:
 translate korean d12s01_2db8430b:
 
     # mct "That is one fine looking woman {w}- strutting naked across her living room."
-    mct "이렇게 멋진 여자가{w}- 알몸으로 자기 거실로 걸어 나간다라."
+    mct "이렇게 멋진 여자가{w}- 알몸으로 제 거실을 가로질러 활보하는 꼴이라니."
 
 # game/code/d12/d12s01.rpy:378
 translate korean d12s01_0ee63cd7:
@@ -782,7 +782,7 @@ translate korean d12s01_mk_sex_848f0010:
 translate korean d12s01_mk_sex_b51dd90b:
 
     # mct "Did Maria just ask for lube?"
-    mct "방금 마리아가 윤활제 달라고 한 거야"
+    mct "방금 마리아가 윤활제 달라고 한 거야?"
 
 # game/code/d12/d12s01.rpy:418
 translate korean d12s01_mk_sex_a801319d:
@@ -944,7 +944,7 @@ translate korean d12s01_mk_sex_8465eef6:
 translate korean d12s01_mk_sex_b2d09146:
 
     # arj "Maria, would you like to tell him what he's going to take from you today?"
-    arj "마리아, 오늘 얘한테 뭘 줄 건지 말해 볼래?"
+    arj "마리아, 오늘 얘가 너한테서 뭘 가져가는지 말해 볼래?"
 
 # game/code/d12/d12s01.rpy:499
 translate korean d12s01_mk_sex_baa21b61:
@@ -956,7 +956,7 @@ translate korean d12s01_mk_sex_baa21b61:
 translate korean d12s01_mk_sex_d3167c1e:
 
     # mc "Take?"
-    mc "준다고?"
+    mc "가져간다고?"
 
 # game/code/d12/d12s01.rpy:505
 translate korean d12s01_mk_sex_79956cd0:
@@ -968,7 +968,7 @@ translate korean d12s01_mk_sex_79956cd0:
 translate korean d12s01_mk_sex_397f5401:
 
     # mk "My virginity."
-    mk "내 처녀."
+    mk "내 처녀성."
 
 # game/code/d12/d12s01.rpy:511
 translate korean d12s01_mk_sex_9c98f4fe:
@@ -992,13 +992,13 @@ translate korean d12s01_mk_sex_b9c42c76:
 translate korean d12s01_mk_sex_66cb81c5:
 
     # mc "She's really-{w} Her virginity?"
-    mc "정말-{w} 자기 처녀를?"
+    mc "정말-{w} 자기 처음을?"
 
 # game/code/d12/d12s01.rpy:524
 translate korean d12s01_mk_sex_2f40c143:
 
     # arj "It's not that big of a deal. She's been fucked by dildos, strap-ons, vibrators... hell, once she got her personal massager stuck in there and called me to help take it out."
-    arj "큰 일 아냐. 얜 자기 몸에 뭐든 박아 왔다고. 딜도, 스트랩온, 바이브레이터... 망할, 한 번은 자기 마사지 기계가 거기에 박혀선, 나한테 빼게 도와 달라고 전화를 다 했다니까."
+    arj "그렇게 대단한 일도 아냐. 얜 자기 몸에 뭐든 박아 왔다고. 딜도, 스트랩온, 바이브레이터... 젠장, 한 번은 자기 마사지 기계가 거기에 박혀선, 나한테 빼게 도와 달라고 전화를 다 했다니까."
 
 # game/code/d12/d12s01.rpy:527
 translate korean d12s01_mk_sex_0cd1477e:
@@ -1046,7 +1046,7 @@ translate korean d12s01_mk_sex_3bcfe77b:
 translate korean d12s01_mk_sex_5d836265:
 
     # mct "I am in heaven, and I haven't even gotten involved yet."
-    mct "천국에 있는 거 같네, 끼지도 못했는데."
+    mct "천국이 따로 없네. 난 아직 끼지도 않았는데."
 
 # game/code/d12/d12s01.rpy:622
 translate korean d12s01_pussy_1135cd6b:
@@ -1100,7 +1100,7 @@ translate korean d12s01_arj_mouth_b29c3bbc:
 translate korean d12s01_arj_mouth_64fc2003:
 
     # mc "ATM For The Win!"
-    mc "바로 뽑아서 뜨끈해!"
+    mc "엉덩이에서 입으로, 이게 최고지!"
 
 # game/code/d12/d12s01.rpy:710
 translate korean d12s01_arj_mouth_20f60587:
@@ -1172,7 +1172,7 @@ translate korean d12s01_arj_cum_6b97603d:
 translate korean d12s01_arj_cum_16069a51:
 
     # arj "You're telling me."
-    arj "말한 대로네."
+    arj "내 말이."
 
 # game/code/d12/d12s01.rpy:790
 translate korean d12s01_arj_cum_59fb003e:
@@ -1202,7 +1202,7 @@ translate korean d12s01_arj_cum_af1a7532:
 translate korean d12s01_arj_cum_1e4d7ddf:
 
     # arj "If I were a lesbian, I'd never get off of her face."
-    arj "내가 동성애자였으면, 절대로 제 얼굴 안 뗐을 거야."
+    arj "내가 동성애자였으면, 평생 쟤 얼굴에서 안 내려왔을 거야."
 
 # game/code/d12/d12s01.rpy:806
 translate korean d12s01_arj_cum_698d7569:
@@ -1250,7 +1250,7 @@ translate korean d12s01_arj_cum_8e9f4fca:
 translate korean d12s01_arj_cum_ca8dff0b:
 
     # arj "I know your feelings about that, and you're going to have to get over them."
-    arj "네 기분은 알아. 그리고 그 기분은 극복할 수 있을 거야."
+    arj "네가 그걸 어떻게 생각하는지는 알아. 그래도 넌 그걸 극복해야 할 거야."
 
 # game/code/d12/d12s01.rpy:842
 translate korean d12s01_arj_cum_edf8438d:
@@ -1268,13 +1268,13 @@ translate korean d12s01_arj_cum_f779edd9:
 translate korean d12s01_arj_cum_c213ef2f:
 
     # arj "Consider this another test of your devotion. {w}Kinda like you did in the Coffee House bathroom last week."
-    arj "이번에도 만회하는 거라고 생각해. {w}지난주에 커피 가게에서 했던 것처럼."
+    arj "이번에도 네 헌신을 입증하는 거라고 생각해. {w}지난주에 커피숍 화장실에서 그랬던 것처럼."
 
 # game/code/d12/d12s01.rpy:847
 translate korean d12s01_arj_cum_065c2d47:
 
     # mk "... okay."
-    mk "... 알겠어."
+    mk "...알겠어."
 
 # game/code/d12/d12s01.rpy:850
 translate korean d12s01_arj_cum_066551b2:
@@ -1358,7 +1358,7 @@ translate korean d12s01_arj_cum_25e5c5c9:
 translate korean d12s01_arj_cum_f8e90c76:
 
     # arj "You can use your mouth, but don't let any cocks penetrate your pussy or butthole except for [mcname]'s."
-    arj "입은 써도 돼지만, [mcname] 자지 말고 어떤 자지도 네 보지나 엉덩이 구멍에 넣게 하지 마."
+    arj "입은 써도 되지만, [mcname] 자지 말고 어떤 자지도 네 보지나 엉덩이 구멍에 넣게 하지 마."
 
 # game/code/d12/d12s01.rpy:903
 translate korean d12s01_arj_cum_be1736ba:
@@ -1520,7 +1520,7 @@ translate korean d12s01_end_a848045a:
 translate korean d12s01_end_857c3c4b:
 
     # mc "Nah. {w}It's weird, but it's not a big deal."
-    mc "아냐. {w}이거 이상하네, 그래도 큰 일은 아니니까."
+    mc "아냐. {w}이거 이상하네, 그래도 큰일은 아니니까."
 
 # game/code/d12/d12s01.rpy:973
 translate korean d12s01_end_aa3d39eb:
@@ -1562,7 +1562,7 @@ translate korean d12s01_end_df5b3f94:
 translate korean d12s01_end_fbeb2830:
 
     # arj "Oh, you're going to score another fuck?"
-    arj "아, 박아서 점수 좀 채울 수 있는 건이야?"
+    arj "아, 한 명 더 채울 수 있는 건이야?"
 
 # game/code/d12/d12s01.rpy:986
 translate korean d12s01_end_2004f966:
@@ -1594,7 +1594,7 @@ translate korean strings:
 
     # game/code/d12/d12s01.rpy:574
     old "Deflower Maria's Pussy"
-    new "마리아의 보지 처녀를 가진다"
+    new "마리아의 보지 처녀성을 가진다"
 
     # game/code/d12/d12s01.rpy:574
     old "Fuck Maria's Virgin Ass"
