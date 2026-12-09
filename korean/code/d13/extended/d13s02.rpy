@@ -8,7 +8,7 @@ translate korean d13s02_acea7575:
 translate korean d13s02_f01fdff9:
 
     # mct "Oh right, I sent her to that gloryhole yesterday to suck off Terrell."
-    mct "아 맞다, 테럴 빨아 주라고 그 글로리홀(gloryhole)로 보내 버렸지."
+    mct "아 맞다, 어제 테럴 빨아 주라고 그 글로리홀로 보냈었지."
 
 # game/code/d13/extended/d13s02.rpy:38
 translate korean d13s02_32525ab1:
@@ -20,7 +20,7 @@ translate korean d13s02_32525ab1:
 translate korean replay_d13s02_7e51d593:
 
     # "Female Voice" "Ahh. Yes. {w}That was a good one."
-    "여성 목소리" "아아. 그래. {w}잘 찍혔어."
+    "여성 목소리" "아아. 그래. {w}방금 건 괜찮았어."
 
 # game/code/d13/extended/d13s02.rpy:51
 translate korean replay_d13s02_8f488dbb:
@@ -44,13 +44,13 @@ translate korean replay_d13s02_816b2245:
 translate korean replay_d13s02_93afccb8:
 
     # mk "I'm sorry, I've gotta service the next... \"guest\"."
-    mk "미안, 봉사를 해야 해서, 다음... \"손님\"이 오셨네."
+    mk "미안, 다음... \"손님\"이 오셨네."
 
 # game/code/d13/extended/d13s02.rpy:66
 translate korean replay_d13s02_8170f813:
 
     # tm "Seriously? {w}Why would you - of all people - be here to suck a cock?"
-    tm "진심이야? {w} 그 많은 사람들 중에서 하필 니가 여기서 좆을 빤다고?"
+    tm "진심이야? {w} 다른 사람도 아니고 네가 여기서 좆을 빤다고?"
 
 # game/code/d13/extended/d13s02.rpy:69
 translate korean replay_d13s02_8dee23f8:
@@ -92,13 +92,13 @@ translate korean replay_d13s02_d8032b8b:
 translate korean replay_d13s02_ba1c7c77:
 
     # tm "Well, I guess you could use the practice. {w}Do you mind if I watch?"
-    tm "흠, 훈련이 필요한 거 같긴 하네. {w}보고 있어도 괜찮지?"
+    tm "뭐, 너한텐 연습이 좀 필요하긴 하겠다. {w}봐도 될까?"
 
 # game/code/d13/extended/d13s02.rpy:88
 translate korean replay_d13s02_a11f6539:
 
     # mk "Actually... {w}Well, yeah."
-    mk "실은... {w}음, 그래."
+    mk "실은... {w}음, 신경이 좀 쓰이긴 하는데."
 
 # game/code/d13/extended/d13s02.rpy:92
 translate korean replay_d13s02_2ea4ef7a:
@@ -110,7 +110,7 @@ translate korean replay_d13s02_2ea4ef7a:
 translate korean replay_d13s02_f257b44b:
 
     # mk "No, I meant... {w}It's better if you are here when I do this."
-    mk "괜찮아, 난... {w}네가 여기 있으면 훨씬 좋지."
+    mk "아니, 내 말은... {w}네가 여기 있으면 훨씬 좋지."
 
 # game/code/d13/extended/d13s02.rpy:97
 translate korean replay_d13s02_76d81368:
@@ -134,7 +134,7 @@ translate korean replay_d13s02_bba810e4:
 translate korean replay_d13s02_071a24d7:
 
     # tm "I'm surprised that-"
-    tm "정말 놀랍다-"
+    tm "놀랍네, 네가-"
 
 # game/code/d13/extended/d13s02.rpy:111
 translate korean replay_d13s02_e6c0826d:
@@ -146,7 +146,7 @@ translate korean replay_d13s02_e6c0826d:
 translate korean replay_d13s02_baada8e9:
 
     # tm "Uh huh. He says he is in position."
-    tm "어 허. 자리 잡았다는 거 같은데."
+    tm "으흠. 자리 잡았대."
 
 # game/code/d13/extended/d13s02.rpy:117
 translate korean replay_d13s02_ed1df394:
@@ -158,19 +158,19 @@ translate korean replay_d13s02_ed1df394:
 translate korean replay_d13s02_6c865abc:
 
     # tm "You want some help? I mean, someone to talk you through this?"
-    tm "도와줄까? 그러니까, 이걸 알려 주는 거지?"
+    tm "도와줄까? 그러니까, 옆에서 하나하나 일러 줄 사람이 필요하잖아."
 
 # game/code/d13/extended/d13s02.rpy:122
 translate korean replay_d13s02_d55d1473:
 
     # mk "Yeah. I had a little trouble with... ya'know, my teeth got in the way."
-    mk "응. 좀 어렵네... 알겠지만, 이 쓰는 데 익숙하지가 않아서."
+    mk "응. 지난번에 좀 애먹었거든... 그게, 이가 자꾸 걸려서."
 
 # game/code/d13/extended/d13s02.rpy:125
 translate korean replay_d13s02_38d0c432:
 
     # tm "That's a common early problem. For now, just wrap your lips around your teeth."
-    tm "누구나 처음엔 겪는 문제지. 지금은 그냥 입술로 이를 싸 보려고 해 봐."
+    tm "처음엔 다들 그래. 일단은 입술로 이를 감싸 봐."
 
 # game/code/d13/extended/d13s02.rpy:128
 translate korean replay_d13s02_57caa58b:
@@ -182,7 +182,7 @@ translate korean replay_d13s02_57caa58b:
 translate korean replay_d13s02_c55b05a4:
 
     # tm "Your lips - keep them between your teeth and his cock."
-    tm "입술로 이를 덮고 자지를 무는 거야."
+    tm "입술 말이야. 이랑 자지 사이에 입술이 오게 하라고."
 
 # game/code/d13/extended/d13s02.rpy:134
 translate korean replay_d13s02_2862558f:
@@ -200,7 +200,7 @@ translate korean replay_d13s02_0e7a36d0:
 translate korean replay_d13s02_0ba31a4a:
 
     # mk "Oh, hell! I better get started."
-    mk "아, 망할! 시작하는 게 좋겠네."
+    mk "아, 씨! 시작하는 게 좋겠네."
 
 # game/code/d13/extended/d13s02.rpy:149
 translate korean replay_d13s02_8f00d93d:
@@ -236,7 +236,7 @@ translate korean replay_d13s02_3d71b942:
 translate korean replay_d13s02_625a5ca2:
 
     # tm "Have you thought about where you want him to cum?"
-    tm "어디 싸고 싶어 하는 거 같아?"
+    tm "어디에 싸게 할지 생각해 봤어?"
 
 # game/code/d13/extended/d13s02.rpy:221
 translate korean replay_d13s02_85b6b1f6:
@@ -254,19 +254,19 @@ translate korean replay_d13s02_17392e07:
 translate korean replay_d13s02_8afe354c:
 
     # tm "And there he blows..."
-    tm "그래 여기에..."
+    tm "자, 뿜는다..."
 
 # game/code/d13/extended/d13s02.rpy:244
 translate korean replay_d13s02_029e029d:
 
     # tm "Gorgeous! Great job!"
-    tm "멋져! 엄청 잘 했어!"
+    tm "멋져! 정말 잘했어!"
 
 # game/code/d13/extended/d13s02.rpy:246
 translate korean replay_d13s02_b8ea362e:
 
     # tm "Just let me snap this last photo and then we'll clean you up."
-    tm "바로 마지막 사진 찍을게. 그리고나서 같이 청소해 줄게."
+    tm "마지막 한 장만 찍고, 그러고 나서 좀 닦아 줄게."
 
 # game/code/d13/extended/d13s02.rpy:248
 translate korean replay_d13s02_70a2df0f:
