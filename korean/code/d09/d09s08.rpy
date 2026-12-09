@@ -548,7 +548,7 @@ translate korean d09s08_d4059a9e:
 translate korean d09s08_b9a4278a:
 
     # mc "You want me to have new stories to tell you about, but you don't want me to tell you what is going to happen before it does."
-    mc "넌 내가 새로 들려줄 이야기를 만들어 오길 바라지만, 내가 무슨 일을 할 거라는 건 듣고 싶어하지 않는 거지."
+    mc "넌 내가 새로 들려줄 이야기를 만들어 오길 바라지만, 내가 무슨 일을 할 거라는 건 듣고 싶어 하지 않는 거지."
 
 # game/code/d09/d09s08.rpy:181
 translate korean d09s08_da22f1f9:
@@ -644,7 +644,7 @@ translate korean d09s08_6fdada18:
 translate korean d09s08_42fb5cd6:
 
     # lc "Oh, do you remember Cynthia? You brought her a drink at the Party last week."
-    lc "아, 신시아 기억하지? 지난주 파티에서 걔한테 마실 걸 가져다 줬잖아."
+    lc "아, 신시아 기억하지? 지난주 파티에서 걔한테 마실 걸 가져다줬잖아."
 
 # game/code/d09/d09s08.rpy:210
 translate korean d09s08_a983a9ea:
