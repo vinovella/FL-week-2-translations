@@ -34,7 +34,7 @@ translate korean strings:
 
     # game/code/credit_sprites.rpy:125
     old "This game was only\nmade possible with\nall the support we have\nfrom Patreon\nand SubscribeStar"
-    new "이 게임은 Patreon과\nSubscribeStar를\n통해 여러분이 주신\n지원이 있었기에\n만들어질 수 있었습니다"
+    new "이 게임은 Patreon과\nSubscribeStar를\n통해 여러분이 주신\n후원이 있었기에\n만들어질 수 있었습니다"
 
     # game/code/credit_sprites.rpy:133
     old "Huge thanks to\nall of our fans\nand everyone who\nsupported us and\nhelped to bring\nthis story to life"
@@ -56,5 +56,5 @@ translate korean strings:
 
     # game/code/credit_sprites.rpy:111
     old "French Translation -"
-    new "French Translation -"
+    new "프랑스어 번역 -"
 
