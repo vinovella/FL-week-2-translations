@@ -98,7 +98,7 @@ translate korean d14s19_lc_6bc2485f:
 translate korean d14s19_lc_bb386caf:
 
     # lc "Just don't put your penis inside me. Is that okay?"
-    lc "그냥 성기만 내 안으로 넣지만 않으면 돼. 그러면 괜찮지?"
+    lc "내 안에 네 성기를 넣지 않기만 하면 돼. 그러면 괜찮지?"
 
 # game/code/d14p2/d14s19_lc.rpy:76
 translate korean d14s19_lc_f9910b38:
@@ -116,7 +116,7 @@ translate korean d14s19_lc_7dd337c2:
 translate korean d14s19_lc_e5b6ca60:
 
     # mc "I promise not to put my hard cock deep inside your hot wet cunt."
-    mc "네 핫 하고 축축한 씹에 내 단단한 자지를 넣지 않겠다고 약속할게."
+    mc "네 뜨겁고 축축한 씹 깊숙이 내 단단한 자지를 넣지 않겠다고 약속할게."
 
 # game/code/d14p2/d14s19_lc.rpy:85
 translate korean d14s19_lc_b2747315:
@@ -134,7 +134,7 @@ translate korean d14s19_lc_ed2501c2:
 translate korean d14s19_lc_036958db:
 
     # mc "Ditto, sweetie. {w}I love you with all my heart."
-    mc "나도, 자기야. {w}진심으로 널 사랑해"
+    mc "나도, 자기야. {w}진심으로 널 사랑해."
 
 # game/code/d14p2/d14s19_lc.rpy:101
 translate korean d14s19_lc_49a91001:
@@ -152,7 +152,7 @@ translate korean d14s19_lc_172b2028:
 translate korean d14s19_lc_8346fbe7:
 
     # mc "You can't even imagine how lucky I am to be with someone like you."
-    mc "너와 같은 사람과 함께 있을 수 있다는 게 얼마나 행운인지 상상도 못할 거야."
+    mc "너와 같은 사람과 함께 있을 수 있다는 게 얼마나 행운인지 상상도 못 할 거야."
 
 # game/code/d14p2/d14s19_lc.rpy:109
 translate korean d14s19_lc_03949949:
@@ -176,7 +176,7 @@ translate korean d14s19_lc_09c5a72b:
 translate korean d14s19_lc_762d68a1:
 
     # lc "Not pulling you deep inside me."
-    lc "내 안 깊숙이 들어온 널 빼내지 않는 게."
+    lc "널 내 안 깊숙이 끌어당기지 않는 게."
 
 # game/code/d14p2/d14s19_lc.rpy:118
 translate korean d14s19_lc_8fb63946:
@@ -230,7 +230,7 @@ translate korean d14s19_lc_6188b0c9:
 translate korean d14s19_lc_6f64555c:
 
     # lc "Anything. Anything you want to know."
-    lc "뭐든지. 네가 원하는 건 뭐든지 말할게"
+    lc "뭐든지. 네가 원하는 건 뭐든지 말할게."
 
 # game/code/d14p2/d14s19_lc.rpy:142
 translate korean d14s19_lc_3b29db20:
@@ -254,7 +254,7 @@ translate korean d14s19_lc_4d123e4d:
 translate korean d14s19_lc_d421170a:
 
     # mc "Do you wish she went further now?"
-    mc "지금은 민이 더 해 줬으면 바라?"
+    mc "지금 생각하니까, 민이 더 해 줬으면 좋겠어?"
 
 # game/code/d14p2/d14s19_lc.rpy:152
 translate korean d14s19_lc_cea460b1:
@@ -266,7 +266,7 @@ translate korean d14s19_lc_cea460b1:
 translate korean d14s19_lc_ca97c981:
 
     # lc "I can't.{w}.. think.{w}.. just keep touching me..."
-    lc "나 할 수가 없어.{w}.. 생각할 수가 없어.{w}.. 그냥 계속 만져 줘..."
+    lc "나... 도저히.{w}.. 생각을 못 하겠어.{w}.. 그냥 계속 만져 줘..."
 
 # game/code/d14p2/d14s19_lc.rpy:157
 translate korean d14s19_lc_5a306ec2:
@@ -308,19 +308,19 @@ translate korean d14s19_lc_f8998292:
 translate korean d14s19_lc_b261c63a:
 
     # lc "I want it! I want it so badly!"
-    lc "넣고 싶어! 정말 넣고 싶다고!"
+    lc "원해! 미치도록 원한다고!"
 
 # game/code/d14p2/d14s19_lc.rpy:172
 translate korean d14s19_lc_37056d18:
 
     # lc "I want so many of you."
-    lc "널 정말 많이 원해."
+    lc "네가 여러 명이었으면 좋겠어."
 
 # game/code/d14p2/d14s19_lc.rpy:175
 translate korean d14s19_lc_ddada350:
 
     # lc "Like a half dozen of you - just you - all over me."
-    lc "그냥 네가 여섯 명이고 내 온몸에 붙어 있으면 좋겠어."
+    lc "너 여섯 명쯤이, 바로 네가, 내 온몸에 달라붙는 거야."
 
 # game/code/d14p2/d14s19_lc.rpy:180
 translate korean d14s19_lc_efae0602:
@@ -338,7 +338,7 @@ translate korean d14s19_lc_69925520:
 translate korean d14s19_lc_7a401533:
 
     # lc "One fucking my feet!"
-    lc "씨발 한 명은 내 두 발에!"
+    lc "한 명은 내 발에 박고!"
 
 # game/code/d14p2/d14s19_lc.rpy:187
 translate korean d14s19_lc_3f8f3332:
@@ -386,7 +386,7 @@ translate korean d14s19_lc_7fdbed85:
 translate korean d14s19_lc_186792e3:
 
     # lc "DROWN ME IN YOUR FUCKING CUM!!!"
-    lc "씨발 네 정액으로 날 익사시키란 말야!!!"
+    lc "씨발 네 정액으로 날 익사시키란 말이야!!!"
 
 # game/code/d14p2/d14s19_lc.rpy:207
 translate korean d14s19_lc_8b6d41ce:
@@ -398,7 +398,7 @@ translate korean d14s19_lc_8b6d41ce:
 translate korean d14s19_lc_f5dbecd7:
 
     # mct "Damn. I think she came so hard she passed out."
-    mct "젠장. 너무 쎄게 가서 기절한 모양인데."
+    mct "젠장. 너무 세게 가서 기절한 모양인데."
 
 # game/code/d14p2/d14s19_lc.rpy:211
 translate korean d14s19_lc_3f89fe93:
@@ -410,13 +410,13 @@ translate korean d14s19_lc_3f89fe93:
 translate korean d14s19_lc_6cd2b2b3:
 
     # mct "I could fall asleep with this aroma surrounding me."
-    mct "이 향기를 맡으면 잠이 솔솔 오네."
+    mct "이 향기에 파묻혀서 그대로 잠들어도 좋겠는데."
 
 # game/code/d14p2/d14s19_lc.rpy:215
 translate korean d14s19_lc_5b22acdc:
 
     # mct "Honestly...."
-    mct "솔직히...."
+    mct "그것도 그렇게 나쁜...."
 
 # game/code/d14p2/d14s19_lc.rpy:217
 translate korean d14s19_lc_594ef7ea:
@@ -428,5 +428,5 @@ translate korean d14s19_lc_594ef7ea:
 translate korean d14s19_lc_2f67d1a0:
 
     # mct "...idea."
-    mct "... 생각 같진 않아."
+    mct "...생각은 아니네."
 
