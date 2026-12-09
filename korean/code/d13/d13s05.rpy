@@ -2,7 +2,7 @@
 translate korean d13s05_67dfdc05:
 
     # "After a short travel with Lydia."
-    "리디아와 짧게 걸은 뒤."
+    "리디아와 잠시 이동한 뒤."
 
 # game/code/d13/d13s05.rpy:54
 translate korean d13s05_3dc8a59f:
@@ -38,7 +38,7 @@ translate korean replay_d13s05_d43d3aac:
 translate korean replay_d13s05_a23197a0:
 
     # mc "Oh, hmm. {w}What's going on here?"
-    mc "아, 흐으음. {w}여기서 뭐 할 일이라도 있는 거야?"
+    mc "아, 흐으음. {w}이게 다 무슨 일이야?"
 
 # game/code/d13/d13s05.rpy:87
 translate korean replay_d13s05_3ba114b6:
@@ -62,13 +62,13 @@ translate korean replay_d13s05_4c550490:
 translate korean replay_d13s05_3e391604:
 
     # mct "She's a camgirl... {w}or maybe a prostitute?"
-    mct "얜 몸캠을 하든가... {w} 아니면 매춘을 하겠네?"
+    mct "캠걸인가...{w} 아니면 매춘부?"
 
 # game/code/d13/d13s05.rpy:97
 translate korean replay_d13s05_09175fb1:
 
     # lc "You have been so wonderful to me - giving me my first orgasm, {w}stopping me from losing control yesterday, and just being awesome."
-    lc "넌 나에게 환성적인 사람이 되어 주었어. 나한테 첫 절정을 갖게 해 주었고, {w}내가 통제력을 잃는 걸 멈춰 주었고, 그리고 너 자체로 멋진 사람이 되어 줬어."
+    lc "넌 나한테 정말 잘해 줬어. 처음으로 절정을 느끼게 해 줬고, {w}어제는 내가 이성을 잃지 않게 붙잡아 줬어, 그냥 존재 자체로 멋졌어."
 
 # game/code/d13/d13s05.rpy:100
 translate korean replay_d13s05_1978b4be:
@@ -122,13 +122,13 @@ translate korean replay_d13s05_52d1164a:
 translate korean replay_d13s05_b7e52984:
 
     # nr "Given the option, most guys prefer to fuck my ass."
-    nr "나한테 선택지를 준다면, 일단 대부분의 남자애들은 내 엉덩이를 박는 것 좋아해."
+    nr "고르라고 하면, 남자들은 대부분 내 엉덩이에 박는 쪽을 좋아해."
 
 # game/code/d13/d13s05.rpy:125
 translate korean replay_d13s05_a329060a:
 
     # nr "So, there would be a certain novelty to-"
-    nr "그런 걸 보면, 뭐 색다른 맛이 있나 봐, 내 엉-"
+    nr "그러니까 도리어 색다르게-"
 
 # game/code/d13/d13s05.rpy:128
 translate korean replay_d13s05_86c3d8d7:
@@ -188,7 +188,7 @@ translate korean replay_d13s05_d5153462:
 translate korean replay_d13s05_5601da0d:
 
     # mc "Alright. So, I guess we should-"
-    mc "좋아. 그래면, 우리 시작해야-"
+    mc "좋아. 그러면, 우리 시작해야-"
 
 # game/code/d13/d13s05.rpy:176
 translate korean replay_d13s05_02a00ca8:
@@ -254,7 +254,7 @@ translate korean replay_d13s05_16fade99:
 translate korean replay_d13s05_0e222bcd:
 
     # nr "There's no need for foreplay with me and you didn't pay for the emotional faux girlfriend experience."
-    nr "나랑 할 땐 전희 필요 없어. 잘 느끼는 여자 친구 흉내 내라고 돈 주진 않았잖아."
+    nr "나랑 할 땐 전희 필요 없어. 감정까지 챙겨 주는 가짜 여자 친구 서비스엔 돈을 안 냈잖아."
 
 # game/code/d13/d13s05.rpy:219
 translate korean replay_d13s05_8a8dcca5:
@@ -284,19 +284,19 @@ translate korean replay_d13s05_a7367ecb:
 translate korean replay_d13s05_1cc50edc:
 
     # nr "Cool. Let's get down to business then."
-    nr "훌륭해. 그럼 시작하자."
+    nr "좋네. 그럼 시작하자."
 
 # game/code/d13/d13s05.rpy:231
 translate korean replay_d13s05_052e232f:
 
     # mc "Definitely. More than alright. Please. Yes."
-    mc "분명히 정말 잘 알겠어. 부디 그렇게 해."
+    mc "당연하지. 좋고말고. 제발. 응."
 
 # game/code/d13/d13s05.rpy:235
 translate korean replay_d13s05_20c4de69:
 
     # nr "You're eager. I like that."
-    nr "열정적인데. 마음에 들어."
+    nr "안달 났네. 마음에 들어."
 
 # game/code/d13/d13s05.rpy:264
 translate korean d13s05_bj_03cea5e5:
@@ -380,7 +380,7 @@ translate korean d13s05_cowgirl_8d151bdc:
 translate korean d13s05_cowgirl_bf705766:
 
     # nr "While gravity impales my pussy on your throbbing dick!"
-    nr "중력 때문에 맥박 치는 좆이 내 보지를 바로 때려!"
+    nr "그리고 중력 때문에 불끈대는 네 좆에 내 보지가 깊숙이 꽂혀!"
 
 # game/code/d13/d13s05.rpy:374
 translate korean d13s05_cowgirl_a7e04154:
@@ -410,7 +410,7 @@ translate korean d13s05_cowgirl_f8cfdae8:
 translate korean d13s05_cowgirl_d0f2ac72:
 
     # nr "I'M CUMMMMING!!!"
-    nr "싸아아아안다!!!"
+    nr "가아아아안다!!!"
 
 # game/code/d13/d13s05.rpy:405
 translate korean d13s05_cowgirl_9cc95d28:
@@ -422,7 +422,7 @@ translate korean d13s05_cowgirl_9cc95d28:
 translate korean d13s05_cowgirl_00f91425:
 
     # lc "That is so hot!"
-    lc "정말 핫 해!"
+    lc "정말 야하다!"
 
 # game/code/d13/d13s05.rpy:413
 translate korean d13s05_cowgirl_34390729:
@@ -446,7 +446,7 @@ translate korean d13s05_cowgirl_d7295566:
 translate korean d13s05_wallsex_44554c61:
 
     # nr "Let's change things up a bit."
-    nr "이제 좀 바꿔 보자구."
+    nr "이제 좀 바꿔 보자."
 
 # game/code/d13/d13s05.rpy:429
 translate korean d13s05_wallsex_5bdd92df:
@@ -458,13 +458,13 @@ translate korean d13s05_wallsex_5bdd92df:
 translate korean d13s05_wallsex_b0295b63:
 
     # nr "Right next to where your girlfriend is spying on us! You kinky bastard!"
-    nr "네 여자 친구가 우릴 훔쳐 듣고 있는 바로 너머에서 말이지! 이 개 변태!"
+    nr "네 여자 친구가 우릴 엿듣고 있는 바로 벽 너머에서 말이지! 이 개변태!"
 
 # game/code/d13/d13s05.rpy:435
 translate korean d13s05_wallsex_7d0ab63d:
 
     # mc "This position works better for me. Let me take control and thrust into you!"
-    mc "이 자세가 훨신 좋네. 내가 주도할 수 있고 바로 너한테 꽂을 수 있고!"
+    mc "이 자세가 훨씬 좋네. 내가 주도할 수 있고 바로 너한테 꽂을 수 있고!"
 
 # game/code/d13/d13s05.rpy:438
 translate korean d13s05_wallsex_d187a260:
@@ -488,7 +488,7 @@ translate korean d13s05_wallsex_519e5998:
 translate korean d13s05_wallsex_d94ff242:
 
     # mc "Fuck! I'm going to cum soon like this!"
-    mc "씹! 이렇게 하면 금방 쌀 거야!"
+    mc "씨발! 이렇게 하면 금방 쌀 것 같아!"
 
 # game/code/d13/d13s05.rpy:496
 translate korean d13s05_wallsex_886100a6:
@@ -500,7 +500,7 @@ translate korean d13s05_wallsex_886100a6:
 translate korean d13s05_end_8a496722:
 
     # mc "Here it comes."
-    mc "여기 간다."
+    mc "간다!"
 
 # game/code/d13/d13s05.rpy:541
 translate korean d13s05_end_d3628fe4:
@@ -512,7 +512,7 @@ translate korean d13s05_end_d3628fe4:
 translate korean d13s05_end_7e446246:
 
     # nr "I'm just going to clean up a bit and then I'll be out of your hair."
-    nr "난 좀 정리 좀 하고 바로 갈게."
+    nr "잠깐 좀 씻고 바로 비켜 줄게."
 
 # game/code/d13/d13s05.rpy:546
 translate korean d13s05_end_c512b091:
@@ -554,19 +554,19 @@ translate korean d13s05_end_5ea0e74d:
 translate korean d13s05_end_c4887563:
 
     # lc "You're penis is great too, but I'm just really... surprised..."
-    lc "네 성기 정말 크다. 그냥 난 정말... 놀랐어..."
+    lc "네 성기도 근사하긴 한데, 그냥 난 정말... 놀랐어..."
 
 # game/code/d13/d13s05.rpy:567
 translate korean d13s05_end_d8c05cde:
 
     # mc "Surprised?"
-    mc "놀랐다구?"
+    mc "놀랐다고?"
 
 # game/code/d13/d13s05.rpy:571
 translate korean d13s05_end_b3191c78:
 
     # lc "Damn. All this liquid on her face. That all came from your dick?"
-    lc "젠장. 그 애 얼굴 전부에 액체가 있었잖아. 전부 네 좆에서 나온 거야?"
+    lc "상에. 그 애 얼굴이 온통 체액 범벅이던데. 그게 다 네 좆에서 나온 거야?"
 
 # game/code/d13/d13s05.rpy:574
 translate korean d13s05_end_caed92ea:
@@ -590,7 +590,7 @@ translate korean d13s05_end_2501f4ae:
 translate korean d13s05_end_1f4b19ea:
 
     # nr "All done in there. It's all yours."
-    nr "전부 끝났어. 이제 마음대로 써."
+    nr "욕실 다 썼어. 이제 써도 돼."
 
 # game/code/d13/d13s05.rpy:612
 translate korean d13s05_end_a9808058:
@@ -602,13 +602,13 @@ translate korean d13s05_end_a9808058:
 translate korean d13s05_end_5050a3bb:
 
     # nr "Thank you for riding [nr_name!t]'s pussy."
-    nr "[nr_name!t]의 보지에 타 주셔서 감사합니다."
+    nr "[nr_name!t]의 보지를 이용해 주셔서 감사합니다."
 
 # game/code/d13/d13s05.rpy:618
 translate korean d13s05_end_6554f00a:
 
     # lc "I mean, I know it's her business, but did that seem a little impersonal to you?"
-    lc "그러니까, 이게 저 애의 사업인 건 알지만, 좀 비인격적인 거 같지 않아?"
+    lc "그러니까, 그게 쟤 일이라는 건 알지만, 좀 사무적인 것 같지 않았어?"
 
 # game/code/d13/d13s05.rpy:620
 translate korean d13s05_end_f73fa57c:
@@ -620,19 +620,19 @@ translate korean d13s05_end_f73fa57c:
 translate korean d13s05_end_b9fbd77f:
 
     # lc "Oh, right. You're a business major. You probably think every interaction should go like that."
-    lc "아, 맞다. 넌 경영학 전공이지. 그렇다면 모든 인간 관계가 이렇게 처리되어야 한다고 생각할 수도 있겠네."
+    lc "아, 맞다. 넌 경영학 전공이지. 그러니 모든 만남이 저렇게 돌아가야 한다고 생각하겠네."
 
 # game/code/d13/d13s05.rpy:626
 translate korean d13s05_end_bbf4190f:
 
     # mc "Maybe not every interaction, but I could go for more of what she did on the couch, or up against the wall, or..."
-    mc "모든 인간 관계가 그럴 필욘 없겠지만, 소파 위에서나 벽에 대고서나 등등의 일을 할 때는 이 정도로 충분하지..."
+    mc "모든 만남이 그럴 필요는 없겠지만, 소파에서나 벽에 기대서 해 준 그런 일들은 그렇게만 해 주면 해 줄수록 좋지..."
 
 # game/code/d13/d13s05.rpy:629
 translate korean d13s05_end_3c6fffea:
 
     # lc "I bet! {w}Thank you again."
-    lc "그렇겠네! {w}또 고맙다고 해야겠네."
+    lc "그러시겠지! {w}아무튼 다시 한번 고마워."
 
 # game/code/d13/d13s05.rpy:634
 translate korean d13s05_end_ded1f25a:
@@ -644,19 +644,19 @@ translate korean d13s05_end_ded1f25a:
 translate korean d13s05_end_8d1cea18:
 
     # lc "Yeah, but you weren't the only one that had an orgasm here today."
-    lc "그래두 여기서 절정한 건 너뿐만이 아닌걸."
+    lc "그래도 오늘 여기서 절정에 이른 건 너만이 아닌걸."
 
 # game/code/d13/d13s05.rpy:639
 translate korean d13s05_end_2fc35d6c:
 
     # mc "That is awesome! How do you feel?"
-    mc "절정한 거야? 대단한데! 느낌 어땠어?"
+    mc "절정한 거야? 대단한데! 지금 기분은 어때?"
 
 # game/code/d13/d13s05.rpy:642
 translate korean d13s05_end_862a3ade:
 
     # lc "Terrific. I didn't pass out asleep this time. I feel energized. I think I want to go for a run outside or something."
-    lc "훌륭했어. 이번엔 바로 기절하는 것처럼 잠에 들진 않았어. 힘이 넘치네. 밖에서 뛰든가 해야 할 정도야."
+    lc "최고야. 이번엔 기절하듯 곯아떨어지지도 않았어. 힘이 넘쳐. 밖에 나가서 달리기라도 하고 싶을 정도야."
 
 # game/code/d13/d13s05.rpy:644
 translate korean d13s05_end_13b5912c:
