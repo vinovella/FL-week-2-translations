@@ -10,11 +10,11 @@ translate korean strings:
 
     # game/code/d10p2/d10p2_screens.rpy:15
     old "Skip{#d10p2s05}"
-    new "{#d10p2s05} 장면으로 넘어간다"
+    new "{#d10p2s05} 장면으로 건너뛴다"
 
     # game/code/d10p2/d10p2_screens.rpy:21
     old "Skip the free roam"
-    new "수색을 넘긴다"
+    new "자유 탐색을 건너뛴다"
 
     # game/code/d10p2/d10p2_screens.rpy:45
     old "Go to the stairs"
@@ -58,7 +58,7 @@ translate korean strings:
 
     # game/code/d10p2/d10p2_screens.rpy:254
     old "Enter the bar"
-    new "바에 간다"
+    new "바에 들어간다"
 
     # game/code/d10p2/d10p2_screens.rpy:282
     old "Check Stacy"
@@ -138,15 +138,15 @@ translate korean strings:
 
     # game/code/d10p2/d10p2_screens.rpy:977
     old "Allison blowjob"
-    new "앨리슨 블로우잡(blowjob)"
+    new "앨리슨 블로우잡"
 
     # game/code/d10p2/d10p2_screens.rpy:985
     old "Allison doggy style"
-    new "앨리슨 도기 스타일(doggy style)"
+    new "앨리슨 도기 스타일"
 
     # game/code/d10p2/d10p2_screens.rpy:993
     old "Side-fuck Min"
-    new "민 사이드-퍽(side-fuck)"
+    new "민 사이드-퍽"
 
     # game/code/d10p2/d10p2_screens.rpy:1001
     old "Allison 69"
@@ -154,15 +154,15 @@ translate korean strings:
 
     # game/code/d10p2/d10p2_screens.rpy:1009
     old "Allison cowgirl"
-    new "앨리슨 카우걸(cowgirl)"
+    new "앨리슨 카우걸"
 
     # game/code/d10p2/d10p2_screens.rpy:1017
     old "Min doggy style"
-    new "민 도기 스타일(doggy style)"
+    new "민 도기 스타일"
 
     # game/code/d10p2/d10p2_screens.rpy:1030
     old "Blowjob"
-    new "블로우잡(blowjob)"
+    new "블로우잡"
 
     # game/code/d10p2/d10p2_screens.rpy:1038
     old "69"
@@ -170,13 +170,13 @@ translate korean strings:
 
     # game/code/d10p2/d10p2_screens.rpy:1046
     old "Doggy style"
-    new "도기 스타일(doggy style)"
+    new "도기 스타일"
 
     # game/code/d10p2/d10p2_screens.rpy:1054
     old "Cowgirl"
-    new "카우걸(cowgirl)"
+    new "카우걸"
 
     # game/code/d10p2/d10p2_screens.rpy:1070
     old "Continue to the final scene"
-    new "최종장으로 이행한다"
+    new "마지막 장면으로 넘어간다"
 
