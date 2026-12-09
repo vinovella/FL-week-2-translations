@@ -2,7 +2,7 @@
 translate korean d10p1s03_2a4fa63e:
 
     # mesfl "...how many times you've orgasmed."
-    mesfl "... 절정한 횟수로 결정돼."
+    mesfl "...절정한 횟수로 결정돼."
 
 # game/code/d10p1/d10p1s03.rpy:13
 translate korean d10p1s03_df31967b:
@@ -32,7 +32,7 @@ translate korean d10p1s03_c5248142:
 translate korean d10p1s03_0a00b0ed:
 
     # mh "I was wondering when I'd see you."
-    mh "당신을 언제 볼 수 있을까 궁금하던 차였어."
+    mh "언제쯤 당신을 볼 수 있을까 궁금하던 참이었어."
 
 # game/code/d10p1/d10p1s03.rpy:28
 translate korean d10p1s03_ce50da1f:
@@ -62,7 +62,7 @@ translate korean d10p1s03_d3f6dc50:
 translate korean d10p1s03_58b31446:
 
     # mesfl "By the way, this is sweet and all, but here's your Fetish Tracker."
-    mesfl "그건 그렇고, 달콤하던 차에 미안한데, 여기 네 페티시 추적기야."
+    mesfl "그건 그렇고, 둘이 달달해서 보기 좋긴 한데, 여기 네 페티시 추적기야."
 
 # game/code/d10p1/d10p1s03.rpy:50
 translate korean d10p1s03_b75c3fb1:
@@ -98,13 +98,13 @@ translate korean d10p1s03_046bf349:
 translate korean d10p1s03_5fe5057f:
 
     # mh "Great. Thank you."
-    mh "훌륭해. 고마워."
+    mh "좋네. 고마워."
 
 # game/code/d10p1/d10p1s03.rpy:65
 translate korean d10p1s03_5099b30a:
 
     # mh "What {i}is{/i} this anyway? Fitness tracker?"
-    mh "그런데 {i}이 추적기는{/i} 무슨 용도람? 운동 추적기?"
+    mh "그런데 {i}이 추적기는{/i} 무슨 용도야? 운동 추적기?"
 
 # game/code/d10p1/d10p1s03.rpy:68
 translate korean d10p1s03_2d8c54a2:
@@ -128,7 +128,7 @@ translate korean d10p1s03_9b92ce64:
 translate korean d10p1s03_2f534521:
 
     # mh "Thank you. I think so too. It's honestly kinda crazy to think that I can even afford something like this these days."
-    mh "고마워. 나도 그렇게 생각해. 한편으론 정말 말도 안된다는 생각도 드네. 이런 옷도 거리낌 없이 살 수 있게 되었다니."
+    mh "고마워. 나도 그렇게 생각해. 한편으론 정말 말도 안 된다는 생각도 드네. 이런 옷도 망설임 없이 살 수 있게 되었다니."
 
 # game/code/d10p1/d10p1s03.rpy:79
 translate korean d10p1s03_0cff88d8:
@@ -152,13 +152,13 @@ translate korean d10p1s03_bde33e9c:
 translate korean d10p1s03_f9c63d43:
 
     # mh "Yep. Turns out, it's surprisingly hard to get something like this made."
-    mh "그렇지. 막상 사려고 알아보니, 이 정도로 제대로 만들어진 옷은 구하기 정말 어렵더라."
+    mh "그렇지. 막상 맞추려고 알아보니, 이런 옷 제대로 만드는 게 생각보다 어렵더라."
 
 # game/code/d10p1/d10p1s03.rpy:89
 translate korean d10p1s03_13e47b11:
 
     # mh "My half-starving collage self would probably have a heart attack if she heard that I spent that much on a dress for a party."
-    mh "이런 옷을 사는 건 대학생 시절 나라면 꿈도 꾸지 못할 일이었는데. 파티용 옷에 이 정도 돈을 썼다는 걸 당시의 나한테 알려 주면 걘 심장마비에 걸릴 걸."
+    mh "굶어가며 지내던 대학생 시절의 내가 들었다면, 파티용 드레스 하나에 이만큼 썼다고 심장마비로 쓰러졌을 텐데."
 
 # game/code/d10p1/d10p1s03.rpy:92
 translate korean d10p1s03_a5df7ecc:
@@ -170,7 +170,7 @@ translate korean d10p1s03_a5df7ecc:
 translate korean d10p1s03_7afc7319:
 
     # mh "Sleepless nights, some great mentors, and a lot of luck, but...yeah."
-    mh "그런 고생, 대단한 선생님들, 많은 운 덕분에... 이렇게 됐네."
+    mh "잠 못 든 밤, 훌륭한 선생님들, 행운 덕분이지... 뭐."
 
 # game/code/d10p1/d10p1s03.rpy:95
 translate korean d10p1s03_209f145d:
@@ -182,31 +182,31 @@ translate korean d10p1s03_209f145d:
 translate korean d10p1s03_12725267:
 
     # mc "Well, you deserve that and more."
-    mc "음, 충분히 누릴 자격이 있다고 봐"
+    mc "음, 리사는 충분히 그 이상을 누릴 자격이 있어."
 
 # game/code/d10p1/d10p1s03.rpy:98
 translate korean d10p1s03_7ae98621:
 
     # mc "Honestly, after I saw your case with that Mr. Moneybags that you absolutely annihilated, I just about thought that you'd get recruited by the Devil."
-    mc "그제 사건에서 그 졸부 아저씨를 완전히 박살내는 보니까, 진심으로 네가 악마한테 고용되는 건 아닌가 하는 생각이 들 정도였다니까."
+    mc "그제 사건에서 리사가 그 졸부 아저씨를 완전히 박살내는 광경을 보니까, 진심으로 네가 악마한테 고용되는 건 아닌가 하는 생각이 들 정도였다니까."
 
 # game/code/d10p1/d10p1s03.rpy:100
 translate korean d10p1s03_da004acd:
 
     # mh "Half crazed Al Pacino has yet to contact me sadly, but who knows? Maybe one day."
-    mh "아쉽게도 그 알 파치노 흉내 내는 사람이 나한테 바로 연락할 정도로 대단하진 않았지만 말야. 하지만 누가 알겠어? 언젠간 악마 씨한테 전화를 받을지도 모르지."
+    mh "아쉽지만 그 반쯤 미친 알 파치노한테선 아직 연락이 없네. 하지만 누가 알겠어? 언젠가는 올지도."
 
 # game/code/d10p1/d10p1s03.rpy:103
 translate korean d10p1s03_940bae53:
 
     # mc "Maybe you need to win a case for a pedophile first?"
-    mc "소아성애자를 변호해서 사건에서 이긴 다음이라면 가능할지도?"
+    mc "소아성애자를 변호해서 사건에서 이긴 다음이라면 바로 전화 걸지도 모르겠는데?"
 
 # game/code/d10p1/d10p1s03.rpy:106
 translate korean d10p1s03_5dc5965f:
 
     # mh "In that case, it's gonna be a while before Mr. The Devil and I will meet it seems."
-    mh "그렇다면, 많은 시간이 지나야 악마 씨와 내가 만날 수 있겠는 걸."
+    mh "그렇다면 내가 악마 선생님과 만나기까진 한참 남은 모양인걸."
 
 # game/code/d10p1/d10p1s03.rpy:110
 translate korean d10p1s03_baac6b57:
@@ -218,13 +218,13 @@ translate korean d10p1s03_baac6b57:
 translate korean d10p1s03_4eef7533:
 
     # mc "You wouldn't believe what I've seen. Let's just say that most of what that book said about him just might be true."
-    mc "믿기 어려울 일이 있었어. 그 사람에 관해 적은 책이 사실일 가능성이 높다 정도로 얘기해 두자."
+    mc "내가 본 걸 말해도 못 믿을 거야. 그 사람에 관한 그 책 내용이 상당 부분 사실일지도 모른다고만 해 두자."
 
 # game/code/d10p1/d10p1s03.rpy:114
 translate korean d10p1s03_690dd988:
 
     # mh "Huh? What do you mean?"
-    mh "응? 무슨 의미?"
+    mh "응? 무슨 소리야?"
 
 # game/code/d10p1/d10p1s03.rpy:116
 translate korean d10p1s03_b6d56f98:
@@ -236,13 +236,13 @@ translate korean d10p1s03_b6d56f98:
 translate korean d10p1s03_dafaca6d:
 
     # mc "It's just...a friend of mine is in the \"escorting\" business, and she told me some interesting things about him."
-    mc "그러니까... 내 친구 중 한 명이 \"동반\" 사람을 하거든, 걔가 그 아저씨에 관해서 흥미로운 이야길 해 줬어."
+    mc "그러니까... 내 친구 중 한 명이 \"에스코트\" 사업을 하거든, 걔가 그 아저씨에 관해서 흥미로운 이야길 해 줬어."
 
 # game/code/d10p1/d10p1s03.rpy:121
 translate korean d10p1s03_8eba44e0:
 
     # mh "Oh, yeah. Those rich douchebags are always up to some crazy stuff. {w}I guess after you've experienced everything a normal person can only dream of, you crave stuff a little more...\"out there.\""
-    mh "아, 그랬니. 그런 부자 얼간이들은 말도 안되는 일에 몰두하니까. {w}보통 사람이 꿈꾸기만 하는 일을 전부 경험하면, ...\"선을 넘은\" 일을 갈망하게 되나 봐."
+    mh "아, 맞아. 그런 부자 얼간이들은 늘 기상천외한 짓을 벌이니까. {w}보통 사람이 꿈꾸기만 하는 일을 전부 경험하고 나면, 좀 더... \"선 넘는\" 일을 갈망하게 되나 봐."
 
 # game/code/d10p1/d10p1s03.rpy:122
 translate korean d10p1s03_03f92c12:
@@ -284,19 +284,19 @@ translate korean d10p1s03_cc3c687a:
 translate korean d10p1s03_fd5a97c4:
 
     # mh "You know... It's kinda crazy that we only met a week prior. It feels like so much has happened since then."
-    mh "당신도 그런 생각하겠지만... 우리가 만난 게 일주일밖에 되지 않았다는 게 믿기지가 않네. 우리가 만나고 함께 많은 일을 같이 한 느낌이 들어."
+    mh "당신도 그렇게 생각하겠지만... 우리가 만난 게 일주일밖에 되지 않았다는 게 믿기지가 않아. 그동안 정말 많은 일이 있었던 것 같은데."
 
 # game/code/d10p1/d10p1s03.rpy:142
 translate korean d10p1s03_b2aba0e3:
 
     # mc "Like what?"
-    mc "좋은 느낌이야?"
+    mc "예를 들면?"
 
 # game/code/d10p1/d10p1s03.rpy:144
 translate korean d10p1s03_58d338ed:
 
     # mh "Like this..."
-    mh "직접 표현하자면..."
+    mh "이런 거..."
 
 # game/code/d10p1/d10p1s03.rpy:149
 translate korean d10p1s03_bf738b53:
@@ -320,7 +320,7 @@ translate korean d10p1s03_18ee9dec:
 translate korean d10p1s03_2a4fa63e_1:
 
     # mesfl "...how many times you've orgasmed."
-    mesfl "... 절정한 횟수로 결정돼."
+    mesfl "...절정한 횟수로 정해져."
 
 # game/code/d10p1/d10p1s03.rpy:160
 translate korean d10p1s03_df31967b_1:
@@ -428,7 +428,7 @@ translate korean d10p1s03_b96d5156:
 translate korean d10p1s03_5c2f75a1:
 
     # mh "Thank you. It was surprisingly expensive to get something like this made."
-    mh "고마워. 이렇게 만들어진 옷은 구하려면 정말 돈이 많이 들더라."
+    mh "고마워. 이렇게 만들어진 옷은 맞추려면 정말 돈이 많이 들더라."
 
 # game/code/d10p1/d10p1s03.rpy:209
 translate korean d10p1s03_e632bbb9:
@@ -476,13 +476,13 @@ translate korean d10p1s03_ffce4833:
 translate korean d10p1s03_bb0d2977:
 
     # dd "Love the dress, by the way. The way it hugs those curves is {i}fine{/i}."
-    dd "그건 그렇고, 옷 정말 마음에 든다. 옷이 감싸는 방식이 정말 {i}멋져{/i}."
+    dd "그건 그렇고 드레스 진짜 예쁘다. 몸매 라인을 쫙 감싸는 핏이 아주 {i}예술{/i}이야."
 
 # game/code/d10p1/d10p1s03.rpy:230
 translate korean d10p1s03_ee29d6a3:
 
     # mh "Thank you. I really like yours as well."
-    mh "고마워. 네 옷도 정말 좋네."
+    mh "고마워. 네 드레스도 정말 좋아."
 
 # game/code/d10p1/d10p1s03.rpy:233
 translate korean d10p1s03_ec150ea5:
@@ -494,7 +494,7 @@ translate korean d10p1s03_ec150ea5:
 translate korean d10p1s03_2062984f:
 
     # dd "Thanks. I think it looks great too, but man, it does {i}not{/i} do much to protect you from the cold."
-    dd "감사. 나도 굉장하다곤 생각하는데 말야, 하지만 친구, 이 옷은 감기 걸리는 걸 막진 {i}못한단{/i} 말이지."
+    dd "고마워. 나도 진짜 예쁘다고는 생각하는데, 아휴, 추위는 {i}전혀{/i} 못 막아 준단 말이지."
 
 # game/code/d10p1/d10p1s03.rpy:238
 translate korean d10p1s03_a7cacf61:
@@ -506,7 +506,7 @@ translate korean d10p1s03_a7cacf61:
 translate korean d10p1s03_bb2cd00f:
 
     # mh "Sorry you two, but I need to go use the ladies' room for a bit."
-    mh "방금 둘을 만났는데 이렇게 떠나게 되서 아쉽지만, 난 화장실에 잠깐 다녀와야겠어."
+    mh "두 사람 모두 미안하지만, 난 화장실에 잠깐 다녀와야겠네."
 
 # game/code/d10p1/d10p1s03.rpy:255
 translate korean d10p1s03_358d546b:
@@ -524,13 +524,13 @@ translate korean d10p1s03_cd7a96d0:
 translate korean d10p1s03_50d41f74:
 
     # mh "I'll catch up to you later, [mcname]."
-    mh "잠시 후에 봐, [mcname]."
+    mh "나중에 봐, [mcname]."
 
 # game/code/d10p1/d10p1s03.rpy:263
 translate korean d10p1s03_3b8d887d:
 
     # mc "Can't wait."
-    mc "못 기다리겠는 걸."
+    mc "못 기다리겠는걸."
 
 # game/code/d10p1/d10p1s03.rpy:266
 translate korean d10p1s03_199b076b:
@@ -548,7 +548,7 @@ translate korean d10p1s03_ecb40e7d:
 translate korean d10p1s03_2b223a48:
 
     # dd "Looked like it was something a bit more than that, boyo, but alright."
-    dd "그거보단 더 나간 거 같아 보였다네, 소년, 하지만 괜찮아."
+    dd "그거보단 훨씬 진해 보이던데, 총각. 뭐, 그렇다 쳐."
 
 # game/code/d10p1/d10p1s03.rpy:275
 translate korean d10p1s03_35447d22:
@@ -560,7 +560,7 @@ translate korean d10p1s03_35447d22:
 translate korean d10p1s03_d0009695:
 
     # dd "Didn't say weird. But come on, anyone with a functional pair of eyes could see that there was something more there. Shit, even one functioning eye would do."
-    dd "이상하다고 말하진 않았어. 하지만 생각을 해 보라구, 정상인 눈 한 짝이 있는 사람이라면 방금 거기에 뭔가 더 있다는 걸 알았을 거라구. 젠장, 눈이 하나만 정상이어도 알겠다."
+    dd "이상하다고 말하진 않았어. 하지만 생각을 해 보라구, 멀쩡한 눈 두 개가 있는 사람이라면 방금 거기에 뭔가 더 있다는 걸 알았을걸. 젠장, 눈이 하나만 정상이어도 알겠다."
 
 # game/code/d10p1/d10p1s03.rpy:281
 translate korean d10p1s03_c68afd25:
@@ -572,25 +572,25 @@ translate korean d10p1s03_c68afd25:
 translate korean d10p1s03_3f09f30d:
 
     # dd "Bet. I would too if a hottie like that tried to suck my soul out, damn."
-    dd "그렇겠지. 저렇게 섹시한 여자가 쪽쪽 하려고 하면 내 영혼이라도 빨아 가라고 하겠어, 망할."
+    dd "인정. 저렇게 핫한 언니가 영혼까지 뺏을 것처럼 키스해 주면 나 같아도 마음에 들겠다, 젠장."
 
 # game/code/d10p1/d10p1s03.rpy:287
 translate korean d10p1s03_1959afd2:
 
     # mc "Heh, alright, you horny demon, she's taken, so cool it."
-    mc "헤, 알겠어, 이 발정 난 마귀 같으니라구, 네 영혼은 이미 챙긴 모양이니까, 진정해."
+    mc "헤, 알겠어, 이 발정 난 마귀 녀석아, 리사는 이미 임자가 있으니까, 진정하라고."
 
 # game/code/d10p1/d10p1s03.rpy:290
 translate korean d10p1s03_99dc04c0:
 
     # dd "Aw, well, if you two ever need a plus one for something, I'm your girl."
-    dd "어우, 있잖아, 만약에 너희 둘이 그렇고 그런 일을 할 때 한 명 덤으로 필요하면 말이야, 네가 있다는 걸 기억하라구."
+    dd "에이, 뭐, 혹시 너희 둘이 놀다가 한 명 더 필요해지면, 내가 있다는 걸 기억하라고."
 
 # game/code/d10p1/d10p1s03.rpy:293
 translate korean d10p1s03_f3b49da1:
 
     # mc "...I'll think about it."
-    mc "... 기억해 두긴 할게."
+    mc "...생각은 해 보지."
 
 # game/code/d10p1/d10p1s03.rpy:296
 translate korean d10p1s03_1f4e2c47:
@@ -608,7 +608,7 @@ translate korean d10p1s03_5791a19e:
 translate korean d10p1s03_06955e9a:
 
     # dd "I know, right? {w}I wanted to get \"LATEX DOLL DAISY\" on it, but it didn't really work out."
-    dd "그렇지? {w}\"라텍스 돌 데이지\"라고 적고 싶었는데, 잘 되지 않더라구."
+    dd "그렇지? {w}\"라텍스 돌 데이지\"라고 적고 싶었는데, 잘되지 않더라구."
 
 # game/code/d10p1/d10p1s03.rpy:303
 translate korean d10p1s03_9bb39001:
@@ -620,19 +620,19 @@ translate korean d10p1s03_9bb39001:
 translate korean d10p1s03_50eba4e4:
 
     # dd "Anyway. I'm gonna go see if I can talk some other people up as well."
-    dd "아무튼. 다른 사람도 보러 가야겠다."
+    dd "아무튼. 난 다른 사람들한테도 말 좀 걸어 봐야겠다."
 
 # game/code/d10p1/d10p1s03.rpy:308
 translate korean d10p1s03_0df85c65:
 
     # dd "It doesn't hurt to \"{i}peruse{/i}\" what's available, right?"
-    dd "뭘 할 수 있는지 \"{i}제대로 읽어 두는{/i}\" 것도 나쁘지 않을 테니까 말야?"
+    dd "누가 있는지 좀 {i}음미{/i}해 보는 것도 나쁘지 않잖아?"
 
 # game/code/d10p1/d10p1s03.rpy:310
 translate korean d10p1s03_94183ee9:
 
     # dd "And lemme know if you ever get yourself into more... \"drinking competitions.\""
-    dd "그리고 더 할 생각 있으면 알려 줘... \"마시기 경기\" 같은 거."
+    dd "또 그런... \"마시기 경기\"에 말려들면 알려 줘."
 
 # game/code/d10p1/d10p1s03.rpy:313
 translate korean d10p1s03_57a5abb7:
@@ -644,7 +644,7 @@ translate korean d10p1s03_57a5abb7:
 translate korean d10p1s03_a379f5cd:
 
     # dd "Later, gator."
-    dd "나중에 보자구, 뚜쟁이 양반."
+    dd "나중에 보자구, 악어야."
 
 # game/code/d10p1/d10p1s03.rpy:317
 translate korean d10p1s03_0419d335:
@@ -662,13 +662,13 @@ translate korean d10p1s03_43404792:
 translate korean d10p1s03_2bdd03f8:
 
     # "{color=#f56e56}???{/color}" "Come on! But why!? I've seen like...10 people go in with masks that barely cover their face!"
-    "{color=#f56e56}???{/color}" "제발요! 왜 안 되는 거에요!? 제가 본 걸론... 10명은 얼굴을 제대로 가리지도 못하는 가면을 쓰고 들어 갔다구요!"
+    "{color=#f56e56}???{/color}" "제발요! 왜 안 되는 거예요!? 제가 본 걸론... 10명은 얼굴을 제대로 가리지도 못하는 가면을 쓰고 들어갔다구요!"
 
 # game/code/d10p1/d10p1s03.rpy:329
 translate korean d10p1s03_59e95aff:
 
     # mesfl "That doesn't matter.{w} You need a mask, {i}some{/i} sorta mask, or you're not entering."
-    mesfl "가면이니까 문제 없어.{w} 가면이 있어야 돼, {i}적어도{/i} 가면 같은 거여야 한다고, 그러니까 넌 못 들어와."
+    mesfl "걔네 사정은 알 바 아니고.{w} 어쨌든 가면이 있어야 해. {i}뭐가{/i} 됐든 가면처럼 보이긴 해야지, 안 그러면 못 들어가."
 
 # game/code/d10p1/d10p1s03.rpy:332
 translate korean d10p1s03_c1f9730e:
@@ -734,7 +734,7 @@ translate korean d10p1s03_773cb598:
 translate korean d10p1s03_83a83eaa:
 
     # op "Can you please explain this to her? The glasses should count! They cover about as much and sometimes even more than some of the other masks I've seen here."
-    op "설명 좀 도와주시겠어요? 선글라스도 당연히 가면으로 취급해야죠! 선글라스도 얼굴을 충분히 가린다구요. 게다가 제가 여기에서 본 가면 중엔 이 선글라스보다 얼굴을 못 가는 것도 많았어요."
+    op "저분한테 설명 좀 해 주실래요? 선글라스도 당연히 가면으로 쳐야죠! 얼굴을 충분히 가리잖아요. 게다가 여기서 본 다른 가면 중엔 이 선글라스보다 얼굴을 못 가리는 것도 많았어요."
 
 # game/code/d10p1/d10p1s03.rpy:373
 translate korean d10p1s03_b4867282:
@@ -746,31 +746,31 @@ translate korean d10p1s03_b4867282:
 translate korean d10p1s03_2a2bb6cf:
 
     # op "I'm honestly contemplating cutting some holes in my jacket and wearing it like a mask."
-    op "제 재킷에 잘라서 구멍을 낸 다음 가면처럼 쓸까 봐요."
+    op "제 재킷에 구멍을 몇 개 내서 가면처럼 쓸까 봐요."
 
 # game/code/d10p1/d10p1s03.rpy:377
 translate korean d10p1s03_8db11bb6:
 
     # mc "That...would probably work. And it's a fetish party, you going shirtless would probably be encouraged!"
-    mc "그러면... 되긴 하겠다. 이건 페티시 파티니까, 셔츠 없이 돌아다녀도 괜찮을 거라구!"
+    mc "그러면... 되긴 하겠다. 이건 페티시 파티라서, 맨몸으로 돌아다니면 오히려 환영받을걸!"
 
 # game/code/d10p1/d10p1s03.rpy:379
 translate korean d10p1s03_fb713d22:
 
     # mc "Actually, I was wondering something."
-    mc "사실, 궁금한 게 있는데 말야."
+    mc "사실, 궁금한 게 있는데 말이야."
 
 # game/code/d10p1/d10p1s03.rpy:381
 translate korean d10p1s03_20aef2cc:
 
     # mc "Aren't you the dude that, uhm... came into Lyssa's office while I was there?"
-    mc "너 그 녀석 아니니, 어음... 내가 있던 중에 리사의 사무실에 들어왔잖아?"
+    mc "너 혹시 그 녀석, 어... 내가 리사 사무실에 있을 때 들어오지 않았니?"
 
 # game/code/d10p1/d10p1s03.rpy:384
 translate korean d10p1s03_0e756467:
 
     # op "I— Wait, are you? Oh my God, I'm so sorry about that."
-    op "전— 잠깐만요, 형은? 아 세상에, 그땐 정말 죄송했어요."
+    op "전— 잠깐만요, 형이었어요? 아, 세상에, 그땐 정말 죄송했어요."
 
 # game/code/d10p1/d10p1s03.rpy:387
 translate korean d10p1s03_6ce94777:
@@ -782,7 +782,7 @@ translate korean d10p1s03_6ce94777:
 translate korean d10p1s03_8029ce43:
 
     # op "Ms. Harris usually never has people in her office like that without an appointment or something and there wasn't any that day, so I thought that nobody would be there, so I—"
-    op "해리스 선생님은 예약 같은 일이 없으면 본인 사무실에 사람을 들이지 않으세요. 그 날은 예약도 없어서, 사람이 있을 거라는 생각도 못했죠. 그래서-"
+    op "해리스 선생님은 예약 같은 게 없으면 사무실에 사람을 들이지 않으세요. 그날은 예약도 없어서, 사람이 있을 거라는 생각도 못 했죠. 그래서-"
 
 # game/code/d10p1/d10p1s03.rpy:392
 translate korean d10p1s03_c48479a9:
@@ -818,43 +818,43 @@ translate korean d10p1s03_e5fac6cc:
 translate korean d10p1s03_9719e49a:
 
     # op "Well, you don't really look like it eithe—"
-    op "글쎄, 형도 할 사람처럼 보이진 않는다는—"
+    op "글쎄, 형도 그렇게 할 사람 같진 않—"
 
 # game/code/d10p1/d10p1s03.rpy:407
 translate korean d10p1s03_219dfe63:
 
     # op "Actually, forget I said anything."
-    op "괜찮으시면, 제가 한 말은 잊어주세요."
+    op "괜찮으시다면, 제 말은 잊어주세요."
 
 # game/code/d10p1/d10p1s03.rpy:408
 translate korean d10p1s03_1e70b733:
 
     # mc "I'd have thought that Lyssa would've told me if you were coming to the party."
-    mc "네가 이 파티에 올 거라는 걸 알았다면 리사가 나한테 말했겠지."
+    mc "네가 이 파티에 온다면 리사가 나한테 말해 줬을 거라고 생각하는데."
 
 # game/code/d10p1/d10p1s03.rpy:411
 translate korean d10p1s03_ca1324b9:
 
     # op "Ms. Harris!? Oh no, please don't tell her about me. I really don't want her to know that I was here."
-    op "해리스 선생님이요!? 아 안 돼, 제발 해리스 선생님께 제 이야긴 하지 말아 주세요. 제가 여기 있었단 사실도 알리고 싶지 않아요."
+    op "해리스 선생님이요!? 아, 안 돼, 제발 해리스 선생님께 제 이야긴 하지 말아 주세요. 제가 여기 있었단 사실도 알리고 싶지 않아요."
 
 # game/code/d10p1/d10p1s03.rpy:413
 translate korean d10p1s03_24353198:
 
     # mc "Why wouldn't want her to know that you're here? She's your boss, not your mother. If she can go to places like this, why can't you?"
-    mc "리사가 있는 걸 알면 안 되는 거야? 리사는 상사지, 엄마가 아니잖아. 리사가 이런 파티에 갈 수 있다면, 너도 되는 거잖아?"
+    mc "리사한테 네가 여기 온 걸 들키면 안 되는 이유라도 있어? 리사는 직장 상사지 엄마가 아니잖아. 리사도 이런 파티에 오는데 넌 왜 안 돼?"
 
 # game/code/d10p1/d10p1s03.rpy:416
 translate korean d10p1s03_bbe51fc4:
 
     # mc "Wait, you {i}are{/i} at least 18, right?"
-    mc "잠깐만, 너 {i}최소한{/i} 18살은 넘는 거지, 그치?"
+    mc "잠깐만, 너 {i}최소한{/i} 18살은 넘지, 그치?"
 
 # game/code/d10p1/d10p1s03.rpy:417
 translate korean d10p1s03_af7078aa:
 
     # op "Of course! I'm 19!"
-    op "당연하죠! 19살인 걸요!"
+    op "당연하죠! 19살이거든요!"
 
 # game/code/d10p1/d10p1s03.rpy:419
 translate korean d10p1s03_b1812402:
@@ -866,19 +866,19 @@ translate korean d10p1s03_b1812402:
 translate korean d10p1s03_6135928e:
 
     # op "Why'd you ask?"
-    op "왜 물어보신 거에요?"
+    op "왜 물어보신 거예요?"
 
 # game/code/d10p1/d10p1s03.rpy:423
 translate korean d10p1s03_ff0a60aa:
 
     # mc "...No reason."
-    mc "... 별 이윤 없어."
+    mc "...별 이유는 없어."
 
 # game/code/d10p1/d10p1s03.rpy:426
 translate korean d10p1s03_55ea36d9:
 
     # mc "Anyway, why wouldn't Lyssa want you here?"
-    mc "아무튼, 리사가 알면 안 되는 이유라도 있어?"
+    mc "아무튼, 리사가 왜 네가 여기 있는 걸 반기지 않겠어?"
 
 # game/code/d10p1/d10p1s03.rpy:429
 translate korean d10p1s03_0e091403:
@@ -926,13 +926,13 @@ translate korean d10p1s03_d49279e5:
 translate korean d10p1s03_74edd4cd:
 
     # op "So, I dunno. I just, I was free today and I knew that she was going to the party, so...I thought I'd see what it was about as well."
-    op "그래서, 그러니까. 그냥, 오늘 마침 쉬는 날이고 해리스 선생님께서 이 파티에 온신다는 걸 알게 되서, 그래서... 이 파티가 무슨 파티인지 직접 보고 싶었어요."
+    op "그래서, 잘은 모르겠지만요. 그냥 오늘 마침 쉬는 날인데 해리스 선생님께서 이 파티에 오신다는 걸 알게 돼서... 어떤 곳인지 직접 보고 싶었어요."
 
 # game/code/d10p1/d10p1s03.rpy:446
 translate korean d10p1s03_3868503d:
 
     # op "I spent just about every point I have getting in, so I really, really don't want to get turned away after all that just because of a stupid rule."
-    op "제가 모든 점수를 전부 사용했고, 그래서 정말, 정말로 이 바보 같은 규칙 때문에 이 기회를 날려 버리고 싶지 않아요."
+    op "들어오는 데 제 점수를 거의 다 썼는걸요. 그래서 정말, 정말로 이 바보 같은 규칙 때문에 이 기회를 날려 버리고 싶지 않아요."
 
 # game/code/d10p1/d10p1s03.rpy:454
 translate korean d10p1s03_1e2692a9:
@@ -956,19 +956,19 @@ translate korean d10p1s03_2efc4cf2:
 translate korean d10p1s03_a36bddc6:
 
     # op "But... That's a pretty much skin-tight latex outfit, where did you keep it?"
-    op "그런데... 그렇게 몸에 꼭 붙는 라텍스 의상을 입으셨는데, 어디에 가면을 챙겨 두셨던 거에요?"
+    op "그런데... 그렇게 몸에 꼭 붙는 라텍스 의상을 입으셨는데, 어디에 가면을 챙겨 두셨던 거예요?"
 
 # game/code/d10p1/d10p1s03.rpy:466
 translate korean d10p1s03_25db55a2:
 
     # mc "Don't ask questions you don't want answers to, man. I had an incident with masks last time as well, so I wanted to be prepared this time. Do you want it or not?"
-    mc "알고 싶지 않은 건 묻지 말라구, 친구. 나도 지난번에 가면 때문에 문제가 있었거든, 그래서 이번엔 준비를 한 거야. 챙길 거야 말 거야?"
+    mc "알고 싶지 않은 건 묻지 말라구, 친구. 나도 지난번에 가면 때문에 문제가 있었거든, 그래서 이번엔 준비를 한 거야. 가질 거야 말 거야?"
 
 # game/code/d10p1/d10p1s03.rpy:469
 translate korean d10p1s03_077656e0:
 
     # op "Yes! Of course! I don't know what to say. Thank you so much!"
-    op "챙겨야죠! 당연한 걸요! 어떻게 감사를 드리면 될지 모르겠네요. 정말 감사합니다!"
+    op "가질게요! 당연하죠! 어떻게 감사를 드리면 될지 모르겠네요. 정말 감사합니다!"
 
 # game/code/d10p1/d10p1s03.rpy:471
 translate korean d10p1s03_1dc49860:
@@ -980,13 +980,13 @@ translate korean d10p1s03_1dc49860:
 translate korean d10p1s03_4c518291:
 
     # op "Yeah... So... how do these parties work? Do I just go around and talk to people until something happens?"
-    op "그렇죠... 그런데... 이 파티는 어떻게 하는 거에요? 무슨 일이 생길 때까지 돌아다니면서 사람들한테 말을 걸면 되는 건가요?"
+    op "그렇죠... 그런데... 이 파티는 어떻게 하는 거예요? 무슨 일이 생길 때까지 돌아다니면서 사람들한테 말을 걸면 되는 건가요?"
 
 # game/code/d10p1/d10p1s03.rpy:476
 translate korean d10p1s03_8bc37b69:
 
     # mc "...Pretty much."
-    mc "... 대부분은 그렇지."
+    mc "...대부분은 그렇지."
 
 # game/code/d10p1/d10p1s03.rpy:477
 translate korean d10p1s03_555071df:
@@ -1010,7 +1010,7 @@ translate korean d10p1s03_dfd42eee:
 translate korean d10p1s03_928c6c95:
 
     # mc "Come on, let's go inside. It's freezing out here. Feel like my tits are just about ready to pierce steel."
-    mc "자, 안으로 들어가자. 밖은 춥네. 젖꼭지로 강철도 뚫을 수 있겠다."
+    mc "자, 안으로 들어가자. 밖이 춥네. 젖꼭지로 강철도 뚫을 수 있겠다."
 
 # game/code/d10p1/d10p1s03.rpy:486
 translate korean d10p1s03_cad5d4a6:
@@ -1022,25 +1022,25 @@ translate korean d10p1s03_cad5d4a6:
 translate korean d10p1s03_83e768e8:
 
     # mc "There ya' go. You're in."
-    mc "자, 보시라. 들어왔네."
+    mc "자, 됐네. 들어왔어."
 
 # game/code/d10p1/d10p1s03.rpy:495
 translate korean d10p1s03_8ef5b754:
 
     # op "I'm in!"
-    op "왔다!"
+    op "들어왔다!"
 
 # game/code/d10p1/d10p1s03.rpy:497
 translate korean d10p1s03_66b1e61e:
 
     # mc "Squizzle explained everything you need to know, so just make yourself comfortable."
-    mc "스퀴즐이 알아야 하는 건 전부 설명했으니까, 이제 편하게 있어."
+    mc "스퀴즐이 네가 알아야 할 건 전부 설명했으니까, 이제 편하게 있어."
 
 # game/code/d10p1/d10p1s03.rpy:500
 translate korean d10p1s03_e500b8bc:
 
     # op "Oh... Uhm, I think I'll just hang around somewhere then."
-    op "어... 으흠, 그럼 어디 가서 놀아야겠네요."
+    op "어... 으흠, 그럼 어디서 시간 좀 보내야겠네요."
 
 # game/code/d10p1/d10p1s03.rpy:503
 translate korean d10p1s03_6e9f17f4:
@@ -1052,7 +1052,7 @@ translate korean d10p1s03_6e9f17f4:
 translate korean d10p1s03_336c7ccf:
 
     # op "Oh, uh, no, it's fine. I've bothered you enough. I think I can find my way around from here."
-    op "아, 어, 아뇨, 괜찮아요. 이미 충분히 번거롭게 해 드렸는 걸요. 여기서부턴 스스로 할 수 있을 거에요."
+    op "아, 어, 아뇨, 괜찮아요. 이미 충분히 폐를 끼쳤어요. 여기서부터는 알아서 다닐 수 있을 거예요."
 
 # game/code/d10p1/d10p1s03.rpy:506
 translate korean d10p1s03_3656a527:
@@ -1064,7 +1064,7 @@ translate korean d10p1s03_3656a527:
 translate korean d10p1s03_71a700ad:
 
     # op "Yeah... I think so."
-    op "네... 그럴 거에요."
+    op "네... 그럴 거예요."
 
 # game/code/d10p1/d10p1s03.rpy:511
 translate korean d10p1s03_eb66ba41:
@@ -1076,7 +1076,7 @@ translate korean d10p1s03_eb66ba41:
 translate korean d10p1s03_69f52b59:
 
     # op "Oh, yeah. My name is Oliver."
-    op "아, 네. 제 이름은 올리버에요."
+    op "아, 네. 제 이름은 올리버예요."
 
 # game/code/d10p1/d10p1s03.rpy:515
 translate korean d10p1s03_505452aa:
@@ -1094,7 +1094,7 @@ translate korean d10p1s03_82e8b2ce:
 translate korean d10p1s03_b4c2d08a:
 
     # op "You too!"
-    op "형두요!"
+    op "형도요!"
 
 # game/code/d10p1/d10p1s03.rpy:527
 translate korean d10p1s03_f8b34bb9:
@@ -1124,7 +1124,7 @@ translate korean d10p1s03_31947fed:
 translate korean d10p1s03_a33bd600:
 
     # op "Heh, it's alright."
-    op "헤, 그렇겠네요."
+    op "헤, 괜찮아요."
 
 # game/code/d10p1/d10p1s03.rpy:538
 translate korean d10p1s03_c62fd3e7:
@@ -1136,13 +1136,13 @@ translate korean d10p1s03_c62fd3e7:
 translate korean d10p1s03_e621f563:
 
     # op "I knew it was a mistake coming here anyway."
-    op "여기 오는 게 실수라는 생각을 하긴 했었지만."
+    op "여기 오는 게 실수라고 생각하긴 했어요."
 
 # game/code/d10p1/d10p1s03.rpy:540
 translate korean d10p1s03_db9743f3:
 
     # op "Please, don't tell Ms. Harris about me."
-    op "제발, 해리스 선생님껜 제 얘긴 하지 말아 주세요."
+    op "제발, 해리스 선생님께는 제 얘긴 하지 말아 주세요."
 
 # game/code/d10p1/d10p1s03.rpy:543
 translate korean d10p1s03_97f13b1e:
@@ -1234,5 +1234,5 @@ translate korean strings:
 
     # game/code/d10p1/d10p1s03.rpy:447
     old "Don't"
-    new "사용하지 않는다"
+    new "돕지 않는다"
 
