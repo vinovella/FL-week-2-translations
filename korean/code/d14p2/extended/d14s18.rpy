@@ -8,19 +8,19 @@ translate korean d14s18_2dcfd52b:
 translate korean d14s18_d2679665:
 
     # dd "Hey there, Lover Boy."
-    dd "이보쇼, 사랑꾼."
+    dd "어이, 사랑꾼."
 
 # game/code/d14p2/extended/d14s18.rpy:72
 translate korean d14s18_163d11cf:
 
     # dd "[mcname], what's up?"
-    dd "[mcname], 알찬 시간 보냈어?"
+    dd "[mcname], 왔어?"
 
 # game/code/d14p2/extended/d14s18.rpy:75
 translate korean d14s18_669664cb:
 
     # mc "Hey."
-    mc "그럼."
+    mc "안녕."
 
 # game/code/d14p2/extended/d14s18.rpy:78
 translate korean d14s18_58e9bff6:
@@ -32,7 +32,7 @@ translate korean d14s18_58e9bff6:
 translate korean d14s18_5771e023:
 
     # mc "Uh... Hm, I'm in the mood for a surprise."
-    mc "어... 흠, 놀라고 싶은 기분이네."
+    mc "어... 흠, 아무거나 깜짝 놀랄 만한 걸로 줘."
 
 # game/code/d14p2/extended/d14s18.rpy:84
 translate korean d14s18_fcbb2add:
@@ -56,7 +56,7 @@ translate korean d14s18_73718527:
 translate korean d14s18_734246a1:
 
     # dd "I don't even know what the hell is in this thing, but it is {i}wonderful{/i}."
-    dd "이 안에 뭐가 들어 있는진 모르지만, 정말 {i}훌륭해{/i}."
+    dd "이 안에 뭐가 들어 있는진 모르지만, 정말 {i}최고야{/i}."
 
 # game/code/d14p2/extended/d14s18.rpy:97
 translate korean d14s18_1a998a5c:
@@ -80,7 +80,7 @@ translate korean d14s18_cd44eadf:
 translate korean d14s18_ec7d389c:
 
     # dd "It's just one drink though! And lovely Iona prepared it all for me, I can't just decline it!"
-    dd "그냥 딱 한 잔인데! 그리구 우리 아름다운 아이오나가 전부 날 위해서 준비해 준 거란 말야. 어떻게 거절할 수가 있어!"
+    dd "그냥 딱 한 잔인데! 그리고 우리 아름다운 아이오나가 전부 날 위해서 준비해 준 거란 말이야. 어떻게 거절할 수가 있어!"
 
 # game/code/d14p2/extended/d14s18.rpy:108
 translate korean d14s18_8dff5539:
@@ -92,19 +92,19 @@ translate korean d14s18_8dff5539:
 translate korean d14s18_dbb35a2a:
 
     # dd "I...am not sure. It's just a thing in the ol' heart, nothing to worry about."
-    dd "나... 나도 잘 몰라. 그냥 속 문제니까, 걱정 안 해도 돼."
+    dd "나... 나도 잘 몰라. 그냥 심장에 좀 문제가 있는 거야, 걱정 안 해도 돼."
 
 # game/code/d14p2/extended/d14s18.rpy:114
 translate korean d14s18_66551cdb:
 
     # mc "Daisy, please. I'm sure Iona will be fine. But {i}you{/i} need to be careful."
-    mc "데이지, 제발. 아이오나야 네가 안 마신다고 해도 괜찮지만. 그치만 {i}넌{/i} 조심해야 된다고."
+    mc "데이지, 제발. 아이오나는 네가 안 마셔도 서운해하지 않을 거야. 그치만 {i}넌{/i} 조심해야 돼."
 
 # game/code/d14p2/extended/d14s18.rpy:117
 translate korean d14s18_e5a4b73e:
 
     # ir "He's right. I don't care. I wouldn't have given you a drink if I had known something was wrong."
-    ir "얘 말이 맞아. 난 네가 마시든 안 마시든 괜찮아. 너한테 문제가 있다는 걸 알면 난 술을 권하지 않아."
+    ir "얘 말이 맞아. 난 네가 안 마셔도 괜찮아. 어디 안 좋은 줄 알았으면 처음부터 술을 안 줬을 거야."
 
 # game/code/d14p2/extended/d14s18.rpy:120
 translate korean d14s18_ad36558e:
@@ -116,7 +116,7 @@ translate korean d14s18_ad36558e:
 translate korean d14s18_03307196:
 
     # dd "Uhm, you're right. I got careless. Again."
-    dd "으음, 넌 괜찮아. 내가 부주의했네. 또."
+    dd "으음, 네 말이 맞아. 내가 부주의했네. 또."
 
 # game/code/d14p2/extended/d14s18.rpy:126
 translate korean d14s18_020f027d:
@@ -200,7 +200,7 @@ translate korean d14s18_b2ea6ae9:
 translate korean d14s18_609a6d6d:
 
     # mc "Yeah. I guess it's a mermaid today."
-    mc "그래. 오늘은 인어였던 모양이네."
+    mc "그래. 오늘은 인어인가 보네."
 
 # game/code/d14p2/extended/d14s18.rpy:184
 translate korean d14s18_d5d451b4:
@@ -230,7 +230,7 @@ translate korean d14s18_4c40e13a:
 translate korean d14s18_30c2bdad:
 
     # dd "I gotta use the bathroom. I'll talk to you two later."
-    dd "난 화장실 가야겠다. 나중에 이야기하자구."
+    dd "난 화장실 가야겠다. 나중에 이야기하자."
 
 # game/code/d14p2/extended/d14s18.rpy:210
 translate korean d14s18_67927361:
@@ -248,7 +248,7 @@ translate korean d14s18_7cf90ff0:
 translate korean d14s18_aae4c389:
 
     # mct "Hm, she's acting off. Maybe she just needs some space."
-    mct "흠, 데이지가 이상한데. 쉴 시간이 필요한가 보네."
+    mct "흠, 데이지가 좀 이상한데. 혼자 있고 싶은가 보네."
 
 # game/code/d14p2/extended/d14s18.rpy:222
 translate korean d14s18_82419126:
@@ -260,7 +260,7 @@ translate korean d14s18_82419126:
 translate korean d14s18_6b7c9608:
 
     # dd "I'll catch you two later."
-    dd "둘 다 나중에 보자구."
+    dd "둘 다 나중에 보자."
 
 # game/code/d14p2/extended/d14s18.rpy:226
 translate korean d14s18_0419d335:
@@ -278,13 +278,13 @@ translate korean d14s18_090b199d:
 translate korean replay_d14s18_f7a1c743:
 
     # mc "So, you're a mermaid today, huh?"
-    mc "그래서, 오늘은 인어였구나. 응?"
+    mc "그래서, 오늘은 인어구나, 응?"
 
 # game/code/d14p2/extended/d14s18.rpy:255
 translate korean replay_d14s18_21ad5396:
 
     # mc "...and mermaids don't speak?"
-    mc "... 그리고 인어는 말을 못한단 말이지?"
+    mc "...그리고 인어는 말을 못한단 말이지?"
 
 # game/code/d14p2/extended/d14s18.rpy:261
 translate korean replay_d14s18_623d3752:
@@ -320,13 +320,13 @@ translate korean replay_d14s18_6eee6871:
 translate korean replay_d14s18_e53d0536:
 
     # mc "Oh, I think I get what you're thinking... dirty girl. Should I just jump in?"
-    mc "아, 네가 생각하는 거 알겠다... 너저분하긴. 그냥 들어가도 돼?"
+    mc "아, 무슨 생각인지 알겠다... 엉큼하긴. 나 그냥 들어가도 돼?"
 
 # game/code/d14p2/extended/d14s18.rpy:284
 translate korean replay_d14s18_dfd3e098:
 
     # mc "Oh no, uh-uh. I {i}really{/i} don't think this thing was made to hold a person, let alone two."
-    mc "아 이런, 어-어. 두 사람은 커녕 한 사람도 못 들어갈 것 같은데, {i}정말{/i}."
+    mc "아 이런, 어-어. 두 사람은커녕 한 사람도 못 들어갈 것 같은데, {i}정말{/i}."
 
 # game/code/d14p2/extended/d14s18.rpy:287
 translate korean replay_d14s18_87970068:
@@ -350,7 +350,7 @@ translate korean replay_d14s18_fa3e9da8:
 translate korean replay_d14s18_520a90c7:
 
     # mc "There's a perfectly fine pool out there and you {i}had{/i} to swim in here, didn't you?"
-    mc "밖에 멀쩡한 수영장이 있는데, 넌 여기서 수영을 {i}해야 한 거로군{/i}?"
+    mc "밖에 멀쩡한 수영장이 있는데, 넌 {i}굳이{/i} 여기서 수영을 해야 했어?"
 
 # game/code/d14p2/extended/d14s18.rpy:301
 translate korean replay_d14s18_dcbcaff5:
@@ -368,7 +368,7 @@ translate korean replay_d14s18_c12444b2:
 translate korean replay_d14s18_13ea9606:
 
     # mc "Hey—!"
-    mc "자—!"
+    mc "야—!"
 
 # game/code/d14p2/extended/d14s18.rpy:326
 translate korean replay_d14s18_31d02d2a:
@@ -386,13 +386,13 @@ translate korean replay_d14s18_e3a49e2f:
 translate korean replay_d14s18_d3a112c1:
 
     # mc "Mm... I bet you'd like it if I fucked you in the ass, huh? {w}Push you up against the glass and take you while anyone walking by could see us."
-    mc "음... 나 보고 엉덩이에 박아 달라는 거구나, 그치? {w}유리벽에 붙어 다른 사람들 잘 보이게."
+    mc "음... 엉덩이에 박아 주면 좋겠지, 그치? {w}유리벽에 밀어붙여 놓고, 지나가는 사람들 다 보는 앞에서."
 
 # game/code/d14p2/extended/d14s18.rpy:410
 translate korean replay_d14s18_06c23735:
 
     # mc "You would like that, wouldn't you? Do you want it?"
-    mc "좋지, 그치? 원해?"
+    mc "좋아, 그래? 원해?"
 
 # game/code/d14p2/extended/d14s18.rpy:416
 translate korean replay_d14s18_87e26eb2:
@@ -404,7 +404,7 @@ translate korean replay_d14s18_87e26eb2:
 translate korean replay_d14s18_4f8b53a7:
 
     # mc "Fuck me, you're so fucking tight."
-    mc "씹, 너 존나게 조이는데."
+    mc "씨발, 너 존나게 조이는데."
 
 # game/code/d14p2/extended/d14s18.rpy:581
 translate korean replay_d14s18_2e07b1ef:
@@ -416,7 +416,7 @@ translate korean replay_d14s18_2e07b1ef:
 translate korean replay_d14s18_384748b3:
 
     # mc "Okay. Can I get you something. Are you alright here?"
-    mc "좋아. 뭐 좀 가져다 줄까. 여기서 괜찮겠어?"
+    mc "좋아. 뭐 좀 가져다줄까? 여기서 괜찮겠어?"
 
 # game/code/d14p2/extended/d14s18.rpy:607
 translate korean replay_d14s18_6ef071de:
