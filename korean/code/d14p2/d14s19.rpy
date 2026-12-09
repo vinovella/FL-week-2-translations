@@ -2,7 +2,7 @@
 translate korean d14s19_9870cd87:
 
     # ir "The party is wrapping up. Seems like you could use a drink."
-    ir "파티도 슬슬 마무리니까. 한 잔 해."
+    ir "파티도 슬슬 마무리니까. 한잔해."
 
 # game/code/d14p2/d14s19.rpy:26
 translate korean d14s19_c17ef8ec:
@@ -44,7 +44,7 @@ translate korean d14s19_312436ab:
 translate korean d14s19_d01d054f:
 
     # mc "I guess that depends."
-    mc "질문에 구체적인 숫자가 필요하다고 봐."
+    mc "글쎄, 그게 좀 애매해."
 
 # game/code/d14p2/d14s19.rpy:50
 translate korean d14s19_18578633:
@@ -56,7 +56,7 @@ translate korean d14s19_18578633:
 translate korean d14s19_46de211f:
 
     # mc "I know what you're thinking. \"Did he fuck 20 people or only 19?\" Well, to tell you the truth, in all this excitement, I've kind of lost track myself."
-    mc "무슨 생각인지 알겠네. \"이 인간이 20명이랑 다 했을까, 아니면 딱 19명만이랑 박은 건가?\" 솔직히 말해 주자면, 너무 신나게 쏴 재낀답시고 까먹었어."
+    mc "무슨 생각인지 알겠네. \"이 인간이 20명이랑 다 했을까, 아니면 19명이랑만 했을까?\" 솔직히 말하면, 하도 신나게 쏴 대다 보니 세다 까먹었어."
 
 # game/code/d14p2/d14s19.rpy:55
 translate korean d14s19_1131e009:
@@ -68,19 +68,19 @@ translate korean d14s19_1131e009:
 translate korean d14s19_9c43f017:
 
     # mc "The most powerful cock in the world. Would blow your head clean off."
-    mc "세상에서 가장 강력한 자지를 달고 있지. 선생님의 머리에서 근심걱정쯤은 깔끔하게 날려 버릴 수 있을 정도죠."
+    mc "세상에서 제일 강력한 자지지. 네 머리통쯤은 깔끔하게 날려 버릴걸."
 
 # game/code/d14p2/d14s19.rpy:60
 translate korean d14s19_8d313139:
 
     # ir "I guess there's just one question I gotta ask myself."
-    ir "더티 해리처럼 내 머리에 대고 물어봐야겠는데."
+    ir "그럼 나 자신한테 물어봐야 할 질문은 딱 하나겠네."
 
 # game/code/d14p2/d14s19.rpy:63
 translate korean d14s19_e980f8a5:
 
     # mc "Do you feel lucky? Well, do ya', punk?"
-    mc "운이 좋은 거 같나? 그래, 어떤 거 같나, 친구?"
+    mc "운이 좋다고 생각하나? 어때, 애송이?"
 
 # game/code/d14p2/d14s19.rpy:65
 translate korean d14s19_903715ef:
@@ -104,37 +104,37 @@ translate korean d14s19_31abcb75:
 translate korean d14s19_148df7dd:
 
     # mc "Not even close. {w}I'm gonna have to go fuck the University Football Team if I want to succeed tonight."
-    mc "완전 가깝지도 않아. {w}이길 생각이면 대학교 축구부에 떡 치러 가야 될 정도라고."
+    mc "턱도 없어. {w}오늘 성공하려면 대학교 미식축구부랑 다 해야 할 판이야."
 
 # game/code/d14p2/d14s19.rpy:77
 translate korean d14s19_cee06643:
 
     # ir "Ha! I wouldn't recommend it. {w}How's your drink?"
-    ir "하! 추천은 하지 않을게. {w}그래 한 잔 어때?"
+    ir "하! 추천은 안 할게. {w}한잔할래?"
 
 # game/code/d14p2/d14s19.rpy:80
 translate korean d14s19_fe3fb879:
 
     # mc "Pretty strong. I just wonder if it is strong enough."
-    mc "꽤 강한데. 충분히 강한지 궁금해지네."
+    mc "꽤 독한데. 이걸로 충분할지는 모르겠지만."
 
 # game/code/d14p2/d14s19.rpy:82
 translate korean d14s19_cb53033d:
 
     # ir "Strong enough to make you forget about failing your challenge?"
-    ir "도전 실패를 잊을 정도로 강한지 궁금하다고?"
+    ir "도전 실패를 잊을 만큼 독하다?"
 
 # game/code/d14p2/d14s19.rpy:85
 translate korean d14s19_7a7305de:
 
     # mc "Exactly. What do you call this?"
-    mc "정확해. 이건 뭐라고 하는 술이야?"
+    mc "그렇지. 이건 뭐라고 하는 술이야?"
 
 # game/code/d14p2/d14s19.rpy:87
 translate korean d14s19_e66a765c:
 
     # ir "Cum in my Panties."
-    ir "내 속옷 속 정액."
+    ir "내 속옷에 싸 줘."
 
 # game/code/d14p2/d14s19.rpy:91
 translate korean d14s19_ffd64f6c:
@@ -152,19 +152,19 @@ translate korean d14s19_b1fb1dda:
 translate korean d14s19_a3b82987:
 
     # ir "Ha! {w}Just the cocktail."
-    ir "하! {w}그냥 칵테일이거든."
+    ir "하! {w}칵테일 이름이라고."
 
 # game/code/d14p2/d14s19.rpy:99
 translate korean d14s19_42368bfa:
 
     # mc "This tastes better.{w}.. but isn't nearly as much fun."
-    mc "맛은 더 좋네.{w}.. 재미는 훨씬 덜해도 말야."
+    mc "맛은 더 좋네.{w}.. 재미는 훨씬 덜해도."
 
 # game/code/d14p2/d14s19.rpy:102
 translate korean d14s19_d7932353:
 
     # ir "Head upstairs to Lydia's bedroom. Whoever won the mud fight wager will find you there."
-    ir "위층 리디아 침실로 가 봐. 진흙탕 싸움 내기에서 이긴 사람이 거기 있으니까."
+    ir "위층 리디아 침실로 가 봐. 진흙탕 싸움 내기에서 이긴 사람이 그리로 찾아갈 거야."
 
 # game/code/d14p2/d14s19.rpy:105
 translate korean d14s19_cc8f1880:
@@ -176,7 +176,7 @@ translate korean d14s19_cc8f1880:
 translate korean d14s19_f6ef13ca:
 
     # ir "If you like I can pour you another drink, but that's it. {w}I promised Hana that I wouldn't mess around with anyone during this party."
-    ir "한 잔 더 원하는 거면 줄 수 있어. 하지만 그거 뿐이야. {w}오늘 파티에서 누구하고도 장난 안 치겠다고 하나랑 약속했거든."
+    ir "한 잔 더 원하는 거면 줄 수 있어. 하지만 그거뿐이야. {w}오늘 파티에서 누구하고도 장난 안 치겠다고 하나랑 약속했거든."
 
 # game/code/d14p2/d14s19.rpy:110
 translate korean d14s19_c407246b:
@@ -188,13 +188,13 @@ translate korean d14s19_c407246b:
 translate korean d14s19_7d7a65d5:
 
     # ir "It wouldn't be the first time I broke a promise to my girlfriend, but..."
-    ir "내 여자 친구랑 한 약속 깨는 처음도 아니지만..."
+    ir "내 여자 친구랑 한 약속 깨는 게 처음도 아니지만..."
 
 # game/code/d14p2/d14s19.rpy:115
 translate korean d14s19_23042fdf:
 
     # mc "I'm pretty sure the party is over. Technically, you wouldn't be breaking any promises."
-    mc "파티는 끝난 거 같은데. 엄밀하게 말하면, 약속을 깨는 게 아니라구."
+    mc "파티는 끝난 거 같은데. 엄밀하게 말하면, 약속을 깨는 게 아니라고."
 
 # game/code/d14p2/d14s19.rpy:118
 translate korean d14s19_af3b5319:
@@ -242,7 +242,7 @@ translate korean d14s19_e5adfc0e:
 translate korean d14s19_fa939c48:
 
     # mct "Well, I guess there's still the opportunity for one more"
-    mct "흠, 아직 한 번 더 할 기회는 있는 모양이니까."
+    mct "흠, 아직 한 명 더 할 기회는 남은 것 같으니까."
 
 # game/code/d14p2/d14s19.rpy:140
 translate korean d14s19_ad1eaa57:
