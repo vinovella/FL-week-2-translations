@@ -8,7 +8,7 @@ translate korean d08s00_week1synopsis_9b6483a6:
 translate korean d08s00_week1synopsis_c5c04ebc:
 
     # "After two weeks of illness at home, our hero [mcname] finally returned to college..."
-    "집에서 병으로 인해 두 주를 보낸 후, 우리 주인공 [mcname] 영은 마침내 대학으로 돌아왔다..."
+    "두 주 동안 집에서 앓아누웠던 우리 주인공 [mcname] 영은 마침내 대학으로 돌아왔다..."
 
 # game/code/recap.rpy:66
 translate korean d08s00_week1synopsis_28064d5b:
@@ -20,13 +20,13 @@ translate korean d08s00_week1synopsis_28064d5b:
 translate korean d08s00_week1synopsis_1aec8a12:
 
     # "[mcname] ignored the woman in his roommate's bed and went for a shower."
-    "[mcname] 영은 눈에 보인 여자를 무시하고 샤워를 하러 갔다."
+    "[mcname] 영은 룸메이트의 침대에 있는 여자를 못 본 척하고 샤워를 하러 갔다."
 
 # game/code/recap.rpy:75
 translate korean d08s00_week1synopsis_4f889512:
 
     # "[mcname] had his sights on one spectacular woman - the woman of his dreams - Lydia Cox."
-    "[mcname] 영은 멋진 여성을 그리고 있었다 - 꿈의 여인 - 바로 리디아 칵스."
+    "[mcname] 영이 점찍어 둔 여자는 따로 있었다. 꿈의 여인, 바로 리디아 칵스."
 
 # game/code/recap.rpy:82
 translate korean d08s00_week1synopsis_b2e758f7:
@@ -68,13 +68,13 @@ translate korean d08s00_week1synopsis_98767453:
 translate korean d08s00_week1synopsis_b0e144bd:
 
     # "AmRose was annoyed by [mcname] for some reason. Probably because he forgot to call her while he was away."
-    "무슨 이유인지 앰로즈는 [mcname]에게 짜증이 났다. 아마 주인공이 떠난 사이 주인공이 앰로즈에게 전화하는 것을 잊었기 때문일 것이다."
+    "무슨 이유인지 앰로즈는 [mcname]에게 짜증이 났다. 아마 집에 가 있는 동안 전화하는 걸 깜빡해서일 것이다."
 
 # game/code/recap.rpy:103
 translate korean d08s00_week1synopsis_f7c0e504:
 
     # "Later, during the basketball game, [mcname] learned that he could buy sexy photos of the day's events from Fetish Locator."
-    "그 후, 농기 경기 중 [mcname] 영은 페티시 로케이터에서 오늘의 행사와 관련된 섹시한 사진을 살 수 있다는 걸 알게 되었다."
+    "그 후, 농구 경기 중 [mcname] 영은 페티시 로케이터에서 오늘의 행사와 관련된 섹시한 사진을 살 수 있다는 걸 알게 되었다."
 
 # game/code/recap.rpy:107
 translate korean d08s00_week1synopsis_d1b21365:
@@ -92,7 +92,7 @@ translate korean d08s00_week1synopsis_26c10612:
 translate korean d08s00_week1synopsis_3e0077b4:
 
     # "It was Pete's girl, but [mcname] wasn't about to rat Pete out to the authorities."
-    "피트가 방에 들인 여자였지만, [mcname] 영은 당국에 피터를 넘기고 도망칠 수는 없었다."
+    "피트가 방에 들인 여자였지만, [mcname] 영은 학교 측에 피트를 고자질할 생각이 없었다."
 
 # game/code/recap.rpy:116
 translate korean d08s00_week1synopsis_a4fe4f65:
@@ -140,13 +140,13 @@ translate korean d08s00_week1synopsis_364e992e:
 translate korean d08s00_week1synopsis_688d5b95:
 
     # "[mcname] took the plunge and posted an ad that he hoped would score him some points on Fetish Locator."
-    "[mcname] 영은 고민을 했지만 결국 광고를 올려 자기가 페티시 로케이터에서 점수를 따고 싶다는 걸 알렸다."
+    "[mcname] 영은 큰맘 먹고 페티시 로케이터에 광고를 올렸다. 점수를 좀 벌게 해 주길 바라면서."
 
 # game/code/recap.rpy:150
 translate korean d08s00_week1synopsis_2b906c7b:
 
     # "After class, he saw the sweet, lovely Lydia that he obsessed over, but couldn't bring himself to talk to her yet."
-    "수업이 끝난 뒤, 주인공은 예쁘고, 사랑스러운 리디아, 그가 빠져 있는 리디아를 보았지만, 아직 그녀에게 말을 걸 수 없었다."
+    "수업이 끝난 뒤, 주인공은 자신이 푹 빠져 있는 다정하고 사랑스러운 리디아를 보았지만, 아직 말을 걸 용기가 나지 않았다."
 
 # game/code/recap.rpy:154
 translate korean d08s00_week1synopsis_0cc7b989:
@@ -206,7 +206,7 @@ translate korean d08s00_week1synopsis_0da9d890:
 translate korean d08s00_week1synopsis_03f7087f:
 
     # "Mustering up all his courage, [mcname] decided to bring Lydia a beverage and try to talk to her."
-    "모든 용기를 짜낸 [mcname] 영은 리디아에게 음료를 가져다 주고 말을 걸려고 했다."
+    "모든 용기를 짜낸 [mcname] 영은 리디아에게 음료를 가져다주고 말을 걸려고 했다."
 
 # game/code/recap.rpy:199
 translate korean d08s00_week1synopsis_305ff4a1:
@@ -248,13 +248,13 @@ translate korean d08s00_week1synopsis_edc71a7c:
 translate korean d08s00_week1synopsis_db68b096:
 
     # "Lydia spent most of that night in delightful conversation with her hero."
-    "리다아는 우리 주인공과 즐거운 대화를 나누며 그날 밤을 보냈다."
+    "리디아는 자신을 구해 준 주인공과 즐거운 대화를 나누며 그날 밤 대부분을 보냈다."
 
 # game/code/recap.rpy:219
 translate korean d08s00_week1synopsis_4bdbccfd:
 
     # "In the early hours of the morning, Lydia finally caught a few hours of sleep."
-    "새벽이 되자, 리디아는 마침내 몇 시간 잠에 들었다."
+    "새벽이 되자, 리디아는 마침내 몇 시간 눈을 붙였다."
 
 # game/code/recap.rpy:222
 translate korean d08s00_week1synopsis_8b65250d:
@@ -284,19 +284,19 @@ translate korean d08s00_week1synopsis_2dcbe7a2:
 translate korean d08s00_week1synopsis_4977922e:
 
     # "Disoriented and focused on his task, he whipped out his engorged manhood and prepared to bust a nut."
-    "혼란에 빠진 상태로 도전을 깨야 한다는 생각에, 주인공은 충혈된 남성을 꺼내 불알에 쌓인 정액을 터트릴 준비를 했다."
+    "비몽사몽 간에 도전을 깨야 한다는 생각뿐이었던 주인공은 잔뜩 부푼 물건을 꺼내 한 발 뺄 준비를 했다."
 
 # game/code/recap.rpy:234
 translate korean d08s00_week1synopsis_25094e97:
 
     # "Just as he realized his mistake and thought to put his fucking dick away, something happened."
-    "그 순간 주인공은 자신의 실수를 깨닫고 염병할 좆을 다시 넣으려던 찰라, 무슨 일이 일어났다."
+    "주인공이 실수를 깨닫고 염병할 좆을 다시 집어넣으려던 찰나, 무슨 일이 일어났다."
 
 # game/code/recap.rpy:236
 translate korean d08s00_week1synopsis_98486203:
 
     # "Maybe his finger slipped. Maybe it was just a coincidence. Or maybe it was something more nefarious."
-    "손가락이 미끄러져 그런 걸 수도 있다. 우연일 수도 있다. 아니면 더 범죄적인 무엇일 수도 있다."
+    "손가락이 미끄러져 그런 걸 수도 있다. 우연일 수도 있다. 아니면 뭔가 더 음흉한 수작이었을 수도 있다."
 
 # game/code/recap.rpy:239
 translate korean d08s00_week1synopsis_037626d5:
@@ -308,7 +308,7 @@ translate korean d08s00_week1synopsis_037626d5:
 translate korean d08s00_week1synopsis_c93df0da:
 
     # "He panicked. {w}He tried to shut off his phone, delete the app, and do anything he could think of to prevent that picture from being uploaded."
-    "주인공은 어쩔 줄 몰랐다. {w}폰을 끄려고도 하고, 페티시 로케이터 앱을 삭제하려고도 하고, 그 사진이 업로드 되는 막을 수 있다고 생각한 건 뭐든지 하려고 했다."
+    "주인공은 어쩔 줄 몰랐다. {w}폰을 끄려고도 하고, 페티시 로케이터 앱을 삭제하려고도 하고, 그 사진이 업로드되는 걸 막을 수 있다고 생각한 건 뭐든지 하려고 했다."
 
 # game/code/recap.rpy:247
 translate korean d08s00_week1synopsis_420c50f5:
@@ -332,13 +332,13 @@ translate korean d08s00_week1synopsis_11371832:
 translate korean d08s00_week1synopsis_f6056607:
 
     # "It turned out that the barista is Lydia's biggest fan, and a plan to save the coffee house formed in [mcname]'s mind."
-    "그 자리에서 우리의 바리스타가 리디아의 대단한 팬이라는 사실이 밝혀졌다. 그리고 그 순간 [mcname]의 머릿속에 이 커피숍을 살리기 위한 계획이 떠올랐다."
+    "그 자리에서 우리의 바리스타가 리디아의 열성 팬이라는 사실이 밝혀졌다. 그리고 그 순간 [mcname]의 머릿속에 이 커피숍을 살리기 위한 계획이 떠올랐다."
 
 # game/code/recap.rpy:258
 translate korean d08s00_week1synopsis_255f6be0:
 
     # "Lydia didn't take much convincing. {w}She agreed to perform a brief concert at Nora's Coffee House..."
-    "리디아는 주인공의 계획에 동하진 않았다. {w}그래도 노라의 커피숍에서 간단한 공연을 해 달라는 부탁엔 동의했다..."
+    "리디아는 별로 설득할 필요도 없었다. {w}노라의 커피숍에서 짧은 공연을 하기로 흔쾌히 동의한 것이다..."
 
 # game/code/recap.rpy:259
 translate korean d08s00_week1synopsis_be9a62da:
@@ -356,13 +356,13 @@ translate korean d08s00_week1synopsis_39ede91d:
 translate korean d08s00_week1synopsis_bb3abcff:
 
     # "Unfortunately, his coffee date with the love of his life was interrupted by AmRose..."
-    "그러나 불행하게도, 평생의 사랑과 함께한 커피 데이트는 앰로즈에 의해 방해 받았다..."
+    "그러나 안타깝게도, 평생의 사랑과 함께한 커피 데이트는 앰로즈 때문에 방해받았다..."
 
 # game/code/recap.rpy:266
 translate korean d08s00_week1synopsis_81d877e5:
 
     # "...who was putting her very life in real danger for the Fetish of the Day challenge..."
-    "... 엠로즈가 바로 오늘의 도전으로 주어진 페티시를 수행하다가 목숨이 경각에 달렸기 때문이다..."
+    "... 앰로즈가 오늘의 도전으로 주어진 페티시를 수행하다가 목숨이 경각에 달렸기 때문이다..."
 
 # game/code/recap.rpy:268
 translate korean d08s00_week1synopsis_500ef143:
@@ -374,13 +374,13 @@ translate korean d08s00_week1synopsis_500ef143:
 translate korean d08s00_week1synopsis_bb3abcff_1:
 
     # "Unfortunately, his coffee date with the love of his life was interrupted by AmRose..."
-    "그러나 불행하게도, 평생의 사랑과 함께 한 커피 데이트는 앰로즈에 의해 방해 받았다..."
+    "그러나 안타깝게도, 평생의 사랑과 함께한 커피 데이트는 앰로즈 때문에 방해받았다..."
 
 # game/code/recap.rpy:273
 translate korean d08s00_week1synopsis_65c0e46c:
 
     # "...who was drunk off her ass and in dire need of his assistance."
-    "...엉덩이로 술을 마셔 주인공의 도움이 절실하게 필요했기 때문이다."
+    "...앰로즈가 고주망태가 되어 주인공의 도움이 절실했기 때문이다."
 
 # game/code/recap.rpy:277
 translate korean d08s00_week1synopsis_f49a455e:
@@ -398,13 +398,13 @@ translate korean d08s00_week1synopsis_8aa2a88d:
 translate korean d08s00_week1synopsis_3a50e437:
 
     # "When he returned home that evening, [mcname] discovered he was in a nearly identical situation."
-    "그날 저녁 기숙사 방으로 돌아온 후, [mcname] 영은 자신이 앰로즈와 거의 같은 처지에 놓였다는 사실을 알게 된다."
+    "그날 저녁 기숙사 방으로 돌아온 후, [mcname] 영은 자신이 앰로즈와 거의 같은 처지에 놓였다는 사실을 알게 되었다."
 
 # game/code/recap.rpy:286
 translate korean d08s00_week1synopsis_bb08f530:
 
     # "When he tried to delete the app from his phone, he too got put into the VIP Fetish Challenge Program."
-    "주인공이 자기 휴대폰에서 페티시 로케이터 앱을 삭제하려던 순간, 주인공 또한 VIP 페티시 도전 계획에 참가하라는 제안을 받게 된 것이다."
+    "주인공이 휴대폰에서 페티시 로케이터 앱을 삭제하려던 순간, 주인공 또한 VIP 페티시 도전 계획에 본인의 뜻과 상관없이 들어가게 된 것이다."
 
 # game/code/recap.rpy:288
 translate korean d08s00_week1synopsis_e8352572:
@@ -416,7 +416,7 @@ translate korean d08s00_week1synopsis_e8352572:
 translate korean d08s00_week1synopsis_f606ec88:
 
     # "Allured by the prospect of winning the prize, he spent the night learning all he could about the app, the terms and conditions, and this strange challenge."
-    "상을 받을 수도 있다는 생각에 혹해, 주인공은 그날 밤 내내 페티시 로케이터 앱, 조항, 조건, 이 이상한 도전에 관해 조사하였다."
+    "상을 받을 수도 있다는 생각에 혹해, 주인공은 그날 밤 내내 페티시 로케이터 앱과 이용 약관, 이 이상한 도전에 관해 조사하였다."
 
 # game/code/recap.rpy:293
 translate korean d08s00_week1synopsis_38514213:
@@ -446,7 +446,7 @@ translate korean d08s00_week1synopsis_99a5a592:
 translate korean d08s00_week1synopsis_cc19b596:
 
     # "A little later that day, he let AmRose know that they were now in the same boat."
-    "그날 조금 늦게, 주인공은 앰로즈에게 이제 둘이 같은 배를 타게 되었다고 말했다."
+    "그날 조금 뒤, 주인공은 앰로즈에게 이제 둘이 같은 배를 타게 되었다고 말했다."
 
 # game/code/recap.rpy:306
 translate korean d08s00_week1synopsis_923fc443:
@@ -458,7 +458,7 @@ translate korean d08s00_week1synopsis_923fc443:
 translate korean d08s00_week1synopsis_69ddebfd:
 
     # "She flipped her shit when she learned that.{w}.. figuratively speaking, of course."
-    "그 사실을 알게 된 앰로즈는 펄쩍 뛰었다.{w}.. 물론, 비유적으로 말이다."
+    "그 사실을 알게 된 앰로즈는 똥 씹은 얼굴이 되었다.{w}.. 물론, 비유적으로 말이다."
 
 # game/code/recap.rpy:312
 translate korean d08s00_week1synopsis_f4ae002e:
@@ -530,7 +530,7 @@ translate korean d08s00_week1synopsis_386e2760:
 translate korean d08s00_week1synopsis_dd7c140c:
 
     # "This came as a surprise to [mcname], especially when he found out that Karen was a virgin when he met her."
-    "[mcname]에게 앰로즈의 이야기가 놀라웠다. 더군다나 자기를 만나기 전까지 캐런이 처녀였다는 사실은 특히나 놀라웠다."
+    "[mcname] 영에게는 놀라운 이야기였다. 자기를 만날 때까지 캐런이 처녀였다는 사실은 특히 그랬다."
 
 # game/code/recap.rpy:350
 translate korean d08s00_week1synopsis_2e85499e:
@@ -542,7 +542,7 @@ translate korean d08s00_week1synopsis_2e85499e:
 translate korean d08s00_week1synopsis_c05bb0af:
 
     # "He had suggested she should imagine that she was simply singing in the shower while she was performing..."
-    "주인공은 리디아에게 제안을 했다. 샤워 중에 노래는 한다고 상상을 하며 공연을 하라고..."
+    "주인공은 리디아에게 제안을 했다. 샤워하면서 노래를 부른다고 상상하며 공연을 하라고..."
 
 # game/code/recap.rpy:356
 translate korean d08s00_week1synopsis_fc5cdcfc:
@@ -554,7 +554,7 @@ translate korean d08s00_week1synopsis_fc5cdcfc:
 translate korean d08s00_week1synopsis_d3894896:
 
     # "The concert was a huge success - both for the coffee house's bottom line and for [mcname] and Lydia's budding relationship."
-    "공연은 매우 성공적이었다 - 커피숍의 결산은 물론이고 [mcname] 영과 리디아의 막 싹트기 시작한 관계에도 말이다."
+    "공연은 대성공이었다. 커피숍의 매출은 물론이고 [mcname] 영과 리디아의 막 싹트기 시작한 관계에도 말이다."
 
 # game/code/recap.rpy:363
 translate korean d08s00_week1synopsis_45842161:
@@ -596,7 +596,7 @@ translate korean d08s00_week1synopsis_227ab1f0:
 translate korean d08s00_week1synopsis_a196715c:
 
     # "Surprisingly, while he was swimming he was picked up by Hana - the girl he had spied in Pete's bed almost a week earlier."
-    "놀랍게도, 주인공이 수영을 하던 중 하나가 등장해 주인공을 채갔다. 하나는 주초에 피트의 침대에 있었던 여자애. 주인공이 훔쳐봤었던 그 애였다."
+    "놀랍게도, 수영을 하던 주인공에게 하나가 작업을 걸어왔다. 거의 일주일 전 피트의 침대에서 주인공이 훔쳐본 바로 그 여자였다."
 
 # game/code/recap.rpy:386
 translate korean d08s00_week1synopsis_1743400f:
@@ -632,7 +632,7 @@ translate korean d08s00_week1synopsis_6c6dca79:
 translate korean d08s00_week1synopsis_276d48a4:
 
     # "At the end of the evening, AmRose and [mcname] took a romantic walk along the pier."
-    "그날 저녁, 앰로즈와 [mcname] 영은 잔교까지 낭만적인 산책을 했다."
+    "그날 저녁 늦게, 앰로즈와 [mcname] 영은 잔교를 따라 낭만적인 산책을 했다."
 
 # game/code/recap.rpy:401
 translate korean d08s00_week1synopsis_cb640fa6:
@@ -662,7 +662,7 @@ translate korean d08s00_week1synopsis_ebbcf21a:
 translate korean d08s00_week1synopsis_afca3128:
 
     # "There was much rejoicing."
-    "둘은 그 자리에서 많은 기쁨을 즐겼다."
+    "그리하여 모두가 크게 기뻐하였다."
 
 # game/code/recap.rpy:417
 translate korean d08s00_week1synopsis_487f838a:
@@ -674,7 +674,7 @@ translate korean d08s00_week1synopsis_487f838a:
 translate korean d08s00_week1synopsis_a12050dd:
 
     # "At the end of the night, [mcname] found himself all alone on AmRose's couch, while Stacy and AmRose went off to bed."
-    "그날 밤의 끝에, [mcname] 영은 앰로즈의 소파에 혼자 남은 자신을 발견했다. 스테이시와 앰로즈는 침대로 가 버렸다."
+    "밤이 깊어 스테이시와 앰로즈가 침대로 가 버리자, [mcname] 영은 앰로즈네 소파에 홀로 남겨졌다."
 
 # game/code/recap.rpy:423
 translate korean d08s00_week1synopsis_73c88376:
@@ -734,7 +734,7 @@ translate korean d08s00_week1synopsis_38d11343:
 translate korean d08s00_week1synopsis_c5702c87:
 
     # "During the Party at Min's house, [mcname] met an exceptional woman named Lyssa."
-    "민의 집에서 있던 파티에서, [mcname] 영은 리사라는 이름의 특별한 여성을 만났다."
+    "민의 집에서 열린 파티에서, [mcname] 영은 리사라는 이름의 특별한 여성을 만났다."
 
 # game/code/recap.rpy:457
 translate korean d08s00_week1synopsis_821d0429:
@@ -752,13 +752,13 @@ translate korean d08s00_week1synopsis_a9648965:
 translate korean d08s00_week1synopsis_9600fb72:
 
     # "During a walk together, Lyssa and [mcname] came together in an alley."
-    "함께 걷던 중, 리사와 [mcname] 영은 골목으로 함께 가, 같이 가게 되었다."
+    "함께 걷던 중, 리사와 [mcname] 영은 골목에서 같이 가 버렸다."
 
 # game/code/recap.rpy:468
 translate korean d08s00_week1synopsis_cfbb9651:
 
     # "During a walk together, Lyssa pulled [mcname] into an alley for some fun."
-    "함께 걷던 중, 리사는 재미를 보기 위해 [mcname] 영은 골목으로 이끌었다."
+    "함께 걷던 중, 리사는 재미를 보려고 [mcname] 영을 골목으로 끌고 갔다."
 
 # game/code/recap.rpy:471
 translate korean d08s00_week1synopsis_8bd42629:
@@ -782,7 +782,7 @@ translate korean d08s00_week1synopsis_e5f510cd:
 translate korean d08s00_week1synopsis_b9dc0240:
 
     # "Whether it was guilt from her argument with AmRose or lingering effects from their mystical experience, Maria interrupted [mcname] in the bathroom with an unusual offer."
-    "앰로즈와의 말다툼으로 죄책감을 느꼈기 때문인지 아니면 파티에서 체험한 신비로운 경험의 지체 효과 때문인지, 마리아는 화장실에 있는 [mcname] 영을 가로막고 특이한 제안을 했다."
+    "앰로즈와의 말다툼으로 죄책감을 느꼈기 때문인지, 아니면 파티에서 겪은 신비로운 경험의 여운 때문인지, 마리아는 화장실에 있는 [mcname] 영을 가로막고 특이한 제안을 했다."
 
 # game/code/recap.rpy:485
 translate korean d08s00_week1synopsis_ecb0369f:
@@ -800,7 +800,7 @@ translate korean d08s00_week1synopsis_a8958900:
 translate korean d08s00_week1synopsis_0f8233ca:
 
     # "In order to get Polly and Nora together, [mcname] had to come up with a creative redefinition of a blind date."
-    "폴리와 노리가 함께할 수 있도록, [mcname] 영은 양자가 얼굴도 모르는 상태로 만나는 소개팅이라는 개념을 창의적으로 재정의했다."
+    "폴리와 노라가 함께할 수 있도록, [mcname] 영은 서로 얼굴도 모른 채 만나는 소개팅이라는 개념을 창의적으로 재정의했다."
 
 # game/code/recap.rpy:498
 translate korean d08s00_week1synopsis_51e67c51:
@@ -848,7 +848,7 @@ translate korean d08s00_week1synopsis_56ca8129:
 translate korean d08s00_week1synopsis_5e6afc40:
 
     # "Wednesday morning, [mcname] was surprised by a half-naked woman next to his bed."
-    "수요일 아침, [mcname] 영은 침대에 반라의 여성이 있는 걸 보고 놀랐다."
+    "수요일 아침, [mcname] 영은 침대 옆에 반라의 여자가 있는 걸 보고 놀랐다."
 
 # game/code/recap.rpy:528
 translate korean d08s00_week1synopsis_83f2da96:
@@ -866,13 +866,13 @@ translate korean d08s00_week1synopsis_4150d943:
 translate korean d08s00_week1synopsis_4416f062:
 
     # "By Friday night, there was clearly something more than just friendship between them."
-    "금요일 저녁에 있었던 일은 분명히 둘 사이에 우정 이상의 무언가 있다는 걸 보여 주었다."
+    "금요일 저녁에 있었던 일은 분명히 둘 사이에 우정 이상의 무언가가 있다는 걸 보여 주었다."
 
 # game/code/recap.rpy:537
 translate korean d08s00_week1synopsis_f6053844:
 
     # "Saturday morning was an especially close time for them together."
-    "토요일 아침은 둘은 특별히 가까운 시간을 함께 보냈다."
+    "토요일 아침, 둘은 특별히 가까운 시간을 함께 보냈다."
 
 # game/code/recap.rpy:540
 translate korean d08s00_week1synopsis_0aa7f63f:
@@ -890,7 +890,7 @@ translate korean d08s00_week1synopsis_f6e01cf2:
 translate korean d08s00_week1synopsis_59e35c21:
 
     # "Dahlia has been very clear about her role as a dominatrix."
-    "달리아는 여왕님으로서 자신의 역할에 매우 투철하다."
+    "달리아는 자신이 여왕님이라는 걸 줄곧 분명히 해 왔다."
 
 # game/code/recap.rpy:550
 translate korean d08s00_week1synopsis_6671579e:
@@ -920,13 +920,13 @@ translate korean d08s00_week1synopsis_aa846a87:
 translate korean d08s00_week1synopsis_4023103c:
 
     # "Searching in vain for a way to earn points, [mcname] met a rather unusual woman in the park."
-    "점수 버는 방법이 허사로 돌아가고, [mcname] 영은 공원에서 꽤 특이한 여성을 만났다."
+    "점수를 벌 방법을 찾아 헛되이 헤매던 [mcname] 영은 공원에서 꽤 특이한 여자를 만났다."
 
 # game/code/recap.rpy:570
 translate korean d08s00_week1synopsis_364aed1d:
 
     # "During the Secret Santa Event at Min's Party, Jessie received cunnilingus for the very first time."
-    "민네 집에서 있던 파티에서 비밀 산타 행사에 참가하던 중, 제시는 난생처음으로 컨닐링거스를 받았다."
+    "민의 집에서 열린 파티의 시크릿 산타 행사에서, 제시는 난생처음으로 컨닐링거스를 받았다."
 
 # game/code/recap.rpy:572
 translate korean d08s00_week1synopsis_7474a2fd:
