@@ -122,7 +122,7 @@ translate korean d09s01_df8f884d:
 translate korean d09s01_c9e46179:
 
     # mct "That was hot."
-    mct "핫한데."
+    mct "야한데."
 
 # game/code/d09/d09s01.rpy:61
 translate korean d09s01_428e0f7d:
