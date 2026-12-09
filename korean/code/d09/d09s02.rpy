@@ -884,7 +884,7 @@ translate korean d09s02_luggage_dc175690:
 translate korean d09s02_luggage_234b953a:
 
     # sb "{i}You{/i}, have to pull a little prank on a hot M.I.L.F for me, and I have just the one in mind."
-    sb "{i}넌{/i}, 날 위해서 핫한 밀프한테 작은 장난 하나 해 줘야겠어. 점찍어 둔 사람이 하나 있거든."
+    sb "{i}넌{/i}, 날 위해서 섹시한 밀프한테 작은 장난 하나 해 줘야겠어. 점찍어 둔 사람이 하나 있거든."
 
 # game/code/d09/d09s02.rpy:447
 translate korean d09s02_luggage_0aa8076c:
