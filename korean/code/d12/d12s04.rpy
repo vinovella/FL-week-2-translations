@@ -2,19 +2,19 @@
 translate korean d12s04_29002f0b:
 
     # mct "On one side I need to add more fucks to the count..."
-    mct "숫자를 더 채워야 해서 온 거긴 하지만..."
+    mct "머릿수를 더 채워야 하긴 하지만..."
 
 # game/code/d12/d12s04.rpy:34
 translate korean d12s04_8cc9a922:
 
     # mct "But on the other side, I'd want to see Lyssa even if Fetish Loctator wasn't challenging me."
-    mct "페티시 로케이터 도전 때문이 아니라도, 리사는 보고 싶으니까."
+    mct "페티시 로케이터 도전 때문이 아니었다고 하더라도, 리사는 보고 싶었을 테니까."
 
 # game/code/d12/d12s04.rpy:36
 translate korean d12s04_6e45bc8b:
 
     # mct "But on the other side, I want to see Lyssa even if Fetish Locator wasn't pressuring me..."
-    mct "페티시 로케이터 때문에 압박 받아서 그런 게 아니라도, 리사는 보고 싶으니까..."
+    mct "페티시 로케이터 건으로 압박 받지 않았어도, 리사는 보고 싶으니까..."
 
 # game/code/d12/d12s04.rpy:51
 translate korean d12s04_e0d23727:
@@ -56,7 +56,7 @@ translate korean d12s04_4f0b94ab:
 translate korean d12s04_b8c1163a:
 
     # op "N—no, Ms. Harris went to meet with a client."
-    op "아—아뇨, 해리스 선생님은 고객 만나러 가셨어요."
+    op "아, 아뇨. 해리스 선생님은 의뢰인 만나러 가셨어요."
 
 # game/code/d12/d12s04.rpy:74
 translate korean d12s04_abd362e3:
@@ -68,13 +68,13 @@ translate korean d12s04_abd362e3:
 translate korean d12s04_65ada01a:
 
     # op "No, it shouldn't."
-    op "아뇨, 그렇게 오래 걸리진 않을 거에요."
+    op "아뇨, 그렇게 오래 걸리진 않을 거예요."
 
 # game/code/d12/d12s04.rpy:80
 translate korean d12s04_e1decfed:
 
     # mc "Great. Would you mind if I just hang around here until she comes back then?"
-    mc "훌륭하네. 리사 올 때까지 여기에서 기다려도 괜찮을까?"
+    mc "잘됐네. 리사 올 때까지 여기에서 기다려도 괜찮을까?"
 
 # game/code/d12/d12s04.rpy:83
 translate korean d12s04_f7dd415a:
@@ -128,19 +128,19 @@ translate korean d12s04_5781d052:
 translate korean d12s04_d0c14367:
 
     # mc "No need. Keep it. {w}I might be throwing a party in a couple of days as well."
-    mc "안 줘도 돼. 가져. {w}이틀 뒤에 파티를 열 생각이거든."
+    mc "안 줘도 돼. 가져. {w}며칠 뒤에 파티를 열 생각이거든."
 
 # game/code/d12/d12s04.rpy:118
 translate korean d12s04_268e659a:
 
     # mc "You can use it again then. Or just keep it as a souvenir."
-    mc "그때 써도 돼. 아니면 기념품으로 가지고 있어도 돼고."
+    mc "그때 또 써도 되고. 아니면 그냥 기념품으로 가지고 있어도 되고."
 
 # game/code/d12/d12s04.rpy:119
 translate korean d12s04_46b189b4:
 
     # mc "Either way, no need to bother."
-    mc "어떻게 하든, 마음 졸일 필요 없어."
+    mc "어느 쪽이든, 신경 쓸 거 없어."
 
 # game/code/d12/d12s04.rpy:122
 translate korean d12s04_ab47abab:
@@ -152,7 +152,7 @@ translate korean d12s04_ab47abab:
 translate korean d12s04_31a63ef0:
 
     # op "But I doubt I'll be able to go to your party. I barely scraped by for the last one, I won't be able to afford it, sadly."
-    op "형 파티에 갈 수 있을진 모르겠네요. 지난번 파티 때문에 점수를 거의 다 섰거든요. 아쉽지만 파티 입장권 살 수가 없을 것 같아요."
+    op "형 파티에 갈 수 있을진 모르겠네요. 지난번 파티도 점수를 겨우 맞춰서 들어갔거든요. 아쉽지만 이번엔 감당이 안 될 것 같아요."
 
 # game/code/d12/d12s04.rpy:126
 translate korean d12s04_96d1838e:
@@ -170,7 +170,7 @@ translate korean d12s04_dccf2bbf:
 translate korean d12s04_b482ed28:
 
     # op "That sounds nice! Maybe I'll drop by then. Well..."
-    op "멋지네요! 그러면 들릴 수 있을 거 같아요. 흠..."
+    op "좋네요! 그러면 한번 들를 수 있을 것 같아요. 흠..."
 
 # game/code/d12/d12s04.rpy:133
 translate korean d12s04_bfdba55d:
@@ -230,7 +230,7 @@ translate korean d12s04_991a5a6e:
 translate korean d12s04_035a7bb6:
 
     # mc "That fucking sucks. I'm so sorry."
-    mc "그거 존나게 좆 같겠다. 정말 유감이야."
+    mc "그거 존나 좆같겠다. 진짜 안됐네."
 
 # game/code/d12/d12s04.rpy:160
 translate korean d12s04_ff5f36b2:
@@ -278,7 +278,7 @@ translate korean d12s04_6ce94777:
 translate korean d12s04_8029ce43:
 
     # op "Ms. Harris usually never has people in her office like that without an appointment or something and there wasn't any that day, so I thought that nobody would be there, so I—"
-    op "해리스 선생님은 예약 같은 일이 없으면 본인 사무실에 사람을 들이지 않으세요. 그날은 예약도 없어서, 사람이 있을 거라는 생각도 못했죠. 그래서-"
+    op "해리스 선생님은 예약 같은 일이 없으면 본인 사무실에 사람을 들이지 않으세요. 그날은 예약도 없어서, 사람이 있을 거라는 생각도 못 했죠. 그래서—"
 
 # game/code/d12/d12s04.rpy:188
 translate korean d12s04_2cf52e98:
@@ -320,7 +320,7 @@ translate korean replay_d12s04_8eebb84b:
 translate korean replay_d12s04_f874a4ed:
 
     # mh "Oh, [mcname]! I wanted to talk to you actually, I saw you—"
-    mh "아, [mcname]! 사실 당신이랑 이야기하고 싶었어, 법정에서—"
+    mh "아, [mcname]! 안 그래도 당신이랑 얘기하고 싶었어, 법정에서—"
 
 # game/code/d12/d12s04.rpy:228
 translate korean replay_d12s04_a082fb00:
@@ -338,7 +338,7 @@ translate korean replay_d12s04_98f67cdc:
 translate korean replay_d12s04_eaa95fad:
 
     # mc "I wanted to come see you, but had some stuff I need to clear up with the judge."
-    mc "널 보고 싶어서 왔는데, 판사님이랑 해결해야 하는 일이 있어서."
+    mc "널 보고 싶어서 왔는데, 마침 판사님이랑 해결해야 하는 일이 생겼거든."
 
 # game/code/d12/d12s04.rpy:237
 translate korean replay_d12s04_4eaa0254:
@@ -356,7 +356,7 @@ translate korean replay_d12s04_928b0ded:
 translate korean replay_d12s04_ca26d0bf:
 
     # mc "I know her from a bit back. Don't worry about it."
-    mc "판사님이랑 얼마 전에 알게 된 사이가 됐는데. 걱정할 만한 일은 아냐."
+    mc "예전부터 좀 아는 사이야. 신경 쓸 거 없어."
 
 # game/code/d12/d12s04.rpy:245
 translate korean replay_d12s04_faf75cbc:
@@ -404,19 +404,19 @@ translate korean replay_d12s04_98df75d3:
 translate korean replay_d12s04_1e53b24c:
 
     # mh "I hate surprises..."
-    mh "난 감짝 놀라는 거 싫어해..."
+    mh "난 깜짝 놀라는 거 싫어해..."
 
 # game/code/d12/d12s04.rpy:274
 translate korean replay_d12s04_195b8108:
 
     # mc "Interesting thing for a woman with the biggest surprise around to say."
-    mc "가장 큰 감짝 선물을 가지고 있는 여자가 그런 말을 하니까 흥미로운 걸."
+    mc "세상에서 제일 큰 깜짝 선물을 달고 있는 여자가 할 말은 아닌 것 같은데."
 
 # game/code/d12/d12s04.rpy:277
 translate korean replay_d12s04_a757acf5:
 
     # mh "I can make exceptions."
-    mh "난 예외로 할게."
+    mh "예외는 둘 수 있지."
 
 # game/code/d12/d12s04.rpy:278
 translate korean replay_d12s04_364099a4:
@@ -434,7 +434,7 @@ translate korean replay_d12s04_fe7c12c5:
 translate korean replay_d12s04_2bb79aeb:
 
     # mh "Mostly just wrangling clients and dealing with paperwork. {w}It's not all sexy trials."
-    mh "대개는 고객 상대, 서류 작업을 하면서 지내. {w}항상 섹시한 재판이 있지는 않으니까."
+    mh "대개는 의뢰인 상대, 서류 작업을 하면서 지내. {w}항상 섹시한 재판이 있지는 않으니까."
 
 # game/code/d12/d12s04.rpy:287
 translate korean replay_d12s04_70f69f38:
@@ -446,7 +446,7 @@ translate korean replay_d12s04_70f69f38:
 translate korean replay_d12s04_e815ffca:
 
     # mh "Hm? Oh, a client left it. Bit of a klutz, that one."
-    mh "음? 아, 고객이 남기고 갔어. 좀 칠칠하지 못한 물건이야."
+    mh "음? 아, 의뢰인이 두고 갔어. 좀 덜렁대는 사람이거든."
 
 # game/code/d12/d12s04.rpy:291
 translate korean replay_d12s04_e26c64f9:
@@ -470,19 +470,19 @@ translate korean replay_d12s04_6f4fbfa6:
 translate korean replay_d12s04_5e01d4cd:
 
     # mc "Should I?"
-    mc "그렇다면?"
+    mc "봐야 되는 거야?"
 
 # game/code/d12/d12s04.rpy:301
 translate korean replay_d12s04_c523212d:
 
     # mh "Ok, I can show you, but you need to turn around."
-    mh "좋아, 보여 줄게. 그치만 뒤돌아서 있어야 돼."
+    mh "됐어, 보여 줄게. 그치만 뒤돌아서 있어야 돼."
 
 # game/code/d12/d12s04.rpy:304
 translate korean replay_d12s04_d98b542a:
 
     # mc "I don't want to let my eyes away from you."
-    mc "너한테 눈을 떼고 싶지 않은 걸."
+    mc "너한테 눈을 떼고 싶지 않은데."
 
 # game/code/d12/d12s04.rpy:307
 translate korean replay_d12s04_9faaf05e:
@@ -506,7 +506,7 @@ translate korean replay_d12s04_5d8ff88c:
 translate korean replay_d12s04_de075a12:
 
     # mc "I'm curious now!"
-    mc "더 기다리고 있어야 돼? 나 궁금한데!"
+    mc "이제 궁금해 죽겠는데!"
 
 # game/code/d12/d12s04.rpy:349
 translate korean replay_d12s04_ec2c1a86:
@@ -530,7 +530,7 @@ translate korean replay_d12s04_000d2c87:
 translate korean replay_d12s04_1101e19a:
 
     # mh "Don't you know it's rude to ogle?"
-    mh "곁눈질하는 건 무례한 행동이라는 걸 모르고 계셨습니까?"
+    mh "그렇게 빤히 쳐다보는 건 무례한 행동이라는 걸 모르십니까?"
 
 # game/code/d12/d12s04.rpy:373
 translate korean replay_d12s04_d14ad436:
@@ -548,13 +548,13 @@ translate korean replay_d12s04_e1eaa9a1:
 translate korean replay_d12s04_ba6c8fe5:
 
     # mh "You will treat an officer of the law with the due respect she deserves, am I clear?"
-    mh "본관에게 응당의 존경을 표하시길 바랍니다. 분명히 이해하셨습니까?"
+    mh "법 집행관에게 응당한 존경을 표하도록 하십시오. 분명히 이해했습니까?"
 
 # game/code/d12/d12s04.rpy:383
 translate korean replay_d12s04_db0b6b56:
 
     # mc "Crystal."
-    mc "아주 분명히 이해했습니다."
+    mc "아주 분명히."
 
 # game/code/d12/d12s04.rpy:386
 translate korean replay_d12s04_779a5d82:
@@ -578,7 +578,7 @@ translate korean replay_d12s04_fd6c0c10:
 translate korean replay_d12s04_32058d6e:
 
     # mc "I was curious about the hot lawyer that went in here. But sadly she seems to be gone."
-    mc "여기로 들어간 핫 한 변호사에게 관심이 있어서 말입니다. 그치만 아쉽게도 바로 나간 모양이네요."
+    mc "여기로 들어간 핫한 변호사에게 관심이 있어서 말입니다. 그치만 아쉽게도 바로 나간 모양이네요."
 
 # game/code/d12/d12s04.rpy:397
 translate korean replay_d12s04_fa4f09e4:
@@ -614,7 +614,7 @@ translate korean replay_d12s04_9127b577:
 translate korean replay_d12s04_d84e7638:
 
     # mc "Oh, please. Be as thorough as you like."
-    mc "오, 부탁 드립니다. 경관님. 제발 원하시는 만큼 철저하게 제 몸을 수색해 주세요."
+    mc "오, 부탁드립니다. 경관님. 제발 원하시는 만큼 철저하게 제 몸을 수색해 주세요."
 
 # game/code/d12/d12s04.rpy:415
 translate korean replay_d12s04_e27e2b38:
@@ -662,13 +662,13 @@ translate korean replay_d12s04_3965615f:
 translate korean replay_d12s04_36fbe518:
 
     # mh "How do people do this? I sound ridiculous."
-    mh "사람들이 어떻게 역할극을 하는 거람? 엉터리 같이 들리네."
+    mh "사람들은 이런 걸 어떻게 하는 거람? 내가 들어도 엉터리 같이 들리네."
 
 # game/code/d12/d12s04.rpy:435
 translate korean replay_d12s04_90015525:
 
     # mc "You don't...maybe a little. But it's still really hot."
-    mc "거창하게... 할 필욘 없어. 정말 핫 하던 걸."
+    mc "안 그래... 조금은 그럴지도. 그래도 진짜 핫한걸."
 
 # game/code/d12/d12s04.rpy:438
 translate korean replay_d12s04_72bcffeb:
@@ -740,7 +740,7 @@ translate korean d12s04_mhmc_69_2e0c896f:
 translate korean d12s04_mhmc_69_5dc56ff4:
 
     # mh "You didn't have to do that, y'know.{w} Let's do something different."
-    mh "이렇게 안 해도 돼, 알지. {w} 다른 걸 하자."
+    mh "그렇게까지 안 해도 되는데.{w} 다른 걸 하자."
 
 # game/code/d12/d12s04.rpy:614
 translate korean d12s04_mhmc_hj_762ea443:
@@ -854,7 +854,7 @@ translate korean d12s04_end_d4a8f7ee:
 translate korean d12s04_end_cc09cb78:
 
     # mh "I know. I wish we could have some time for ourselves again."
-    mh "잘 기억해 둘게. 우리만의 시간을 보내면 좋을 텐데."
+    mh "알아. 우리끼리 보낼 시간이 더 있으면 좋을 텐데."
 
 # game/code/d12/d12s04.rpy:753
 translate korean d12s04_end_a2671411:
