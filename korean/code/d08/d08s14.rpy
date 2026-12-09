@@ -890,7 +890,7 @@ translate korean d08s14_c533e989:
 translate korean d08s14_452e51d3:
 
     # lc "You didn't even know me yet!"
-    lc "그땐 나를 알지도 못했잖아!"
+    lc "그땐 날 알지도 못했잖아!"
 
 # game/code/d08/d08s14.rpy:295
 translate korean d08s14_b11e0ada:
