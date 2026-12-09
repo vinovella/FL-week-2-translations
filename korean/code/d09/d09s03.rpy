@@ -554,7 +554,7 @@ translate korean replay_d09s03_d7fc0734:
 translate korean replay_d09s03_1b4faa7d:
 
     # mct "Fuck... It is a blitz challenge and I even missed what the task is!"
-    mct "씨발... 신속 도전인데, 과제가 뭔지도 못 봤잖아!"
+    mct "씨발... 신속 도전인데, 과제가 뭔지도 못봤잖아!"
 
 # game/code/d09/d09s03.rpy:326
 translate korean replay_d09s03_84204b43:
