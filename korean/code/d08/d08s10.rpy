@@ -560,7 +560,7 @@ translate korean d08s10_03a5a0dc:
 translate korean d08s10_d410c681:
 
     # mc "Well, that was unexpected."
-    mc "음, 이건 생각도 못했는데."
+    mc "음, 이건 생각도 못 했는데."
 
 # game/code/d08/d08s10.rpy:228
 translate korean d08s10_64e139b1:
@@ -638,7 +638,7 @@ translate korean d08s10_ea79db31:
 translate korean d08s10_fb8de466:
 
     # mc "Oh good. Just the essentials?"
-    mc "오, 잘 됐네. 생필품만 살 거야?"
+    mc "오, 잘됐네. 생필품만 살 거야?"
 
 # game/code/d08/d08s10.rpy:249
 translate korean d08s10_436e30c4:
