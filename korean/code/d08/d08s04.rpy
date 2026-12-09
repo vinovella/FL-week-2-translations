@@ -20,7 +20,7 @@ translate korean d08s04_947e6559:
 translate korean d08s04_8a677757:
 
     # mct "On one side it is good to get points... But on the other side it is more and more creepy..."
-    mct "점수를 딴 건 좋긴 한데... 이거 점점 더 께름칙한 기분이 드는 걸..."
+    mct "점수를 딴 건 좋긴 한데... 이거 점점 더 께름칙한 기분이 드는걸..."
 
 # game/code/d08/d08s04.rpy:50
 translate korean d08s04_292fdcff:
