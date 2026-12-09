@@ -272,7 +272,7 @@ translate korean replay_d09s04_8025d5a5:
 translate korean replay_d09s04_d08db075:
 
     # vw "Really now? Good for you. I swear, less and less kids these days even know how to cook. It's all ramen and whatnot. That stuff's really bad for you know. I read about it somewhere."
-    vw "정말로? 잘 됐네. 요리하는 방법을 아는 애들이 갈수록 적어진다니까. 전부 라면인가 뭔가 말고는 먹는 게 없다더라구. 어디선가 읽었는데, 그런 음식은 건강에 정말 안 좋다고 하더라. 알지."
+    vw "정말로? 잘됐네. 요리하는 방법을 아는 애들이 갈수록 적어진다니까. 전부 라면인가 뭔가 말고는 먹는 게 없다더라. 어디선가 읽었는데, 그런 음식은 건강에 정말 안 좋다고 하더라. 알지."
 
 # game/code/d09/d09s04.rpy:152
 translate korean replay_d09s04_89211be3:
