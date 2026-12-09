@@ -26,7 +26,7 @@ translate korean d14s07_2f8a83e0:
 translate korean d14s07_bd93f35a:
 
     # mct "She thinks she's blackmailing me, but doesn't realize that Lydia already knows everything."
-    mct "자기가 날 협박한다고 생각하네. 리디아가 벌써 전부 알고 있는 줄로 모르고 말이야."
+    mct "자기가 날 협박하고 있다고 생각하나 보네. 리디아가 벌써 다 알고 있는 줄도 모르고 말이야."
 
 # game/code/d14/d14s07.rpy:85
 translate korean d14s07_2f08bfec:
@@ -44,7 +44,7 @@ translate korean d14s07_2eab1db4:
 translate korean d14s07_bdc417e9:
 
     # cl "You guessed it. I hope you don't mind fucking my ass while all these horsies watch."
-    cl "바로 맞췄네. 이 말들이 보고 있어도 내 엉덩이를 박는 덴 문제 없길 바라."
+    cl "바로 맞혔네. 이 말들이 다 보고 있어도 내 엉덩이에 박는 덴 문제없길 바라."
 
 # game/code/d14/d14s07.rpy:98
 translate korean d14s07_3138e880:
@@ -74,7 +74,7 @@ translate korean d14s07_32d4c176:
 translate korean d14s07_a9cde72e:
 
     # cl "Kiss me like you are pretending to mean it. Get into character!"
-    cl "진심으로 원하는 것처럼 나한테 입을 맞추란 말야. 배역에 몰입하라고!"
+    cl "진심으로 원하는 것처럼 나한테 입을 맞추란 말이야. 배역에 몰입하라고!"
 
 # game/code/d14/d14s07.rpy:110
 translate korean d14s07_fedd3d61:
@@ -86,7 +86,7 @@ translate korean d14s07_fedd3d61:
 translate korean d14s07_61849897:
 
     # cl "(sigh) I'm just a poor Southern Belle who struggled to keep our family farm together during the War..."
-    cl "(한숨) 난 불쌍한 남부 미녀야. 전쟁 중인 지금 가족의 농장을 지키기 위해 노력하고 있어..."
+    cl "(한숨) 난 가련한 남부 아가씨야. 전쟁 내내 우리 집안 농장을 지키려고 애썼지..."
 
 # game/code/d14/d14s07.rpy:117
 translate korean d14s07_60fbabef:
@@ -98,7 +98,7 @@ translate korean d14s07_60fbabef:
 translate korean d14s07_8edda649:
 
     # cl "He died badly in prison at Point Lookout, but you managed to survive - by eating him and some of the other prisoners."
-    cl "남편은 포인트 룩아웃에 위치한 수용소에서 비참하게 죽었지만, 넌 간신히 살아남았어. 남편과 다른 죄수의 살을 먹고서 말야."
+    cl "남편은 포인트 룩아웃에 위치한 수용소에서 비참하게 죽었지만, 넌 간신히 살아남았어. 남편과 다른 죄수의 살을 먹고서 말이지."
 
 # game/code/d14/d14s07.rpy:121
 translate korean d14s07_c5bceaae:
@@ -122,19 +122,19 @@ translate korean d14s07_a064c830:
 translate korean d14s07_b95aa2d3:
 
     # cl "I've started to suspect that you aren't really him, but fell in love with you the way I never did with him."
-    cl "난 네가 남편이 아니라고 의심을 하기 시작하지만, 남편과 다른 방식으로 너와 사랑에 빠져."
+    cl "난 네가 진짜 남편이 아니라고 의심하기 시작하지만, 남편한테는 한 번도 느껴 본 적 없는 사랑에 빠져 버려."
 
 # game/code/d14/d14s07.rpy:129
 translate korean d14s07_7c1e88dd:
 
     # mc "And then we have sex?"
-    mc "그리고 나서 우리는 섹스를 한다?"
+    mc "그러고 나서 우리는 섹스를 한다?"
 
 # game/code/d14/d14s07.rpy:133
 translate korean d14s07_21911d70:
 
     # cl "Yes, and then we make love here, and you creampie my ass on Lydia's bed."
-    cl "맞아, 그렇게 우리는 여기서 사랑을 나누고, 넌 내 엉덩이에 정액이 흘러 나오도록 싸는 거야."
+    cl "맞아, 그렇게 우리는 여기서 사랑을 나누고, 넌 리디아 침대 위에서 내 엉덩이 깊숙이 싸는 거야."
 
 # game/code/d14/d14s07.rpy:135
 translate korean d14s07_e9221216:
@@ -152,7 +152,7 @@ translate korean d14s07_73be9781:
 translate korean d14s07_35a7e49f:
 
     # cl "You spent the past two years in prison. Figure it out."
-    cl "넌 지난 이 년을 수용소에서 보냈어. 알아 둬."
+    cl "넌 지난 이 년을 수용소에서 보냈잖아. 그럼 알 만하지?"
 
 # game/code/d14/d14s07.rpy:143
 translate korean d14s07_7cf86316:
@@ -164,25 +164,25 @@ translate korean d14s07_7cf86316:
 translate korean d14s07_2b47561e:
 
     # cl "When you cum, I want you to pump your seed deep into my ass. Really get up in there, okay?"
-    cl "쌀 땐, 내 엉덩이 깊숙이 네 씨앗을 뿌리길 바라. 진짜 깊숙이 집어 넣으라고, 알겠지?"
+    cl "쌀 땐, 내 엉덩이 깊숙이 네 씨앗을 뿌리길 바라. 진짜 깊숙이 집어넣으라고, 알겠지?"
 
 # game/code/d14/d14s07.rpy:149
 translate korean d14s07_36253818:
 
     # mct "This bitch is insane... {w}I might just change the script on her."
-    mct "이년은 미쳤어... {w}얘한테 맞게 각본을 수정할 수도 있겠는데."
+    mct "이년 완전 미쳤네... {w}각본을 내 맘대로 바꿔 버릴까."
 
 # game/code/d14/d14s07.rpy:151
 translate korean d14s07_855e7486:
 
     # mct "Cynthia is kinda nuts... {w}I might as well do as she suggests."
-    mct "신시아는 좀 정신이 이상하긴 하지... {w}시킨대로 하는 게 좋을 거 같아."
+    mct "신시아는 좀 정신이 이상하긴 하지... {w}시킨 대로 하는 게 좋을 거 같아."
 
 # game/code/d14/d14s07.rpy:153
 translate korean d14s07_4ff7a5f9:
 
     # mc "Darlin', you don't know how hard it has been to be away from you all those years."
-    mc "여보, 그동안 당신과 떨어져 지내느라 내가 얼마나 힘들었는지 모르겠구려."
+    mc "여보, 그동안 당신과 떨어져 지내느라 내가 얼마나 힘들었는지 당신은 모를 거요."
 
 # game/code/d14/d14s07.rpy:156
 translate korean d14s07_e026bf22:
@@ -230,7 +230,7 @@ translate korean d14s07_66dea8f8:
 translate korean d14s07_72113990:
 
     # cl "Oh, you brute! {w}Prison life hasn't changed you at all."
-    cl "아, 이 무정한 이! {w}수용소마저도 당신을 바꾸진 못했네요."
+    cl "아, 이 짐승 같은 사람! {w}수용소도 당신을 바꾸진 못했네요."
 
 # game/code/d14/d14s07.rpy:191
 translate korean d14s07_984c4544:
@@ -266,13 +266,13 @@ translate korean d14s07_4f6a24ba:
 translate korean d14s07_b8626c29:
 
     # cl "The horrible things you must have done to satisfy your lust..."
-    cl "당신의 욕정을 채우기 위해 나한테 한 모든 끔찍한 짓..."
+    cl "욕정을 채우려고 그 안에서 저질렀을 온갖 끔찍한 짓들..."
 
 # game/code/d14/d14s07.rpy:203
 translate korean d14s07_de484faf:
 
     # cl "...and the horrible orders you must have followed just to survive."
-    cl "... 그리고 그저 살기 위해 제가 따라야만 했던 당신의 끔찍한 명령 모두."
+    cl "...그리고 살아남으려고 따라야 했을 끔찍한 명령들까지."
 
 # game/code/d14/d14s07.rpy:206
 translate korean d14s07_99a1853d:
@@ -314,7 +314,7 @@ translate korean d14s07_c11e91c2:
 translate korean d14s07_6ebf2cb8:
 
     # cl "That's it - eat my dirtbox you lout!"
-    cl "그거야. 촌놈 내 더러운 상자를 먹는 거다!"
+    cl "그거야. 내 더러운 구멍을 먹어, 이 촌놈아!"
 
 # game/code/d14/d14s07.rpy:242
 translate korean d14s07_b3d68edc:
@@ -332,7 +332,7 @@ translate korean d14s07_33db25c5:
 translate korean d14s07_2a663c50:
 
     # mc "Okay. However you want it."
-    mc "알겠습니다. 간수 님이 원하는 거라면 뭐든지."
+    mc "알겠습니다. 마님이 원하는 거라면 뭐든지."
 
 # game/code/d14/d14s07.rpy:254
 translate korean d14s07_c8956a7d:
@@ -350,7 +350,7 @@ translate korean d14s07_ccb9c958:
 translate korean d14s07_b26631bb:
 
     # cl "Oh my... {w}You don't mean... {w}You wouldn't!"
-    cl "오 세상에... {w}설마... {w}그럴리가!"
+    cl "오 세상에... {w}설마... {w}그럴 리가!"
 
 # game/code/d14/d14s07.rpy:269
 translate korean d14s07_b4358d48:
@@ -404,7 +404,7 @@ translate korean d14s07_f891467d:
 translate korean d14s07_f8b339e9:
 
     # cl "More! More!! FILL MY DIRTY HOLES!!!"
-    cl "더! 더!! 제 더라운 구멍을 채워 주세요!!!"
+    cl "더! 더!! 제 더러운 구멍을 채워 주세요!!!"
 
 # game/code/d14/d14s07.rpy:305
 translate korean d14s07_8bdecef8:
@@ -440,7 +440,7 @@ translate korean d14s07_82074e7c:
 translate korean d14s07_c9555599:
 
     # cl "Do it! {w}Fuck my nasty cunt with your shit dick!!"
-    cl "해 버려요! {w}제 문란한 씹을 좆 같은 좆으로 박아 버려요!!"
+    cl "해 버려요! {w}제 더러운 씹을 똥 묻은 좆으로 박아 버려요!!"
 
 # game/code/d14/d14s07.rpy:333
 translate korean d14s07_ass_cfbdfc38:
@@ -464,13 +464,13 @@ translate korean d14s07_ass_ebef607d:
 translate korean d14s07_ass_76ccc9b3:
 
     # cl "Yes!! {w}Thrust your manhood deep into my womanly butthole!!"
-    cl "그래요!! {w}지아비의 남성다움을 제 여성적인 뒷 구멍에 쑤셔 넣어요!!"
+    cl "그래요!! {w}지아비의 남성다움을 제 여성적인 뒷구멍에 쑤셔 넣어요!!"
 
 # game/code/d14/d14s07.rpy:352
 translate korean d14s07_ass_ab0a0722:
 
     # cl "Yes!!! {w}Burnish my coppermine with your birch cane of unholy lovemaking!!!"
-    cl "그렇게!!! {w}부정한 사랑의 자작나무 막대로 제 구리 광맥에 윤을 내는 거에요!!!"
+    cl "그렇게!!! {w}부정한 사랑의 자작나무 막대로 제 구리 광맥에 윤을 내는 거예요!!!"
 
 # game/code/d14/d14s07.rpy:361
 translate korean d14s07_ass_c75daa09:
@@ -500,7 +500,7 @@ translate korean d14s07_pussy_8af3061a:
 translate korean d14s07_pussy_f262f870:
 
     # cl "You knew I had my virginity renewed!!!"
-    cl "내 처녀가 회복되었다는 거 알면서!!!"
+    cl "내 처녀성이 회복되었다는 거 알면서!!!"
 
 # game/code/d14/d14s07.rpy:387
 translate korean d14s07_pussy_da9b733f:
@@ -524,7 +524,7 @@ translate korean d14s07_pussy_02690b1c:
 translate korean d14s07_pussy_ead207b6:
 
     # cl "Yes! {w}Plow the weeds and flowers from my holy field!!"
-    cl "좋아요! {w}제 성스런 밭에서 잡초와 꽃을 엎어 버려요!!"
+    cl "좋아요! {w}제 성스러운 밭에서 잡초와 꽃을 엎어 버려요!!"
 
 # game/code/d14/d14s07.rpy:402
 translate korean d14s07_pussy_ebd4da4c:
@@ -536,7 +536,7 @@ translate korean d14s07_pussy_ebd4da4c:
 translate korean d14s07_pussy_a8c561f8:
 
     # cl "Yes!!! {w}Burnish my holy vessel with your lovemaking!!!"
-    cl "그렇게!!! {w}사랑의 막대로 성배에 윤을 내는 거에요!!!"
+    cl "그렇게!!! {w}사랑의 막대로 성배에 윤을 내는 거예요!!!"
 
 # game/code/d14/d14s07.rpy:408
 translate korean d14s07_pussy_e054ce99:
@@ -566,7 +566,7 @@ translate korean d14s07_cum_ass_745f32d2:
 translate korean d14s07_cum_ass_b68f7916:
 
     # cl "I'm not a whore - I'm your wife!"
-    cl "전 창녀가 아니라, 당신 아내에요!"
+    cl "전 창녀가 아니라, 당신 아내예요!"
 
 # game/code/d14/d14s07.rpy:448
 translate korean d14s07_cum_ass_4125e5e5:
@@ -578,7 +578,7 @@ translate korean d14s07_cum_ass_4125e5e5:
 translate korean d14s07_cum_ass_69cec71e:
 
     # cl "That works. Well done."
-    cl "그거 괜찮네. 잘 했어."
+    cl "그거 괜찮네. 잘했어."
 
 # game/code/d14/d14s07.rpy:461
 translate korean d14s07_cum_pussy_337b24ce:
@@ -602,13 +602,13 @@ translate korean d14s07_cum_pussy_c4ef5bef:
 translate korean d14s07_cum_pussy_3b090693:
 
     # cl "That's fair. Well done."
-    cl "훌륭해. 잘 했어."
+    cl "그건 인정. 잘했어."
 
 # game/code/d14/d14s07.rpy:480
 translate korean d14s07_cleanup_403d80e6:
 
     # cl "Pick one of Lydia's dresses from her closet and wipe your dick off on it."
-    cl "옷장에서 리디아 옷 하나 골라. 그리고 그걸로 좆 딱고."
+    cl "옷장에서 리디아 드레스 하나 골라. 그리고 그걸로 좆 닦아."
 
 # game/code/d14/d14s07.rpy:482
 translate korean d14s07_cleanup_16e55e56:
@@ -668,7 +668,7 @@ translate korean d14s07_cleanup_47250789:
 translate korean d14s07_cleanup_843c29d2:
 
     # mc "You're a pretty good fuck."
-    mc "너랑은 꽤 괜찮게 한판했어."
+    mc "너랑은 꽤 괜찮게 한판 했어."
 
 # game/code/d14/d14s07.rpy:506
 translate korean d14s07_cleanup_1af18d84:
@@ -686,13 +686,13 @@ translate korean d14s07_cleanup_487b5a6d:
 translate korean d14s07_cleanup_f9c13b86:
 
     # cl "You bastard! You fucked me!"
-    cl "이 개자식아! 날 따먹은 거잖아!"
+    cl "이 개자식아! 날 갖고 논 거잖아!"
 
 # game/code/d14/d14s07.rpy:519
 translate korean d14s07_cleanup_9b33d7ce:
 
     # mc "And I enjoyed it! Thanks for that."
-    mc "그래 즐거웠어! 고마워."
+    mc "그래, 아주 즐겁게 놀았어! 고마워."
 
 # game/code/d14/d14s07.rpy:522
 translate korean d14s07_cleanup_17f52e23:
@@ -708,7 +708,7 @@ translate korean strings:
 
     # game/code/d14/d14s07.rpy:320
     old "Deflower Her Renewed Virginity"
-    new "회복된 처녀를 갖는다"
+    new "회복된 처녀성을 갖는다"
 
     # game/code/d14/d14s07.rpy:411
     old "Creampie Her Pussy Instead"
@@ -716,5 +716,5 @@ translate korean strings:
 
     # game/code/d14/d14s07.rpy:411
     old "Creampie Her Ass As Requested"
-    new "요청대로 엉덩이 깊숙이 싸서 정액이 흘러나오게 한다 "
+    new "요청대로 엉덩이 깊숙이 싸서 정액이 흘러나오게 한다"
 
