@@ -26,7 +26,7 @@ translate korean d08s11_1ab2fa87:
 translate korean d08s11_4c7c1a22:
 
     # mh "Thank you, your honor."
-    mh "감사합니다, 존경하는 재판장님."
+    mh "감사합니다, 재판장님."
 
 # game/code/d08/d08s11.rpy:25
 translate korean d08s11_cbebb407:
@@ -398,7 +398,7 @@ translate korean d08s11_971b8c8b:
 translate korean d08s11_0a606d2a:
 
     # ceo "But, your honor, she is slandering..."
-    ceo "하지만, 존경하는 판사님, 저를 비방하고..."
+    ceo "하지만, 재판장님, 저를 비방하고..."
 
 # game/code/d08/d08s11.rpy:184
 translate korean d08s11_36f592a7:
@@ -416,7 +416,7 @@ translate korean d08s11_bc5d0075:
 translate korean d08s11_55a9cd99:
 
     # ceo "Yes, your honor."
-    ceo "예, 존경하는 판사님."
+    ceo "예, 재판장님."
 
 # game/code/d08/d08s11.rpy:189
 translate korean d08s11_8f621047:
@@ -428,7 +428,7 @@ translate korean d08s11_8f621047:
 translate korean d08s11_95a64d4a:
 
     # mh "Yes, your honor."
-    mh "알겠습니다. 존경하는 판사님."
+    mh "알겠습니다. 재판장님."
 
 # game/code/d08/d08s11.rpy:194
 translate korean d08s11_23f7d551:
@@ -608,7 +608,7 @@ translate korean d08s11_ff80f819:
 translate korean d08s11_dc2a5618:
 
     # mh "Thank you, your honor. The defense moves for immediate dismissal of all charges..."
-    mh "감사합니다. 존경하는 판사님. 피고 측은 모든 청구를 즉시 기각해 주실 것을 요청합니다..."
+    mh "감사합니다. 재판장님. 피고 측은 모든 청구를 즉시 기각해 주실 것을 요청합니다..."
 
 # game/code/d08/d08s11.rpy:261
 translate korean d08s11_190a7814:
@@ -662,7 +662,7 @@ translate korean d08s11_2e219ace:
 translate korean d08s11_35b0dd06:
 
     # mc "I had no idea that ridicule was legal."
-    mc "조롱이 합법적인 거라곤 생각도 못했네요."
+    mc "조롱이 합법적인 거라곤 생각도 못 했네요."
 
 # game/code/d08/d08s11.rpy:276
 translate korean d08s11_223b23ed:
