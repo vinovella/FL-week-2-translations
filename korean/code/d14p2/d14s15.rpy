@@ -14,13 +14,13 @@ translate korean d14s15_a4b2e09e:
 translate korean d14s15_1e32e515:
 
     # sb "It will be fine."
-    sb "괜찮아 질 거야."
+    sb "괜찮아질 거야."
 
 # game/code/d14p2/d14s15.rpy:24
 translate korean d14s15_49cf4dc7:
 
     # sb "That's the nicest shower I've ever seen. Even the temperature was just perfect."
-    sb "평생 본 샤워기 좋아 가장 좋은 샤워기였네. 온도 조절도 완벽했다니까."
+    sb "내가 본 샤워기 중에 제일 좋은 샤워기였어. 온도 조절도 완벽했다니까."
 
 # game/code/d14p2/d14s15.rpy:27
 translate korean d14s15_7eab97ba:
@@ -32,7 +32,7 @@ translate korean d14s15_7eab97ba:
 translate korean d14s15_3540a5a0:
 
     # sb "You get used to it."
-    sb "익숙해 질 거야."
+    sb "익숙해질 거야."
 
 # game/code/d14p2/d14s15.rpy:34
 translate korean d14s15_be9161c2:
@@ -110,7 +110,7 @@ translate korean d14s15_cf1adef2:
 translate korean d14s15_90dfc847:
 
     # sb "If you ask Dahlia, Daisy, or anyone else who went to school with us you'll get a completely different story about what happened."
-    sb "달리아, 데이지, 우리랑 같은 학교에 다녔던 애들 누구한테 물어 봤어도, 그때 일에 관해선 전혀 다른 이야기를 들었을 거야."
+    sb "달리아든 데이지든, 우리랑 같은 학교 다닌 애들 누구한테 물어봐도 그때 일에 관해선 다 다른 이야기를 들을 거야."
 
 # game/code/d14p2/d14s15.rpy:71
 translate korean d14s15_23359b9d:
@@ -122,7 +122,7 @@ translate korean d14s15_23359b9d:
 translate korean d14s15_46242d8e:
 
     # sb "Not gonna happen. {w}I'm done telling tales out of school."
-    sb "합칠 일 없어. {w}학교랑 작별한 다음엔 이야기하는 건 그만뒀어."
+    sb "그럴 일 없어. {w}남의 뒷얘기 떠드는 건 그만뒀거든."
 
 # game/code/d14p2/d14s15.rpy:77
 translate korean d14s15_73eb8ba1:
@@ -146,19 +146,19 @@ translate korean d14s15_d3d8756e:
 translate korean d14s15_36e71219:
 
     # sb "Oh, speak of the fucking devil..."
-    sb "아, 망할 년의 호랑이도 제 말 하면..."
+    sb "아, 씨발 호랑이도 제 말 하면 온다더니..."
 
 # game/code/d14p2/d14s15.rpy:93
 translate korean d14s15_4a5524f0:
 
     # dw "What is that whore doing here?"
-    dw "저 창녀가 여기서 뭘 한 거야?"
+    dw "저 창녀가 여기서 뭐 하는 거야?"
 
 # game/code/d14p2/d14s15.rpy:96
 translate korean d14s15_8ca70325:
 
     # sb "Hey slut. I'm working."
-    sb "안녕 걸레. 나 일하고 있었어."
+    sb "안녕, 걸레. 나 일하는 중이야."
 
 # game/code/d14p2/d14s15.rpy:99
 translate korean d14s15_719b9541:
@@ -176,13 +176,13 @@ translate korean d14s15_d2eddbde:
 translate korean d14s15_abf0ae2a:
 
     # sb "What the hell is your problem?"
-    sb "망할 넌 뭐가 문제야?"
+    sb "대체 넌 뭐가 문제야?"
 
 # game/code/d14p2/d14s15.rpy:107
 translate korean d14s15_95c30a27:
 
     # dw "Like you don't know."
-    dw "몰라서 물어."
+    dw "몰라서 물어?"
 
 # game/code/d14p2/d14s15.rpy:110
 translate korean d14s15_c348ea0b:
@@ -242,13 +242,13 @@ translate korean d14s15_e052425d:
 translate korean d14s15_a439ee5d:
 
     # dw "You know what kind of person she is. You can't trust that cunt."
-    dw "제가 어떤 사람인지 알 거 아냐. 저런 쌍년은 믿으면 안 돼."
+    dw "쟤가 어떤 사람인지 알 거 아냐. 저런 쌍년은 믿으면 안 돼."
 
 # game/code/d14p2/d14s15.rpy:140
 translate korean d14s15_f4fd7496:
 
     # mc "I'm not sure what kind of person she was, but-"
-    mc "어떤 사람인지는 모르겠지만-"
+    mc "예전에 어땠는지는 모르겠지만-"
 
 # game/code/d14p2/d14s15.rpy:143
 translate korean d14s15_080c5fdd:
@@ -320,7 +320,7 @@ translate korean d14s15_ee87e6f3:
 translate korean d14s15_0654544d:
 
     # dw "Daisy told me that I... {w}\"owe you\" an apology."
-    dw "데이지 말론 내가... {w}\"너한테 사과를 빚졌다\"고 하더라."
+    dw "데이지 말론 내가... {w}\"너한테 사과할 게 있다\"고 하더라."
 
 # game/code/d14p2/d14s15.rpy:177
 translate korean d14s15_05500ff6_1:
@@ -344,7 +344,7 @@ translate korean d14s15_b62941f4:
 translate korean d14s15_b1069ea7:
 
     # mc "Like what? I'm a business management major at college."
-    mc "이런 식으로? 난 대학에서 경영학을 전공해."
+    mc "뭘 말이야? 음, 난 대학에서 경영학을 전공해."
 
 # game/code/d14p2/d14s15.rpy:187
 translate korean d14s15_d0e4b90a:
@@ -356,7 +356,7 @@ translate korean d14s15_d0e4b90a:
 translate korean d14s15_3b44fc17:
 
     # mc "I enjoy spending time with you and most of the games that we play, although they tend to end badly."
-    mc "너와 시간 보내는 것도 좋고 우리가 한 놀이 대부분도 좋아. 놀이가 나쁘게 끝나는 경향이 있지만."
+    mc "너랑 시간 보내는 것도, 우리가 하는 놀이도 대부분 좋아. 끝이 안 좋을 때가 많긴 하지만."
 
 # game/code/d14p2/d14s15.rpy:193
 translate korean d14s15_d5934d32:
@@ -380,7 +380,7 @@ translate korean d14s15_7cee867d:
 translate korean d14s15_6d431422:
 
     # dw "That's what I wanted to talk to you about. How we can do more things that you enjoy, and less... stuff like that."
-    dw "그게 너와 이야기하고 싶었던 이유야. 네가 즐길 수 있는 일은 더 하면서... 그런 불미스러운 일은 덜하는 방법을 알 수 있도록."
+    dw "그게 너와 이야기하고 싶었던 이유야. 네가 즐길 수 있는 일은 더 하면서... 그런 불미스러운 일은 덜 하는 방법을 알 수 있도록."
 
 # game/code/d14p2/d14s15.rpy:201
 translate korean d14s15_440966e2:
@@ -404,7 +404,7 @@ translate korean d14s15_15914a9f:
 translate korean d14s15_1ae2919b:
 
     # mc "One of the things I really like about being with you is that I never know what's going to happen."
-    mc "너랑 같이 놀아서 가장 좋은 점 중 하나는 무슨 일이 일어날지 절대로 모른다는 점이야."
+    mc "너랑 있으면 좋은 점 하나는, 무슨 일이 일어날지 전혀 모른다는 거야."
 
 # game/code/d14p2/d14s15.rpy:214
 translate korean d14s15_e3dfb01d:
@@ -422,7 +422,7 @@ translate korean d14s15_f79f5aa5:
 translate korean d14s15_f6dff816:
 
     # mc "I'm not saying I don't want there to be some risk, but it shouldn't be dangerous."
-    mc "전혀 위험이 없길 바란다는 건 아냐, 다만 유해하진 않아야 한다는 거지."
+    mc "위험 부담이 하나도 없길 바라는 건 아냐. 다만 진짜로 위험해선 안 된다는 거지."
 
 # game/code/d14p2/d14s15.rpy:224
 translate korean d14s15_ed42ef3b:
@@ -434,13 +434,13 @@ translate korean d14s15_ed42ef3b:
 translate korean d14s15_d303ec3b:
 
     # dw "I know what I get out of our relationship. I'm wondering... what's in it for you?"
-    dw "우리 관게에서 내가 얻는 건 알고 있어. 내가 궁금한 건... 네가 얻는 게 뭐냐는 거야?"
+    dw "우리 관계에서 내가 얻는 건 알고 있어. 내가 궁금한 건... 넌 뭘 얻느냐는 거야."
 
 # game/code/d14p2/d14s15.rpy:228
 translate korean d14s15_133f4d03:
 
     # mc "You're hot as hell. I mean, you could make me hard as a rock with just a look."
-    mc "넌 존나게 핫 하잖아. 그러니까, 넌 날 보기만 해도 날 돌처럼 단단하게 만들 수 있어."
+    mc "넌 존나게 섹시하잖아. 그러니까, 넌 보기만 해도 날 돌처럼 단단하게 만들 수 있어."
 
 # game/code/d14p2/d14s15.rpy:229
 translate korean d14s15_902cd21b:
@@ -458,13 +458,13 @@ translate korean d14s15_4095290e:
 translate korean d14s15_11a3dbed:
 
     # mc "But there's just something about being dominated by a self-assured, powerful woman that just does it for me."
-    mc "하지만 나한테 뭐든지 할 수 있는 사람한테, 자기 확신에 차 있고 강력한 여성한테 지배되는 일에는 대단한 게 있어."
+    mc "그런데 자신감 넘치고 강한 여자한테 지배당하는 건, 뭔가 날 확 달아오르게 하는 게 있어."
 
 # game/code/d14p2/d14s15.rpy:237
 translate korean d14s15_a9d4bb48:
 
     # dw "Okay, but what is that - do you think? What aspect of being dominated really does it for you?"
-    dw "좋아, 구체적으로 어떤 점이? 지배되는 것의 어떤 부분이 너에게 먹히지?"
+    dw "좋아, 근데 그게 뭐라고 생각해? 지배당하는 것의 어떤 점이 그렇게 좋은데?"
 
 # game/code/d14p2/d14s15.rpy:240
 translate korean d14s15_7c532f18:
@@ -488,7 +488,7 @@ translate korean d14s15_fb50267a:
 translate korean d14s15_842762bf:
 
     # mc "So, are you just going to enjoy the bar, or would you like to-"
-    mc "그래서, 바만 즐기가 갈 거야, 아니면-"
+    mc "그래서, 바만 즐기다 갈 거야, 아니면-"
 
 # game/code/d14p2/d14s15.rpy:266
 translate korean d14s15_ff7789ce:
@@ -506,7 +506,7 @@ translate korean d14s15_c4ce0dc2:
 translate korean d14s15_3c2ac3e2:
 
     # dw "Soon. Right now I just need to think all this over, and do some research."
-    dw "머지 않아. 지금은 생각을 정리하고, 공부도 해야겠어."
+    dw "머지않아. 지금은 생각을 정리하고, 공부도 해야겠어."
 
 # game/code/d14p2/d14s15.rpy:275
 translate korean d14s15_2c34f3bd:
@@ -560,7 +560,7 @@ translate korean d14s15_ee25f559:
 translate korean d14s15_cca0f700:
 
     # mc "Yeah, but for her... that was a major breakthrough."
-    mc "그렇지, 그래도 쟤한텐... 엄청난 발전이라구."
+    mc "그렇지, 그래도 쟤한텐... 엄청난 발전이라고."
 
 # game/code/d14p2/d14s15.rpy:310
 translate korean d14s15_af5a92dc:
@@ -580,11 +580,11 @@ translate korean strings:
 
     # game/code/d14p2/d14s15.rpy:241
     old "It is about Power"
-    new "지배 구조다."
+    new "힘이다"
 
     # game/code/d14p2/d14s15.rpy:241
     old "It is about Trust"
-    new "신뢰다."
+    new "신뢰다"
 
     # game/code/d14p2/d14s15.rpy:241
     old "It is something Different"
@@ -600,7 +600,7 @@ translate korean strings:
 
     # game/code/d14p2/d14s15.rpy:311
     old "Definitely"
-    new "확실하다"
+    new "물론이다"
 
     # game/code/d14p2/d14s15.rpy:311
     old "Maybe"
