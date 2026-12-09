@@ -38,13 +38,13 @@ translate korean d11s03b_1c0e4f40:
 translate korean d11s03b_51d8eede:
 
     # aw "Ya'know, that isn't exactly a compliment."
-    aw "알겠지만, 점심 다 지나서 아침 먹으란 말이 작별 인사로 좋진 않네."
+    aw "알지, 그거 면전에 대고 할 말은 아닌 거."
 
 # game/code/d11/extended/d11s03b.rpy:37
 translate korean d11s03b_4363cc93:
 
     # mc "I'm sorry! It might've come out wrong. I just meant..."
-    mc "미안! 말이 헛 나왔어. 난 그냥..."
+    mc "미안! 말이 헛나왔어. 난 그냥..."
 
 # game/code/d11/extended/d11s03b.rpy:40
 translate korean d11s03b_374c5246:
@@ -62,7 +62,7 @@ translate korean d11s03b_572f0e82:
 translate korean d11s03b_98df89b7:
 
     # aw "Worried about your public performance?"
-    aw "사람들 앞에서 공연한 게 걱정되서 그래?"
+    aw "사람들 앞에서 공연한 게 걱정돼서 그래?"
 
 # game/code/d11/extended/d11s03b.rpy:49
 translate korean d11s03b_9077c770:
@@ -116,7 +116,7 @@ translate korean replay_d11s03b_0738a4fb:
 translate korean replay_d11s03b_7a64b3e8:
 
     # aw "You're telling me! I must have cum more than a dozen times!"
-    aw "내 말이 맞지! 난 한 열두 번 이상은 가야 한다니까!"
+    aw "내 말이! 난 열두 번은 간 것 같다니까!"
 
 # game/code/d11/extended/d11s03b.rpy:84
 translate korean replay_d11s03b_4a668329:
@@ -182,7 +182,7 @@ translate korean replay_d11s03b_99f0f7d2:
 translate korean replay_d11s03b_96834bb5:
 
     # mh "Hmmm... you would need to convince me..."
-    mh "흐으으음... 설득이 필요하겠는걸..."
+    mh "흐으으음... 설득이 필요하겠는데..."
 
 # game/code/d11/extended/d11s03b.rpy:130
 translate korean replay_d11s03b_c7dbd577:
@@ -194,13 +194,13 @@ translate korean replay_d11s03b_c7dbd577:
 translate korean replay_d11s03b_05ca98fe:
 
     # mh "Oh you dirty girl!... {w}That is a good..."
-    mh "오 너저분하긴!... {w}마음에 들어..."
+    mh "오, 음탕하긴!... {w}마음에 들어..."
 
 # game/code/d11/extended/d11s03b.rpy:142
 translate korean replay_d11s03b_b3992718:
 
     # aw "Hah! You wanna see how dirty?"
-    aw "하! 얼마나 너저분해질 수 있는지 보고 싶어?"
+    aw "하! 얼마나 음탕해질 수 있는지 보고 싶어?"
 
 # game/code/d11/extended/d11s03b.rpy:145
 translate korean replay_d11s03b_226e3906:
@@ -218,7 +218,7 @@ translate korean replay_d11s03b_85b9d9b4:
 translate korean replay_d11s03b_515e3292:
 
     # aw "Did I pass the bar?"
-    aw "시험 통과야?"
+    aw "변호사도 놀라게 할 정도지?"
 
 # game/code/d11/extended/d11s03b.rpy:166
 translate korean replay_d11s03b_808caa4e:
@@ -230,13 +230,13 @@ translate korean replay_d11s03b_808caa4e:
 translate korean replay_d11s03b_95b0f216:
 
     # aw "Wow! I didn't expect that from such a respectful lawyer!"
-    aw "와우! 존경 받는 변호사 선생님께서 이런 일을 하시다니요!"
+    aw "와우! 존경받는 변호사 선생님께서 이런 일을 하시다니요!"
 
 # game/code/d11/extended/d11s03b.rpy:182
 translate korean replay_d11s03b_b0a0afd1:
 
     # mh "You have no idea what a pervert I am!"
-    mh "내가 얼마나 변탠지 모를 걸!"
+    mh "내가 얼마나 변탠지 모를걸!"
 
 # game/code/d11/extended/d11s03b.rpy:186
 translate korean replay_d11s03b_a7a96934:
@@ -254,7 +254,7 @@ translate korean replay_d11s03b_ce15ad13:
 translate korean replay_d11s03b_ab6b4b5a:
 
     # mh "That depends... Does you're little friend want to fuck my ass?"
-    mh "그거야... 네 작은 친구가 내 엉덩일 따먹고 싶냐에 달렸지?"
+    mh "그건... 네 작은 친구가 내 엉덩이를 따먹고 싶은지에 달렸지."
 
 # game/code/d11/extended/d11s03b.rpy:239
 translate korean replay_d11s03b_ddcbdec4:
@@ -272,13 +272,13 @@ translate korean replay_d11s03b_a01a0f08:
 translate korean replay_d11s03b_32eb005a:
 
     # aw "Oh! Don't mention that story to Lyssa. She might be upset that I told anyone - even you."
-    aw "아! 리사한텐 이 이야기하지 마. 내가 누구한테 말한 거 알면 화낼 거야. 너한테 말했다고 해도 말이야."
+    aw "아! 리사한텐 이 이야기하지 마. 내가 누구한테 말한 거 알면 화낼 거야. 상대가 너라도 말이야."
 
 # game/code/d11/extended/d11s03b.rpy:248
 translate korean replay_d11s03b_14f9c877:
 
     # mc "Of course. Maybe she'll tell me someday. I imagine you two had a lot of private moments like that."
-    mc "당연하지. 언젠간 나한테도 말해 주겠지. 둘이서 그런 사적인 시간을 많이 보냈나 보네."
+    mc "당연하지. 언젠간 나한테도 직접 말해 주겠지. 둘이서 그런 사적인 시간을 많이 보냈나 보네."
 
 # game/code/d11/extended/d11s03b.rpy:250
 translate korean replay_d11s03b_273c258d:
@@ -296,7 +296,7 @@ translate korean replay_d11s03b_26ad01d2:
 translate korean replay_d11s03b_b2ad6f0f:
 
     # aw "But the point is - Lyssa's just as much of a pervert as you are."
-    aw "아무튼 요점은 이거야. 리사도 너만큼은 변태라는 거지."
+    aw "아무튼 요점은 이거야. 리사도 너만큼이나 변태라는 거지."
 
 # game/code/d11/extended/d11s03b.rpy:257
 translate korean replay_d11s03b_195f1db3:
@@ -314,7 +314,7 @@ translate korean replay_d11s03b_640ad48e:
 translate korean replay_d11s03b_51e0217a:
 
     # aw "I see my story had a significant effect on you."
-    aw "내 이야기 때문에 어지간히 놀랐나 보네."
+    aw "내 이야기가 꽤 대단했나 보네."
 
 # game/code/d11/extended/d11s03b.rpy:265
 translate korean replay_d11s03b_2bdae27a:
