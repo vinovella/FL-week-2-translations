@@ -2,7 +2,7 @@
 translate korean d13s01_b0c8f2b8:
 
     # "Saturday.{w} Day-13."
-    "토요일.{w} 13일차."
+    "토요일.{w} 13일 차."
 
 # game/code/d13/d13s01.rpy:37
 translate korean d13s01_d6739a40:
@@ -14,7 +14,7 @@ translate korean d13s01_d6739a40:
 translate korean d13s01_3ef68ce9:
 
     # mct "2 hour call!? Damn, I didn't even notice."
-    mct "2시간 통화!? 젠장, 의식도 못했네."
+    mct "2시간 통화!? 젠장, 그렇게 오래 한 줄도 몰랐네."
 
 # game/code/d13/d13s01.rpy:46
 translate korean d13s01_666cbf1b:
@@ -26,19 +26,19 @@ translate korean d13s01_666cbf1b:
 translate korean d13s01_2fd74070:
 
     # "Hey sexy. {w}Good morning."
-    "안녕 섹시하신 분. {w}좋은 아침되시길."
+    "안녕, 섹시. {w}좋은 아침."
 
 # game/code/d13/d13s01.rpy:50
 translate korean d13s01_30a3cdb7:
 
     # "Hey beautiful. {w}Good morning."
-    "안녕 미인 분. {w}좋은 아침되시길."
+    "안녕, 미인. {w}좋은 아침."
 
 # game/code/d13/d13s01.rpy:52
 translate korean d13s01_fe92beea:
 
     # "Hey Lydia. {w}Good morning."
-    "안녕 리디아. {w}좋은 아침되시길."
+    "안녕, 리디아. {w}좋은 아침."
 
 # game/code/d13/d13s01.rpy:56
 translate korean d13s01_460598a3:
@@ -74,7 +74,7 @@ translate korean d13s01_ba08aaee:
 translate korean d13s01_70f2a31b:
 
     # mct "Fetish fucking Locator.{w} Of course. And here I was hoping I could go a day without having to deal with its shit."
-    mct "좆 같은 페티시 로케이터.{w} 당연하지. 매일매일 니가 아니면 누구겠니. 이젠 이 병신 짓 좀 하루라도 그만하고 싶다."
+    mct "좆같은 페티시 로케이터.{w} 그럼 그렇지. 오늘 하루쯤은 이 개소리 안 보고 넘어가나 했더니."
 
 # game/code/d13/d13s01.rpy:82
 translate korean d13s01_f3f3bd90:
@@ -116,7 +116,7 @@ translate korean d13s01_40511e6c:
 translate korean d13s01_888deb51:
 
     # mct "This place is deserted half the time, but the moment I try to get some work done... *Sigh*"
-    mct "평소에 절반은 사람도 없는 방인데 뭐냐고, 꼭 내가 공부 좀 하려고 하는 순간에... *한숨*"
+    mct "하루의 절반은 사람도 없는 방인데, 꼭 내가 공부 좀 하려고만 하면... *한숨*"
 
 # game/code/d13/d13s01.rpy:101
 translate korean d13s01_8bdfc7b1:
@@ -176,7 +176,7 @@ translate korean d13s01_bae7a334:
 translate korean d13s01_558a0658:
 
     # cb "Seems like someone is going to top the exams."
-    cb "공부 열심히 하는 걸 보니 일등 하겠는걸."
+    cb "공부 열심히 하는 걸 보니 일등 하겠는데."
 
 # game/code/d13/d13s01.rpy:130
 translate korean d13s01_b9c20aad:
@@ -188,13 +188,13 @@ translate korean d13s01_b9c20aad:
 translate korean d13s01_92df2c1d:
 
     # kb "So, we just came down 'cause Chloe and I was looking for a...plus one, if you will, to have some fun with."
-    kb "그렇지 우리가 온 이유는 말이지. 클로이랑 나랑... 같이 할 사람을 찾고 있어서 그래. 같이 재미 좀 보자구."
+    kb "그렇지 우리가 온 이유는 말이지. 클로이랑 나랑... 같이 할 사람을 찾고 있어서 그래. 같이 재미 좀 보자."
 
 # game/code/d13/d13s01.rpy:136
 translate korean d13s01_f212c1af:
 
     # cb "Yeah. But, uh, we didn't know you were studying. Wouldn't have bothered you if—"
-    cb "맞아. 그치만, 어, 네가 공부하던 중인 건 몰랐네. 방해하지 않을게, 네가—"
+    cb "응. 근데, 어, 공부하는 줄은 몰랐네. 알았으면 방해 안 했을 텐데—"
 
 # game/code/d13/d13s01.rpy:139
 translate korean d13s01_0f3fe651:
@@ -224,7 +224,7 @@ translate korean d13s01_8e831eb4:
 translate korean d13s01_0a0f90ab:
 
     # mct "Damn, I really need to study, but at the same time... That's another fuck. Would bring me to [d13s01_plus_one_fuck]."
-    mct "젠장, 공부해야 되는데, 그치만... 떡도 쳐야 하고. 하면 [d13s01_plus_one_fuck]명인데."
+    mct "젠장, 진짜 공부해야 되는데, 그치만... 이거면 한 명 추가잖아. 하면 [d13s01_plus_one_fuck]명인데."
 
 # game/code/d13/d13s01.rpy:150
 translate korean d13s01_e31a5a67:
@@ -236,19 +236,19 @@ translate korean d13s01_e31a5a67:
 translate korean d13s01_5bc66efd:
 
     # mc "Fuck it. I could use a distraction."
-    mc "알게 뭐람. 기분 전환 정돈 해도 되겠지."
+    mc "알게 뭐야. 기분 전환 정돈 해도 되겠지."
 
 # game/code/d13/d13s01.rpy:166
 translate korean d13s01_df5ea838:
 
     # mc "Sorry. I'm already way behind. {w}Gotta at least try to catch up or I'm gonna get fucked."
-    mc "미안. 진도까지 나갈려면 한참은 남아서. {w}진도까지 빼려고 시도라도 하지 않으면 좆 될 상태야."
+    mc "미안. 진도 따라가려면 한참 남아서. {w}따라잡으려는 시늉이라도 안 하면 진짜 끝장이야."
 
 # game/code/d13/d13s01.rpy:169
 translate korean d13s01_9567101f:
 
     # kb "It's cool. Nothing to be sorry about. {w}Sorry about dropping in without any warning."
-    kb "괜찮아. 미안해 할 거 없어. {w}말도 없이 와서 미안해."
+    kb "괜찮아. 미안해할 거 없어. {w}말도 없이 와서 미안해."
 
 # game/code/d13/d13s01.rpy:171
 translate korean d13s01_f8575f09:
@@ -284,7 +284,7 @@ translate korean d13s01_1212df99:
 translate korean d13s01_fa0d553a:
 
     # mct "Damn it. This fucking final."
-    mct "젠장. 좆 같은 기말."
+    mct "젠장. 좆같은 기말."
 
 # game/code/d13/d13s01.rpy:193
 translate korean d13s01_sex_68cf55b6:
@@ -314,7 +314,7 @@ translate korean d13s01_sex_a9f27469:
 translate korean d13s01_sex_1b199792:
 
     # mc "Okay?"
-    mc "알겠어?"
+    mc "그래...?"
 
 # game/code/d13/d13s01.rpy:212
 translate korean d13s01_sex_b2ce4541:
@@ -344,7 +344,7 @@ translate korean d13s01_sex_e84c4303:
 translate korean d13s01_sex_0b930207:
 
     # kb "*Chuckles*"
-    kb "*빙그레*"
+    kb "*피식*"
 
 # game/code/d13/d13s01.rpy:242
 translate korean d13s01_sex_29213334:
@@ -374,19 +374,19 @@ translate korean d13s01_sex_de5bd5a5:
 translate korean d13s01_sex_0e4901bf:
 
     # cb "I need you nice and hard for this."
-    cb "훌륭하고 단단하게 있으면 좋겠네."
+    cb "아주 빳빳하게 세워 둬야 해."
 
 # game/code/d13/d13s01.rpy:275
 translate korean d13s01_sex_dfa5341d:
 
     # cb "I want you to bend me over, put your big, fat cock in my ass, and fuck me till you cum inside of me. Alright?"
-    cb "날 숙여, 내 엉덩이에 네 크고 두꺼운 좆을 넣고, 내 안이 네 정액으로 가득 찰 때까지 박는 거야. 알겠지?"
+    cb "날 숙이게 해, 내 엉덩이에 네 크고 두꺼운 좆을 넣고, 내 안이 네 정액으로 가득 찰 때까지 박는 거야. 알겠지?"
 
 # game/code/d13/d13s01.rpy:277
 translate korean d13s01_sex_42c5f35f:
 
     # cb "And... Don't worry. I made sure to prepare for this."
-    cb "그리고... 걱정 마. 준비는 잘 해 뒀으니까."
+    cb "그리고... 걱정 마. 준비는 잘해 뒀으니까."
 
 # game/code/d13/d13s01.rpy:280
 translate korean d13s01_sex_1e01a266:
@@ -398,7 +398,7 @@ translate korean d13s01_sex_1e01a266:
 translate korean d13s01_sex_be1c395f:
 
     # cb "*Yelps*"
-    cb "*비명*"
+    cb "*꺅*"
 
 # game/code/d13/d13s01.rpy:286
 translate korean d13s01_sex_886bbee0:
@@ -416,13 +416,13 @@ translate korean d13s01_sex_bc9fc667:
 translate korean d13s01_sex_a0039149:
 
     # mc "Damn if your pussy doesn't look fucking amazing. {w}Almost wanna fuck it instead."
-    mc "젠장 니 보지가 존나게 멋지지만 않았어도. {w}고민도 안 하고 바로 엉덩이에 박았을 텐데."
+    mc "젠장, 네 보지 존나 끝내주게 생겼네. {w}차라리 여기다 박고 싶을 정도야."
 
 # game/code/d13/d13s01.rpy:297
 translate korean d13s01_sex_26079ceb:
 
     # mc "Almost."
-    mc "거의 고민하지도 않고 말이야."
+    mc "거의."
 
 # game/code/d13/d13s01.rpy:314
 translate korean d13s01_sex_6f1c1338:
@@ -446,7 +446,7 @@ translate korean d13s01_sex_46674dee:
 translate korean d13s01_sex_f55f2c5b:
 
     # cb "Yes! Please! Cum in my dirty ass! Make me your whore!"
-    cb "그래! 제발! 내 더러운 엉덩이에 싸 줘! 날 네 계집으로 만들어!"
+    cb "그래! 제발! 내 더러운 엉덩이에 싸 줘! 날 네 창녀로 만들어!"
 
 # game/code/d13/d13s01.rpy:371
 translate korean d13s01_sex_c1078312:
@@ -470,7 +470,7 @@ translate korean d13s01_sex_c0d29405:
 translate korean d13s01_sex_632ff841:
 
     # mct "Holy shit!"
-    mct "세상에 망할!"
+    mct "와, 씨발!"
 
 # game/code/d13/d13s01.rpy:434
 translate korean d13s01_sex_c9691cf8:
@@ -482,7 +482,7 @@ translate korean d13s01_sex_c9691cf8:
 translate korean d13s01_sex_850170ce:
 
     # mct "Damn, I need to wash my junk."
-    mct "젠장, 젠장 좆 씻어야 되는데."
+    mct "젠장, 좆 좀 씻어야겠다."
 
 # game/code/d13/d13s01.rpy:450
 translate korean d13s01_sex_1212df99:
@@ -506,13 +506,13 @@ translate korean d13s01_sex_e412afd4:
 translate korean d13s01_sex_c21bfbc3:
 
     # mct "I just might need to up my game."
-    mct "이제 공부나 해야지."
+    mct "나도 분발 좀 해야 할지도 모르겠네."
 
 # game/code/d13/d13s01.rpy:470
 translate korean d13s01_end_a46d1676:
 
     # mct "Looks like I'm done studying for the day..."
-    mct "공부는 다 한 거 같네..."
+    mct "오늘 공부는 종 쳤네..."
 
 # game/code/d13/d13s01.rpy:473
 translate korean d13s01_end_fda6b376:
