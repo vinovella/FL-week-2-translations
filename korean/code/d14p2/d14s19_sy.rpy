@@ -2,13 +2,13 @@
 translate korean d14s19_sy_2c3af789:
 
     # mc "Hey sis, what are you doing here?"
-    mc "그래 동생아, 넌 여기 무슨 일이야?"
+    mc "어, 동생아. 여긴 웬일이야?"
 
 # game/code/d14p2/d14s19_sy.rpy:143
 translate korean d14s19_sy_3b552a8a:
 
     # mc "Hey Stacy, what are you doing here?"
-    mc "그래 스테이시, 여기서 뭐 하냐?"
+    mc "어, 스테이시. 여긴 웬일이야?"
 
 # game/code/d14p2/d14s19_sy.rpy:146
 translate korean d14s19_sy_8273db40:
@@ -20,19 +20,19 @@ translate korean d14s19_sy_8273db40:
 translate korean d14s19_sy_5fb8cbf7:
 
     # mc "Oh, okay. {w}Did you bring PJs? That doesn't look comfortable to sleep-"
-    mc "아, 그러냐. {w}잠옷은 가져 왔고? 그 옷은 잠옷으론 좋아 보이지 않는-"
+    mc "아, 그러냐. {w}잠옷은 가져왔고? 그 옷은 잠옷으론 좋아 보이지 않는-"
 
 # game/code/d14p2/d14s19_sy.rpy:152
 translate korean d14s19_sy_c2ff0052:
 
     # sy "Shhhh. {w}You know, I've thought about this a thousand times. I even had the perfect outfit picked for this evening."
-    sy "쉬이이잇. {w}알잖아, 내가 이 순간을 천 번은 그려 왔다는 거. 오늘 밤을 위해 완벽한 옷도 골라 놨어."
+    sy "쉬이이잇. {w}있잖아, 나 이 순간을 천 번은 그려 왔어. 오늘 밤을 위해 완벽한 옷도 골라 놨었고."
 
 # game/code/d14p2/d14s19_sy.rpy:155
 translate korean d14s19_sy_a5e69829:
 
     # sy "I wanted everything to be just perfect. I wanted to look just perfect for you."
-    sy "난 그저 모든 게 완벽했으면 해. 내가 너한테 완벽해 보이길 바란단 말야."
+    sy "모든 게 완벽했으면 했어. 너한테 완벽해 보이고 싶었단 말이야."
 
 # game/code/d14p2/d14s19_sy.rpy:156
 translate korean d14s19_sy_f3f8e0f5:
@@ -56,7 +56,7 @@ translate korean d14s19_sy_ee3b8bb1:
 translate korean d14s19_sy_f355bc8a:
 
     # sy "Even though we've done a lot of teasing, I just didn't think this would ever happen."
-    sy "서로 잔뜩 지분거리긴 했어도, 정말 이런 일이 생기게 될 거라곤 생각도 못했어."
+    sy "서로 잔뜩 지분거리긴 했어도, 정말 이런 일이 생기게 될 거라곤 생각도 못 했어."
 
 # game/code/d14p2/d14s19_sy.rpy:167
 translate korean d14s19_sy_7aff92b9:
@@ -68,13 +68,13 @@ translate korean d14s19_sy_7aff92b9:
 translate korean d14s19_sy_bbd883ae:
 
     # sy "Listen. I had this whole routine worked out in my head. I had to be wearing that perfect outfit."
-    sy "듣기나 해. 내 머리에 모든 계획 있어. 난 그 완벽한 의상을 입어야 했다고."
+    sy "듣기나 해. 머릿속으로 순서를 다 짜 놨었단 말이야. 그 완벽한 옷을 입고 있어야 했다고."
 
 # game/code/d14p2/d14s19_sy.rpy:172
 translate korean d14s19_sy_8909cb3f:
 
     # sy "Just so I could take it off for you."
-    sy "그러니까 이거나 벗어 줄게."
+    sy "네 앞에서 벗어 주려고 말이야."
 
 # game/code/d14p2/d14s19_sy.rpy:176
 translate korean d14s19_sy_1925e97e:
@@ -86,7 +86,7 @@ translate korean d14s19_sy_1925e97e:
 translate korean d14s19_sy_7a859f4e:
 
     # mc "I know we joke around a lot, but you're my sister."
-    mc "우리가 별별 짓은 다 한 거 알지만, 넌 내 동생이야."
+    mc "우리가 장난을 많이 치긴 하지만, 넌 내 동생이야."
 
 # game/code/d14p2/d14s19_sy.rpy:181
 translate korean d14s19_sy_a0433917:
@@ -98,7 +98,7 @@ translate korean d14s19_sy_a0433917:
 translate korean d14s19_sy_c15041b4:
 
     # mc "Are you fucking with me? Are we really going to do this?"
-    mc "나랑 한다고? 정말 할 거야?"
+    mc "지금 장난하는 거지? 우리 진짜 하는 거야?"
 
 # game/code/d14p2/d14s19_sy.rpy:187
 translate korean d14s19_sy_5f0382fd:
@@ -170,19 +170,19 @@ translate korean d14s19_sy_9232cdae:
 translate korean d14s19_sy_acb7e0ea:
 
     # sy "Just relax and let me entertain you."
-    sy "그냥 편하게 있어 내가 널 즐겁게 해 줄 테니까."
+    sy "그냥 편하게 있어. 내가 널 즐겁게 해 줄 테니까."
 
 # game/code/d14p2/d14s19_sy.rpy:234
 translate korean d14s19_sy_6b85b289:
 
     # mc "I can't believe I'm saying this aloud, but..."
-    mc "네가 그런 말을 진짜로 하다니 실감이 안 나긴 하는데..."
+    mc "내가 이런 말을 입 밖에 내다니 믿기지 않지만..."
 
 # game/code/d14p2/d14s19_sy.rpy:236
 translate korean d14s19_sy_c8c947dc:
 
     # mc "I didn't have a perfect outfit picked out. {w}Hell, I'm not even wearing an outfit today."
-    mc "내가 이 순간을 위해 옷 같은 걸 골라 둔 것도 아냐. {w}망할, 오늘은 옷 같은 건 입지도 못했어."
+    mc "내가 이 순간을 위해 옷 같은 걸 골라 둔 것도 아냐. {w}젠장, 오늘은 옷 같은 건 입지도 못했어."
 
 # game/code/d14p2/d14s19_sy.rpy:240
 translate korean d14s19_sy_3fa931cb:
@@ -224,7 +224,7 @@ translate korean d14s19_sy_ac0da949:
 translate korean d14s19_sy_35dce81c:
 
     # mc "Yes, ma'am."
-    mc "그러죠, 주인님."
+    mc "분부대로 하죠, 마님."
 
 # game/code/d14p2/d14s19_sy.rpy:312
 translate korean d14s19_sy_047d5fc3:
@@ -284,19 +284,19 @@ translate korean d14s19_sy_bed_1b970b6a:
 translate korean d14s19_sy_eggchair_76da22b0:
 
     # mc "Oh Stacy! That feels amazing!"
-    mc "아 스테이시! 놀라운 느낌이야!"
+    mc "아 스테이시! 끝내주는 느낌이야!"
 
 # game/code/d14p2/d14s19_sy.rpy:463
 translate korean d14s19_sy_eggchair_3542a592:
 
     # mc "This is everything I could ever want in life!"
-    mc "이게 삶에서 내가 원하던 모든 거야!"
+    mc "이게 내 평생 바라던 거야!"
 
 # game/code/d14p2/d14s19_sy.rpy:491
 translate korean d14s19_sy_eggchair_8f509d9d:
 
     # sy "I LOVE IT! YOU FEEL SO GOOD INSIDE ME!"
-    sy "정말 좋아! 내 안에서 느껴지는 네가 정말 기분 좋다고!"
+    sy "정말 좋아! 네가 내 안에 있으니까 너무 좋다고!"
 
 # game/code/d14p2/d14s19_sy.rpy:498
 translate korean d14s19_sy_eggchair_3f723ff0:
@@ -308,13 +308,13 @@ translate korean d14s19_sy_eggchair_3f723ff0:
 translate korean d14s19_sy_eggchair_c672076c:
 
     # sy "Oh [mcname]! You're even deeper inside me from this position!"
-    sy "아 [mcname]! 이 자세로 하니꺼 더 깊이 들어와!"
+    sy "아 [mcname]! 이 자세로 하니까 더 깊이 들어와!"
 
 # game/code/d14p2/d14s19_sy.rpy:564
 translate korean d14s19_sy_desk_9eb63d25:
 
     # sy "You feel amazing! This is so fucking perfect!"
-    sy "놀라워! 씨발 존나 완벽하다고!"
+    sy "최고야! 씨발 존나 완벽하다고!"
 
 # game/code/d14p2/d14s19_sy.rpy:579
 translate korean d14s19_sy_desk_7367b714:
@@ -338,13 +338,13 @@ translate korean d14s19_sy_desk_8f3c4790:
 translate korean d14s19_sy_desk_1c8a2165:
 
     # sy "I always want more with you!"
-    sy "항상 더 원했어!"
+    sy "너랑 하면 항상 더 하고 싶어져!"
 
 # game/code/d14p2/d14s19_sy.rpy:645
 translate korean d14s19_sy_desk_d024015c:
 
     # mc "You're getting everything I have!"
-    mc "내가 가진 전부 보여 줄게!"
+    mc "내가 가진 거 전부 줄게!"
 
 # game/code/d14p2/d14s19_sy.rpy:678
 translate korean d14s19_sy_floor_bcacb5e0:
@@ -380,7 +380,7 @@ translate korean d14s19_sy_floor_01a56782:
 translate korean d14s19_sy_floor_3c4ca178:
 
     # mc "I wouldn't dream of it! {w}Nothing could feel better than your hot twat right now."
-    mc "꿈도 안 꿨어! {w}네 핫 한 씹만큼 지금 좋은 건 없다고."
+    mc "꿈도 안 꿨어! {w}네 핫한 씹만큼 지금 좋은 건 없다고."
 
 # game/code/d14p2/d14s19_sy.rpy:777
 translate korean d14s19_sy_mirror_2c3b4380:
@@ -404,7 +404,7 @@ translate korean d14s19_sy_mirror_f55f569e:
 translate korean d14s19_sy_mirror_eb3d4182:
 
     # sy "I need you inside me!"
-    sy "내 안에 내가 필요해!"
+    sy "내 안에 네가 필요해!"
 
 # game/code/d14p2/d14s19_sy.rpy:819
 translate korean d14s19_sy_mirror_35a77214:
@@ -416,7 +416,7 @@ translate korean d14s19_sy_mirror_35a77214:
 translate korean d14s19_sy_mirror_cda4eaa7:
 
     # sy "You've really gotten my engine going!"
-    sy "넌 내가 정말 열심히 움직이게 만들어!"
+    sy "너 때문에 나 완전히 달아올랐어!"
 
 # game/code/d14p2/d14s19_sy.rpy:848
 translate korean d14s19_sy_mirror_18d5d69b:
@@ -440,19 +440,19 @@ translate korean d14s19_sy_cum_03673af3:
 translate korean d14s19_sy_cum_7043ad7c:
 
     # sy "Fuck Yes! Yes! Fuck me!"
-    sy "시빨 그래! 그래! 박아 줘!"
+    sy "씨발 그래! 그래! 박아 줘!"
 
 # game/code/d14p2/d14s19_sy.rpy:907
 translate korean d14s19_sy_cum_d4b726f8:
 
     # sy "Hold Me!!"
-    sy "잡아 줘!!"
+    sy "안아 줘!!"
 
 # game/code/d14p2/d14s19_sy.rpy:909
 translate korean d14s19_sy_cum_3813a3be:
 
     # sy "I'M CUMMMMMMMING!!!"
-    sy "싸아아안다아아아!!!"
+    sy "가아아안다아아아!!!"
 
 # game/code/d14p2/d14s19_sy.rpy:914
 translate korean d14s19_sy_cum_d8798ec9:
@@ -476,7 +476,7 @@ translate korean d14s19_sy_cum_65ce8912:
 translate korean d14s19_sy_cum_b737f2af:
 
     # mc "Oh, it's like that?"
-    mc "아, 이렇게?"
+    mc "아, 그렇게 나오시겠다?"
 
 # game/code/d14p2/d14s19_sy.rpy:927
 translate korean d14s19_sy_cum_c58ca971:
@@ -494,7 +494,7 @@ translate korean d14s19_sy_cum_1bc67c36:
 translate korean d14s19_sy_cum_face_a4be27b2:
 
     # mc "How do you like your facial moisturizer?"
-    mc "안면 보습은 얼마나 좋아해?"
+    mc "이 얼굴 보습제 마음에 들어?"
 
 # game/code/d14p2/d14s19_sy.rpy:961
 translate korean d14s19_sy_cum_face_9a3cd4c9:
@@ -524,7 +524,7 @@ translate korean d14s19_sy_cum_mouth_59375e63:
 translate korean d14s19_sy_cum_mouth_cb5624c6:
 
     # mct "I still can't believe this is happening."
-    mct "아직도 이런 일이 했다는 게 믿기지가 않아"
+    mct "아직도 이런 일이 일어나고 있다는 게 믿기지가 않아."
 
 # game/code/d14p2/d14s19_sy.rpy:993
 translate korean d14s19_sy_cum_mouth_d27cfc80:
@@ -578,7 +578,7 @@ translate korean d14s19_sy_end_0a12f436:
 translate korean d14s19_sy_end_75900dd3:
 
     # sy "Awww. {w}I've loved every moment with you, too."
-    sy "어우우우. {w}나도 너랑 있는 모든 순간이 사랑이었어.."
+    sy "어우우우. {w}나도 너랑 있는 모든 순간이 사랑이었어."
 
 # game/code/d14p2/d14s19_sy.rpy:1043
 translate korean d14s19_sy_end_265b5cb4:
@@ -626,13 +626,13 @@ translate korean d14s19_sy_end_1bf60051:
 translate korean d14s19_sy_end_ae711f60:
 
     # sy "I mean, you, me. {w}Adults. Married. {w}Maybe children."
-    sy "그러니까, 너, 나. {w}성인. 결혼. {w}아마도 아이들."
+    sy "그러니까, 너랑 나. {w}어른이 돼서. 결혼하고. {w}어쩌면 아이도."
 
 # game/code/d14p2/d14s19_sy.rpy:1063
 translate korean d14s19_sy_end_0789e8fa:
 
     # mc "I can't say that I ever let myself think about it that far."
-    mc "그렇게까진 생각 못해 봤어."
+    mc "그렇게까진 생각 못 해 봤어."
 
 # game/code/d14p2/d14s19_sy.rpy:1066
 translate korean d14s19_sy_end_eb8e33f7:
@@ -650,7 +650,7 @@ translate korean d14s19_sy_end_fb72c464:
 translate korean d14s19_sy_end_364f645a:
 
     # sy "I love you too. Even before this. I dream about our wedding."
-    sy "나도 너 사랑해. 이 일이 있기 전에도 그랬어. 난 우리의 결혼을 꿈꿨어."
+    sy "나도 너 사랑해. 이 일이 있기 전부터. 난 우리 결혼식을 꿈꿔."
 
 # game/code/d14p2/d14s19_sy.rpy:1073
 translate korean d14s19_sy_end_1032e0f1:
@@ -698,7 +698,7 @@ translate korean d14s19_sy_end_b2a7c242:
 translate korean d14s19_sy_end_c98be381:
 
     # sy "You're too much for one woman to handle. So, we have to team up on you."
-    sy "넌 한 여자가 다루기엔 너무 과분해. 그래서 우린 협력해야 돼."
+    sy "넌 여자 하나가 감당하기엔 너무 벅차. 그러니까 우리가 힘을 합쳐야지."
 
 # game/code/d14p2/d14s19_sy.rpy:1103
 translate korean d14s19_sy_end_6f0ba34d:
@@ -740,19 +740,19 @@ translate korean d14s19_sy_end_ab262d1b:
 translate korean d14s19_sy_end_66fe1c31:
 
     # sy "You can afford it. You're my brilliant brother. You'll succeed at anything."
-    sy "넌 할 수 있어. 똑똑한 오빠니까. 모든 일에 성공할 거야."
+    sy "그 정도 돈은 넌 벌 수 있어. 우리 오빠 똑똑하잖아. 뭘 하든 성공할 거야."
 
 # game/code/d14p2/d14s19_sy.rpy:1122
 translate korean d14s19_sy_end_4dbcc255:
 
     # sy "You can afford it. You're brilliant. You'll succeed at anything."
-    sy "넌 할 수 있어, 똑똑하니까. 모든 일에 성공할 거야."
+    sy "그 정도 돈은 넌 벌 수 있어. 똑똑하잖아. 뭘 하든 성공할 거야."
 
 # game/code/d14p2/d14s19_sy.rpy:1126
 translate korean d14s19_sy_end_9eae3e1c:
 
     # mc "I wish I had your confidence in me."
-    mc "네가 믿는 반이라도 했으면 좋겠다."
+    mc "나도 너만큼 날 믿어 봤으면 좋겠다."
 
 # game/code/d14p2/d14s19_sy.rpy:1129
 translate korean d14s19_sy_end_43f8b1c4:
@@ -824,13 +824,13 @@ translate korean d14s19_sy_end_cc11d78f:
 translate korean d14s19_sy_end_30de94a4:
 
     # mc "But, I'm not so sure about having that many kids."
-    mc "그치만, 그렇게 애를 많이 가질 수 있는진 모르겠어."
+    mc "그치만, 애를 그렇게 많이 낳는 건 좀 모르겠다."
 
 # game/code/d14p2/d14s19_sy.rpy:1174
 translate korean d14s19_sy_end_ed8a49ae:
 
     # sy "Ha! I know, right?"
-    sy "하! 알아, 그치?"
+    sy "하! 그러니까!"
 
 # game/code/d14p2/d14s19_sy.rpy:1177
 translate korean d14s19_sy_end_67a387f5:
@@ -1010,7 +1010,7 @@ translate korean d14s19_mc_sex_dialogue_2f1e166a:
 translate korean d14s19_mc_sex_dialogue_c3fca735:
 
     # mc "How are you so good at this?!"
-    mc "어떻게 이렇게 잘 하는 거야?!"
+    mc "어떻게 이렇게 잘하는 거야?!"
 
 # game/code/d14p2/d14s19_sy.rpy:1284
 translate korean d14s19_sy_sex_dialogue_11fa637f:
@@ -1022,7 +1022,7 @@ translate korean d14s19_sy_sex_dialogue_11fa637f:
 translate korean d14s19_sy_sex_dialogue_7c82d3af:
 
     # sy "Fuck me so hard I can't remember which way is up!"
-    sy "어디가 위인지 기억도 못할 정도로 세게 박아 줘!"
+    sy "어디가 위인지 기억도 못 할 정도로 세게 박아 줘!"
 
 # game/code/d14p2/d14s19_sy.rpy:1288
 translate korean d14s19_sy_sex_dialogue_c859d336:
@@ -1106,7 +1106,7 @@ translate korean d14s19_sy_bj_dialogue_b9a9cb8f:
 translate korean d14s19_sy_bj_dialogue_55977661:
 
     # mc "Your mouth was made for this!"
-    mc "내 입은 이걸 위해 만들어졌어!"
+    mc "네 입은 이걸 위해 만들어졌어!"
 
 # game/code/d14p2/d14s19_sy.rpy:1322
 translate korean d14s19_sy_bj_dialogue_1bf5cba8:
@@ -1172,13 +1172,13 @@ translate korean d14s19_sy_lick_dialogue_d99f5178:
 translate korean d14s19_sy_lick_dialogue_edadce1b:
 
     # sy "Mama must be so proud of you."
-    sy "엄마가 널 자랑스러워 할 거야."
+    sy "엄마가 널 자랑스러워할 거야."
 
 # game/code/d14p2/d14s19_sy.rpy:1351
 translate korean d14s19_sy_lick_dialogue_6b6d8348:
 
     # sy "Your mother must be so proud."
-    sy "네 엄마가 자랑스러워 할 거야."
+    sy "네 엄마가 자랑스러워할 거야."
 
 translate korean strings:
 
@@ -1196,7 +1196,7 @@ translate korean strings:
 
     # game/code/d14p2/d14s19_sy.rpy:1138
     old "Stacy really gets me, but I'm not sure about kids"
-    new "스테이시는 정말 날 잘 았지만, 나는 아이들은 잘 모르겠다"
+    new "스테이시는 날 정말 잘 이해하지만, 아이는 잘 모르겠다"
 
     # game/code/d14p2/d14s19_sy.rpy:1138
     old "I enjoyed the sex, but..."
