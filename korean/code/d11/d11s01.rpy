@@ -2,7 +2,7 @@
 translate korean d11s01_0be1c487:
 
     # "Thursday. Day-11."
-    "목요일. 11일차."
+    "목요일. 11일 차."
 
 # game/code/d11/d11s01.rpy:17
 translate korean d11s01_b30f8aa4:
@@ -26,7 +26,7 @@ translate korean d11s01_13624a50:
 translate korean d11s01_3a81dc13:
 
     # mct "I want to fall back to sleep, but an imaginary alarm clock starts playing \"I've got you, babe\"."
-    mct "다시 잠에 들고 싶지만, 머릿속 자명종이 \"알아, 자기야\"를 연주하기 시작해."
+    mct "다시 잠들고 싶지만, 머릿속 자명종이 \"나한텐 네가 있잖아, 자기야\"를 틀기 시작해."
 
 # game/code/d11/d11s01.rpy:26
 translate korean d11s01_8a5bb9c3:
@@ -38,13 +38,13 @@ translate korean d11s01_8a5bb9c3:
 translate korean d11s01_9d95c190:
 
     # mct "I hope this isn't Groundhog Day."
-    mct "오늘이 성촉절은 아니겠지. 잠에서 깨고 싶진 않은데."
+    mct "오늘은 같은 하루가 반복되는 그런 하루는 아니겠지."
 
 # game/code/d11/d11s01.rpy:32
 translate korean d11s01_e7241c39:
 
     # mct "Before I ponder all the things - and people - I did last night, let's check my messages."
-    mct "모든 일, 사람, 내가 어제 한 일에 관해 생각하기 전에 문자부터 확인하자."
+    mct "어젯밤에 내가 한 것들을, 그리고 만난 사람들을 되짚어 보기 전에 문자부터 확인하자."
 
 # game/code/d11/d11s01.rpy:35
 translate korean d11s01_95292d25:
@@ -80,13 +80,13 @@ translate korean d11s01_33e12c70:
 translate korean d11s01_6c435a1d:
 
     # flr "Your task is to have sex with 20 different people by the end of Sunday."
-    flr "당신에게 주어진 과제는 일요일까지 20명의 사람과 섹스하는 것입니다."
+    flr "당신에게 주어진 과제는 일요일까지 서로 다른 20명과 섹스하는 것입니다."
 
 # game/code/d11/d11s01.rpy:48
 translate korean d11s01_28ed97c8:
 
     # flr "If you accomplish this you will be eligible for the grand prize of $$1kk."
-    flr "과제 달성시 10만 달러의 상을 받을 수 있는 자격이 주어집니다."
+    flr "과제 달성시 100만 달러의 상을 받을 수 있는 자격이 주어집니다."
 
 # game/code/d11/d11s01.rpy:50
 translate korean d11s01_cc233338:
@@ -122,7 +122,7 @@ translate korean d11s01_87c9cde7:
 translate korean d11s01_b3c267cc:
 
     # flr "It will be a useful way to monitor your interactions as you attempt to complete this week's remaining challenge."
-    flr "이 추적기는 과제 달성을 위한 상호 작용 감시에 유용한 도구입니다."
+    flr "이 추적기는 이번 주 남은 과제를 수행하는 동안 당신의 접촉을 관찰하는 유용한 수단이 될 것입니다."
 
 # game/code/d11/d11s01.rpy:62
 translate korean d11s01_45a490d4:
@@ -182,7 +182,7 @@ translate korean d11s01_dc72b30a:
 translate korean d11s01_de950b47:
 
     # mct "Or will I still have to complete additional challenges to win the treasure?"
-    mct "상금을 받으려면 과제가 더 해야 한다는 말인가?"
+    mct "아니면 상금을 타려면 과제를 더 깨야 한다는 말인가?"
 
 # game/code/d11/d11s01.rpy:89
 translate korean d11s01_ce442908:
@@ -200,13 +200,13 @@ translate korean d11s01_1a5de442:
 translate korean d11s01_4d3455e8:
 
     # mct "I don't want to be a eunuch. I'm not going to let anyone castrate me, chemically castrate me, or chastity device my dick."
-    mct "고자가 될 순 없어. 거세 당하는 건 사양이야. 물리적으로든, 화학적으로든, 정조대든 사양이라고."
+    mct "고자가 될 순 없어. 거세당하는 건 사양이야. 물리적으로든, 화학적으로든, 정조대든 사양이라고."
 
 # game/code/d11/d11s01.rpy:93
 translate korean d11s01_33fd8edc:
 
     # mct "Fuck that. Can't make me do it. {w}I won't allow it."
-    mct "좆까라 그래. 나한테 어떻게 그런 짓을 할 수 있다는 거야. {w}내가 허락하지 않을 건데."
+    mct "좆까라 그래. 억지로 뭘 할 수는 없잖아. {w}내가 허락 안 할 거니까."
 
 # game/code/d11/d11s01.rpy:94
 translate korean d11s01_b4624e6c:
@@ -218,7 +218,7 @@ translate korean d11s01_b4624e6c:
 translate korean d11s01_b8cea681:
 
     # mct "It's do this or I'll fucking expose you. Wasn't that motivation enough?"
-    mct "하지 않으면 내 비밀을 폭로하겠다는 거냐. 그걸로 동기 부여가 되겠냐는 거냐고?"
+    mct "안 하면 폭로하겠다는 거잖아. 그걸로 충분한 동기 제공이 되는 거 아니었냐고?"
 
 # game/code/d11/d11s01.rpy:96
 translate korean d11s01_dc0a7905:
@@ -248,7 +248,7 @@ translate korean d11s01_a62f38f6:
 translate korean d11s01_5c04dd99:
 
     # mct "AmRose is one, obviously."
-    mct "앰로즈는 해 줄 거고, 확실히."
+    mct "일단 앰로즈로 한 명이고, 당연히."
 
 # game/code/d11/d11s01.rpy:111
 translate korean d11s01_ed74a6bf:
@@ -290,7 +290,7 @@ translate korean d11s01_83b85279:
 translate korean d11s01_cc235366:
 
     # mct "Nora might be an option, if I play my cards right."
-    mct "노라도 가능한 선택지야, 내가 패를 제대로 돌리기만 하면."
+    mct "노라도 가능한 선택지야, 내가 처신만 잘하면."
 
 # game/code/d11/d11s01.rpy:145
 translate korean d11s01_e4127198:
@@ -302,19 +302,19 @@ translate korean d11s01_e4127198:
 translate korean d11s01_3d19e378:
 
     # mct "Vanessa is a hot M.I.L.F. who definitely wants my D."
-    mct "버네사는 핫 한 밀프고 분명히 내 지읏을 원해."
+    mct "버네사는 섹시한 밀프고 분명히 내 지읒을 원해."
 
 # game/code/d11/d11s01.rpy:153
 translate korean d11s01_936514ac:
 
     # mct "Let's see... {w}Oh yeah, I fucked Allison last night during the main event."
-    mct "보자... {w}아 맞아, 어젯밤에 주 행사에서 앨리슨한테 박았지."
+    mct "보자... {w}아, 맞다. 어젯밤에 본 행사에서 앨리슨한테 박았지."
 
 # game/code/d11/d11s01.rpy:156
 translate korean d11s01_fe16174d:
 
     # mct "She'll probably throw me a bone, and let me throw my bone in her."
-    mct "앨리슨은 돕는 척이라도 하겠지, 그리고 나도 앨리슨을 돕는 거야."
+    mct "앨리슨이 나한테 선심 좀 쓰겠지. 내 딱딱한 보답도 잘 받아 줄 거고."
 
 # game/code/d11/d11s01.rpy:161
 translate korean d11s01_d2deae19:
@@ -326,7 +326,7 @@ translate korean d11s01_d2deae19:
 translate korean d11s01_64de1bfd:
 
     # mct "That's [d11s01_pfucks]. More than I would have imagined before this app existed, but still a long way from 20 different people I could have sex with."
-    mct "이걸로 [d11s01_pfucks]명. 이 앱이 생기기 전에는 상상도 못 했을 명수이긴 한데, 여전히 떡 칠 사람이 20명이 안 돼."
+    mct "이걸로 [d11s01_pfucks]명. 이 앱이 생기기 전이라면 상상도 못 했을 숫자긴 한데, 섹스할 사람 20명을 채우기엔 한참 모자라."
 
 # game/code/d11/d11s01.rpy:167
 translate korean d11s01_28fc6daf:
@@ -338,19 +338,19 @@ translate korean d11s01_28fc6daf:
 translate korean d11s01_a29d3856:
 
     # mct "Is there any way I could make love to Lydia? She's got some hang-up about physical interaction that I still don't fully understand."
-    mct "리디아랑 사랑을 나눌 방법이 있긴 할까? 리디아는 내가 알지도 못하는 육체적 교제에 대한 거리낌 같은 게 있어."
+    mct "리디아랑 사랑을 나눌 방법이 있긴 할까? 리디아는 육체적 접촉에 뭔가 거리낌이 있는데, 그게 뭔지는 아직 잘 이해 못 하겠다니까."
 
 # game/code/d11/d11s01.rpy:174
 translate korean d11s01_55268111:
 
     # mct "Fucking Samiya would break my bank account. She might be a prostitute, but she's expensive."
-    mct "사미야를 박는 건 은행 계좌를 박살낼 거야. 사미야는 매춘부 같은 걸 하니까 할 수는 있겠지만, 비싸잖아."
+    mct "사미야랑 하면 통장이 거덜 날 거야. 사미야는 매춘부 같은 걸 하니까 할 수는 있겠지만, 비싸잖아."
 
 # game/code/d11/d11s01.rpy:175
 translate korean d11s01_884f44d6:
 
     # mct "Maybe she can whore me out to 20 people. Complete the challenge and make a profit in the process."
-    mct "사미야가 20명까지 연결해 줄 수 있지 않을까. 과제도 하고 돈도 챙기고."
+    mct "아니면 사미야가 날 20명한테 팔아넘겨 줄 수도 있잖아. 과제도 깨고 돈도 챙기고."
 
 # game/code/d11/d11s01.rpy:177
 translate korean d11s01_a0b1d3a7:
@@ -380,7 +380,7 @@ translate korean d11s01_61e60cda:
 translate korean d11s01_26f63d21:
 
     # mct "She looks way too happy this morning. It's... {w}unsettling."
-    mct "오늘 아침엔 너무 행복해 보이는 걸. 이거... {w}불안한데."
+    mct "오늘 아침엔 너무 행복해 보이는걸. 이거... {w}불안한데."
 
 # game/code/d11/d11s01.rpy:197
 translate korean d11s01_8bac87f1:
@@ -452,13 +452,13 @@ translate korean d11s01_17db443b:
 translate korean d11s01_6c435a1d_1:
 
     # flr "Your task is to have sex with 20 different people by the end of Sunday."
-    flr "당신에게 주어진 과제는 일요일까지 20명의 사람과 섹스하는 것입니다."
+    flr "당신에게 주어진 과제는 일요일까지 서로 다른 20명과 섹스하는 것입니다."
 
 # game/code/d11/d11s01.rpy:241
 translate korean d11s01_a1b21b5a:
 
     # arj "But... How do I..."
-    arj "그래도... 어떻게 내가 잘하면..."
+    arj "그런데... 내가 어떻게..."
 
 # game/code/d11/d11s01.rpy:243
 translate korean d11s01_38be3a8d:
@@ -470,7 +470,7 @@ translate korean d11s01_38be3a8d:
 translate korean d11s01_28ed97c8_1:
 
     # flr "If you accomplish this you will be eligible for the grand prize of $$1kk."
-    flr "과제 달성시 10만 달러의 상을 받을 수 있는 자격이 주어집니다."
+    flr "과제 달성시 100만 달러의 상을 받을 수 있는 자격이 주어집니다."
 
 # game/code/d11/d11s01.rpy:246
 translate korean d11s01_f88846ef:
@@ -488,7 +488,7 @@ translate korean d11s01_cc233338_1:
 translate korean d11s01_4829437f:
 
     # arj "What the fuck?? We could win it all?!"
-    arj "뭐야 씨발?? 우리가 할 수 있기나 한 거야?!"
+    arj "뭐야 씨발?? 우리가 그걸 다 가질 수도 있는 거야?!"
 
 # game/code/d11/d11s01.rpy:253
 translate korean d11s01_9f9c26f3:
@@ -518,7 +518,7 @@ translate korean d11s01_b6115818:
 translate korean d11s01_d9909d16:
 
     # mc "Are you saying that's a better way to start the day than coffee?"
-    mc "커피보다 하루를 시작하기 좋은 방법이 있다고 했지?"
+    mc "커피보다 하루를 시작하기 더 좋은 방법이란 소리야?"
 
 # game/code/d11/d11s01.rpy:267
 translate korean d11s01_7183937e:
