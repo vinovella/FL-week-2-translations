@@ -20,7 +20,7 @@ translate korean d11s04_bf6ad955:
 translate korean d11s04_060f55d0:
 
     # mc "That's like the 15th time you've told me that. Why are you so afraid of hospitals?"
-    mc "괜찮다는 말은 15번째 말하는 거 같네. 왜 그렇게 병원이 무서운 거야?"
+    mc "그 말만 벌써 열다섯 번째인 것 같은데. 왜 그렇게 병원이 무서운 거야?"
 
 # game/code/d11/d11s04.rpy:24
 translate korean d11s04_43495e89:
@@ -62,7 +62,7 @@ translate korean d11s04_7f07a492:
 translate korean d11s04_40ef45ef:
 
     # dd "We have to wait a bit."
-    dd "좀 기다려야 한데."
+    dd "좀 기다려야 한대."
 
 # game/code/d11/d11s04.rpy:74
 translate korean d11s04_4a7a5d5d:
@@ -80,7 +80,7 @@ translate korean d11s04_b7a8e8ee:
 translate korean d11s04_7d9199bd:
 
     # mc "I'm so sorry."
-    mc "정말 유감이야."
+    mc "정말 안타깝다."
 
 # game/code/d11/d11s04.rpy:81
 translate korean d11s04_42ef69e6:
@@ -116,19 +116,19 @@ translate korean d11s04_57643ce3:
 translate korean d11s04_a50f4007:
 
     # dd "He was working on the fence around our old farm one day, and I was playing with our dog, Willow."
-    dd "그날 우리 아빤 우리 농장 주변의 울타리 작업을 하고 계셨어. 난 우리 집 개 윌로우랑 놀고 있었고."
+    dd "그날 아빠는 우리 오래된 농장 둘레에 있는 울타리를 손보고 계셨어. 난 우리 집 개 윌로우랑 놀고 있었고."
 
 # game/code/d11/d11s04.rpy:95
 translate korean d11s04_fd2c30c1:
 
     # dd "All of a sudden, this mountain of a man just clutches his chest and falls to his knees."
-    dd "갑자기, 덩치도 산 만하고 건강하던 아빠가 가슴을 움켜쥐곤 쓰러졌어."
+    dd "갑자기 그 덩치가 산만 한 사람이 가슴을 움켜쥐고 무릎을 꿇더라."
 
 # game/code/d11/d11s04.rpy:97
 translate korean d11s04_7fd10915:
 
     # dd "We took him to seven God-damn, shit-fucking doctors, and not {i}{b}one{/b}{/i} knew what was wrong with him before it was too late."
-    dd "우린 망할 병싵 같은 의사 일곱 명한테 아빠를 데리고 갔는데, {i}{b}한 명도{/b}{/i} 뭐가 문젠지 몰랐어. 그리고 너무 늦어 버렸지."
+    dd "우린 그 망할 놈의 의사를 일곱이나 찾아갔는데, {i}{b}한 놈도{/b}{/i} 뭐가 문젠지 몰랐어. 그리고 너무 늦어 버렸지."
 
 # game/code/d11/d11s04.rpy:99
 translate korean d11s04_ad36558e_2:
@@ -140,7 +140,7 @@ translate korean d11s04_ad36558e_2:
 translate korean d11s04_bbe50918:
 
     # mc "I'm sorry..."
-    mc "유감이야..."
+    mc "뭐라고 해야 할지..."
 
 # game/code/d11/d11s04.rpy:104
 translate korean d11s04_0129323d:
@@ -158,13 +158,13 @@ translate korean d11s04_7efbcade:
 translate korean d11s04_110ed781:
 
     # dd "...So yeah. I don't exactly trust these people."
-    dd "... 그러면, 내가 왜 그런 사람들을 믿지 않는지 알겠지."
+    dd "...뭐, 그래. 난 이 의사라는 작자들 딱히 믿지 않아."
 
 # game/code/d11/d11s04.rpy:118
 translate korean d11s04_581d7b68:
 
     # "Receptionist" "Miss. Diamond? {w}Daisy Diamond?"
-    "접수원" "다이아몬드 양? {w}데이지 다이아몬드 계신가요?"
+    "접수원" "다이아몬드 씨? {w}데이지 다이아몬드 씨 계신가요?"
 
 # game/code/d11/d11s04.rpy:126
 translate korean d11s04_879887c7:
@@ -212,13 +212,13 @@ translate korean d11s04_70ff2547:
 translate korean d11s04_c55aeb3d:
 
     # "Doctor" "Mh-hm, and when does this usually happen?"
-    "의사" "으음-흐음, 그런 일이 자주 생겼나요?"
+    "의사" "음, 그럼 주로 언제 그런 일이 생기나요?"
 
 # game/code/d11/d11s04.rpy:161
 translate korean d11s04_f828709d:
 
     # dd "Well, I haven't exactly kept track of it. But usually when I do something, I dunno, intense, or high energy."
-    dd "글쎄요. 정확하겐 기억하진 못하겠어요. 하지만 뭐랄까, 제가 격렬하고 힘이 많이 드는 일을 할 때 그런 일이 생겨요."
+    dd "글쎄요, 정확하게 기억하진 않아서요. 뭐랄까, 제가 격렬하고 힘이 많이 드는 일을 할 때 그런 일이 생겨요."
 
 # game/code/d11/d11s04.rpy:162
 translate korean d11s04_9dacab18:
@@ -242,19 +242,19 @@ translate korean d11s04_b8f49847:
 translate korean d11s04_80eacc17:
 
     # dd "I...I don't know. {w}I've always felt a little light-headed if I jump around too much, but like...a couple months back, I guess? Felt more nauseous than usual and just...dropped."
-    dd "잘... 잘 모르겠어요. {w}어릴 때부터 너무 높게 뛰면 약간 어지럽긴 했어요. 그래도 이렇겐... 한 두 달 즈음 됐나? 평소보다 속이 메스껍고 그냥... 쓰러져요."
+    dd "잘... 잘 모르겠어요. {w}많이 뛰어다니면 좀 어지럽긴 했는데, 이렇게 된 건... 한두 달쯤 됐나? 평소보다 속이 메스껍다가 그냥... 쓰러져요."
 
 # game/code/d11/d11s04.rpy:172
 translate korean d11s04_951ef747:
 
     # "Doctor" "Hm, so it's been going on for a bit then. Why did it take you so long to get it checked out?"
-    "의사" "흠, 이렇게 된지는 꽤 된 거군요. 왜 이렇게 오래 검사를 받지 않으신 거죠?"
+    "의사" "흠, 그럼 이렇게 된 지는 꽤 된 거군요. 왜 이렇게 오래 검사를 받지 않으신 거죠?"
 
 # game/code/d11/d11s04.rpy:175
 translate korean d11s04_f0a2325d:
 
     # dd "...I didn't think it was a big deal."
-    dd "... 큰 문제가 아니라고 생각했어요."
+    dd "...큰 문제가 아니라고 생각했어요."
 
 # game/code/d11/d11s04.rpy:178
 translate korean d11s04_c77adea2:
@@ -314,7 +314,7 @@ translate korean d11s04_9abb9fb7_1:
 translate korean d11s04_378b102b:
 
     # "Doctor" "Would you mind taking off your sweater dress?"
-    "의사" "탈의해도 괜찮으시겠어요?"
+    "의사" "입고 계신 옷을 벗어 주시겠어요?"
 
 # game/code/d11/d11s04.rpy:211
 translate korean d11s04_4425326e:
@@ -326,19 +326,19 @@ translate korean d11s04_4425326e:
 translate korean d11s04_0871a1ab:
 
     # "Doctor" "Are you a friend or a relative?"
-    "의사" "지인이신가요? 친지이신가요??"
+    "의사" "친구분이신가요, 가족이신가요?"
 
 # game/code/d11/d11s04.rpy:219
 translate korean d11s04_994c904d:
 
     # dd "He's my partner. I want him to be here."
-    dd "제 동반자에요. 여기 같이 있으면 좋겠어요."
+    dd "제 동반자예요. 여기 같이 있었으면 좋겠어요."
 
 # game/code/d11/d11s04.rpy:221
 translate korean d11s04_fb17ed4f:
 
     # mct "...Partner?"
-    mct "... 동반자?"
+    mct "...동반자?"
 
 # game/code/d11/d11s04.rpy:223
 translate korean d11s04_8a6a3e15:
@@ -356,7 +356,7 @@ translate korean d11s04_1703b74d:
 translate korean d11s04_f27aa13b:
 
     # "Doctor" "You can put your clothes back on now."
-    "의사" "이제 착의하셔도 됩니다."
+    "의사" "이제 옷 입으셔도 됩니다."
 
 # game/code/d11/d11s04.rpy:249
 translate korean d11s04_cdf55147:
@@ -368,13 +368,13 @@ translate korean d11s04_cdf55147:
 translate korean d11s04_9330d28c:
 
     # "Doctor" "I can't say anything right now."
-    "의사" "지금 당장 말씀 드리는 건 어렵습니다."
+    "의사" "지금 당장 말씀드리는 건 어렵습니다."
 
 # game/code/d11/d11s04.rpy:254
 translate korean d11s04_eea027e0:
 
     # "Doctor" "We are going to keep you for observation overnight."
-    "의사" "하루 동안 검사를 위해 입원하시길 권합니다."
+    "의사" "하룻밤 입원해 경과를 지켜보겠습니다."
 
 # game/code/d11/d11s04.rpy:255
 translate korean d11s04_0b7eb2fe:
@@ -392,7 +392,7 @@ translate korean d11s04_4e860e69:
 translate korean d11s04_7a6f5f89:
 
     # "Doctor" "As I said, I can't say right now."
-    "의사" "방금 말씀 드린 대로, 지금 당장 말씀 드릴 수 있는 건 없습니다."
+    "의사" "방금 말씀드린 대로, 지금 당장 말씀드릴 수 있는 건 없습니다."
 
 # game/code/d11/d11s04.rpy:262
 translate korean d11s04_83e10738:
@@ -404,7 +404,7 @@ translate korean d11s04_83e10738:
 translate korean d11s04_42993f78:
 
     # "Doctor" "But considering how serious this could be, I would advise getting these tests done as soon as possible."
-    "의사" "하시만 상태의 심각성을 고려할 때, 가능한 빨리 검사를 받으시는 걸 권장합니다."
+    "의사" "하지만 상태가 심각할 수도 있는 점을 고려하면, 가능한 빨리 검사를 받으시길 권합니다."
 
 # game/code/d11/d11s04.rpy:269
 translate korean d11s04_81348c8c:
@@ -428,7 +428,7 @@ translate korean d11s04_83515733:
 translate korean d11s04_d3cbd413:
 
     # "Doctor" "You should go wait in the reception area for now. We'll call you when we're ready for you."
-    "의사" "접수 기역에서 대기해 주십시오. 준비되면 호출하겠습니다."
+    "의사" "지금은 접수처 앞에서 대기해 주십시오. 준비되면 호출하겠습니다."
 
 # game/code/d11/d11s04.rpy:280
 translate korean d11s04_afca7164:
@@ -440,7 +440,7 @@ translate korean d11s04_afca7164:
 translate korean d11s04_b3282b2e:
 
     # "Doctor" "No, I'm sorry. After the visitation hours are up, you will have to leave."
-    "의사" "유감스럽지만, 안 됩니다. 면회 시간이 지나면, 나가셔야 합니다."
+    "의사" "유감입니다만, 안 됩니다. 면회 시간이 지나면, 나가셔야 합니다."
 
 # game/code/d11/d11s04.rpy:285
 translate korean d11s04_638d4f3f:
@@ -464,7 +464,7 @@ translate korean d11s04_b85f6643:
 translate korean d11s04_d8f9f0a2:
 
     # "Doctor" "Of course."
-    "의사" "제가 할 일인 걸요."
+    "의사" "제가 할 일인걸요."
 
 # game/code/d11/d11s04.rpy:302
 translate korean d11s04_e403a2d2:
