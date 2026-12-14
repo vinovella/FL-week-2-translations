@@ -38,7 +38,7 @@ translate korean d13s07_dc2969da:
 translate korean d13s07_2770918a:
 
     # mes "Exactly. Although, it's weird to go on a rebound date with her boyfriend."
-    mes "정확해. 그렇다고 해도 자기 남자 친구랑 데이트를 해서 기분 전환하라는 건 이상하지만."
+    mes "바로 그거야. 그렇다고 해도 자기 남자 친구랑 데이트를 해서 기분 전환하라는 건 이상하지만."
 
 # game/code/d13/d13s07.rpy:34
 translate korean d13s07_3abad34e:
@@ -50,7 +50,7 @@ translate korean d13s07_3abad34e:
 translate korean d13s07_36d1349d:
 
     # mes "Let's find out."
-    mes "정말 그런지 알아보자구."
+    mes "정말 그런지 알아보자."
 
 # game/code/d13/d13s07.rpy:47
 translate korean d13s07_0fe6fb82:
@@ -68,13 +68,13 @@ translate korean d13s07_49545e37:
 translate korean d13s07_de9e480e:
 
     # mc "Oh, nice. Champagne!"
-    mc "아, 훌륭해. 삼페인도 있네!"
+    mc "오, 좋네. 샴페인도 있네!"
 
 # game/code/d13/d13s07.rpy:61
 translate korean d13s07_c9bd3a5c:
 
     # mes "I brought my own beverage."
-    mes "내가 마실 건 직접 가져 왔어."
+    mes "내가 마실 건 직접 가져왔어."
 
 # game/code/d13/d13s07.rpy:67
 translate korean d13s07_7663d2fe:
@@ -98,7 +98,7 @@ translate korean d13s07_8cae0210:
 translate korean d13s07_c6c60251:
 
     # mes "Lydia mentioned you have some fun stories about your summer job?"
-    mes "리디아 말론 여름에 재미있는 일이 있었다던데?"
+    mes "리디아 말로는 여름 아르바이트를 하면서 재밌는 일이 많았다던데?"
 
 # game/code/d13/d13s07.rpy:83
 translate korean d13s07_aab0190d:
@@ -116,7 +116,7 @@ translate korean d13s07_d0c5822b:
 translate korean d13s07_4d52d75a:
 
     # mc "Sorta. I wasn't licensed or bonded, and I got paid in cash under the table."
-    mc "그렇다고 할 수 있지. 난 자격증도 계약도 없이 일해서, 뒷구멍으로 돈을 받았어. 현찰로 말이지."
+    mc "그런 셈이지. 자격증도 보증 보험도 없어서, 돈은 현금으로 몰래 받았어."
 
 # game/code/d13/d13s07.rpy:90
 translate korean d13s07_44da5aea:
@@ -134,7 +134,7 @@ translate korean d13s07_721ace72:
 translate korean d13s07_a8d213b5:
 
     # mc "There was one licensed & bonded agent, so all the paperwork officially went through her name, but...{w} yeah, kinda."
-    mc "자격증이랑 계약이 있는 직원이 딱 한 사람있었거든, 그래서 공식적으론 그 직원의 이름으로 모든 서류를 처리했지, 그치만...{w} 엄밀하게 말하면 네 말이 맞아."
+    mc "자격증이랑 보증 보험이 있는 직원이 딱 한 명 있었거든. 그래서 서류는 전부 공식적으로 그 사람 이름으로 처리했지만...{w} 뭐, 그런 셈이지."
 
 # game/code/d13/d13s07.rpy:99
 translate korean d13s07_9d32811d:
@@ -170,7 +170,7 @@ translate korean d13s07_30e11b22:
 translate korean d13s07_0a1fad7c:
 
     # mes "What do you even do in a situation like that?"
-    mes "그런 상황에서 어떻게 거야?"
+    mes "그런 상황에선 대체 어떻게 하는 거야?"
 
 # game/code/d13/d13s07.rpy:115
 translate korean d13s07_6301fd94:
@@ -182,7 +182,7 @@ translate korean d13s07_6301fd94:
 translate korean d13s07_467ec2b2:
 
     # mc "While they were drinking I convinced the manager to get them a free upgrade to the honeymoon suite."
-    mc "신혼부부가 술을 마시고 있는 사이에 관리자를 설득해서 스위트룸을 받아 냈어."
+    mc "신혼부부가 술을 마시는 사이에 지배인을 설득해서 허니문 스위트룸으로 무료 업그레이드를 받아 냈어."
 
 # game/code/d13/d13s07.rpy:119
 translate korean d13s07_0ca5f8a8:
@@ -194,13 +194,13 @@ translate korean d13s07_0ca5f8a8:
 translate korean d13s07_c92f1c01:
 
     # mc "It was pretty clear that the receptionist and manager were looking for bribes, but they had screwed up royally."
-    mc "접수원이나 관리자가 뇌물을 받으려고 한 게 분명했거든, 그런데 본전도 못 찾고 망한 거지."
+    mc "접수원이나 지배인이 뒷돈을 바라는 게 뻔히 보였는데, 사실 사고를 크게 친 건 그쪽이었거든."
 
 # game/code/d13/d13s07.rpy:123
 translate korean d13s07_f7adbeb5:
 
     # mc "I told the manager this story about newlyweds getting extorted on their honeymoon, name dropped a couple of travel magazines that might run the story, and then gave him an out."
-    mc "신혼부부를 털어먹은 이 문제를 거론하고, 이 이야기를 퍼트릴 만한 여행 잡지 이름을 몇 개 들먹인 다음, 해결책을 제시했지."
+    mc "그래서 지배인한테 신혼여행 간 부부가 호텔에 돈을 뜯겼다는 식의 이야기를 늘어놓고, 그런 기사를 실을 만한 여행 잡지 이름을 몇 개 슬쩍 흘린 다음, 빠져나갈 구멍을 하나 열어 줬지."
 
 # game/code/d13/d13s07.rpy:126
 translate korean d13s07_006c1cad:
@@ -212,13 +212,13 @@ translate korean d13s07_006c1cad:
 translate korean d13s07_d15bb3e3:
 
     # mc "He upgraded them for free, and in exchange I spoke to his boss about how deftly and responsibly he handled this tricky situation."
-    mc "관리자는 예약했던 방을 스위트룸으로 높혀 주고, 난 관리자 상사한테 그 관리자가 이 가따로운 상황을 얼마나 기민하고 책임감 있게 처리했는지 말해 주고."
+    mc "지배인은 방을 스위트룸으로 무료 업그레이드해 주고, 그 대신 난 지배인 상사한테 그 사람이 이 까다로운 상황을 얼마나 능숙하고 책임감 있게 처리했는지 칭찬해 줬지."
 
 # game/code/d13/d13s07.rpy:132
 translate korean d13s07_bd1bfdd2:
 
     # mes "Ha! You got him a bribe after all - and weren't even the one to pay for it."
-    mes "하! 결국 뇌물 같은 걸 주긴 했네. 돈을 주진 않았어도 말이야."
+    mes "하! 결국 뇌물 같은 걸 주긴 했네. 돈으로 주진 않았어도 말이야."
 
 # game/code/d13/d13s07.rpy:135
 translate korean d13s07_eaf6f616:
@@ -230,7 +230,7 @@ translate korean d13s07_eaf6f616:
 translate korean d13s07_11361ca4:
 
     # mes "Nicely done. {w}My summers haven't been quite as interesting."
-    mes "잘 끝났네. {w}내 여름 방학은 그렇게 흥미롭진 않았어."
+    mes "제법인데. {w}내 여름 방학은 그만큼 재밌진 않았어."
 
 # game/code/d13/d13s07.rpy:140
 translate korean d13s07_0348d682:
@@ -242,7 +242,7 @@ translate korean d13s07_0348d682:
 translate korean d13s07_95fa6ed2:
 
     # mes "Interning at my father's corporation. It's good practice if I decide to work there, but not very interesting or exciting. I'm not sure I want to do that."
-    mes "아버지 회사에서 인턴으로 일했지. 나중에 거기에서 일하면 몰라도, 흥미롭지도 않고 재미있지도 않았어. 그 일을 하고 싶은지도 모르겠더라."
+    mes "아버지 회사에서 인턴을 했지. 나중에 거기서 일하게 되면 좋은 경험이겠지만, 별로 흥미롭지도 재밌지도 않았어. 그 일을 하고 싶은지도 잘 모르겠고."
 
 # game/code/d13/d13s07.rpy:146
 translate korean d13s07_7655a7cb:
@@ -254,13 +254,13 @@ translate korean d13s07_7655a7cb:
 translate korean d13s07_7975ceee:
 
     # mes "That and economics. I have been thinking about starting my own company, being the CEO, and trying to build something from the ground up."
-    mes "경영학이랑 경제학 복수 전공. 나 스스로 회사를 세우고 싶단 생각을 해 왔어. 내가 최고 경영 책임자가 되서 밑바닥부터 제대로 만들어 보는 거야."
+    mes "경영학이랑 경제학 복수 전공. 나 스스로 회사를 세우고 싶단 생각을 해 왔어. 내가 최고 경영 책임자가 돼서 밑바닥부터 제대로 만들어 보는 거야."
 
 # game/code/d13/d13s07.rpy:152
 translate korean d13s07_775894b2:
 
     # mc "That sounds terrific. I would love to try something similar. Start a small business and struggle to succeed. It could be very rewarding."
-    mc "훌륭한데. 나도 그런 일해 보고 싶네. 작은 회사로 시작해서 성공을 위해 분투하는 거야. 보람도 크겠지."
+    mc "좋은 생각인데. 나도 그런 일 해 보고 싶네. 작은 회사로 시작해서 성공하려고 아등바등하는 거야. 보람도 크겠지."
 
 # game/code/d13/d13s07.rpy:155
 translate korean d13s07_5d6c6c50:
@@ -284,25 +284,25 @@ translate korean d13s07_704737bb:
 translate korean d13s07_d7ddaf18:
 
     # mc "HFT requires a massive amount of capital to make money on the margins. I'm guessing you're planning to start with the other one?"
-    mc "초단타 매매는 차액으로 이윤을 낼려면 자본이 엄청 필요하잖아. 자본 마련할 계획이 있나 봐?"
+    mc "초단타 매매는 미세한 차익으로 돈을 버니까 자본이 엄청 필요하잖아. 그럼 다른 쪽으로 시작하려나 보네?"
 
 # game/code/d13/d13s07.rpy:167
 translate korean d13s07_b0f06054:
 
     # mes "Exactly. I don't suppose you want to work for me after college. I could use a CFO."
-    mes "그렇지. 너 대학 마치고 나랑 일할 생각은 없겠지. 재무 담당자를 쓸 생각인데."
+    mes "그렇지. 너 대학 졸업하고 내 밑에서 일할 생각은 없겠지. 최고 재무 책임자가 필요하거든."
 
 # game/code/d13/d13s07.rpy:170
 translate korean d13s07_cb5aecd1:
 
     # mc "Not my thing. Like I said, I'm more interested in starting a small business of my own."
-    mc "내 일은 아니네. 말한 것처럼, 내가 직접 작은 회사를 만들어서 운영하는데 관심이 있어서."
+    mc "내 체질은 아니야. 말했다시피, 난 직접 작은 회사를 차리는 데 더 관심이 있거든."
 
 # game/code/d13/d13s07.rpy:173
 translate korean d13s07_f7959eec:
 
     # mes "Maybe you could start your own porn studio. You seem very interested in quite a number of ladies and fetishes."
-    mes "포르노 촬영소라도 시작해 보지 그래. 여자랑 성벽에 관심 엄청 많아 보이던데."
+    mes "포르노 스튜디오라도 차려 보지 그래. 온갖 여자랑 취향에 엄청 관심있어 보이던데."
 
 # game/code/d13/d13s07.rpy:176
 translate korean d13s07_ee676f89:
@@ -344,7 +344,7 @@ translate korean d13s07_03d8272c:
 translate korean d13s07_fd54ab48:
 
     # mes "You know that we could fuck and yet... here we are."
-    mes "우리가 할 수 있는 건 알지. 바로는 안 되지만... 지금은 여기에 있으니까."
+    mes "우리 할 수도 있는 거 알지. 그런데도... 이러고 있네."
 
 # game/code/d13/d13s07.rpy:195
 translate korean d13s07_cf1adef2:
@@ -392,7 +392,7 @@ translate korean d13s07_822b1651:
 translate korean d13s07_9d62bd89:
 
     # mc "I don't fully understand it myself{w}, but I'll talk to Lydia tomorrow and figure it out with her."
-    mc "나도 나 자신을 제대로 이해 못하겠어.{w} 내일 리디아랑 우리 사이에 관해서 이야기해 볼게."
+    mc "나도 다 이해가 되는 건 아니야.{w} 그래도 내일 리디아랑 얘기해서 같이 정리해 볼게."
 
 # game/code/d13/d13s07.rpy:217
 translate korean d13s07_426aee13:
@@ -416,7 +416,7 @@ translate korean d13s07_8026f2ac:
 translate korean d13s07_8968f188:
 
     # mes "Boyfriends come and go, but best friends are forever."
-    mes "남자 친구야 있다가도 없는 거지만, 최고의 친구는 영원히 남아."
+    mes "남자 친구야 있다가도 없는 거지만, 가장 친한 친구는 영원하거든."
 
 # game/code/d13/d13s07.rpy:227
 translate korean d13s07_ffe7c7f6:
@@ -428,13 +428,13 @@ translate korean d13s07_ffe7c7f6:
 translate korean d13s07_27fe36b0:
 
     # mes "When is your deadline?"
-    mes "기한이 언제까지야?"
+    mes "기한은 언제까지야?"
 
 # game/code/d13/d13s07.rpy:233
 translate korean d13s07_8ac2cb67:
 
     # mc "Monday.{w} Probably Monday morning, but I don't think it said."
-    mc "월요일 되기 전까지.{w} 잘하면 월요일 아침까지, 그런데 정확힌 모르겠어."
+    mc "월요일.{w} 아마 월요일 아침일 텐데, 정확히 나와 있진 않았던 것 같아."
 
 # game/code/d13/d13s07.rpy:238
 translate korean d13s07_7b3bc59d:
@@ -446,13 +446,13 @@ translate korean d13s07_7b3bc59d:
 translate korean d13s07_8123edae:
 
     # mc "I mean, unless I get to 20 some other way, and-"
-    mc "그러니까, 20명이랑 할 방법이 없으면, 그러면-"
+    mc "그러니까, 다른 방법으로 20명을 채우면 몰라도-"
 
 # game/code/d13/d13s07.rpy:246
 translate korean d13s07_a5781116:
 
     # mes "No.{w} You're not fucking me tonight, and I appreciate that - even if it confuses the hell out of me."
-    mes "됐어.{w} 배려랍시고 오늘 당장 박으려고 하지 않은 것만으로 충분히 고마워. 존나게 갈피를 못 잡게 만들긴 했지만."
+    mes "됐어.{w} 오늘 밤에 날 안 박는 거, 그건 고마워. 존나게 헷갈리긴 하지만."
 
 # game/code/d13/d13s07.rpy:247
 translate korean d13s07_e31f9b97:
@@ -512,7 +512,7 @@ translate korean d13s07_4e907eb3:
 translate korean d13s07_269bfef4:
 
     # mes "So, let me do my part.{w} When and where?"
-    mes "그러면, 니 일을 해.{w} 장소랑 시간?"
+    mes "그러니까, 나도 내 몫을 할게.{w} 장소랑 시간?"
 
 # game/code/d13/d13s07.rpy:275
 translate korean d13s07_3d38bd61:
@@ -542,7 +542,7 @@ translate korean d13s07_8fcf5f70:
 translate korean d13s07_ee5006ad:
 
     # mc "Yep. {w}I'm not sure of all the details, but there might even be a Moon Bounce."
-    mc "응. {w}자세한 내용은 모르는데, 풍선으로 된 성도 만든다고 하더라구."
+    mc "응. {w}자세한 내용은 모르는데, 풍선으로 된 성까지 있을지도 모르지."
 
 # game/code/d13/d13s07.rpy:290
 translate korean d13s07_4b496d8d:
@@ -554,7 +554,7 @@ translate korean d13s07_4b496d8d:
 translate korean d13s07_62cfa725:
 
     # mc "I am. {w}There won't be a Moon Bounce."
-    mc "맞아. {w}풍선으로 된 성은 안 만들어."
+    mc "맞아. {w}풍선으로 된 성은 없어."
 
 # game/code/d13/d13s07.rpy:296
 translate korean d13s07_fa8520d8:
@@ -566,7 +566,7 @@ translate korean d13s07_fa8520d8:
 translate korean d13s07_b15d3a69:
 
     # mc "There will be a party at Lydia's house tomorrow. I'm throwing it. AmRose & Stacy are helping."
-    mc "내일 리디아 집에서 파티가 있는 건 맞아. 내가 주최해. 앰로즈랑 스테이시가 도와 주고."
+    mc "내일 리디아 집에서 파티가 있는 건 맞아. 내가 주최해. 앰로즈랑 스테이시가 도와주고."
 
 # game/code/d13/d13s07.rpy:302
 translate korean d13s07_175b7638:
@@ -608,7 +608,7 @@ translate korean d13s07_e7fa3421:
 translate korean d13s07_ca397e24:
 
     # mc "My work here is done."
-    mc "내가 한 실력하네."
+    mc "내가 한 실력 하네."
 
 # game/code/d13/d13s07.rpy:325
 translate korean d13s07_2bf3d221:
@@ -620,13 +620,13 @@ translate korean d13s07_2bf3d221:
 translate korean d13s07_82b940ab:
 
     # mc "Hey. I know you wanted to...{w} ya'know, tonight."
-    mc "저기. 오늘 그러니까...{w} 아까 했던 우리 사이에 관해서 말인데."
+    mc "저기. 오늘 그러니까...{w} 그거, 하고 싶어 했던 거 알아."
 
 # game/code/d13/d13s07.rpy:347
 translate korean d13s07_86e9e8b6:
 
     # mes "Yeah. About that. {w}I'm not sure if I wanted to, or if I just wanted you to want me."
-    mes "그래. 그 건. {w}내가 바랬던 건지, 네가 날 원하게 하고 싶었던 건지 어느 쪽인지 확신이 없어."
+    mes "응. 그 얘기 말인데. {w}내가 정말 하고 싶었던 건지, 아니면 그냥 네가 날 원해 주길 바랐던 건지 잘 모르겠어."
 
 # game/code/d13/d13s07.rpy:350
 translate korean d13s07_635c46ab:
@@ -680,7 +680,7 @@ translate korean d13s07_f003ab48:
 translate korean d13s07_496e96bf:
 
     # mc "Oh no!{w} Not the friendzone!"
-    mc "아, 안 돼!{w} 친구 영역은 안 돼!"
+    mc "아, 안 돼!{w} 친구로만 남는 건 싫어!"
 
 # game/code/d13/d13s07.rpy:390
 translate korean d13s07_092180ba:
@@ -692,7 +692,7 @@ translate korean d13s07_092180ba:
 translate korean d13s07_7b943d86:
 
     # mes "I don't care if you are dating my best friend."
-    mes "네가 나랑 가장 친구랑 사귀는 거 신경 안 써."
+    mes "네가 내 가장 친한 친구랑 사귀는 거 신경 안 써."
 
 # game/code/d13/d13s07.rpy:398
 translate korean d13s07_9be1c70b:
@@ -704,13 +704,13 @@ translate korean d13s07_9be1c70b:
 translate korean d13s07_8752ce60:
 
     # mc "I am completely in love with Lydia, ya'know."
-    mc "난 리디아를 완전히 사랑해, 알겠지만."
+    mc "나 리디아 진짜 사랑해, 그건 알지?"
 
 # game/code/d13/d13s07.rpy:404
 translate korean d13s07_df8d2e46:
 
     # mc "I do care about Lydia... ya'know, a LOT."
-    mc "난 리디아를 아껴... 알겠지만, 많이."
+    mc "나 리디아 아껴... 그러니까, 엄청."
 
 # game/code/d13/d13s07.rpy:405
 translate korean d13s07_c790e1ad:
