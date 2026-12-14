@@ -368,7 +368,7 @@ translate korean d08s06_d788c6d0:
 translate korean d08s06_3ea5d3b8:
 
     # mc "I mean, obviously we all want to have Allison's best interests at heart."
-    mc "제 말은 그러니까, 우리 모두 진심으로 앨리슨이 잘 되길 바란다는 거죠."
+    mc "제 말은 그러니까, 우리 모두 진심으로 앨리슨이 잘되길 바란다는 거죠."
 
 # game/code/d08/d08s06.rpy:148
 translate korean d08s06_560334a0:
