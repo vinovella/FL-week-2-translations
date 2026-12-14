@@ -20,7 +20,7 @@ translate korean d12s02_382a8b6a:
 translate korean d12s02_c57a25d0:
 
     # mct "Caller Unknown?"
-    mct "발신자 미표시?"
+    mct "발신자 표시 제한?"
 
 # game/code/d12/d12s02.rpy:55
 translate korean d12s02_4e85cb4d:
@@ -44,7 +44,7 @@ translate korean d12s02_3accf656:
 translate korean d12s02_e19d21b2:
 
     # "Mysterious Woman" "After what you did to me, you don't even remember me?"
-    "수수께끼의 여성" "나한테 그런 짓을 했으면서, 날 기억도 못하는 거야?"
+    "수수께끼의 여성" "나한테 그런 짓을 했으면서, 날 기억도 못 하는 거야?"
 
 # game/code/d12/d12s02.rpy:63
 translate korean d12s02_414f63c3:
@@ -56,13 +56,13 @@ translate korean d12s02_414f63c3:
 translate korean d12s02_abe22177:
 
     # "Mysterious Woman" "Maybe you remember having your way with a certain helpless woman a couple of days back?"
-    "수수께끼의 여성" "이틀 전에 무력한 여성을 꾀서 관계를 가졌던 기억은 나?"
+    "수수께끼의 여성" "며칠 전에 저항도 못 하는 여자를 마음대로 가지고 놀았던 기억은 나니?"
 
 # game/code/d12/d12s02.rpy:88
 translate korean d12s02_c832bcf4:
 
     # "Mysterious Woman" "Maybe that jogged your mind a little?"
-    "수수께끼의 여성" "머릿속에 떠오르는 게 있겠지?"
+    "수수께끼의 여성" "이제 떠오르는 게 있겠지?"
 
 # game/code/d12/d12s02.rpy:90
 translate korean d12s02_080d9677:
@@ -86,7 +86,7 @@ translate korean d12s02_281c8952:
 translate korean d12s02_d5023dd3:
 
     # "Mysterious Woman" "Our...\"mutual friend\" gave me your number."
-    "수수께끼의 여성" "우리가... \"서로 아는 친구\"한테 번호를 받았거든."
+    "수수께끼의 여성" "우리... \"모두 아는 친구\"한테 번호를 받았거든."
 
 # game/code/d12/d12s02.rpy:98
 translate korean d12s02_8d8b28fe:
@@ -104,19 +104,19 @@ translate korean d12s02_12ed7df1:
 translate korean d12s02_a201c0d9:
 
     # "Mysterious Woman" "As soon as possible. I want you to find me again. Preferably when I'm presiding over a case."
-    "수수께끼의 여성" "가능한 빨리 날 보러 오면 좋겠네. 되도록이면 내가 사건을 심리하는 중에 오도록 해."
+    "수수께끼의 여성" "가능한 한 빨리 날 다시 찾아오면 좋겠네. 되도록이면 내가 사건을 심리하는 중에 오도록 해."
 
 # game/code/d12/d12s02.rpy:105
 translate korean d12s02_0b5f9a57:
 
     # mc "What? How the hell am I supposed to do that!?"
-    mc "뭐라구요? 씨발 나보고 어떻게 하라는 거에요!?"
+    mc "뭐라구요? 도대체 나보고 어떻게 하라는 거예요!?"
 
 # game/code/d12/d12s02.rpy:107
 translate korean d12s02_bc38c889:
 
     # mc "Case? What? How the hell am I supposed to do that!?"
-    mc "사건? 뭐라구요? 씨발 나보고 어떻게 하라는 거에요!?"
+    mc "사건? 뭐라구요? 도대체 나보고 어떻게 하라는 거예요!?"
 
 # game/code/d12/d12s02.rpy:110
 translate korean d12s02_389fe0a5:
@@ -128,19 +128,19 @@ translate korean d12s02_389fe0a5:
 translate korean d12s02_9ce9007a:
 
     # "Mysterious Woman" "You better show up if you don't want to go in for a long, long time what you did."
-    "수수께끼의 여성" "네가 한 짓 때문에 언덕 위의 하얀 집에 오래오래 가 있기 싫다면 오는 게 좋을 거야."
+    "수수께끼의 여성" "네가 한 짓 때문에 오래오래 쇠고랑 차고 있기 싫으면 빨리 오는 게 신상에 좋을 거야."
 
 # game/code/d12/d12s02.rpy:113
 translate korean d12s02_5fe1c124:
 
     # "Mysterious Woman" "Oh, I'm sure you have your ways."
-    "Mysterious Woman" "오, 그래. 할 일이 있어."
+    "수수께끼의 여성" "아, 너도 나름의 수야 있겠지."
 
 # game/code/d12/d12s02.rpy:114
 translate korean d12s02_18a8ed6b:
 
     # "Mysterious Woman" "Come find me, I'll be waiting."
-    "Mysterious Woman" "날 찾아 와, 기다리고 있을 테니까."
+    "수수께끼의 여성" "날 찾아와. 기다리고 있을 테니까."
 
 # game/code/d12/d12s02.rpy:118
 translate korean d12s02_13ea9606:
@@ -170,7 +170,7 @@ translate korean d12s02_0e4e13a8:
 translate korean d12s02_63e987e9:
 
     # mct "*Sigh* I don't need this right now. I need to focus on Hana first."
-    mct "*한숨* 당장 갈 필욘 없어. 지금은 하나한테 집중하는 거야."
+    mct "*한숨* 지금 이런 것까지 감당할 여유는 없어. 일단 하나한테 집중하자."
 
 # game/code/d12/d12s02.rpy:138
 translate korean d12s02_0ba37ca7:
@@ -194,13 +194,13 @@ translate korean d12s02_6eff7f44:
 translate korean d12s02_957895e4:
 
     # hr "Sorry I was a bit late. Traffic."
-    hr "좀 늦었네. 미안. 교통 때문에."
+    hr "좀 늦었네. 미안. 차가 밀려서."
 
 # game/code/d12/d12s02.rpy:148
 translate korean d12s02_a6cbcc62:
 
     # mc "It's alright. It wasn't too late."
-    mc "괜찮아. 그리 늦지도 않았는 걸."
+    mc "괜찮아. 그리 늦지도 않았어."
 
 # game/code/d12/d12s02.rpy:151
 translate korean d12s02_fc011c2a:
@@ -266,7 +266,7 @@ translate korean d12s02_f141243b:
 translate korean d12s02_b4d4c4e5:
 
     # mc "Heh, alcohol does that to you."
-    mc "헤, 그땐 네가 취해서 그렇게 보였나 보네."
+    mc "헤, 술이 사람을 그렇게 만들지."
 
 # game/code/d12/d12s02.rpy:188
 translate korean d12s02_7f8b786c:
@@ -344,7 +344,7 @@ translate korean d12s02_eb012abc:
 translate korean d12s02_1910ad44:
 
     # mc "Same ol', same ol'. Just recently went to another one of those parties a couple of days back."
-    mc "예전이랑 같지, 전이랑 같아. 이틀 전에도 그 파티에 갔었어."
+    mc "예전이랑 같지, 전이랑 같아. 며칠 전에도 그 파티에 갔었어."
 
 # game/code/d12/d12s02.rpy:224
 translate korean d12s02_685d1647:
@@ -362,7 +362,7 @@ translate korean d12s02_3eb34946:
 translate korean d12s02_e8bc5252:
 
     # mc "Yeah... Was kinda hoping that I'd run into you."
-    mc "그랬구나... 널 보길 바랬는데."
+    mc "그랬구나... 난 거기서 너랑 마주치길 좀 바랐는데."
 
 # game/code/d12/d12s02.rpy:234
 translate korean d12s02_ab314285:
@@ -404,7 +404,7 @@ translate korean d12s02_ba132489:
 translate korean d12s02_fd92423d:
 
     # hr "Oh yeah. She told me about that, I think."
-    hr "아, 맞다. 니 이야기하더라."
+    hr "아, 맞다. 걔가 네 이야기를 했던 것 같네."
 
 # game/code/d12/d12s02.rpy:265
 translate korean d12s02_e166535d:
@@ -416,13 +416,13 @@ translate korean d12s02_e166535d:
 translate korean d12s02_687b8b66:
 
     # mc "Your and/or her words, not mine."
-    mc "말이 그렇지, 사실 그렇게 대단한 거 아니었어."
+    mc "나는 내 입으로 그렇게 말 안 했다."
 
 # game/code/d12/d12s02.rpy:271
 translate korean d12s02_af5dc8a8:
 
     # hr "Heh, thank you for looking after her."
-    hr "헤, 보살펴 줘서 고마워."
+    hr "헤, 잘 보살펴 줘서 고마워."
 
 # game/code/d12/d12s02.rpy:273
 translate korean d12s02_168e5abf:
@@ -494,7 +494,7 @@ translate korean d12s02_032d0df2:
 translate korean d12s02_442ffc7f:
 
     # mc "What have you been up to?"
-    mc "넌 어떻게 지났어?"
+    mc "넌 어떻게 지냈어?"
 
 # game/code/d12/d12s02.rpy:321
 translate korean d12s02_18f3dd9d:
@@ -524,13 +524,13 @@ translate korean d12s02_7d3293ea:
 translate korean d12s02_a16e83c3:
 
     # "Waitress" "Here is your cocktail, mam."
-    "종업원" "여기 칵테일 나왔습니다."
+    "종업원" "여기 칵테일 나왔습니다, 손님."
 
 # game/code/d12/d12s02.rpy:334
 translate korean d12s02_1c1178fd:
 
     # "Waitress" "Here is your coke, sir."
-    "종업원" "여기 콜라 나왔습니다."
+    "종업원" "여기 콜라 나왔습니다, 손님."
 
 # game/code/d12/d12s02.rpy:336
 translate korean d12s02_bb0eeaf4:
@@ -596,7 +596,7 @@ translate korean d12s02_7be288f1:
 translate korean d12s02_74f84834:
 
     # mc "I'd be down."
-    mc "관심이 가는 걸."
+    mc "나야 좋지."
 
 # game/code/d12/d12s02.rpy:371
 translate korean d12s02_03a9df17:
@@ -608,7 +608,7 @@ translate korean d12s02_03a9df17:
 translate korean d12s02_c202eb56:
 
     # mct "She didn't get a clue... How can I convince her to fuck?"
-    mct "얜 단서도 못 잡았잖아... 어떻게 떡 치자고 설득하지?"
+    mct "눈치를 전혀 못 채잖아... 어떻게 떡 치자고 설득하지?"
 
 # game/code/d12/d12s02.rpy:375
 translate korean d12s02_9a170402:
@@ -698,7 +698,7 @@ translate korean d12s02_ae31ede1:
 translate korean d12s02_12439406:
 
     # hr "I wonder when the food will arrive. I am starving."
-    hr "음식은 언제 오는 거람. 배고프네."
+    hr "음식은 언제 오는 거람. 배고파 죽겠네."
 
 # game/code/d12/d12s02.rpy:429
 translate korean d12s02_f4947972:
@@ -782,7 +782,7 @@ translate korean d12s02_blitz_52c2aab6:
 translate korean d12s02_end_4885ceca:
 
     # hr "That was really fun. We should do it again sometime."
-    hr "재미있었어. 가끔은 같이 하자고."
+    hr "진짜 재미있었어. 언제 또 하자."
 
 # game/code/d12/d12s02.rpy:575
 translate korean d12s02_end_7920076d:
@@ -800,7 +800,7 @@ translate korean d12s02_end_9f7469fb:
 translate korean d12s02_end_a24f1b2d:
 
     # mc "It's alright. I get it."
-    mc "괜찮아. 난 신경 안 써도 돼."
+    mc "괜찮아. 너무 신경 안 써도 돼."
 
 # game/code/d12/d12s02.rpy:586
 translate korean d12s02_end_b57b5c1b:
@@ -812,7 +812,7 @@ translate korean d12s02_end_b57b5c1b:
 translate korean d12s02_end_7a1ea615:
 
     # hr "Don't be a stranger. Hit me up whenever."
-    hr "생판 남처럼 굴진 말자고. 언제든 연락해."
+    hr "연락 끊고 살지 말고. 언제든 연락해."
 
 # game/code/d12/d12s02.rpy:591
 translate korean d12s02_end_fc9ca1ae:
@@ -824,7 +824,7 @@ translate korean d12s02_end_fc9ca1ae:
 translate korean d12s02_end_a5b4a02c:
 
     # mc "Damn is she a good actor."
-    mc "젠장 연기 잘하네."
+    mc "젠장, 연기 하나는 기가 막히네."
 
 translate korean strings:
 
