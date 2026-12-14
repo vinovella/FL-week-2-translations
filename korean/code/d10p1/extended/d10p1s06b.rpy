@@ -8,25 +8,25 @@ translate korean d10p1s06b_542d1ba8:
 translate korean d10p1s06b_4047bb40:
 
     # tm "Why are you screaming?!"
-    tm "넌 왜 소리치고 있는 건데?!"
+    tm "넌 왜 소리를 지르는 건데?!"
 
 # game/code/d10p1/extended/d10p1s06b.rpy:19
 translate korean d10p1s06b_aed1f60e:
 
     # mk "Why are you holding a dildo?!"
-    mk "너는 왜 딜도를 들고 있는 거야?!"
+    mk "넌 왜 딜도를 들고 있는 거야?!"
 
 # game/code/d10p1/extended/d10p1s06b.rpy:22
 translate korean d10p1s06b_27205fc7:
 
     # ir "Really?! That's what you're asking?!"
-    ir "정말?! 그게 지금 질문하는 게 그런 거야?!"
+    ir "진짜?! 그게 지금 할 질문이야?!"
 
 # game/code/d10p1/extended/d10p1s06b.rpy:24
 translate korean d10p1s06b_51f0a106:
 
     # ir "Why are you holding a God damn battleaxe?!"
-    ir "넌 망할 놈의 전투 도끼는 왜 들고 있는 건데?!"
+    ir "넌 왜 망할 전투 도끼를 들고 있는 건데?!"
 
 # game/code/d10p1/extended/d10p1s06b.rpy:27
 translate korean d10p1s06b_d52959db:
@@ -50,7 +50,7 @@ translate korean d10p1s06b_59089334:
 translate korean d10p1s06b_fba4f0cf:
 
     # mc "Okay?! But why the hell are you naked?"
-    mc "알겠어?! 그런데 망할 넌 왜 알몸이야?"
+    mc "그, 그래?! 근데 넌 도대체 왜 알몸이냐고?"
 
 # game/code/d10p1/extended/d10p1s06b.rpy:38
 translate korean d10p1s06b_a89e559e:
@@ -62,7 +62,7 @@ translate korean d10p1s06b_a89e559e:
 translate korean d10p1s06b_69141ed0:
 
     # ir "But you still had enough time to grab a fucking {b}battleaxe{/b}?!"
-    ir "그러던 중에 망할 {b}전투 도끼{/b}를 챙길 시간은 있었고?!"
+    ir "근데 씨발 {b}전투 도끼{/b}를 챙길 시간은 있었냐?!!"
 
 # game/code/d10p1/extended/d10p1s06b.rpy:43
 translate korean d10p1s06b_52808662:
@@ -74,53 +74,53 @@ translate korean d10p1s06b_52808662:
 translate korean d10p1s06b_0d560274:
 
     # mk "What the fuck...?"
-    mk "뭐라고 망할...?"
+    mk "이런 미친...?"
 
 # game/code/d10p1/extended/d10p1s06b.rpy:49
 translate korean d10p1s06b_838fcae3:
 
     # mes "So, you aren't in danger?"
-    mes "그래서, 너 위험한 상황에 있었던 거야?"
+    mes "그래서, 지금 위험한 상황은 아니라는 거야?"
 
 # game/code/d10p1/extended/d10p1s06b.rpy:51
 translate korean d10p1s06b_d08f7be2:
 
     # mc "The only danger I'm in is getting nicked by that thing if you keep swinging it around like that, Jesus Christ."
-    mc "위험이라곤 네가 그렇게 휘두르고 있는 거에 베일 위험뿐라고, 세상에 맙소사."
+    mc "위험이라곤 네가 그렇게 휘두르고 있는 그 도끼에 베일 위험뿐이라고, 맙소사."
 
 # game/code/d10p1/extended/d10p1s06b.rpy:54
 translate korean d10p1s06b_0cb64273:
 
     # mes "Okay then. I'll be leaving. Please, no more false alarms."
-    mes "알겠어 그럼. 나 간다. 제발 부탁인데, 안전어 잘못 말하지 마."
+    mes "그럼, 알겠어. 이만 간다. 부탁이니까, 다시는 안전어 잘못 말하지 마."
 
 # game/code/d10p1/extended/d10p1s06b.rpy:61
 translate korean d10p1s06b_20e7c97b:
 
     # ir "What the hell was that?!"
-    ir "망할 저거 뭐였어?!"
+    ir "방금 대체 뭐였어?!"
 
 # game/code/d10p1/extended/d10p1s06b.rpy:64
 translate korean d10p1s06b_ed4f16f7:
 
     # mc "I guess we have a real valkyrie protecting the party."
-    mc "이 파티를 지키는 진짜 발키리 같네."
+    mc "우리 파티를 지켜 주는 진짜 발키리가 있나 보네."
 
 # game/code/d10p1/extended/d10p1s06b.rpy:65
 translate korean d10p1s06b_df55c86e:
 
     # mct "Could've used this feature last week when Lydia got assaulted..."
-    mct "지난 주에 리디아가 습격 당했을 때 이 기능이 있었으면..."
+    mct "지난주에 리디아가 습격당했을 때 이 기능이 있었으면..."
 
 # game/code/d10p1/extended/d10p1s06b.rpy:68
 translate korean d10p1s06b_a994bd91:
 
     # ir "That is one crazy ass of valkyrie..."
-    ir "정말 말도 안 되는 발키리로구만..."
+    ir "진짜 끝내주게 미친 발키리네..."
 
 # game/code/d10p1/extended/d10p1s06b.rpy:71
 translate korean d10p1s06b_1e1f356b:
 
     # mc "Well, that's what you need to protect everybody from pervy pricks I guess."
-    mc "음, 변태 같은 놈들한테 모든 사람을 지키려면 저래야 하겠지."
+    mc "뭐, 변태 새끼들한테서 모두를 지키려면 저 정도는 돼야겠지."
 
