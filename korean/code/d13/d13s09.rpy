@@ -26,19 +26,19 @@ translate korean d13s09_69be5189:
 translate korean d13s09_1e641841:
 
     # sy "See? I got all of this!"
-    sy "봤지? 전부 내 꺼라니까!"
+    sy "봤지? 이게 다 내 거라니까!"
 
 # game/code/d13/d13s09.rpy:45
 translate korean d13s09_a3b84d01:
 
     # mc "Nice! You will have an absolute mess in this place in no time!"
-    mc "멋진데! 순식간에 이렇게 난장판을 만들 수도 있구나!"
+    mc "좋네! 여기도 금방 난장판이 되겠는데!"
 
 # game/code/d13/d13s09.rpy:48
 translate korean d13s09_dbf9d24a:
 
     # sy "It isn't a mess! Those are my things that make this place cozy!"
-    sy "난장판 아니거든! 다 방을 편하게 만들어 주는 물건이란 말야!"
+    sy "난장판 안 돼! 다 방을 편하게 만들어 주는 물건이란 말야!"
 
 # game/code/d13/d13s09.rpy:51
 translate korean d13s09_7aac410a:
@@ -80,7 +80,7 @@ translate korean d13s09_4832223e:
 translate korean d13s09_0b8927ae:
 
     # sy "But how she is helping you with your challenge and with the party. I guess she has more to her than I thought..."
-    sy "걔가 네 도전이나 파티를 도와 주는 걸 보니까. 내 생각보다 대단한 애라는 걸 알겠더라구."
+    sy "걔가 네 도전이나 파티를 도와주는 걸 보니까. 내 생각보다 대단한 애라는 걸 알겠더라."
 
 # game/code/d13/d13s09.rpy:74
 translate korean d13s09_b3fc77fe:
@@ -98,7 +98,7 @@ translate korean d13s09_a2647c3c:
 translate korean d13s09_3284d67c:
 
     # mc "Me and AmRose... That is very different.{w} And AmRose is happy with how it is."
-    mc "나랑 앰로즈는... 우리 사인 다른 아주 다른 이야기야.{w} 그리고 앰로즈는 지금에 만족하고 있어."
+    mc "나랑 앰로즈는... 그건 완전히 다른 이야기야.{w} 그리고 앰로즈는 지금 이대로 만족해."
 
 # game/code/d13/d13s09.rpy:96
 translate korean d13s09_b132a1de:
@@ -116,13 +116,13 @@ translate korean d13s09_4ae1d413:
 translate korean d13s09_126992c6:
 
     # sy "But she loves you! Her only option to be with you is to be your sidekick, but maybe she wants something different!"
-    sy "그치만 앰로즈는 널 사랑하잖아! 앰로즈가 너와 같이 있을 수 있는 유일한 방법은 네 졸개가 되는 거였여. 하지만 앰로즈가 원한 건 그게 아닐 수도 있다고!"
+    sy "그치만 앰로즈는 널 사랑하잖아! 앰로즈가 네 곁에 있을 방법은 네 조수 노릇뿐이고. 하지만 앰로즈가 원하는 건 그게 아닐 수도 있다고!"
 
 # game/code/d13/d13s09.rpy:105
 translate korean d13s09_23ce4815:
 
     # mc "How do..."
-    mc "나보고 어떻게..."
+    mc "네가 어떻게..."
 
 # game/code/d13/d13s09.rpy:107
 translate korean d13s09_3d038a4d:
@@ -134,13 +134,13 @@ translate korean d13s09_3d038a4d:
 translate korean d13s09_1dd84f25:
 
     # sy "Instead I.{w}.. She gets to be the second fiddle..."
-    sy "그리고 내가 나타나도.{w}.. 앰로즈는 조연으로 남았어..."
+    sy "대신 나는.{w}.. 아니, 앰로즈는 늘 들러리 신세고..."
 
 # game/code/d13/d13s09.rpy:112
 translate korean d13s09_45f66500:
 
     # sy "Instead she gets to be the second fiddle..."
-    sy "앰로즈는 조연으로 남았다고..."
+    sy "앰로즈는 늘 들러리 신세고..."
 
 # game/code/d13/d13s09.rpy:115
 translate korean d13s09_d6b921c6:
@@ -182,7 +182,7 @@ translate korean replay_d13s09_9b0c7f77:
 translate korean replay_d13s09_fa012da5:
 
     # mc "Thanks! That is very sweet of you! But I meant this photo... I didn't expect to see it again..."
-    mc "고마워! 정말 착하기도 하지... 이 사진을 다시 볼 거라곤 생각도 못했네..."
+    mc "고마워! 정말 기특하네! 근데 내 말은 이 사진 말이야... 이걸 다시 보게 될 줄은..."
 
 # game/code/d13/d13s09.rpy:143
 translate korean replay_d13s09_b013d3c3:
@@ -248,7 +248,7 @@ translate korean replay_d13s09_c323f307:
 translate korean replay_d13s09_14f3d014:
 
     # sy "*Moans softly*"
-    sy "*약한 신음*"
+    sy "*나지막한 신음*"
 
 # game/code/d13/d13s09.rpy:254
 translate korean replay_d13s09_79efed71:
@@ -320,7 +320,7 @@ translate korean replay_d13s09_11dd86c3:
 translate korean replay_d13s09_b5a479b9:
 
     # arj "Great... Take it!"
-    arj "훌륭하네... 받아!"
+    arj "끝내주네... 받아!"
 
 # game/code/d13/d13s09.rpy:345
 translate korean replay_d13s09_2681b642:
@@ -338,7 +338,7 @@ translate korean replay_d13s09_0b1747e7:
 translate korean replay_d13s09_9dcf78cd:
 
     # mc "Ah! Thanks! Do you want something to drink? I think Stacy has tea."
-    mc "아! 고마워! 뭐라도 마실래? 스테이시는 차 마실 모양이고."
+    mc "아! 고마워! 뭐라도 마실래? 스테이시 집에도 차는 있겠지."
 
 # game/code/d13/d13s09.rpy:354
 translate korean replay_d13s09_2e80fa74:
@@ -368,13 +368,13 @@ translate korean replay_d13s09_52e44460:
 translate korean replay_d13s09_2363ba5b:
 
     # mc "Oh right, she was shouting something about her bathrobe right before I heard you knocking..."
-    mc "아, 맞다. 네가 오기 전에 목욕 타월 이야길 하던데..."
+    mc "아, 맞다. 네가 문 두드리기 직전에 목욕 가운 어쩌고 하고 소리치던데..."
 
 # game/code/d13/d13s09.rpy:375
 translate korean replay_d13s09_db74168a:
 
     # mc "(loud) Hey, Stacy the bathrobe you asked for!"
-    mc "(외치며) 야, 스테이시 네가 말한 타월!"
+    mc "(외치며) 야, 스테이시, 네가 말한 목욕 가운!"
 
 # game/code/d13/d13s09.rpy:378
 translate korean replay_d13s09_1c3b69e7:
@@ -386,7 +386,7 @@ translate korean replay_d13s09_1c3b69e7:
 translate korean replay_d13s09_f8f14412:
 
     # arj "Okay.{w}.. Did you also have the shirt backwards when we met during the day?"
-    arj "알겠어.{w}.. 아침에도 옷 거꾸로 입었던가"
+    arj "알겠어.{w}.. 낮에 만났을 때도 셔츠를 거꾸로 입고 있었나?"
 
 # game/code/d13/d13s09.rpy:384
 translate korean replay_d13s09_990efdf3:
