@@ -2,7 +2,7 @@
 translate korean d13s06_80586a78:
 
     # mct "Terrell called me and said he has arranged everything on his end.{w} Time to see him."
-    mct "테럴이 전화를 하더니 자기딴에는 전부 준비를 했다곤 하던데.{w} 보러 가야겠군."
+    mct "테럴이 전화해서 자기 쪽 준비는 다 끝냈다고 하던데.{w} 보러 가야겠군."
 
 # game/code/d13/d13s06.rpy:44
 translate korean d13s06_420c3441:
@@ -32,13 +32,13 @@ translate korean d13s06_ea9fdf00:
 translate korean d13s06_3ff0774a:
 
     # tr "Oh, yeah, yeah. She's...fine with it."
-    tr "아, 응, 그래. 자기는... 괜찮다고 했어."
+    tr "아, 응, 그럼. 걘... 괜찮대."
 
 # game/code/d13/d13s06.rpy:59
 translate korean d13s06_e651ee98:
 
     # mc "...Alright then."
-    mc "... 그러면 됐어."
+    mc "...그러면 됐어."
 
 # game/code/d13/d13s06.rpy:62
 translate korean d13s06_997d872b:
@@ -74,7 +74,7 @@ translate korean replay_d13s06_3280708f:
 translate korean replay_d13s06_aeb8150f:
 
     # ah "I suppose he could've done worse."
-    ah "얘 코가 제대로 꿰였나 보네."
+    ah "테럴이 아주 형편없는 놈을 고르진 않았네."
 
 # game/code/d13/d13s06.rpy:96
 translate korean replay_d13s06_b0e119dc:
@@ -152,7 +152,7 @@ translate korean replay_d13s06_030095ef:
 translate korean replay_d13s06_b235c885:
 
     # mc "I think I'd like that."
-    mc "마음에 드네."
+    mc "그래 주면 좋지."
 
 # game/code/d13/d13s06.rpy:183
 translate korean replay_d13s06_35edd0ef:
@@ -164,13 +164,13 @@ translate korean replay_d13s06_35edd0ef:
 translate korean replay_d13s06_ccc29945:
 
     # ah "Tell me. Do I arouse you? Do I make you drop your inhibitions? Do I make you want to sin?"
-    ah "말해 봐. 날 보니 흥분되니? 나 때문에 참지 못하겠어? 날 범하고 싶어?"
+    ah "말해 봐. 날 보니 흥분되니? 나 때문에 참지 못하겠어? 나쁜 일을 하고 싶어?"
 
 # game/code/d13/d13s06.rpy:188
 translate korean replay_d13s06_529fb3e1:
 
     # mc "...Yes."
-    mc "... 응."
+    mc "...응."
 
 # game/code/d13/d13s06.rpy:192
 translate korean replay_d13s06_ea0276dc:
@@ -212,7 +212,7 @@ translate korean replay_d13s06_026b7bf6:
 translate korean replay_d13s06_73e1862b:
 
     # ah "Offers me as tribute and proceeds to watch as another man has his way with me."
-    ah "날 대가로 바치곤 외간 남자가 날 다루는 광경이나 보는 꼴이라니."
+    ah "날 대가로 바치곤 외간 남자가 날 마음대로 하는 걸 구경이나 하다니."
 
 # game/code/d13/d13s06.rpy:306
 translate korean replay_d13s06_f8d9fa78:
@@ -236,19 +236,19 @@ translate korean replay_d13s06_82c31382:
 translate korean replay_d13s06_faeff50a:
 
     # ah "I would rather look at you than him!"
-    ah "쟤보단 널 보고 싶어"
+    ah "쟤보단 널 보고 싶어!"
 
 # game/code/d13/d13s06.rpy:345
 translate korean replay_d13s06_8cfcdf04:
 
     # ah "You feel so good, {i}[mcname]{/i} *moans loudly*."
-    ah "정말 느낌이 좋아, {i}[mcname]{/i} *야한 신음*."
+    ah "정말 느낌이 좋아, {i}[mcname]{/i} *큰 신음*."
 
 # game/code/d13/d13s06.rpy:363
 translate korean replay_d13s06_6999b328:
 
     # ah "Are you enjoying the view, hun?"
-    ah "광경은 즐기고 있어, 자기?"
+    ah "구경은 재밌니, 자기야?"
 
 # game/code/d13/d13s06.rpy:368
 translate korean replay_d13s06_99363ff0:
@@ -260,7 +260,7 @@ translate korean replay_d13s06_99363ff0:
 translate korean replay_d13s06_de26688a:
 
     # ah "Oh? Are you going to run away again then?"
-    ah "아? 이젠 도망까지 치려고 하는 거야?"
+    ah "아? 또 꼬리를 말고 도망치시겠다?"
 
 # game/code/d13/d13s06.rpy:395
 translate korean replay_d13s06_63bf52fa:
@@ -284,7 +284,7 @@ translate korean replay_d13s06_39860bc9:
 translate korean replay_d13s06_1d486f65:
 
     # ah "Close? I can feel you twitching."
-    ah "쌀 것 같아? 떨리는 게 느껴지네."
+    ah "쌀 것 같아? 움찔대는 게 느껴져."
 
 # game/code/d13/d13s06.rpy:409
 translate korean replay_d13s06_bcb680e4:
@@ -314,19 +314,19 @@ translate korean replay_d13s06_44a12fbe:
 translate korean replay_d13s06_f7e94af2:
 
     # ah "This woman.{w} What was her name, Maria?{w} Is she really that attractive?"
-    ah "여자.{w} 걔 이름이 뭐더라, 마리아?{w} 걔가 정말 그렇게 매력적이야?"
+    ah "그 여자 말이야.{w} 이름이 뭐더라, 마리아?{w} 걔가 정말 그렇게 매력적이야?"
 
 # game/code/d13/d13s06.rpy:446
 translate korean replay_d13s06_78432c82:
 
     # ah "Enough for him to give this away willingly for what? A blowjob?"
-    ah "기꺼이 날 내 줄 만큼? 블로우잡 한 번 받자고?"
+    ah "기꺼이 날 내줄 만큼? 블로우잡 한 번 받자고?"
 
 # game/code/d13/d13s06.rpy:447
 translate korean replay_d13s06_2b6a288d:
 
     # ah "I don't see what he sees in her. But he talks like she will give him wings."
-    ah "테럴이 걔한테서 뭘 기대한 건지 모르겠어. 그래도 걔한테 헤로인이라도 한 방 맞은 거처럼 이야긴 하더라."
+    ah "테럴이 걔 어디가 좋은지 모르겠어. 그런데 걔가 자기한테 날개라도 달아 줄 것처럼 말하더라."
 
 # game/code/d13/d13s06.rpy:450
 translate korean replay_d13s06_b42f1213:
@@ -350,13 +350,13 @@ translate korean replay_d13s06_10c0f370:
 translate korean replay_d13s06_74637e1c:
 
     # ah "{i}If{/i} another meeting like this were to occur, I wouldn't be {i}too{/i} mad if it ends up being you again."
-    ah "{i}만약{/i} 이런 식의 다른 사람을 만나게 되더라도, 상대가 너라면 {i}크게{/i} 화나진 않을 거야."
+    ah "{i}만약{/i} 이런 자리가 또 생긴다고 생긴다고 해도, 상대가 너라면 {i}그렇게{/i} 화나진 않을 거야."
 
 # game/code/d13/d13s06.rpy:474
 translate korean replay_d13s06_305113d3:
 
     # mc "*Chuckles* I wouldn't mind either."
-    mc "*빙그레* 너라면 나도 괜찮아."
+    mc "*낄낄* 나도 너라면 괜찮아."
 
 # game/code/d13/d13s06.rpy:478
 translate korean replay_d13s06_8b7f5907:
@@ -380,7 +380,7 @@ translate korean replay_d13s06_1ca9afbe:
 translate korean replay_d13s06_2e7e1b82:
 
     # tr "Yeah, yeah. It's just that you got to use her in every wa— {w}You know what. It doesn't matter."
-    tr "응, 그래. 그냥 네랑 알리야가 그런 일을 한 거— {w}알잖아. 문제 없어."
+    tr "응, 그래. 그냥 네가 알리야가 온갖 일을 한 거— {w}아니다. 됐어."
 
 # game/code/d13/d13s06.rpy:488
 translate korean replay_d13s06_e1b716f7:
@@ -392,5 +392,5 @@ translate korean replay_d13s06_e1b716f7:
 translate korean replay_d13s06_9a9ab7ca:
 
     # mc "Unless you have more in mind, then yes. That's the deal done."
-    mc "네가 더하고 싶은 생각이 없다면, 그렇지. 거래 완료."
+    mc "네가 더 바라는 게 없다면, 그렇지. 거래 완료."
 
