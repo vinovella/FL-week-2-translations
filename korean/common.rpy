@@ -2,15 +2,15 @@ translate korean strings:
 
     # renpy/common/00accessibility.rpy:28
     old "Self-voicing disabled."
-    new "말하기 기능 비활성화."
+    new "음성 읽기 비활성화."
 
     # renpy/common/00accessibility.rpy:29
     old "Clipboard voicing enabled. "
-    new "클립보드 말하기 기능 활성화. "
+    new "클립보드 읽기 활성화. "
 
     # renpy/common/00accessibility.rpy:30
     old "Self-voicing enabled. "
-    new "말하기 기능 활성화. "
+    new "음성 읽기 활성화. "
 
     # renpy/common/00accessibility.rpy:32
     old "bar"
@@ -18,11 +18,11 @@ translate korean strings:
 
     # renpy/common/00accessibility.rpy:33
     old "selected"
-    new "선택"
+    new "선택됨"
 
     # renpy/common/00accessibility.rpy:34
     old "viewport"
-    new "정보창"
+    new "스크롤 영역"
 
     # renpy/common/00accessibility.rpy:35
     old "horizontal scroll"
@@ -34,11 +34,11 @@ translate korean strings:
 
     # renpy/common/00accessibility.rpy:37
     old "activate"
-    new "활성"
+    new "활성화"
 
     # renpy/common/00accessibility.rpy:38
     old "deactivate"
-    new "비활성"
+    new "비활성화"
 
     # renpy/common/00accessibility.rpy:39
     old "increase"
@@ -50,7 +50,7 @@ translate korean strings:
 
     # renpy/common/00accessibility.rpy:138
     old "Font Override"
-    new "폰트 오버라이드"
+    new "글꼴 바꾸기"
 
     # renpy/common/00accessibility.rpy:142
     old "Default"
@@ -66,7 +66,7 @@ translate korean strings:
 
     # renpy/common/00accessibility.rpy:156
     old "Text Size Scaling"
-    new "글자 크기 스케일링"
+    new "글자 크기 배율"
 
     # renpy/common/00accessibility.rpy:162
     old "Reset"
@@ -74,23 +74,23 @@ translate korean strings:
 
     # renpy/common/00accessibility.rpy:168
     old "Line Spacing Scaling"
-    new "행간 스케일링"
+    new "줄 간격 배율"
 
     # renpy/common/00accessibility.rpy:180
     old "High Contrast Text"
-    new "고대비 글꼴"
+    new "고대비 글자"
 
     # renpy/common/00accessibility.rpy:182
     old "Enable"
-    new "활성"
+    new "켜기"
 
     # renpy/common/00accessibility.rpy:186
     old "Disable"
-    new "비활성"
+    new "끄기"
 
     # renpy/common/00accessibility.rpy:193
     old "Self-Voicing"
-    new "셀프-보이싱"
+    new "음성 읽기"
 
     # renpy/common/00accessibility.rpy:197
     old "Off"
@@ -110,11 +110,11 @@ translate korean strings:
 
     # renpy/common/00accessibility.rpy:215
     old "Self-Voicing Volume Drop"
-    new "셀프-보이싱 음량 감소"
+    new "음성 읽기 음량 감소"
 
     # renpy/common/00accessibility.rpy:224
     old "The options on this menu are intended to improve accessibility. They may not work with all games, and some combinations of options may render the game unplayable. This is not an issue with the game or engine. For the best results when changing fonts, try to keep the text size the same as it originally was."
-    new "이 메뉴의 옵션은 접근성 향상 옵션입니다. 모든 게임에서 작동하지 않을 수 있으며, 일부 옵션의 조합은 게임을 할 수 없게 만들 수 있습니다. 이 문제는 게임이나 엔진의 문제가 아닙니다. 폰트를 변경하는 경우 문제를 경험하지 않으려면, 글자 크기를 본래 설정과 동일하게 유지하십시오."
+    new "이 메뉴의 옵션은 접근성을 높이기 위한 것입니다. 게임에 따라 작동하지 않을 수 있으며, 일부 옵션을 함께 쓰면 게임을 진행하지 못할 수도 있습니다. 이는 게임이나 엔진의 결함이 아닙니다. 글꼴을 바꿀 때는 글자 크기를 원래와 비슷하게 유지해야 가장 보기 좋습니다."
 
     # renpy/common/00accessibility.rpy:229
     old "Return"
@@ -274,19 +274,19 @@ translate korean strings:
 
     # renpy/common/00action_file.rpy:250
     old "%b %d, %H:%M"
-    new "%b %d, %H:%M"
+    new "%b %d일 %H:%M"
 
     # renpy/common/00action_file.rpy:363
     old "Save slot %s: [text]"
-    new "%s 슬롯에 저장하기: [text]"
+    new "%s번 슬롯에 저장: [text]"
 
     # renpy/common/00action_file.rpy:444
     old "Load slot %s: [text]"
-    new "%s 슬롯에서 불러오기: [text]"
+    new "%s번 슬롯에서 불러오기: [text]"
 
     # renpy/common/00action_file.rpy:497
     old "Delete slot [text]"
-    new "슬롯에서 삭제하기 [text]"
+    new "[text] 슬롯 삭제"
 
     # renpy/common/00action_file.rpy:576
     old "File page auto"
@@ -338,7 +338,7 @@ translate korean strings:
 
     # renpy/common/00director.rpy:708
     old "The interactive director is not enabled here."
-    new "여기에서 상호 작용 관리자를 활성화할 수 없습니다."
+    new "여기서는 상호작용 연출 편집기가 활성화되어 있지 않습니다."
 
     # renpy/common/00director.rpy:1481
     old "⬆"
@@ -354,11 +354,11 @@ translate korean strings:
 
     # renpy/common/00director.rpy:1561
     old "(statement)"
-    new "(선언)"
+    new "(구문)"
 
     # renpy/common/00director.rpy:1562
     old "(tag)"
-    new "(꼬리표)"
+    new "(태그)"
 
     # renpy/common/00director.rpy:1563
     old "(attributes)"
@@ -370,7 +370,7 @@ translate korean strings:
 
     # renpy/common/00director.rpy:1589
     old "(transition)"
-    new "(이행)"
+    new "(전환)"
 
     # renpy/common/00director.rpy:1601
     old "(channel)"
@@ -398,11 +398,11 @@ translate korean strings:
 
     # renpy/common/00director.rpy:1674
     old "Statement:"
-    new "선언:"
+    new "구문:"
 
     # renpy/common/00director.rpy:1695
     old "Tag:"
-    new "꼬리표:"
+    new "태그:"
 
     # renpy/common/00director.rpy:1711
     old "Attributes:"
@@ -414,11 +414,11 @@ translate korean strings:
 
     # renpy/common/00director.rpy:1748
     old "Behind:"
-    new "이전:"
+    new "뒤에:"
 
     # renpy/common/00director.rpy:1767
     old "Transition:"
-    new "이행:"
+    new "전환:"
 
     # renpy/common/00director.rpy:1785
     old "Channel:"
@@ -430,7 +430,7 @@ translate korean strings:
 
     # renpy/common/00gui.rpy:423
     old "Are you sure?"
-    new "그렇게 하겠습니까?"
+    new "정말 하시겠습니까?"
 
     # renpy/common/00gui.rpy:424
     old "Are you sure you want to delete this save?"
@@ -442,15 +442,15 @@ translate korean strings:
 
     # renpy/common/00gui.rpy:426
     old "Loading will lose unsaved progress.\nAre you sure you want to do this?"
-    new "불러오기를 하면 저장되지 않은 진행 사항을 잃게 됩니다.\n정말로 불러오겠습니까?"
+    new "불러오면 저장하지 않은 진행 상황을 잃게 됩니다.\n정말로 불러오겠습니까?"
 
     # renpy/common/00gui.rpy:427
     old "Are you sure you want to quit?"
-    new "종료해도 괜찮겠습니까?"
+    new "정말로 종료하겠습니까?"
 
     # renpy/common/00gui.rpy:428
     old "Are you sure you want to return to the main menu?\nThis will lose unsaved progress."
-    new "정말로 메인 메뉴로 돌아가겠습니까?\n돌아가면 저장되지 않은 진행 사항을 잃게 됩니다."
+    new "정말로 메인 메뉴로 돌아가겠습니까?\n돌아가면 저장하지 않은 진행 상황을 잃게 됩니다."
 
     # renpy/common/00gui.rpy:429
     old "Are you sure you want to end the replay?"
@@ -470,11 +470,11 @@ translate korean strings:
 
     # renpy/common/00keymap.rpy:306
     old "Failed to save screenshot as %s."
-    new "%s 스크린샷 저장 실패."
+    new "스크린샷을 저장하지 못했습니다: %s"
 
     # renpy/common/00keymap.rpy:318
     old "Saved screenshot as %s."
-    new "%s 스크린샷 저장."
+    new "스크린샷을 저장했습니다: %s"
 
     # renpy/common/00library.rpy:195
     old "Skip Mode"
@@ -482,7 +482,7 @@ translate korean strings:
 
     # renpy/common/00library.rpy:281
     old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
-    new "이 프로그램은 MIT License와 GNU Lesser General Public License를 포함하는 여러 법적 권리를 따르는 자유 소프트웨어를 포함합니다. 해당 소프트웨어의 전체 목록, 전체 소스 코드를 포함하는 링크는 {a=https://www.renpy.org/l/license}이곳{/a}에서 확인하실 수 있습니다."
+    new "이 프로그램에는 MIT License와 GNU Lesser General Public License를 비롯한 여러 라이선스에 따른 자유 소프트웨어가 포함되어 있습니다. 전체 소스 코드 링크를 포함한 소프트웨어 전체 목록은 {a=https://www.renpy.org/l/license}여기{/a}에서 확인할 수 있습니다."
 
     # renpy/common/00preferences.rpy:254
     old "display"
@@ -490,11 +490,11 @@ translate korean strings:
 
     # renpy/common/00preferences.rpy:266
     old "transitions"
-    new "이행"
+    new "전환"
 
     # renpy/common/00preferences.rpy:275
     old "skip transitions"
-    new "이행 건너뛰기"
+    new "전환 건너뛰기"
 
     # renpy/common/00preferences.rpy:277
     old "video sprites"
@@ -534,27 +534,27 @@ translate korean strings:
 
     # renpy/common/00preferences.rpy:324
     old "after choices"
-    new "선택지 뒤"
+    new "선택지 이후"
 
     # renpy/common/00preferences.rpy:331
     old "skip after choices"
-    new "선택지 뒤 건너뛰기"
+    new "선택지 이후 건너뛰기"
 
     # renpy/common/00preferences.rpy:333
     old "auto-forward time"
-    new "자동-넘기기 시간"
+    new "자동 진행 시간"
 
     # renpy/common/00preferences.rpy:347
     old "auto-forward"
-    new "자동-넘기기"
+    new "자동 진행"
 
     # renpy/common/00preferences.rpy:354
     old "Auto forward"
-    new "자동 넘기기"
+    new "자동 진행"
 
     # renpy/common/00preferences.rpy:357
     old "auto-forward after click"
-    new "클릭 후 자동-넘기기"
+    new "클릭 후 자동 진행"
 
     # renpy/common/00preferences.rpy:366
     old "automatic move"
@@ -570,19 +570,19 @@ translate korean strings:
 
     # renpy/common/00preferences.rpy:393
     old "self voicing"
-    new "말하기 기능"
+    new "음성 읽기"
 
     # renpy/common/00preferences.rpy:402
     old "self voicing volume drop"
-    new "말하기 기능 음량 감소"
+    new "음성 읽기 음량 감소"
 
     # renpy/common/00preferences.rpy:410
     old "clipboard voicing"
-    new "클립보드 말하기"
+    new "클립보드 읽기"
 
     # renpy/common/00preferences.rpy:419
     old "debug voicing"
-    new "디버그 말하기"
+    new "디버그 읽기"
 
     # renpy/common/00preferences.rpy:428
     old "emphasize audio"
@@ -594,7 +594,7 @@ translate korean strings:
 
     # renpy/common/00preferences.rpy:447
     old "gl powersave"
-    new "gl 전력 절감"
+    new "gl 절전"
 
     # renpy/common/00preferences.rpy:453
     old "gl framerate"
@@ -614,7 +614,7 @@ translate korean strings:
 
     # renpy/common/00preferences.rpy:470
     old "font line spacing"
-    new "글자 행간"
+    new "글꼴 줄 간격"
 
     # renpy/common/00preferences.rpy:478
     old "system cursor"
@@ -662,15 +662,15 @@ translate korean strings:
 
     # renpy/common/00preferences.rpy:599
     old "Clipboard voicing enabled. Press 'shift+C' to disable."
-    new "클립보드 말하기 실행. 끄려면 'shift+C'를 누르시오."
+    new "클립보드 읽기 활성화. 끄려면 'shift+C'를 누르십시오."
 
     # renpy/common/00preferences.rpy:601
     old "Self-voicing would say \"[renpy.display.tts.last]\". Press 'alt+shift+V' to disable."
-    new "말하기 기능을 \"[renpy.display.tts.last]\" 문장을 말합니다. 끄려면 'alt+shift+V'를 누르시오."
+    new "음성 읽기 기능이라면 \"[renpy.display.tts.last]\"라고 읽습니다. 끄려면 'alt+shift+V'를 누르십시오."
 
     # renpy/common/00preferences.rpy:603
     old "Self-voicing enabled. Press 'v' to disable."
-    new "말하기 기능 활성. 끄려면 'v'를 누르시오."
+    new "음성 읽기 활성화. 끄려면 'v'를 누르십시오."
 
     # renpy/common/_compat/gamemenu.rpym:198
     old "Empty Slot."
@@ -686,7 +686,7 @@ translate korean strings:
 
     # renpy/common/_compat/preferences.rpym:428
     old "Joystick Mapping"
-    new "조이스틱 맵핑"
+    new "조이스틱 매핑"
 
     # renpy/common/_developer/developer.rpym:38
     old "Developer Menu"
@@ -694,7 +694,7 @@ translate korean strings:
 
     # renpy/common/_developer/developer.rpym:43
     old "Interactive Director (D)"
-    new "상호작용 관리자 (D)"
+    new "상호작용 연출 편집기 (D)"
 
     # renpy/common/_developer/developer.rpym:45
     old "Reload Game (Shift+R)"
@@ -730,7 +730,7 @@ translate korean strings:
 
     # renpy/common/_developer/developer.rpym:90
     old "[name] [attributes] (hidden)"
-    new "[name] [attributes] (hidden)"
+    new "[name] [attributes] (숨김)"
 
     # renpy/common/_developer/developer.rpym:94
     old "[name] [attributes]"
@@ -742,11 +742,11 @@ translate korean strings:
 
     # renpy/common/_developer/developer.rpym:154
     old "Hide deleted"
-    new "삭제된 사항 숨기기"
+    new "삭제된 항목 숨기기"
 
     # renpy/common/_developer/developer.rpym:154
     old "Show deleted"
-    new "삭제된 사항 보이기"
+    new "삭제된 항목 보이기"
 
     # renpy/common/_developer/developer.rpym:278
     old "Return to the developer menu"
@@ -762,7 +762,7 @@ translate korean strings:
 
     # renpy/common/_developer/developer.rpym:453
     old "Right-click or escape to quit."
-    new "종료하려면 오른쪽-클릭 또는 이스케이프 키."
+    new "종료하려면 오른쪽 클릭하거나 Esc 키를 누르십시오."
 
     # renpy/common/_developer/developer.rpym:485
     old "Rectangle copied to clipboard."
@@ -774,11 +774,11 @@ translate korean strings:
 
     # renpy/common/_developer/developer.rpym:506
     old "Type to filter: "
-    new "필터링 유형: "
+    new "입력하여 거르기: "
 
     # renpy/common/_developer/developer.rpym:631
     old "Textures: [tex_count] ([tex_size_mb:.1f] MB)"
-    new "텍스쳐: [tex_count] ([tex_size_mb:.1f] MB)"
+    new "텍스처: [tex_count] ([tex_size_mb:.1f] MB)"
 
     # renpy/common/_developer/developer.rpym:635
     old "Image cache: [cache_pct:.1f]% ([cache_size_mb:.1f] MB)"
@@ -794,11 +794,11 @@ translate korean strings:
 
     # renpy/common/_developer/developer.rpym:653
     old "\n{color=#cfc}✔ predicted image (good){/color}\n{color=#fcc}✘ unpredicted image (bad){/color}\n{color=#fff}Drag to move.{/color}"
-    new "\n{color=#cfc}✔ 예측 이미지 (좋음){/color}\n{color=#fcc}✘ 비예측 이미지 (나쁨){/color}\n{color=#fff}이동시키려면 드래그 하시오.{/color}"
+    new "\n{color=#cfc}✔ 예측 이미지 (좋음){/color}\n{color=#fcc}✘ 비예측 이미지 (나쁨){/color}\n{color=#fff}드래그하면 옮길 수 있습니다.{/color}"
 
     # renpy/common/_developer/inspector.rpym:38
     old "Displayable Inspector"
-    new "출력 가능한 검사기"
+    new "표시 요소 검사기"
 
     # renpy/common/_developer/inspector.rpym:61
     old "Size"
@@ -806,7 +806,7 @@ translate korean strings:
 
     # renpy/common/_developer/inspector.rpym:65
     old "Style"
-    new "양식"
+    new "스타일"
 
     # renpy/common/_developer/inspector.rpym:71
     old "Location"
@@ -814,15 +814,15 @@ translate korean strings:
 
     # renpy/common/_developer/inspector.rpym:122
     old "Inspecting Styles of [displayable_name!q]"
-    new "[displayable_name!q]의 양식 검사"
+    new "[displayable_name!q]의 스타일 검사"
 
     # renpy/common/_developer/inspector.rpym:139
     old "displayable:"
-    new "출력 가능:"
+    new "표시 요소:"
 
     # renpy/common/_developer/inspector.rpym:145
     old "        (no properties affect the displayable)"
-    new "        (출력 가능한 사항에 영향을 미치는 속성 없음)"
+    new "        (표시 요소에 영향을 주는 속성 없음)"
 
     # renpy/common/_developer/inspector.rpym:147
     old "        (default properties omitted)"
@@ -842,7 +842,7 @@ translate korean strings:
 
     # renpy/common/00iap.rpy:219
     old "Contacting App Store\nPlease Wait..."
-    new "앱 스토어에 접촉 중\n대기 바랍니다..."
+    new "앱 스토어에 연결하는 중\n잠시 기다려 주세요..."
 
     # renpy/common/00updater.rpy:391
     old "The Ren'Py Updater is not supported on mobile devices."
@@ -850,7 +850,7 @@ translate korean strings:
 
     # renpy/common/00updater.rpy:520
     old "An error is being simulated."
-    new "오류가 시뮬레이션 되는 중입니다."
+    new "오류가 시뮬레이션되는 중입니다."
 
     # renpy/common/00updater.rpy:704
     old "Either this project does not support updating, or the update status file was deleted."
@@ -858,11 +858,11 @@ translate korean strings:
 
     # renpy/common/00updater.rpy:718
     old "This account does not have permission to perform an update."
-    new "이 계정은 업데이트를 수행하기 위한 권한을 가지고 있지 않습니다."
+    new "이 계정에는 업데이트를 수행할 권한이 없습니다."
 
     # renpy/common/00updater.rpy:721
     old "This account does not have permission to write the update log."
-    new "이 계정은 업데이트 이력을 쓰기 위한 권한을 가지고 있지 않습니다."
+    new "이 계정에는 업데이트 기록을 쓸 권한이 없습니다."
 
     # renpy/common/00updater.rpy:746
     old "Could not verify update signature."
@@ -870,15 +870,15 @@ translate korean strings:
 
     # renpy/common/00updater.rpy:1013
     old "The update file was not downloaded."
-    new "업데이트 파일이 다운로드 되지 않았습니다."
+    new "업데이트 파일이 다운로드되지 않았습니다."
 
     # renpy/common/00updater.rpy:1031
     old "The update file does not have the correct digest - it may have been corrupted."
-    new "업데이트 파일이 올바르게 소화되지 않았습니다 - 오염되었을 가능성이 있습니다."
+    new "업데이트 파일의 해시값이 올바르지 않습니다. 파일이 손상되었을 수 있습니다."
 
     # renpy/common/00updater.rpy:1181
     old "While unpacking {}, unknown type {}."
-    new "{} 언팩킹 중, 비식별 타입 {}."
+    new "{}의 압축을 푸는 중 알 수 없는 형식 {}."
 
     # renpy/common/00updater.rpy:1553
     old "Updater"
@@ -898,7 +898,7 @@ translate korean strings:
 
     # renpy/common/00updater.rpy:1566
     old "[u.version] is available. Do you want to install it?"
-    new "[u.version] 이용 가능. 설치하겠습니까?"
+    new "[u.version] 버전을 설치할 수 있습니다. 설치하시겠습니까?"
 
     # renpy/common/00updater.rpy:1568
     old "Preparing to download the updates."
@@ -910,7 +910,7 @@ translate korean strings:
 
     # renpy/common/00updater.rpy:1572
     old "Unpacking the updates."
-    new "업데이트 언팩킹 중."
+    new "업데이트 압축을 푸는 중."
 
     # renpy/common/00updater.rpy:1574
     old "Finishing up."
@@ -918,7 +918,7 @@ translate korean strings:
 
     # renpy/common/00updater.rpy:1576
     old "The updates have been installed. The program will restart."
-    new "업데이트가 설치되었습니다. 프로그램을 재시작 합니다."
+    new "업데이트가 설치되었습니다. 프로그램을 재시작합니다."
 
     # renpy/common/00updater.rpy:1578
     old "The updates have been installed."
@@ -934,7 +934,7 @@ translate korean strings:
 
     # renpy/common/00gallery.rpy:590
     old "Image [index] of [count] locked."
-    new "[count]의 [index] 이미지 잠김."
+    new "이미지 [count]개 중 [index]번째 잠김."
 
     # renpy/common/00gallery.rpy:610
     old "prev"
@@ -950,7 +950,7 @@ translate korean strings:
 
     # renpy/common/00gallery.rpy:613
     old "return"
-    new "반환"
+    new "돌아가기"
 
     # renpy/common/00gltest.rpy:89
     old "Renderer"
@@ -986,7 +986,7 @@ translate korean strings:
 
     # renpy/common/00gltest.rpy:136
     old "Enable (No Blocklist)"
-    new "실행 (차단 목록 없음)"
+    new "사용 (차단 목록 무시)"
 
     # renpy/common/00gltest.rpy:159
     old "Powersave"
@@ -1014,7 +1014,7 @@ translate korean strings:
 
     # renpy/common/00gltest.rpy:207
     old "Changes will take effect the next time this program is run."
-    new "다음번 프로그램이 실행될 때 변경 사항이 적용됩니다."
+    new "변경 사항은 프로그램을 다음에 실행할 때 적용됩니다."
 
     # renpy/common/00gltest.rpy:242
     old "Performance Warning"
@@ -1026,7 +1026,7 @@ translate korean strings:
 
     # renpy/common/00gltest.rpy:249
     old "This game requires use of GL2 that can't be initialised."
-    new "이 게임은 초기화할 수 없는 GL2을 사용합니다."
+    new "이 게임에는 GL2가 필요하지만, GL2를 초기화할 수 없습니다."
 
     # renpy/common/00gltest.rpy:251
     old "This computer has a problem displaying graphics: [problem]."
@@ -1034,7 +1034,7 @@ translate korean strings:
 
     # renpy/common/00gltest.rpy:255
     old "Its graphics drivers may be out of date or not operating correctly. This can lead to slow or incorrect graphics display."
-    new "그래픽 드라이버가 오래되었거나 올바르게 작동하지 않습니다. 이 문제로 인해 그래픽 출력이 느리거나 올바르지 않는 문제가 발생할 수 있습니다."
+    new "그래픽 드라이버가 오래되었거나 올바르게 작동하지 않을 수 있습니다. 이 때문에 그래픽이 느리게 표시되거나 제대로 표시되지 않을 수 있습니다."
 
     # renpy/common/00gltest.rpy:259
     old "The {a=edit:1:log.txt}log.txt{/a} file may contain information to help you determine what is wrong with your computer."
@@ -1046,19 +1046,19 @@ translate korean strings:
 
     # renpy/common/00gltest.rpy:269
     old "Continue, Show this warning again"
-    new "속개, 이 경고를 다시 출력"
+    new "계속하기 (다음에도 이 경고 표시)"
 
     # renpy/common/00gltest.rpy:273
     old "Continue, Don't show warning again"
-    new "속개, 이 경고를 다시 출력하지 않음"
+    new "계속하기 (이 경고 다시 표시 안 함)"
 
     # renpy/common/00gltest.rpy:281
     old "Change render options"
-    new "렌더러 옵션을 변경"
+    new "렌더러 옵션 변경"
 
     # renpy/common/00gamepad.rpy:32
     old "Select Gamepad to Calibrate"
-    new "조정할 게임패드 선택"
+    new "보정할 게임패드 선택"
 
     # renpy/common/00gamepad.rpy:35
     old "No Gamepads Available"
@@ -1066,11 +1066,11 @@ translate korean strings:
 
     # renpy/common/00gamepad.rpy:54
     old "Calibrating [name] ([i]/[total])"
-    new "조정 [name] ([i]/[total])"
+    new "[name] 보정 중 ([i]/[total])"
 
     # renpy/common/00gamepad.rpy:58
     old "Press or move the '[control!s]' [kind]."
-    new "누르거나 이동 '[control!s]' [kind]."
+    new "'[control!s]' [kind]을(를) 누르거나 움직이십시오."
 
     # renpy/common/00gamepad.rpy:68
     old "Skip (A)"
@@ -1086,7 +1086,7 @@ translate korean strings:
 
     # renpy/common/_errorhandling.rpym:555
     old "Opens the traceback.txt file in a text editor."
-    new "텍스트 편집기에서 traceback.txt 파일을 연다."
+    new "텍스트 편집기로 traceback.txt 파일을 엽니다."
 
     # renpy/common/_errorhandling.rpym:557
     old "Copy BBCode"
@@ -1110,11 +1110,11 @@ translate korean strings:
 
     # renpy/common/_errorhandling.rpym:615
     old "Rollback"
-    new "롤백"
+    new "되감기"
 
     # renpy/common/_errorhandling.rpym:617
     old "Attempts a roll back to a prior time, allowing you to save or choose a different choice."
-    new "이전 순간으로 롤백을 시도, 저장을 하거나 다른 선택지를 고를 수 있음."
+    new "이전 시점으로 되감아, 저장하거나 다른 선택지를 고를 수 있게 합니다."
 
     # renpy/common/_errorhandling.rpym:620
     old "Ignore"
@@ -1122,19 +1122,19 @@ translate korean strings:
 
     # renpy/common/_errorhandling.rpym:624
     old "Ignores the exception, allowing you to continue."
-    new "예외 무시, 속개할 수 있음."
+    new "예외를 무시하고 계속 진행합니다."
 
     # renpy/common/_errorhandling.rpym:626
     old "Ignores the exception, allowing you to continue. This often leads to additional errors."
-    new "예외를 무시, 속개할 수 있음. 이 선택은 추가적인 오류를 야기할 수 있습니다."
+    new "예외를 무시하고 계속 진행합니다. 다른 오류로 이어지는 경우가 많습니다."
 
     # renpy/common/_errorhandling.rpym:630
     old "Reload"
-    new "재배치"
+    new "다시 불러오기"
 
     # renpy/common/_errorhandling.rpym:632
     old "Reloads the game from disk, saving and restoring game state if possible."
-    new "디스크에서 게임 재배치, 가능한 경우 게임 상태 저장 및 복원."
+    new "디스크에서 게임을 다시 불러옵니다. 가능하면 게임 상태를 저장했다가 복원합니다."
 
     # renpy/common/_errorhandling.rpym:635
     old "Console"
@@ -1142,7 +1142,7 @@ translate korean strings:
 
     # renpy/common/_errorhandling.rpym:637
     old "Opens a console to allow debugging the problem."
-    new "문제 디버깅 허용을 위해 콘솔창 열기."
+    new "문제를 디버깅할 수 있도록 콘솔 창을 엽니다."
 
     # renpy/common/_errorhandling.rpym:650
     old "Quits the game."
@@ -1156,49 +1156,49 @@ translate korean strings:
 
     # renpy/common/00action_other.rpy:703
     old "Open [text] directory."
-    new "[text] 경로 열기."
+    new "[text] 폴더 열기."
 
     # renpy/common/00preferences.rpy:507
     old "audio when minimized"
-    new "최소화 중 오디오"
+    new "최소화 시 소리"
 
     # renpy/common/00preferences.rpy:527
     old "main volume"
-    new "주 음량"
+    new "전체 음량"
 
     # renpy/common/00preferences.rpy:531
     old "mute main"
-    new "주 음소거"
+    new "전체 음소거"
 
 translate korean strings:
 
     # renpy/common/00director.rpy:1745
     old "Click to toggle attribute, right click to toggle negative attribute."
-    new "속성을 활성화하려면 왼쪽 클릭을 누르십시오. 부정 속성을 활성화하려면 오른쪽 클릭을 누르십시오."
+    new "클릭하면 속성을 켜고 끄며, 오른쪽 클릭하면 부정 속성을 켜고 끕니다."
 
     # renpy/common/00director.rpy:1768
     old "Click to set transform, right click to add to transform list."
-    new "변형을 설정하려면 클릭을 누르십시오. 변형 목록에 추가하려면 오른쪽 클릭을 누르십시오."
+    new "클릭하면 변형을 설정하고, 오른쪽 클릭하면 변형 목록에 추가합니다."
 
     # renpy/common/00director.rpy:1789
     old "Click to set, right click to add to behind list."
-    new "설정하려면 클릭을 누르십시오. 목록 뒤에 추가하려면 오른쪽 클릭을 누르십시오."
+    new "클릭하면 설정하고, 오른쪽 클릭하면 '뒤에' 목록에 추가합니다."
 
     # renpy/common/00gui.rpy:456
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
-    new "이 저장 파일은 다른 장치에서 생성되었습니다. 잘못 만들어진 저장 파일은 컴퓨터에 악영향을 미칠 수 있습니다. 이 저장 파일의 생성자와 수정자를 신뢰하십니까?"
+    new "이 저장 파일은 다른 기기에서 만들어졌습니다. 악의적으로 조작된 저장 파일은 컴퓨터에 해를 끼칠 수 있습니다. 이 저장 파일을 만든 사람과, 이 파일을 수정했을 수 있는 모든 사람을 신뢰하십니까?"
 
     # renpy/common/00gui.rpy:457
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
-    new "저장 파일이 생성된 장치를 신뢰하십니까? 해당 장치의 유일한 사용자인 경우, 동의하시면 됩니다."
+    new "저장 파일을 만든 기기를 신뢰하십니까? 그 기기를 혼자서만 사용하는 경우에만 '예'를 선택하십시오."
 
     # renpy/common/00preferences.rpy:528
     old "audio when unfocused"
-    new "집중하지 않을 시 소리"
+    new "창 비활성 시 소리"
 
     # renpy/common/00preferences.rpy:537
     old "web cache preload"
-    new "웹 캐시 사전 설치"
+    new "웹 캐시 미리 불러오기"
 
     # renpy/common/00preferences.rpy:552
     old "voice after game menu"
@@ -1210,11 +1210,11 @@ translate korean strings:
 
     # renpy/common/00speechbubble.rpy:349
     old "(hide)"
-    new "(hide)"
+    new "(숨기기)"
 
     # renpy/common/00sync.rpy:70
     old "Sync downloaded."
-    new "다운로드 내역 동기화."
+    new "동기화 데이터를 내려받았습니다."
 
     # renpy/common/00sync.rpy:190
     old "Could not connect to the Ren'Py Sync server."
@@ -1222,23 +1222,23 @@ translate korean strings:
 
     # renpy/common/00sync.rpy:192
     old "The Ren'Py Sync server timed out."
-    new "Ren'Py 동기화 서버가 시간내 반응하지 않습니다."
+    new "Ren'Py 동기화 서버의 응답 시간이 초과되었습니다."
 
     # renpy/common/00sync.rpy:194
     old "An unknown error occurred while connecting to the Ren'Py Sync server."
-    new "Ren'Py 동기화 서버 접송 중 미상의 오류가 발생했습니다."
+    new "Ren'Py 동기화 서버에 접속하는 중 알 수 없는 오류가 발생했습니다."
 
     # renpy/common/00sync.rpy:267
     old "The Ren'Py Sync server does not have a copy of this sync. The sync ID may be invalid, or it may have timed out."
-    new "Ren'Py 동기화 서버는 해당 싱크의 복사본을 가지고 있지 않습니다. 동기화 ID가 유요하지 않으면, 시간내 반응하지 않을 수 있습니다."
+    new "Ren'Py 동기화 서버에 이 동기화 데이터가 없습니다. 동기화 ID가 잘못되었거나 만료되었을 수 있습니다."
 
     # renpy/common/00sync.rpy:409
     old "Please enter the sync ID you generated.\nNever enter a sync ID you didn't create yourself."
-    new "생성한 동기화 ID를 입력해 주십시오.\n본인 직접 생성하지 않은 동기화 ID는 절대 입력하지 마십시오."
+    new "생성한 동기화 ID를 입력해 주십시오.\n본인이 직접 생성하지 않은 동기화 ID는 절대 입력하지 마십시오."
 
     # renpy/common/00sync.rpy:428
     old "The sync ID is not in the correct format."
-    new "동기화 ID가 유효한 형식을 가지고 있지 않습니다."
+    new "동기화 ID의 형식이 올바르지 않습니다."
 
     # renpy/common/00sync.rpy:448
     old "The sync could not be decrypted."
@@ -1250,11 +1250,11 @@ translate korean strings:
 
     # renpy/common/00sync.rpy:476
     old "The sync contains a file with an invalid name."
-    new "The sync contains a file with an invalid name."
+    new "동기화 데이터에 이름이 잘못된 파일이 있습니다."
 
     # renpy/common/00sync.rpy:529
     old "This will upload your saves to the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}.\nDo you want to continue?"
-    new "이 저장 내역을 {a=https://sync.renpy.org}Ren'Py 동기화 서버{/a}에 올리게 됩니다.\n계속하시겠습니까?"
+    new "저장 파일을 {a=https://sync.renpy.org}Ren'Py 동기화 서버{/a}에 올립니다.\n계속하시겠습니까?"
 
     # renpy/common/00sync.rpy:558
     old "Enter Sync ID"
@@ -1274,7 +1274,7 @@ translate korean strings:
 
     # renpy/common/00sync.rpy:605
     old "You can use this ID to download your save on another device.\nThis sync will expire in an hour.\nRen'Py Sync is supported by {a=https://www.renpy.org/sponsors.html}Ren'Py's Sponsors{/a}."
-    new "다른 기기에서 저장 파일을 다운로드하기 위해 이 ID를 사용할 수 있습니다.\n이 동기화는 한 시간 후 만료됩니다.\nRen'Py 동기화는 {a=https://www.renpy.org/sponsors.html}Ren'Py의 후원자{/a}에 의해 제공됩니다."
+    new "다른 기기에서 저장 파일을 다운로드하기 위해 이 ID를 사용할 수 있습니다.\n이 동기화는 한 시간 후 만료됩니다.\nRen'Py 동기화는 {a=https://www.renpy.org/sponsors.html}Ren'Py 후원자들{/a}의 지원으로 운영됩니다."
 
     # renpy/common/00sync.rpy:631
     old "Sync Error"
@@ -1282,119 +1282,119 @@ translate korean strings:
 
     # renpy/common/00sync.rpy:541
     old "No"
-    new "아니오"
+    new "아니요"
 
 translate korean strings:
 
     # renpy/common/00accessibility.rpy:121
     old "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars."
-    new "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars."
+    new "접근성 메뉴입니다. 위아래 화살표 키로 이동하고, Enter 키로 버튼과 바를 작동합니다."
 
     # renpy/common/00accessibility.rpy:198
     old "Self-voicing support is limited when using a touch screen."
-    new "Self-voicing support is limited when using a touch screen."
+    new "터치스크린에서는 음성 읽기 기능이 일부만 지원됩니다."
 
     # renpy/common/00director.rpy:1777
     old "Customize director.transforms to add more transforms."
-    new "Customize director.transforms to add more transforms."
+    new "변형을 더 추가하려면 director.transforms를 수정하십시오."
 
     # renpy/common/00director.rpy:1822
     old "Click to set."
-    new "Click to set."
+    new "클릭하면 설정합니다."
 
     # renpy/common/00director.rpy:1823
     old "Customize director.transitions to add more transitions."
-    new "Customize director.transitions to add more transitions."
+    new "전환을 더 추가하려면 director.transitions를 수정하십시오."
 
     # renpy/common/00director.rpy:1846
     old "Customize director.audio_channels to add more channels."
-    new "Customize director.audio_channels to add more channels."
+    new "채널을 더 추가하려면 director.audio_channels를 수정하십시오."
 
     # renpy/common/00gui.rpy:454
     old "Are you sure you want to continue where you left off?"
-    new "Are you sure you want to continue where you left off?"
+    new "정말로 마지막으로 플레이한 곳에서 이어 하겠습니까?"
 
     # renpy/common/00preferences.rpy:440
     old "self voicing enable"
-    new "self voicing enable"
+    new "음성 읽기 켜기"
 
     # renpy/common/00preferences.rpy:442
     old "self voicing disable"
-    new "self voicing disable"
+    new "음성 읽기 끄기"
 
     # renpy/common/00preferences.rpy:457
     old "clipboard voicing enable"
-    new "clipboard voicing enable"
+    new "클립보드 읽기 켜기"
 
     # renpy/common/00preferences.rpy:459
     old "clipboard voicing disable"
-    new "clipboard voicing disable"
+    new "클립보드 읽기 끄기"
 
     # renpy/common/00preferences.rpy:466
     old "debug voicing enable"
-    new "debug voicing enable"
+    new "디버그 읽기 켜기"
 
     # renpy/common/00preferences.rpy:468
     old "debug voicing disable"
-    new "debug voicing disable"
+    new "디버그 읽기 끄기"
 
     # renpy/common/00preferences.rpy:588
     old "restore window position"
-    new "restore window position"
+    new "창 위치 복원"
 
     # renpy/common/00preferences.rpy:597
     old "reset"
-    new "reset"
+    new "초기화"
 
     # renpy/common/00speechbubble.rpy:432
     old "(clear retained bubbles)"
-    new "(clear retained bubbles)"
+    new "(남아 있는 말풍선 지우기)"
 
     # renpy/common/00translation.rpy:63
     old "Translation identifier: [identifier]"
-    new "Translation identifier: [identifier]"
+    new "번역 식별자: [identifier]"
 
     # renpy/common/00translation.rpy:84
     old " translates [tl.filename]:[tl.linenumber]"
-    new " translates [tl.filename]:[tl.linenumber]"
+    new " ([tl.filename]:[tl.linenumber] 번역)"
 
     # renpy/common/00translation.rpy:101
     old "\n{color=#fff}Copied to clipboard.{/color}"
-    new "\n{color=#fff}Copied to clipboard.{/color}"
+    new "\n{color=#fff}클립보드에 복사되었습니다.{/color}"
 
     # renpy/common/00updater.rpy:505
     old "No update methods found."
-    new "No update methods found."
+    new "업데이트 방법을 찾을 수 없습니다."
 
     # renpy/common/00updater.rpy:552
     old "Could not download file list: "
-    new "Could not download file list: "
+    new "파일 목록을 다운로드하지 못했습니다: "
 
     # renpy/common/00updater.rpy:555
     old "File list digest does not match."
-    new "File list digest does not match."
+    new "파일 목록의 해시값이 일치하지 않습니다."
 
     # renpy/common/00updater.rpy:2080
     old "Preparing to download the game data."
-    new "Preparing to download the game data."
+    new "게임 데이터 다운로드 준비 중."
 
     # renpy/common/00updater.rpy:2082
     old "Downloading the game data."
-    new "Downloading the game data."
+    new "게임 데이터 다운로드 중."
 
     # renpy/common/00updater.rpy:2084
     old "The game data has been downloaded."
-    new "The game data has been downloaded."
+    new "게임 데이터가 다운로드되었습니다."
 
     # renpy/common/00updater.rpy:2086
     old "An error occured when trying to download game data:"
-    new "An error occured when trying to download game data:"
+    new "게임 데이터를 다운로드하는 중 오류가 발생했습니다:"
 
     # renpy/common/00updater.rpy:2091
     old "This game cannot be run until the game data has been downloaded."
-    new "This game cannot be run until the game data has been downloaded."
+    new "게임 데이터를 다운로드해야 이 게임을 실행할 수 있습니다."
 
     # renpy/common/00updater.rpy:2098
     old "Retry"
-    new "Retry"
+    new "다시 시도"
 
