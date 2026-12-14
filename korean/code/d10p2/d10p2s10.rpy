@@ -14,19 +14,19 @@ translate korean d10p2s10_c5624ea9:
 translate korean d10p2s10_f7842525:
 
     # mct "If college doesn't work out, maybe I have a future in porn."
-    mct "대학에서 잘 안 되면, 포르노 업계에서 일을 해도 되겠는 걸."
+    mct "대학이 잘 안 풀리면, 포르노 쪽으로 나가도 되겠는데."
 
 # game/code/d10p2/d10p2s10.rpy:12
 translate korean d10p2s10_f42a7b81:
 
     # mct "I should check my phone. Find out if Lydia fell asleep or is pissed at me."
-    mct "폰 확인해야겠다. 리디아가 잠에 들어서 그런 건지, 나한테 화가 나서 그런 건지 알 수 있겠지."
+    mct "폰 확인해 봐야겠다. 리디아가 잠든 건지, 나한테 화난 건지 알 수 있겠지."
 
 # game/code/d10p2/d10p2s10.rpy:17
 translate korean d10p2s10_150c4ffd:
 
     # mct "Fuck me, that's hot."
-    mct "씨발, 이거 핫 한데."
+    mct "씨발, 이거 야한데."
 
 # game/code/d10p2/d10p2s10.rpy:18
 translate korean d10p2s10_2335f3f0:
@@ -50,7 +50,7 @@ translate korean d10p2s10_901a24dd:
 translate korean d10p2s10_88249c1e:
 
     # mc "I was just walking around outside. Getting some fresh air."
-    mc "산책 좀 하려고. 신선한 공기 좀 마셔야겠어."
+    mc "그냥 밖에서 좀 걷고 있었어. 바람 좀 쐬려고."
 
 # game/code/d10p2/d10p2s10.rpy:38
 translate korean d10p2s10_fddc7fd7:
@@ -68,7 +68,7 @@ translate korean d10p2s10_d46ff9a4:
 translate korean d10p2s10_350b13d2:
 
     # mesfl "Don't misunderstand what we have here. You're dating Min's best friend."
-    mesfl "여기 있다고 착각하지 마. 넌 민이랑 가장 친한 친구랑 만나고 있잖아."
+    mesfl "우리 사이를 착각하진 마. 넌 민의 가장 친한 친구랑 사귀는 중이잖아."
 
 # game/code/d10p2/d10p2s10.rpy:55
 translate korean d10p2s10_6dd5c660:
@@ -116,7 +116,7 @@ translate korean d10p2s10_530f8e71:
 translate korean d10p2s10_dc3ffc59:
 
     # mc "Okay girls, let's not overstay our welcome."
-    mc "좋아, 소녀들. 속없이 너무 오래 있지 말자구."
+    mc "자, 아가씨들. 눈치 없이 너무 오래 있지는 말자고."
 
 # game/code/d10p2/d10p2s10.rpy:75
 translate korean d10p2s10_c962ccd1:
@@ -146,7 +146,7 @@ translate korean d10p2s10_23f714c8:
 translate korean d10p2s10_5e66388a:
 
     # sy "Yes, mood killer! My hymen is just as intact as it was before the Party."
-    sy "됐어요, 흥은 잘 깨요! 파티 전처럼 내 처녀막은 온전하거든요."
+    sy "네, 네, 분위기 깨는 덴 선수 나셨다니까! 제 처녀막은 파티 전이랑 똑같이 멀쩡하거든요."
 
 # game/code/d10p2/d10p2s10.rpy:90
 translate korean d10p2s10_21e673d7:
@@ -164,13 +164,13 @@ translate korean d10p2s10_5a2e3143:
 translate korean d10p2s10_22b03434:
 
     # mc "I guess alcohol isn't part of your diet?"
-    mc "네 식이 요법에 술은 포함 안 되나 봐?"
+    mc "네 식이요법에 술은 안 들어가냐?"
 
 # game/code/d10p2/d10p2s10.rpy:98
 translate korean d10p2s10_692a5e10:
 
     # sy "Keto allows some types of alcohol, but I didn't want any tonight."
-    sy "키토에서도 마실 수 있는 술 있긴 해. 오늘 밤에는 안 마시고 싶어서 그랬지."
+    sy "키토 식단 중에도 마셔도 되는 술은 있는데, 오늘 밤에는 안 마시고 싶어서 그랬지."
 
 # game/code/d10p2/d10p2s10.rpy:101
 translate korean d10p2s10_ffe7c7f6:
@@ -182,13 +182,13 @@ translate korean d10p2s10_ffe7c7f6:
 translate korean d10p2s10_9e65001e:
 
     # arj "Shall we all go back to my place?"
-    arj "우리 집에 갈래?"
+    arj "다 같이 우리 집으로 갈까?"
 
 # game/code/d10p2/d10p2s10.rpy:107
 translate korean d10p2s10_af6cf4d6:
 
     # sy "No thanks! I want to enjoy my first night in my own bed."
-    sy "됐어요! 내 침대에서 첫 밤을 만끽할 거야."
+    sy "됐어요! 내 침대와의 첫날밤을 만끽할 거야."
 
 # game/code/d10p2/d10p2s10.rpy:110
 translate korean d10p2s10_5e03a744:
@@ -212,19 +212,19 @@ translate korean d10p2s10_ab61caaf:
 translate korean d10p2s10_b6943d77:
 
     # sy "Besides. I think someone else will be in your bed tonight."
-    sy "게다가. 어떤 분께서 네 침대를 차치하고 싶은 모양이니까 말이지."
+    sy "게다가, 오늘 밤 네 침대엔 딴 사람이 있을 것 같고 말이야."
 
 # game/code/d10p2/d10p2s10.rpy:121
 translate korean d10p2s10_0df60139:
 
     # mc "You don't need to hug me yet. {w}We can walk by your apartment before..."
-    mc "나한텐 포옹 안 해도 돼. {w}우리 아파트까지 같이 갈..."
+    mc "나한텐 아직 포옹 안 해도 돼. {w}가기 전에 네 아파트 쪽으로 같이 걸어가도..."
 
 # game/code/d10p2/d10p2s10.rpy:123
 translate korean d10p2s10_ca58ca91:
 
     # sy "It's literally in the opposite direction."
-    sy "말그대로 반대 방향이거든요."
+    sy "말 그대로 정반대 방향이거든요."
 
 # game/code/d10p2/d10p2s10.rpy:126
 translate korean d10p2s10_87add3f5:
@@ -248,7 +248,7 @@ translate korean d10p2s10_3656a527:
 translate korean d10p2s10_434f4662:
 
     # sy "Yes. Go you too. Have fun at AmRose's tonight."
-    sy "그래. 이제 가. 앰로즈 집에서 재미 보라구."
+    sy "응. 둘 다 이제 가 봐. 오늘 밤 앰로즈네서 재밌게 놀고."
 
 # game/code/d10p2/d10p2s10.rpy:138
 translate korean d10p2s10_69fb4de4:
@@ -260,11 +260,11 @@ translate korean d10p2s10_69fb4de4:
 translate korean d10p2s10_e15bab02:
 
     # mc "I hope it's not a problem, but I'm going to sleep once we get to your place."
-    mc "문제없으면 좋겠는데. 아무튼 일단 집에 가면 잠 좀 자야겠어."
+    mc "괜찮으면 좋겠는데, 난 너희 집 가면 바로 자야겠다."
 
 # game/code/d10p2/d10p2s10.rpy:143
 translate korean d10p2s10_c69e04a5:
 
     # arj "I'll join you."
-    arj "나도 같은 생각이야."
+    arj "나도 같이 잘래."
 
