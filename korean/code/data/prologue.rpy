@@ -6,7 +6,7 @@ translate korean strings:
 
     # game/code/data/prologue.rpy:16
     old "The sister"
-    new "동생"
+    new "여동생"
 
     # game/code/data/prologue.rpy:16
     old "The close childhood friend"
@@ -14,7 +14,7 @@ translate korean strings:
 
     # game/code/data/prologue.rpy:16
     old "Playful Polly"
-    new "쾌활한 폴리"
+    new "장난기 많은 폴리"
 
     # game/code/data/prologue.rpy:16
     old "The pink-haired pansexual exhibitionist"
@@ -22,11 +22,11 @@ translate korean strings:
 
     # game/code/data/prologue.rpy:16
     old "Voluptuous Vanessa"
-    new "요염한 버네사"
+    new "풍만한 버네사"
 
     # game/code/data/prologue.rpy:16
     old "The M.I.L.F."
-    new "밀프(M.I.L.F.)"
+    new "밀프"
 
     # game/code/data/prologue.rpy:16
     old "Charming Chloe"
@@ -58,11 +58,11 @@ translate korean strings:
 
     # game/code/data/prologue.rpy:16
     old "The creep stalker lesbian"
-    new "소름 끼치는 스토커 동성애자"
+    new "소름 끼치는 스토커 레즈비언"
 
     # game/code/data/prologue.rpy:16
     old "Lovely Lyssa"
-    new "아름다운 리사"
+    new "사랑스러운 리사"
 
     # game/code/data/prologue.rpy:16
     old "The sexy lawyer with a secret surprise"
@@ -70,15 +70,15 @@ translate korean strings:
 
     # game/code/data/prologue.rpy:16
     old "Delicious Daisy"
-    new "유쾌한 데이지"
+    new "달콤한 데이지"
 
     # game/code/data/prologue.rpy:16
     old "The submissive free spirit"
-    new "복종적인 자유인"
+    new "복종을 즐기는 자유로운 영혼"
 
     # game/code/data/prologue.rpy:16
     old "Dazzling Dahlia"
-    new "눈부시는 달리아"
+    new "눈부신 달리아"
 
     # game/code/data/prologue.rpy:16
     old "The dominatrix"
@@ -86,11 +86,11 @@ translate korean strings:
 
     # game/code/data/prologue.rpy:34
     old "Cumshot"
-    new "컴샷(Cumshot)"
+    new "컴샷"
 
     # game/code/data/prologue.rpy:34
     old "Creampie"
-    new "크림파이(Creampie)"
+    new "크림파이"
 
     # game/code/data/prologue.rpy:34
     old "Enema"
@@ -102,19 +102,19 @@ translate korean strings:
 
     # game/code/data/prologue.rpy:34
     old "Footfetish"
-    new "발 성벽"
+    new "발 페티시"
 
     # game/code/data/prologue.rpy:34
     old "Trans Content"
-    new "성 전환 콘텐츠"
+    new "트랜스젠더 콘텐츠"
 
     # game/code/data/prologue.rpy:34
     old "Anal play"
-    new "항문 행위"
+    new "애널 플레이"
 
     # game/code/data/prologue.rpy:34
     old "Pegging"
-    new "페깅(Pegging)"
+    new "페깅"
 
     # game/code/data/prologue.rpy:51
     old "Not_Mike"
