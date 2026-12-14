@@ -32,25 +32,25 @@ translate korean d10p2s04_3b823a15:
 translate korean d10p2s04_228887e9:
 
     # mesfl "Oh... But I can't say. This for you to find out."
-    mesfl "아... 알려 줄 순 없다네. 귀하가 직접 확인해 하는 일이니."
+    mesfl "아... 그건 말해 줄 수 없다네. 귀하가 직접 알아내야 할 일이니."
 
 # game/code/d10p2/d10p2s04.rpy:54
 translate korean d10p2s04_6e952abf:
 
     # mesfl "Alright, I'm gonna stop that now."
-    mesfl "좋아, 이건 이쯤하자고."
+    mesfl "좋아, 이 말투는 이쯤 하자고."
 
 # game/code/d10p2/d10p2s04.rpy:56
 translate korean d10p2s04_5b6a3189:
 
     # mesfl "Anyway. Yeah. It's a dice roll BDSM dungeon."
-    mesfl "아무튼. 맞아. 이건 주사위 굴림으로 결정되는 BDSM 마굴이지."
+    mesfl "아무튼. 맞아. 주사위 굴려서 정하는 BDSM 던전이야."
 
 # game/code/d10p2/d10p2s04.rpy:58
 translate korean d10p2s04_ba43c0cd:
 
     # mc "That's a new one."
-    mc "새로운 거네."
+    mc "그건 또 처음 듣네."
 
 # game/code/d10p2/d10p2s04.rpy:60
 translate korean d10p2s04_eb712fbd:
@@ -104,13 +104,13 @@ translate korean d10p2s04_39496f40:
 translate korean d10p2s04_f08586a1:
 
     # mesfl "If you hear a safe word, you immediately stop whatever you're doing and check up on whoever you're with."
-    mesfl "안전어를 들으면, 뭘 하고 있던 간에 바로 멈추고 상대를 확인해."
+    mesfl "안전어를 들으면 뭘 하고 있든 간에 즉시 멈추고 상대가 괜찮은지 확인해."
 
 # game/code/d10p2/d10p2s04.rpy:79
 translate korean d10p2s04_6d48aa4a:
 
     # mesfl "If you don't, I'll deal with you personally."
-    mesfl "그렇게 안 하면, 내가 개인적으로 손봐 주겠어."
+    mesfl "안 그러면 내가 직접 손봐 줄 거야."
 
 # game/code/d10p2/d10p2s04.rpy:84
 translate korean d10p2s04_e63adc7d:
@@ -134,7 +134,7 @@ translate korean d10p2s04_823e9dca:
 translate korean d10p2s04_45fcd48f:
 
     # mesfl "There are plenty of people here that might also want to use the room. I don't want people spending hours in there."
-    mesfl "이 방을 쓰고 싶은 사람이 많으니까 그렇지. 방에서 한 시간 동안 있게 둘 순 없어."
+    mesfl "이 방을 쓰고 싶은 사람이 많으니까 그렇지. 방에서 몇 시간씩 죽치고 있게 둘 순 없잖아."
 
 # game/code/d10p2/d10p2s04.rpy:92
 translate korean d10p2s04_f266f2cb:
@@ -194,13 +194,13 @@ translate korean d10p2s04_fd9be740:
 translate korean d10p2s04_27a1e818:
 
     # mesfl "Great."
-    mesfl "훌륭해."
+    mesfl "좋아."
 
 # game/code/d10p2/d10p2s04.rpy:115
 translate korean d10p2s04_7f102f00:
 
     # mesfl "In that case, just walk on in."
-    mesfl "이제 바로 들어가."
+    mesfl "그럼 그냥 들어가면 돼."
 
 # game/code/d10p2/d10p2s04.rpy:117
 translate korean d10p2s04_bbe8bae9:
@@ -212,11 +212,11 @@ translate korean d10p2s04_bbe8bae9:
 translate korean d10p2s04_e1d78855:
 
     # mesfl "{i}That{/i} is for you to find out."
-    mesfl "{i}그건{/i} 네가 알아 봐야지."
+    mesfl "{i}그건{/i} 네가 직접 알아봐야지."
 
 # game/code/d10p2/d10p2s04.rpy:121
 translate korean d10p2s04_5a122271:
 
     # mc "Welp, I got nothing to lose."
-    mc "훔, 잃을 것도 없으니까 뭐."
+    mc "뭐, 밑져야 본전이지."
 
