@@ -18,11 +18,11 @@ translate korean strings:
 
     # game/code/functions.rpy:193
     old "The game will replay the scene\naccording to a default playthrough"
-    new "다시 보기 장면을\n기본 설정에 따라 재생합니다"
+    new "다시 보기 장면을\n기본 플레이 내역에 따라 재생합니다"
 
     # game/code/functions.rpy:195
     old "The game will try to replay the scene\naccording to your current playthrough"
-    new "다시 보기 장면을\n현재 플레이 내역에 따라 재생합니다"
+    new "다시 보기 장면을\n현재 플레이 내역에 맞춰 재생해 봅니다"
 
     # game/code/functions.rpy:269
     old "You can only select two out of Min, Lyssa and Maria"
