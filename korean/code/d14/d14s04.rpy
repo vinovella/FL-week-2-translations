@@ -26,19 +26,19 @@ translate korean d14s04_30870e50:
 translate korean d14s04_fe8395eb:
 
     # mh "I missed you as well. {w}But, did this really need all that secrecy?"
-    mh "나도 당신이 보고 싶었어. {w}그런데, 장소만 알려 주고 나머지는 비밀에 붙인 이유라도 있어?"
+    mh "나도 당신이 보고 싶었어. {w}그런데, 장소만 알려 주고 나머지는 비밀에 부친 이유라도 있어?"
 
 # game/code/d14/d14s04.rpy:33
 translate korean d14s04_bcc62a07:
 
     # mc "Maybe not, but keeping the destination a mystery makes it a nice little surprise."
-    mc "어떤 곳인지 와서 직접 확인했으면 해서. 비밀로 하면 깜짝 선물이 되잖아."
+    mc "꼭 그럴 필요는 없었지만, 어딘지 비밀로 하면 소소한 깜짝 이벤트가 되잖아."
 
 # game/code/d14/d14s04.rpy:36
 translate korean d14s04_036b186c:
 
     # mh "Oh you and your surprises."
-    mh "아, 당신과 당신의 깜짝 선물이라."
+    mh "아유, 당신은 정말 깜짝 이벤트를 좋아한다니까."
 
 # game/code/d14/d14s04.rpy:39
 translate korean d14s04_192b1a28:
@@ -56,7 +56,7 @@ translate korean d14s04_4fae11bb:
 translate korean d14s04_060068f4:
 
     # mc "This one just opened up recently actually. Heard it was a pretty cozy place."
-    mc "분위기는 이래도 최근에 연 오락실이야. 꽤 아늑한 곳이라고 하더라구."
+    mc "분위기는 이래도 최근에 연 오락실이야. 꽤 아늑한 곳이라고 하더라."
 
 # game/code/d14/d14s04.rpy:53
 translate korean d14s04_9716182e:
@@ -140,13 +140,13 @@ translate korean d14s04_3b99de7f:
 translate korean d14s04_1bb5a3a6:
 
     # mh "I would say I was...alright."
-    mh "내 입으로 말하긴 뭐하지만... 썩 괜찮았지."
+    mh "내 입으로 말하긴 뭐하지만... 그럭저럭."
 
 # game/code/d14/d14s04.rpy:101
 translate korean d14s04_d2cc214e:
 
     # mh "What do you say? Wanna play a game?"
-    mh "어때? 한 판 하겠어?"
+    mh "어때? 한판 하겠어?"
 
 # game/code/d14/d14s04.rpy:104
 translate korean d14s04_1c6c13f9:
@@ -164,7 +164,7 @@ translate korean d14s04_2c3ee3b9:
 translate korean d14s04_606e2d02:
 
     # mc "Sure."
-    mc "좋고 말고."
+    mc "좋고말고."
 
 # game/code/d14/d14s04.rpy:115
 translate korean d14s04_83239112:
@@ -200,7 +200,7 @@ translate korean d14s04_5009bbd1:
 translate korean d14s04_c5d42cdb:
 
     # mh "It's like that at first, but you'll get used to it."
-    mh "처음엔 그래, 하지만 익숙해 질 거야."
+    mh "처음엔 그래, 하지만 익숙해질 거야."
 
 # game/code/d14/d14s04.rpy:161
 translate korean d14s04_16b0daed:
@@ -212,7 +212,7 @@ translate korean d14s04_16b0daed:
 translate korean d14s04_7ec8b4ce:
 
     # mc "\"Alright\" huh?"
-    mc "\"썩 괜찮다\"고 할 정도의 실력이 아니잖아?"
+    mc "\"그럭저럭\"이라고?"
 
 # game/code/d14/d14s04.rpy:167
 translate korean d14s04_4930cfca:
@@ -224,13 +224,13 @@ translate korean d14s04_4930cfca:
 translate korean d14s04_456ec94b:
 
     # mc "Really? I'm surprised, I barely noticed."
-    mc "진짜냐? 이거 놀라운데, 눈이 따라가지도 못했어."
+    mc "진짜? 와, 전혀 몰랐네."
 
 # game/code/d14/d14s04.rpy:173
 translate korean d14s04_10c93307:
 
     # mc "Sure you weren't the world champion or something?"
-    mc "그럼 세계 일인자는 아니란 말씀이군?"
+    mc "혹시 세계 챔피언 출신은 아니고?"
 
 # game/code/d14/d14s04.rpy:186
 translate korean d14s04_23291bcc:
@@ -248,13 +248,13 @@ translate korean d14s04_b64a0f56:
 translate korean d14s04_41c17939:
 
     # mc "It absolutely is."
-    mc "칭찬 감사합니다."
+    mc "완전 정정당당했거든."
 
 # game/code/d14/d14s04.rpy:196
 translate korean d14s04_8c8fca59:
 
     # mh "You distracted me!"
-    mh "집중 못하게 해 놓구!"
+    mh "집중 못 하게 해 놓구!"
 
 # game/code/d14/d14s04.rpy:199
 translate korean d14s04_cc55bf84:
@@ -278,13 +278,13 @@ translate korean d14s04_766c08db:
 translate korean d14s04_3a8c2423:
 
     # mc "Just a bit. *chuckles*"
-    mc "그렇네. *빙그레*"
+    mc "그렇네. *낄낄*"
 
 # game/code/d14/d14s04.rpy:213
 translate korean d14s04_25ed071b:
 
     # mc "I'm willing to concede and give you the win. You would've won anyway if it weren't for my amazing move at the end there."
-    mc "기꺼이 패배를 인정하고 대상을 양보하겠습니다. 마지막에 제 놀라운 기술이 아니었다면 바로 승리하셨을 것이라고 말씀 드리며 이만 변을 마치겠습니다."
+    mc "기꺼이 패배를 인정하고 대상을 양보하겠습니다. 마지막에 제 놀라운 기술이 아니었다면 바로 승리하셨을 것이라고 말씀드리며 이만 변을 마치겠습니다."
 
 # game/code/d14/d14s04.rpy:216
 translate korean d14s04_9fd00a10:
@@ -314,7 +314,7 @@ translate korean d14s04_8fea2db2:
 translate korean d14s04_bc0615d8:
 
     # mc "...A cold drink!"
-    mc "... 청량음료가 수여됩니다!"
+    mc "...청량음료가 수여됩니다!"
 
 # game/code/d14/d14s04.rpy:233
 translate korean d14s04_f528f02c:
@@ -386,19 +386,19 @@ translate korean d14s04_71b2c51f:
 translate korean d14s04_c3ca6162:
 
     # mc "Oh? Are you a psychic now as well?"
-    mc "오? 이제 심령술사라도 된 거야?"
+    mc "오? 이제 독심술까지 하는 거야?"
 
 # game/code/d14/d14s04.rpy:281
 translate korean d14s04_98413fd4:
 
     # mh "[mcname], I don't need to be a psychic to know that something is up."
-    mh "[mcname], 내가 심령술사는 아니지만 당신에게 고민이 있다는 건 바로 알 수 있어."
+    mh "[mcname], 독심술사가 아니어도 무슨 일 있는 건 다 보여."
 
 # game/code/d14/d14s04.rpy:284
 translate korean d14s04_177c6594:
 
     # mc "I'm just going through some stuff right now."
-    mc "지금 하고 있는 일이 때문에."
+    mc "요즘 이런저런 일이 좀 있어서."
 
 # game/code/d14/d14s04.rpy:287
 translate korean d14s04_4453f874:
@@ -410,7 +410,7 @@ translate korean d14s04_4453f874:
 translate korean d14s04_0dadb7a5:
 
     # mc "Honestly? Not really."
-    mc "진짜로? 대단한 일 아냐."
+    mc "솔직히 말하면? 좀 그래."
 
 # game/code/d14/d14s04.rpy:291
 translate korean d14s04_109315b2:
@@ -428,7 +428,7 @@ translate korean d14s04_fc3d8b32:
 translate korean d14s04_baa59da3:
 
     # mh "My office is quite nice, thank you very much. I enjoy working there."
-    mh "배려는 매우 감사합니다만, 제 사무실은 꽤 훌륭하답니다. 사무실에서 일하면 즐거울 정도죠."
+    mh "참고로 제 사무실은 꽤 근사하거든요. 거기서 일하는 건 즐겁답니다."
 
 # game/code/d14/d14s04.rpy:296
 translate korean d14s04_a16aa47e:
@@ -440,7 +440,7 @@ translate korean d14s04_a16aa47e:
 translate korean d14s04_e8c1d965:
 
     # mh "You don't \"bore\" me. You're not boring to me. I... I want to be there for you. I want to help you if I can."
-    mh "당신 일로 \"지루할\" 일 없어. 나에게 당신은 지루하지 않아. 난... 당신이랑 함께 있고 싶어. 내가 도울 수 있을 땐 당신을 돕고 싶고."
+    mh "당신 일로 \"지루할\" 일 없어. 나에게 당신은 지루하지 않아. 난... 당신한테 힘이 돼 주고 싶어. 내가 도울 수 있으면 돕고 싶고."
 
 # game/code/d14/d14s04.rpy:300
 translate korean d14s04_9cfa8fd7:
@@ -476,7 +476,7 @@ translate korean d14s04_fb5032c7:
 translate korean d14s04_b4714049:
 
     # mh "Something about myself? That's a bit of a deliciously vague question."
-    mh "나에 관해서? 기분은 좋지만 모호한 요청인 걸."
+    mh "나에 관해서? 기분은 좋지만 모호한 요청인걸."
 
 # game/code/d14/d14s04.rpy:317
 translate korean d14s04_14327030:
@@ -506,19 +506,19 @@ translate korean d14s04_da484720:
 translate korean d14s04_beaa5dad:
 
     # mc "Hey, I accept you completely. You don't have to say a thing that you don't want to."
-    mc "저기, 난 네 모든 게 좋아. 말하고 싶지 않은 건 말 안 해도 돼."
+    mc "저기, 난 너를 있는 그대로 다 받아들여. 말하고 싶지 않은 건 말 안 해도 돼."
 
 # game/code/d14/d14s04.rpy:331
 translate korean d14s04_b706d23a:
 
     # mc "{i}But{/i}, at the same time, you can't just be this mysterious and cool and expect me to not ask questions. {w}That's just unfair."
-    mc "{i}그치만{/i}, 마음 한 켠엔 소소한 호기심이 있습죠. 이렇게 신비하고 멋진 사람이 그냥 탄생하진 않았을 테니까 말입니다. {w} 안 알려주면 이게 치사한 거지."
+    mc "{i}그치만{/i}, 마음 한편엔 소소한 호기심이 있습죠. 이렇게 신비하고 멋진 사람이 그냥 탄생하진 않았을 테니까 말입니다. {w}안 알려 주면 그건 반칙이지."
 
 # game/code/d14/d14s04.rpy:334
 translate korean d14s04_8b25ab08:
 
     # mh "*Chuckles* I suppose I can't."
-    mh "*빙그레* 그렇겠네."
+    mh "*피식* 그렇겠네."
 
 # game/code/d14/d14s04.rpy:335
 translate korean d14s04_0daab6a2:
@@ -566,7 +566,7 @@ translate korean d14s04_0095ef64:
 translate korean d14s04_d886559b:
 
     # mh "Committed relationships of any kind came in second because I didn't want it to affect my goals."
-    mh "어떤 종류의 헌신적인 관계도 뒷전이었어. 내 목표에 방해가 되길 원하지 않았으니까."
+    mh "진지한 관계는 어떤 것이든 뒷전이었어. 내 목표에 방해가 되길 원하지 않았으니까."
 
 # game/code/d14/d14s04.rpy:351
 translate korean d14s04_e3b88e7e:
@@ -578,7 +578,7 @@ translate korean d14s04_e3b88e7e:
 translate korean d14s04_26ea0927:
 
     # mh "Doesn't mean that I didn't have any relationships. You already know about Allison."
-    mh "인간관계를 피한 건 아냐. 당신도 알겠지만 앨리슨도 있었으니까."
+    mh "그렇다고 연애를 아예 안 한 건 아냐. 당신도 알겠지만 앨리슨도 있었으니까."
 
 # game/code/d14/d14s04.rpy:355
 translate korean d14s04_4934930d:
@@ -620,7 +620,7 @@ translate korean d14s04_8da0658f:
 translate korean d14s04_92370eb3:
 
     # mh "I was a respected lawyer. I was doing well financially. I was living as myself, no facades."
-    mh "괜찮은 변호사가 됐어. 재정적으로 잘 살게 됐어. 나답게 살게 됐어, 가식 없이."
+    mh "존경받는 변호사가 됐고, 경제적으로도 넉넉해졌어. 나답게 살게 됐어, 가식 없이."
 
 # game/code/d14/d14s04.rpy:372
 translate korean d14s04_06421ff6:
@@ -656,7 +656,7 @@ translate korean d14s04_af98d98c:
 translate korean d14s04_9ee6f708:
 
     # mh "Anyway. That wasn't what you asked."
-    mh "너무 허황된 이야길 했네. 이런 걸 물어본 게 아니었을 텐데."
+    mh "아무튼. 이런 걸 물어본 건 아니었지."
 
 # game/code/d14/d14s04.rpy:387
 translate korean d14s04_4b071053:
@@ -710,19 +710,19 @@ translate korean d14s04_37166f20:
 translate korean d14s04_96bd5ca0:
 
     # mh "We had it good, but I spent more time with my toys and books than my parents."
-    mh "우린 괜찮은 가족이었지만, 부모님과 같이 시간을 보내기 보단 나 혼자 장난감 가지고 놀고 책을 보면서 시간을 보냈지."
+    mh "형편은 넉넉했지만, 부모님보다는 장난감이랑 책하고 보낸 시간이 더 많았어."
 
 # game/code/d14/d14s04.rpy:409
 translate korean d14s04_9553e7d8:
 
     # mh "I honestly don't remember much from that time. Everything changed when my parents died, however."
-    mh "솔직히 그때 기억은 거의 없어. 부모님이 돌아가신 후엔 많은 일이 있었으니까."
+    mh "솔직히 그때 기억은 거의 없어. 그런데 부모님이 돌아가시면서 모든 게 바뀌었지."
 
 # game/code/d14/d14s04.rpy:413
 translate korean d14s04_5cf3e89b:
 
     # mc "I... I'm so sorry. I didn't know. You don't have to—"
-    mc "저... 정말 유감이야. 그런 줄 몰랐어. 더 이야기 안—"
+    mc "저... 정말 미안해. 그런 줄 몰랐어. 더 이야기 안—"
 
 # game/code/d14/d14s04.rpy:415
 translate korean d14s04_c778038a:
@@ -734,7 +734,7 @@ translate korean d14s04_c778038a:
 translate korean d14s04_b4086473:
 
     # mh "It's alright. Thank you. This was a long time ago. I've gotten used to it now."
-    mh "괜찮아. 신경 안 써도 돼. 한참도 전 일인데. 이젠 슬프지도 않은걸."
+    mh "괜찮아. 고마워. 한참 전 일인걸. 이젠 무뎌졌어."
 
 # game/code/d14/d14s04.rpy:419
 translate korean d14s04_6ace4bff:
@@ -770,19 +770,19 @@ translate korean d14s04_c0f01ecf:
 translate korean d14s04_b0b462de:
 
     # mh "I... It wouldn't help with anything to know those details."
-    mh "난... 자세히 이야기하는 건 너저분하겠네."
+    mh "난... 그런 걸 자세히 안다고 달라질 것도 없으니까."
 
 # game/code/d14/d14s04.rpy:431
 translate korean d14s04_e5544801:
 
     # mc "I get it."
-    mc "듣고 있을게."
+    mc "이해해."
 
 # game/code/d14/d14s04.rpy:432
 translate korean d14s04_657254ea:
 
     # mh "Anyway. After getting shuffled around from relative to relative for a bit, I was eventually put into the foster system."
-    mh "그렇다면야. 난 한동안 친척 집을 전전하다가, 고아원에 맡겨졌어."
+    mh "아무튼. 한동안 친척 집을 전전하다가, 결국 제도에 따라 위탁 가정에 넘겨졌어."
 
 # game/code/d14/d14s04.rpy:435
 translate korean d14s04_8c821906:
@@ -842,13 +842,13 @@ translate korean d14s04_d45da490:
 translate korean d14s04_2db35b69:
 
     # mc "\"Talk\" huh? I'd like that."
-    mc "\"이야기\"라구? 그러면 나야 좋지."
+    mc "\"이야기\"라고? 그러면 나야 좋지."
 
 # game/code/d14/d14s04.rpy:466
 translate korean d14s04_8a72ceb5:
 
     # mh "Great. I want to make more time for us. I'll find something we can do."
-    mh "훌륭해. 우리 둘만의 시간을 보내고 싶으니까. 고민 좀 해 볼게."
+    mh "좋아. 우리 둘만의 시간을 보내고 싶으니까. 고민 좀 해 볼게."
 
 # game/code/d14/d14s04.rpy:467
 translate korean d14s04_6094cd7b:
@@ -884,7 +884,7 @@ translate korean d14s04_0863c78e:
 translate korean d14s04_9caf0457:
 
     # sy "I came to get you, dummy. The party is on and you're missing it."
-    sy "너 데리러 왔지, 멍청아. 파티 시작한다구. 네가 빠지면 말이 되냐."
+    sy "너 데리러 왔지, 멍청아. 파티 시작한다. 네가 빠지면 말이 되냐."
 
 # game/code/d14/d14s04.rpy:484
 translate korean d14s04_5a3765d8:
@@ -914,7 +914,7 @@ translate korean d14s04_4c9f42c2:
 translate korean d14s04_42c8de37:
 
     # mh "Oh? Has [mcname] been talking about me?"
-    mh "아? [mcname] 이 사람이 제 얘길하던가요?"
+    mh "아? [mcname] 이 사람이 제 얘길 하던가요?"
 
 # game/code/d14/d14s04.rpy:497
 translate korean d14s04_347612af:
@@ -926,7 +926,7 @@ translate korean d14s04_347612af:
 translate korean d14s04_11d78f25:
 
     # mc "Alrighty, that's enough."
-    mc "알겠어, 그걸로 충분해."
+    mc "자자, 거기까지."
 
 # game/code/d14/d14s04.rpy:503
 translate korean d14s04_fb129237:
@@ -938,7 +938,7 @@ translate korean d14s04_fb129237:
 translate korean d14s04_5fb08a3d:
 
     # sy "You didn't tell her about the party?"
-    sy "얘가 말씀도 안 드린 거에요?"
+    sy "얘가 말씀도 안 드린 거예요?"
 
 # game/code/d14/d14s04.rpy:509
 translate korean d14s04_bc93080b:
@@ -950,7 +950,7 @@ translate korean d14s04_bc93080b:
 translate korean d14s04_db9ef2cd:
 
     # sy "We're having a little Fetish Locator-esque party. You should totally come!"
-    sy "소소하게 페티시 로케이터-풍의 파티를 열어요. 꼭 오세요!"
+    sy "소소하게 페티시 로케이터풍의 파티를 열어요. 꼭 오세요!"
 
 # game/code/d14/d14s04.rpy:515
 translate korean d14s04_44f1e4d9:
@@ -1034,7 +1034,7 @@ translate korean d14s04_0ebdc79b:
 translate korean d14s04_79a4592a:
 
     # mh "Well, happy to hear you two are liking it."
-    mh "흠, 두 분이 마음에 들어하시는 것 같아 다행이네요."
+    mh "흠, 두 분이 마음에 들어 하시는 것 같아 다행이네요."
 
 # game/code/d14/d14s04.rpy:555
 translate korean d14s04_4637a0fc:
@@ -1046,7 +1046,7 @@ translate korean d14s04_4637a0fc:
 translate korean d14s04_cf5df179:
 
     # mh "Painted?"
-    mh "페인트칠요?"
+    mh "페인트칠이요?"
 
 # game/code/d14/d14s04.rpy:561
 translate korean d14s04_02a287f9:
@@ -1070,31 +1070,31 @@ translate korean d14s04_e75acdf2:
 translate korean d14s04_9df5825f:
 
     # sy "It can be a little dinner party or something."
-    sy "작게 만찬회 같은 거라도 해요."
+    sy "조촐하게 저녁 모임이라도 해요."
 
 # game/code/d14/d14s04.rpy:576
 translate korean d14s04_312d837d:
 
     # mh "I'd love to come over for dinner."
-    mh "구미가 도네요."
+    mh "저녁 먹으러 꼭 갈게요."
 
 # game/code/d14/d14s04.rpy:577
 translate korean d14s04_93c3f7bd:
 
     # mh "I can also bring my signature lasagna dish. It's a fan favorite."
-    mh "제 특제 라자냐를 가져 갈게요. 사람들이 맛있다고 하더라구요."
+    mh "제 특제 라자냐를 가져갈게요. 사람들이 맛있다고 하더라구요."
 
 # game/code/d14/d14s04.rpy:580
 translate korean d14s04_1f381eb0:
 
     # sy "Oh! That sounds great. It can be a bit of a potluck thing then."
-    sy "오우! 그거 좋네요. 먹을 걸 각자 준비해서 만찬회를 하는 거에요."
+    sy "오! 그거 좋네요. 그럼 각자 음식을 하나씩 가져오는 걸로 해요."
 
 # game/code/d14/d14s04.rpy:584
 translate korean d14s04_819d8c18:
 
     # sy "Oh shit..."
-    sy "아 망할..."
+    sy "아 썩을..."
 
 # game/code/d14/d14s04.rpy:587
 translate korean d14s04_191559e1:
@@ -1112,7 +1112,7 @@ translate korean d14s04_c3017041:
 translate korean d14s04_2eb4879d:
 
     # mh "Right. I've been keeping you."
-    mh "참. 내가 시간을 너무 뺐었네."
+    mh "참. 내가 너무 오래 붙잡고 있었네."
 
 # game/code/d14/d14s04.rpy:600
 translate korean d14s04_b3278138:
@@ -1142,7 +1142,7 @@ translate korean d14s04_1a846c36:
 translate korean d14s04_5d1c170a:
 
     # mh "Be careful!"
-    mh "가는 길 조심히!"
+    mh "조심히 가세요!"
 
 # game/code/d14/d14s04.rpy:612
 translate korean d14s04_4fc90834:
