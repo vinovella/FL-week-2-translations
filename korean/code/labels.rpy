@@ -14,31 +14,31 @@ translate korean after_credits_b41e5758:
 translate korean after_credits_656f6347:
 
     # dd "Because it is a new post-credit scene!"
-    dd "크레딧 다음에 나오는 장면이기 때문이지!"
+    dd "이건 새로 나온 쿠키 영상이니까!"
 
 # game/code/labels.rpy:109
 translate korean after_credits_106f2eed:
 
     # sy "Huh! I see! But what are we supposed to say?"
-    sy "허! 알겠네! 그러면 무슨 말이라도 해야 하는 거 아냐?"
+    sy "흠! 그렇구나! 근데 우리 무슨 말을 해야 하지?"
 
 # game/code/labels.rpy:112
 translate korean after_credits_a1c8617a:
 
     # dd "Oh. I didn't get the memo... Maybe we just pose sexy?"
-    dd "아. 메모해 둔 걸 안 가져 왔어... 그냥 야한 자세 취하면 되겠지?"
+    dd "아. 메모해 둔 걸 안 가져왔어... 그냥 야한 자세 취하면 되겠지?"
 
 # game/code/labels.rpy:115
 translate korean after_credits_b53b874d:
 
     # sy "That's it?"
-    sy "그렇게?"
+    sy "그게 다야?"
 
 # game/code/labels.rpy:118
 translate korean after_credits_b79379d6:
 
     # dd "How about a kiss?"
-    dd "입을 맞추는 건 어때"
+    dd "입을 맞추는 건 어때?"
 
 # game/code/labels.rpy:121
 translate korean after_credits_71dcf8e7:
@@ -50,13 +50,13 @@ translate korean after_credits_71dcf8e7:
 translate korean after_credits_6dc8b0bc:
 
     # dd "Who cares about the canon! It is a post-credits scene! We are free!"
-    dd "누가 본편 이야기를 신경 써! 이건 크레딧 끝나고 나오는 장면이라구! 우린 자유야!"
+    dd "본편 따위 누가 신경 써! 이건 쿠키 영상이라고! 우린 자유야!"
 
 # game/code/labels.rpy:127
 translate korean after_credits_793416c7:
 
     # sy "Ok, I guess..."
-    sy "아, 그럼..."
+    sy "뭐, 그렇다면야..."
 
 # game/code/labels.rpy:159
 translate korean after_credits_800a01f9:
@@ -80,7 +80,7 @@ translate korean after_credits_b745d2c8:
 translate korean after_credits_04bc41f8:
 
     # "{color=#f93737}Unknown Girl 1{/color}" "What is going on?"
-    "{color=#f93737}신원 미상의 여자 1{/color}" "뭐야?"
+    "{color=#f93737}낯선 여자 1{/color}" "뭐야?"
 
 # game/code/labels.rpy:197
 translate korean after_credits_9b5218fa:
@@ -92,19 +92,19 @@ translate korean after_credits_9b5218fa:
 translate korean after_credits_9e887ff2:
 
     # "{color=#ba50f3}Unknown Girl 2{/color}" "Who is there?"
-    "{color=#ba50f3}신원 미상의 여자 2{/color}" "거기 누구야?"
+    "{color=#ba50f3}낯선 여자 2{/color}" "거기 누구야?"
 
 # game/code/labels.rpy:203
 translate korean after_credits_f940c803:
 
     # "{color=#ba50f3}Unknown Girl 2{/color}" "Whom are you talking to?"
-    "{color=#ba50f3}신원 미상의 여자 2{/color}" "누구랑 이야기해?"
+    "{color=#ba50f3}낯선 여자 2{/color}" "누구랑 이야기해?"
 
 # game/code/labels.rpy:205
 translate korean after_credits_2d991197:
 
     # "{color=#f93737}Unknown Girl 1{/color}" "College kids. Apparently, they can't read!"
-    "{color=#f93737}신원 미상의 여자 1{/color}" "대학 애들. 읽지도 못하는 걸 보면 확실하네!"
+    "{color=#f93737}낯선 여자 1{/color}" "대학 애들. 읽지도 못하는 걸 보면 확실하네!"
 
 # game/code/labels.rpy:208
 translate korean after_credits_e5b76018:
@@ -116,55 +116,55 @@ translate korean after_credits_e5b76018:
 translate korean after_credits_3e0c140e:
 
     # "{color=#ba50f3}Unknown Girl 2{/color}" "Oh Daisy, Stacy!"
-    "{color=#ba50f3}신원 미상의 여자 2{/color}" "아, 데이지, 스테이시!"
+    "{color=#ba50f3}낯선 여자 2{/color}" "아, 데이지, 스테이시!"
 
 # game/code/labels.rpy:214
 translate korean after_credits_2124ac9d:
 
     # "{color=#ba50f3}Unknown Girl 2{/color}" "You are early!"
-    "{color=#ba50f3}신원 미상의 여자 2{/color}" "너희 일찍 왔어!"
+    "{color=#ba50f3}낯선 여자 2{/color}" "너희 일찍 왔네!"
 
 # game/code/labels.rpy:219
 translate korean after_credits_8e51ee0d:
 
     # "{color=#ec8664}Unknown Girl 3{/color}" "Girls! Whom are you talking to??"
-    "{color=#ec8664}신원 미상의 여자 3{/color}" "애들아! 누구랑 이야기하는 거야??"
+    "{color=#ec8664}낯선 여자 3{/color}" "얘들아! 누구랑 이야기하는 거야??"
 
 # game/code/labels.rpy:222
 translate korean after_credits_7e6fe4d2:
 
     # "{color=#ba50f3}Unknown Girl 2{/color}" "They opened the door..."
-    "{color=#ba50f3}신원 미상의 여자 2{/color}" "얘들이 문을 열어서..."
+    "{color=#ba50f3}낯선 여자 2{/color}" "얘들이 문을 열어서..."
 
 # game/code/labels.rpy:224
 translate korean after_credits_a6f9597e:
 
     # "{color=#ec8664}Unknown Girl 3{/color}" "I told you - we aren't ready!"
-    "{color=#ec8664}신원 미상의 여자 3{/color}" "말했잖아. 우린 아직 준비가 안 됐다구!"
+    "{color=#ec8664}낯선 여자 3{/color}" "말했잖아. 우린 아직 준비가 안 됐다구!"
 
 # game/code/labels.rpy:227
 translate korean after_credits_d16b822a:
 
     # "{color=#ba50f3}Unknown Girl 2{/color}" "Sorry!"
-    "{color=#ba50f3}신원 미상의 여자 2{/color}" "미안!"
+    "{color=#ba50f3}낯선 여자 2{/color}" "미안!"
 
 # game/code/labels.rpy:230
 translate korean after_credits_38b8e047:
 
     # "{color=#f93737}Unknown Girl 1{/color}" "You heard her."
-    "{color=#f93737}신원 미상의 여자 1{/color}" "얘 말 들었겠지."
+    "{color=#f93737}낯선 여자 1{/color}" "얘 말 들었지."
 
 # game/code/labels.rpy:233
 translate korean after_credits_ec4dc5c9:
 
     # "{color=#ec8664}Unknown Girl 3{/color}" "Hey! Now is not a good time! We aren't ready yet!"
-    "{color=#ec8664}신원 미상의 여자 3{/color}" "자! 지금은 좋은 때가 아니네! 아직 준비가 안 되서 말야!"
+    "{color=#ec8664}낯선 여자 3{/color}" "저기! 지금은 곤란해! 아직 준비가 안 됐다고!"
 
 # game/code/labels.rpy:236
 translate korean after_credits_e29ad5fa:
 
     # "{color=#ec8664}Unknown Girl 3{/color}" "Zemfira! That is the wrong outfit! Chapter 4 Scene 5 isn't a sex scene! What are you wearing??"
-    "{color=#ec8664}신원 미상의 여자 3{/color}" "젬피라! 지금은 그 의상이 입을 때가 아냐! 4장 장면 5는 섹스 장면이 아니라구! 뭘 입은 거야??"
+    "{color=#ec8664}낯선 여자 3{/color}" "젬피라! 옷 잘못 입었잖아! 4장 장면 5는 섹스 장면이 아니라구! 뭘 입은 거야??"
 
 # game/code/labels.rpy:239
 translate korean after_credits_d749c296:
@@ -182,13 +182,13 @@ translate korean after_credits_d6e2149b:
 translate korean after_credits_bf117a95:
 
     # "{color=#ec8664}Unknown Girl 3{/color}" "Let's call it our secret and pretend you never opened the door!"
-    "{color=#ec8664}신원 미상의 여자 3{/color}" "이건 우리 비밀로 하자. 너흰 연 적 없는 거야!"
+    "{color=#ec8664}낯선 여자 3{/color}" "이건 우리 비밀로 하자. 너흰 연 적 없는 거야!"
 
 # game/code/labels.rpy:248
 translate korean after_credits_b7af7f44:
 
     # "{color=#ec8664}Unknown Girl 3{/color}" "Soon you will be able know more about us."
-    "{color=#ec8664}신원 미상의 여자 3{/color}" "우리에 관해선 곧 알게 될 거야."
+    "{color=#ec8664}낯선 여자 3{/color}" "우리에 관해선 곧 알게 될 거야."
 
 # game/code/labels.rpy:251
 translate korean after_credits_4244eb77:
@@ -200,7 +200,7 @@ translate korean after_credits_4244eb77:
 translate korean after_credits_db5b7cd2:
 
     # "{color=#ba50f3}Unknown Girl 2{/color}" "Support the ViNovella team so they can share our story sooner!"
-    "{color=#ba50f3}신원 미상의 여자 2{/color}" "ViNovella를 지원해 주시면 우리 이야기를 더 빨리 알려 드릴 수 있습니다!"
+    "{color=#ba50f3}낯선 여자 2{/color}" "ViNovella 팀을 후원해 주시면 우리 이야기를 더 빨리 들려 드릴 수 있어요!"
 
 # game/code/labels.rpy:267
 translate korean after_credits_1aef1189:
@@ -218,19 +218,19 @@ translate korean after_credits_48896586:
 translate korean after_credits_f5cfef90:
 
     # sy "Wait but that was huge! Do you know what it could mean?!"
-    sy "잠깐만 엄청 크잖아! 도대체 무슨 소리인 거야?!"
+    sy "잠깐, 이거 엄청난 일이잖아! 이게 무슨 뜻인지 알아?!"
 
 # game/code/labels.rpy:276
 translate korean after_credits_dc4bfcb4:
 
     # dd "Not really... We are off the script, off canon, and off the timeline."
-    dd "사실... 우린 대사, 본편, 시간대 모두 벗어났어."
+    dd "글쎄... 우린 대본에서도, 본편에서도, 시간대에서도 벗어나 있잖아."
 
 # game/code/labels.rpy:279
 translate korean after_credits_ea09095a:
 
     # dd "There are no consequences here! Let's just have sex, Stacy!"
-    dd "여기엔 어떤 인과도 없는 거야! 그냥 섹스나 하자, 스테이시!"
+    dd "여기선 무슨 짓을 해도 뒤탈이 없어! 그냥 섹스나 하자, 스테이시!"
 
 # game/code/labels.rpy:282
 translate korean after_credits_395b12fe:
@@ -242,7 +242,7 @@ translate korean after_credits_395b12fe:
 translate korean after_credits_c7e3ca6c:
 
     # sy "But don't forget to support us! We will bring you more awesome stuff!"
-    sy "저흴 지원해 주세요! 더 대단한 걸 여러분에게 선사할 테니까요!"
+    sy "저희 후원하는 것도 잊지 마세요! 더 끝내주는 걸 보여 드릴게요!"
 
 # game/code/labels.rpy:440
 translate korean buzz_4377a2f7:
