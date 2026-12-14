@@ -14,7 +14,7 @@ translate korean d10p2s06_5fd598ed:
 translate korean d10p2s06_8c26cb31:
 
     # mc "What's going on?"
-    mc "무슨 행사야?"
+    mc "무슨 일이야?"
 
 # game/code/d10p2/extended/d10p2s06.rpy:42
 translate korean d10p2s06_5e454da6:
@@ -38,7 +38,7 @@ translate korean d10p2s06_d9cd5fdf:
 translate korean d10p2s06_4ca732b3:
 
     # dd "Guys!"
-    dd "애들아!"
+    dd "얘들아!"
 
 # game/code/d10p2/extended/d10p2s06.rpy:54
 translate korean d10p2s06_82cefcf7:
@@ -62,13 +62,13 @@ translate korean d10p2s06_623359f0:
 translate korean d10p2s06_7624e59d:
 
     # mc "Sup, guys."
-    mc "잘 지냈어, 애들아."
+    mc "안뇽, 얘들아."
 
 # game/code/d10p2/extended/d10p2s06.rpy:63
 translate korean d10p2s06_217cc636:
 
     # dd "Come over to the garden and I'll explain the game."
-    dd "여기 정원으로 넘어 와. 게임에 관해서 설명할게."
+    dd "정원으로 넘어와. 게임 설명해 줄게."
 
 # game/code/d10p2/extended/d10p2s06.rpy:66
 translate korean d10p2s06_84ad8513:
@@ -80,7 +80,7 @@ translate korean d10p2s06_84ad8513:
 translate korean d10p2s06_92651b6c:
 
     # mc "Hey...Jessie. You look great in that outfit, by the way."
-    mc "안녕... 제시. 그런 그렇고 그 의상도 참 어울린다."
+    mc "안녕... 제시. 그건 그렇고, 그 의상 진짜 잘 어울린다."
 
 # game/code/d10p2/extended/d10p2s06.rpy:71
 translate korean d10p2s06_9b3afac0:
@@ -92,19 +92,19 @@ translate korean d10p2s06_9b3afac0:
 translate korean d10p2s06_92b1031e:
 
     # dd "There are two teams of two people each playing."
-    dd "두 사람이 한 조를 이룹니다."
+    dd "두 명이 각각 한 조를 이루어 총 두 조로 경기를 진행합니다."
 
 # game/code/d10p2/extended/d10p2s06.rpy:74
 translate korean d10p2s06_679b7adb:
 
     # dd "Each team will have one \"jockey\" and one \"equine\"."
-    dd "각 조는 한 명의 \"기수\"와 한 마리의 \"경마\"로 구성됩니다."
+    dd "각 조는 한 명의 \"기수\"와 한 마리의 \"마필\"로 구성됩니다."
 
 # game/code/d10p2/extended/d10p2s06.rpy:75
 translate korean d10p2s06_7eb9c1db:
 
     # mct "\"Equine\"? Didn't know she was a horse girl."
-    mct "\"경마\"? 데이지가 말에 관심이 있는 줄을 몰랐는데."
+    mct "\"마필\"? 데이지가 말에 관심이 있는 줄을 몰랐는데."
 
 # game/code/d10p2/extended/d10p2s06.rpy:77
 translate korean d10p2s06_b8461c1d:
@@ -122,7 +122,7 @@ translate korean d10p2s06_effdb88c:
 translate korean d10p2s06_cbc4de03:
 
     # dd "There, the horse has to make the rider cum as fast as they can before making it all the way back to the starting line."
-    dd "목적지에 도달하면, 말은 기수를 가능한 빠르게 사정하게 하고 다시 출발선으로 돌아옵니다."
+    dd "거기서 말은 출발선으로 돌아오기 전에, 가능한 한 빨리 기수를 사정시켜야 합니다."
 
 # game/code/d10p2/extended/d10p2s06.rpy:85
 translate korean d10p2s06_0ecc8c63:
@@ -170,7 +170,7 @@ translate korean d10p2s06_7bcbda08:
 translate korean d10p2s06_7b491b26:
 
     # jf "*Silent and slightly awkward wave*"
-    jf "*침묵 그리고 약간 어색한 손짓*"
+    jf "*말없이 약간 어색하게 손을 흔듦*"
 
 # game/code/d10p2/extended/d10p2s06.rpy:105
 translate korean d10p2s06_36f96ceb:
@@ -200,13 +200,13 @@ translate korean d10p2s06_c6dd9539:
 translate korean d10p2s06_46176c4d:
 
     # jf "*Intensely agreeing noises*"
-    jf "*강하게 동의하는 소음*"
+    jf "*격하게 동의하는 소리*"
 
 # game/code/d10p2/extended/d10p2s06.rpy:117
 translate korean d10p2s06_4e69b159:
 
     # mc "Okay... Just, like, kick me off if it starts to hurt or whatever."
-    mc "좋아... 그냥, 그러니까, 아프든가 그러면 날 발로 차."
+    mc "좋아... 그냥, 그러니까, 아프거나 하면 날 떨어뜨려."
 
 # game/code/d10p2/extended/d10p2s06.rpy:118
 translate korean d10p2s06_63ca821e:
@@ -242,13 +242,13 @@ translate korean d10p2s06_3788f252:
 translate korean d10p2s06_a378dc4f:
 
     # dd "Great. {w}Equines, assume the position!"
-    dd "훌륭해. {w}경마, 각자 자리로!"
+    dd "훌륭해. {w}마필, 각자 자리로!"
 
 # game/code/d10p2/extended/d10p2s06.rpy:139
 translate korean d10p2s06_cfed0969:
 
     # dd "And a three."
-    dd "그러면 셋."
+    dd "자, 셋."
 
 # game/code/d10p2/extended/d10p2s06.rpy:143
 translate korean d10p2s06_db00bd81:
@@ -260,7 +260,7 @@ translate korean d10p2s06_db00bd81:
 translate korean d10p2s06_5edd01c9:
 
     # dd "...One!"
-    dd "... 하나!"
+    dd "...하나!"
 
 # game/code/d10p2/extended/d10p2s06.rpy:150
 translate korean d10p2s06_6d4aef0f:
@@ -278,7 +278,7 @@ translate korean d10p2s06_1ddf5dcf:
 translate korean d10p2s06_cf4d743a:
 
     # dd "As we come on to the rocky path, I'd like to mention that here at Human Horse Racing, we take the health of our horses very seriously."
-    dd "이제 험난한 경로로 이어집니다. 인간 경마 경기에서 말씀드립니다. 저희는 말의 건강을 매우 중요하게 생각합니다."
+    dd "험난한 경로에 접어든 지금 말씀드리자면, 저희 인간 경마는 말들의 건강을 매우 중요하게 생각합니다."
 
 # game/code/d10p2/extended/d10p2s06.rpy:161
 translate korean d10p2s06_1ed21068:
@@ -314,7 +314,7 @@ translate korean replay_d10p2s06_c5f94e54:
 translate korean replay_d10p2s06_28d0d2e4:
 
     # dd "I now realize that this might have been a bit unfair to a certain contender...but we'll trudge on through nevertheless!"
-    dd "특정 참자가에게는 이 경기가 꽤 공평하지 않을 수 있다는 사실을 방금 깨달았습니다... 하지만 그럼에도 불구하고 우리는 뚜벅뚜벅 헤쳐 나갈 겁니다!"
+    dd "어느 참가자에게는 이 경기가 다소 불공평했을지도 모른다는 사실을 방금 깨달았습니다... 하지만 그럼에도 불구하고 우리는 뚜벅뚜벅 헤쳐 나갈 겁니다!"
 
 # game/code/d10p2/extended/d10p2s06.rpy:275
 translate korean replay_d10p2s06_5560bc9f:
@@ -326,19 +326,19 @@ translate korean replay_d10p2s06_5560bc9f:
 translate korean replay_d10p2s06_95227897:
 
     # dd "What a turn of events, Ladies and Gentlemen!"
-    dd "이 변화무쌍한 행사를 보십시오, 신사 숙녀 여러분!"
+    dd "이런 반전을 보십시오, 신사 숙녀 여러분!"
 
 # game/code/d10p2/extended/d10p2s06.rpy:342
 translate korean replay_d10p2s06_6b2940e0:
 
     # dd "Coming in short at the race, [mclogin] and URLittlePony sure came out fast to take the lead for the very first time!"
-    dd "경주에서는 아쉬움이 있었지만, [mclogin] 그리고 유어리틀포니가 빠르게 일을 마무리하고 처음으로 선두를 차치합니다!"
+    dd "경주에서는 아쉬움이 있었지만, [mclogin] 그리고 유어리틀포니가 빠르게 일을 마무리하고 처음으로 선두를 차지합니다!"
 
 # game/code/d10p2/extended/d10p2s06.rpy:343
 translate korean replay_d10p2s06_1d15fb3d:
 
     # dd "Our previous lead seems to still be going at it vigorously."
-    dd "과거의 선두는 여전히 정력적으로 일을 치루고 있는 모양이군요."
+    dd "앞서가던 팀은 아직도 열정적으로 일을 치르고 있군요."
 
 # game/code/d10p2/extended/d10p2s06.rpy:349
 translate korean replay_d10p2s06_401a6215:
@@ -380,7 +380,7 @@ translate korean replay_d10p2s06_cfdb0c74:
 translate korean replay_d10p2s06_d8e248f3:
 
     # dd "And now, as Champion Equine, URLittlePony gets to drink out of the legendary Trough of Ultimate Sexual Deviancy, and be truly known through out the lands as the one and only Champion Equine."
-    dd "그리고 이제 우승마인 유어리틀포니는 궁극 성적 일탈의 전설적인 구유에서 한 잔을 마시게 됩니다. 유어리틀포니는 유일무이한 전설적인 우승마로서 전역에 알려지게 될 겁니다."
+    dd "그리고 이제 우승마인 유어리틀포니는 궁극 성적 일탈의 전설적인 구유에서 한 잔을 마시게 됩니다. 유어리틀포니는 유일무이한 우승마로서 그 이름을 온 세상에 떨치게 될 겁니다."
 
 # game/code/d10p2/extended/d10p2s06.rpy:372
 translate korean replay_d10p2s06_2794fd31:
