@@ -284,7 +284,7 @@ translate korean d10s04_2d8a7c65:
 translate korean d10s04_f7dd03dd:
 
     # vw "I just let him jerk off while he looked at me. Then he brought me some clothes."
-    vw "그냥 날 보면서 자기 스스로 딸 치게 허락해 줬지. 그다음에 나한테 옷을 가져다 주더라니까."
+    vw "그냥 날 보면서 자기 스스로 딸 치게 허락해 줬지. 그다음에 나한테 옷을 가져다주더라니까."
 
 # game/code/d10/d10s04.rpy:180
 translate korean d10s04_9e791118:
@@ -650,13 +650,13 @@ translate korean d10s04_2c5dfc42:
 translate korean d10s04_044c5c87:
 
     # vw "I wasn't expecting a musical number."
-    vw "뮤지컬을 보게 될 거라곤 상상도 못했는데."
+    vw "뮤지컬을 보게 될 거라곤 상상도 못 했는데."
 
 # game/code/d10/d10s04.rpy:326
 translate korean d10s04_24aa2f55:
 
     # mh "This is getting dangerously close to a copyright violation."
-    mh "저작권 침해라는 칼날 위에서 위험하게 노래를 부르고 춤을 추고 있는 걸."
+    mh "저작권 침해라는 칼날 위에서 위험하게 노래를 부르고 춤을 추고 있는걸."
 
 # game/code/d10/d10s04.rpy:330
 translate korean d10s04_b82a1e9f:
@@ -1154,7 +1154,7 @@ translate korean replay_d10s04_6698bfaa:
 translate korean replay_d10s04_2e9c9cfb:
 
     # mh "Excellent."
-    mh "아주 잘 됐네."
+    mh "아주 잘됐네."
 
 # game/code/d10/d10s04.rpy:617
 translate korean replay_d10s04_daf4d840:
@@ -1178,7 +1178,7 @@ translate korean d10s04_cum_60a18733:
 translate korean d10s04_cum_5383ee5c:
 
     # mh "But your honor!"
-    mh "하지만 판사님!"
+    mh "하지만 재판장님!"
 
 # game/code/d10/d10s04.rpy:664
 translate korean d10s04_cum_896f9158:
