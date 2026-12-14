@@ -2,13 +2,13 @@
 translate korean prologue_fresh_start_4063ae17:
 
     # "Hi and welcome to Fetish Locator."
-    "안녕하세요! '페티시 로케이터'에 오신 것을 환영합니다."
+    "안녕하세요! 페티시 로케이터에 오신 것을 환영합니다."
 
 # game/code/d08/prologue.rpy:64
 translate korean prologue_fresh_start_1b390ae3:
 
     # "In the second chapter of this visual novel, you will continue playing as a young college student and you'll explore love, lust and sexual fetishes with the hottest women in town."
-    "{size=30}이 비주얼 노벨의 두 번째 장에서도 플레이어는 젊은 대학생이 되어, 도시에서 가장 핫한 여성들과 함께 사랑과 욕망, 그리고 성적 페티시를 탐구하게 됩니다.{/size}"
+    "{size=30}이 비주얼 노벨의 두 번째 장에서도 플레이어는 젊은 대학생이 되어, 도시에서 가장 화끈한 여성들과 함께 사랑과 욕망, 그리고 성적 페티시를 탐구하게 됩니다.{/size}"
 
 # game/code/d08/prologue.rpy:70
 translate korean prologue_fresh_start_56a763ee:
@@ -20,7 +20,7 @@ translate korean prologue_fresh_start_56a763ee:
 translate korean prologue_fresh_start_b5c6b797:
 
     # "Here's your girlfriend Lydia and your friend Amber-Rose.\nLydia is calm, romantic and sweet as much as Amber-Rose is feisty and passionate.\nLet's get to know them better!"
-    "{size=30}여기 당신의 여자친구인 리디아와 친구인 앰버-로즈가 있습니다.\n앰버-로즈가 혈기왕성하고 열정적인 만큼, 리디아는 차분하고 낭만적이며 다정하죠.\n두 사람에 대해 조금 더 알아볼까요?{/size}"
+    "{size=30}당신의 여자 친구 리디아와 친구 앰버-로즈를 소개합니다.\n앰버-로즈가 당차고 열정적인 만큼, 리디아는 차분하고 낭만적이며 다정하죠.\n두 사람에 대해 조금 더 알아볼까요?{/size}"
 
 # game/code/d08/prologue.rpy:89
 translate korean prologue_fresh_start_cbd04ca6:
@@ -74,7 +74,7 @@ translate korean prologue_girls_set_3_746b6a7f:
 translate korean prologue_girls_set_3_done_7582b991:
 
     # "Into femdom, eh?\nOK, if your Mistress ordered to adore her body right now, which part would you focus on?"
-    "펨돔 취향이시군요?\n좋습니다. 당신의 여왕님께서 지금 당장 자신의 몸을 숭배하라고 명령한다면, 어느 부위에 집중하시겠습니까?"
+    "펨돔 취향이시군요?\n좋습니다. 당신의 여왕님께서 지금 당장 자신의 몸을 숭배하라고 명령하신다면, 어느 부위에 집중하시겠습니까?"
 
 # game/code/d08/prologue.rpy:198
 translate korean prologue_nora_creampie_fcd0a635:
@@ -86,7 +86,7 @@ translate korean prologue_nora_creampie_fcd0a635:
 translate korean prologue_finalize_b8dc714d:
 
     # "Great! You're now ready to begin your second week playing Fetish Locator!"
-    "훌륭합니다! 이제 '페티시 로케이터'의 둘째 주를 시작하실 준비가 되었습니다!"
+    "좋습니다! 이제 페티시 로케이터의 둘째 주를 시작하실 준비가 되었습니다!"
 
 translate korean strings:
 
@@ -100,11 +100,11 @@ translate korean strings:
 
     # game/code/d08/prologue.rpy:73
     old "What is your name? (Default name - Mike)"
-    new "당신의 이름은 무엇입니까? (기본 설정 이름 - 마이크)"
+    new "당신의 이름은 무엇입니까? (기본 이름 - 마이크)"
 
     # game/code/d08/prologue.rpy:76
     old "What is your nickname in Fetish Locator app?\nIf empty, the game will prepend \"Not_\" to your name: e.g. Not_Mike"
-    new "페티시 로케이터 앱에서 사용할 당신의 별명은 무엇입니까?\n비어 있다면, 당신의 이름 앞에 \"아님_\"을 붙입니다: 예. 아님_마이크"
+    new "페티시 로케이터 앱에서 사용할 별명은 무엇입니까?\n입력하지 않으면 이름 앞에 \"아님_\"이 붙습니다(예: 아님_마이크)"
 
     # game/code/d08/prologue.rpy:90
     old "Her face"
@@ -144,11 +144,11 @@ translate korean strings:
 
     # game/code/d08/prologue.rpy:163
     old "I am a gentleman (tips fedora)"
-    new "(중절모를 살짝 들어 인사하며) 나는 신사다"
+    new "(중절모를 살짝 들어 올리며) 나는 신사다"
 
     # game/code/d08/prologue.rpy:163
     old "I want to dominate her"
-    new "난 리사를 지배하길 원한다"
+    new "리사를 지배하고 싶다"
 
     # game/code/d08/prologue.rpy:184
     old "Her lovely tits"
@@ -174,11 +174,11 @@ translate korean strings:
 translate korean prologue_fresh_start_ab0acec6:
 
     # "We see that you have already completed the first chapter. If you want to keep playing with all your game progress intact, open the menu, click \"Continue from week [FLSS.week.prev]\" and load a save.\nIf you experience any issue, please contact us on {a=https://discord.gg/efmQRNtFks}Discord{/a}."
-    "{size=29}이미 첫 번째 장을 완료하셨군요! 기존 저장 데이터를 유지한 채 플레이하려면, 메뉴를 열고 \"[FLSS.week.prev]주차 이어서 하기\"를 클릭한 뒤 세이브 파일을 불러오세요.\n진행 중 문제가 발생할 경우 {a=https://discord.gg/efmQRNtFks}Discord{/a}를 통해 문의해 주시기 바랍니다.{/size}"
+    "{size=29}이미 첫 번째 장을 완료하셨군요! 기존 저장 데이터를 유지한 채 플레이하려면, 메뉴를 열고 \"[FLSS.week.prev]주차에 이어서\"를 클릭한 뒤 저장 파일을 불러오세요.\n진행 중 문제가 발생할 경우 {a=https://discord.gg/efmQRNtFks}Discord{/a}를 통해 문의해 주시기 바랍니다.{/size}"
 
 # game/code/d08/prologue.rpy:69
 translate korean prologue_fresh_start_d7ab3300:
 
     # "We see that you have already completed the first chapter. If you want to keep playing with all your game progress intact, open the menu, click \"Continue from week [FLSS.week.prev]\" and load a save.\nIf you experience any issue, please contact us on {a=https://discord.gg/efmQRNtFks}Discord{/a} or on {a=https://www.patreon.com/fetishlocator}Patreon{/a}."
-    "{size=29}이미 첫 번째 장을 완료하셨군요! 기존 저장 데이터를 유지한 채 플레이하려면, 메뉴를 열고 \"[FLSS.week.prev]주차 이어서 하기\"를 클릭한 뒤 세이브 파일을 불러오세요.\n진행 중 문제가 발생할 경우 {a=https://discord.gg/efmQRNtFks}Discord{/a} 또는 {a=https://www.patreon.com/fetishlocator}Patreon{/a}를 통해 문의해 주시기 바랍니다.{/size}"
+    "{size=29}이미 첫 번째 장을 완료하셨군요! 기존 저장 데이터를 유지한 채 플레이하려면, 메뉴를 열고 \"[FLSS.week.prev]주차 이어서 하기\"를 클릭한 뒤 세이브 파일을 불러오세요.\n진행 중 문제가 발생할 경우 {a=https://discord.gg/efmQRNtFks}Discord{/a} 또는 {a=https://www.patreon.com/fetishlocator}Patreon{/a}을 통해 문의해 주시기 바랍니다.{/size}"
 
