@@ -212,7 +212,7 @@ translate korean d08s05_dd_03ed6f44:
 translate korean d08s05_dd_f0639b31:
 
     # mc "We were actually hoping to see you."
-    mc "널 봤으면 했는데 잘 됐다."
+    mc "널 봤으면 했는데 잘됐다."
 
 # game/code/d08/d08s05.rpy:112
 translate korean d08s05_dd_5b5f17af:
