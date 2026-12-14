@@ -8,7 +8,7 @@ translate korean d14s06_855cf0f8:
 translate korean d14s06_2aec0c9f:
 
     # mc "Both?"
-    mc "우리 둘?"
+    mc "둘이서?"
 
 # game/code/d14/d14s06.rpy:54
 translate korean d14s06_a4fcb7ef:
@@ -26,7 +26,7 @@ translate korean d14s06_09cd7f5b:
 translate korean d14s06_d5df24c8:
 
     # lc "I thought you two might give me a private show."
-    lc "너희 둘이 나에게 사적인 공연을 해 줄 수 있을 거란 생각이 들었어."
+    lc "너희 둘이 나만을 위한 공연을 해 주면 어떨까 하는 생각이 들었어."
 
 # game/code/d14/d14s06.rpy:67
 translate korean d14s06_5fb0a519:
@@ -56,7 +56,7 @@ translate korean d14s06_91084b56:
 translate korean d14s06_c51cb9cd:
 
     # lc "Oh! {w}I was just, um, lurking?{w} Well..."
-    lc "아! {w}난 그저, 음, 숨어 있을 테니까?{w} 그러니까..."
+    lc "아! {w}난 그냥, 음, 구경만 하려고 했는데?{w} 그러니까..."
 
 # game/code/d14/d14s06.rpy:78
 translate korean d14s06_f6c58e77:
@@ -74,7 +74,7 @@ translate korean d14s06_64d3e104:
 translate korean d14s06_7a23c28c:
 
     # mes "Uh huh. Very kinky."
-    mes "어 허. 엄청 변태 같긴."
+    mes "응. 엄청 변태 같긴."
 
 # game/code/d14/d14s06.rpy:85
 translate korean d14s06_567d9c94:
@@ -92,7 +92,7 @@ translate korean d14s06_028b9ec5:
 translate korean d14s06_3d729f9f:
 
     # lc "I mean, yeah, that's hot.{w}.. I guess."
-    lc "그러니까, 응, 핫 해.{w}.. 그런 거 같아."
+    lc "그러니까, 응, 핫해.{w}.. 그런 거 같아."
 
 # game/code/d14/d14s06.rpy:118
 translate korean d14s06_618326ec:
@@ -104,7 +104,7 @@ translate korean d14s06_618326ec:
 translate korean d14s06_adc4bd4f:
 
     # mes "I assume you've heard of deepthroating, right?"
-    mes "너라도 딥쓰로팅(deepthroating) 정돈 들어 봤지?"
+    mes "너라도 딥쓰로팅 정돈 들어 봤지?"
 
 # game/code/d14/d14s06.rpy:149
 translate korean d14s06_cbc87891:
@@ -140,7 +140,7 @@ translate korean d14s06_fd2bca42:
 translate korean d14s06_304bb9dc:
 
     # lc "I'm sure she meant above average."
-    lc "평균 이상이란 의미로 말한 걸꺼야."
+    lc "평균 이상이란 뜻으로 말한 걸 거야."
 
 # game/code/d14/d14s06.rpy:181
 translate korean d14s06_d0305967:
@@ -200,7 +200,7 @@ translate korean d14s06_5a45363b:
 translate korean d14s06_759d0e04:
 
     # mes "If you're insecure about your blowjob skills, or really want to surprise him, you can always tease the tip."
-    mes "블로우잡을 하기 어렵거나 정말 상대를 놀라게 해 주고 싶으면, 언제든지 끝을 괴롭히는 거야.."
+    mes "블로우잡 실력에 자신이 없거나 상대를 확 놀라게 해 주고 싶으면, 끝만 살살 괴롭혀 주는 방법도 있어."
 
 # game/code/d14/d14s06.rpy:231
 translate korean d14s06_e6b3b267:
@@ -212,7 +212,7 @@ translate korean d14s06_e6b3b267:
 translate korean d14s06_9355ade5:
 
     # mes "That's something else. The tip - particularly the underside - is the most sensitive portion, so-"
-    mes "좀 달라. 끝, 특히 아래 부분은 매우 민감한 부위거든. 그러니까-"
+    mes "좀 달라. 끝, 특히 아랫부분은 매우 민감한 부위거든. 그러니까-"
 
 # game/code/d14/d14s06.rpy:236
 translate korean d14s06_9ee406c1:
@@ -320,7 +320,7 @@ translate korean d14s06_dff0995e:
 translate korean d14s06_ace4b94f:
 
     # lc "She mentioned. You don't allow her to climax unless she has a mouthful of... {w}urine."
-    lc "민이 말해 줬어. 절정을 갖지 못하게 한 거지. 입에 가득... {w}소변을 머금지 않으면."
+    lc "민이 말해 줬어. 입에 가득... {w}소변을 머금고 있지 않으면 절정에 이르지 못하게 했다며."
 
 # game/code/d14/d14s06.rpy:373
 translate korean d14s06_17a9c78f:
@@ -362,7 +362,7 @@ translate korean d14s06_550432e2:
 translate korean d14s06_9c95028a:
 
     # mc "Okay. {w}I'd love to help, but my tank is empty..."
-    mc "알겠어. {w}도와주고는 싶은데, 내 물통이 비여 있으니까..."
+    mc "알겠어. {w}도와주고는 싶은데, 내 물통이 비어 있어서..."
 
 # game/code/d14/d14s06.rpy:391
 translate korean d14s06_f98fc271:
@@ -392,7 +392,7 @@ translate korean d14s06_9de23e68:
 translate korean d14s06_721da63d:
 
     # mc "She's asking if you're okay with pissing on her."
-    mc "자기 한테 오줌을 싸 줄 수 있냐고 묻는 거야."
+    mc "자기한테 오줌을 싸 줄 수 있냐고 묻는 거야."
 
 # game/code/d14/d14s06.rpy:402
 translate korean d14s06_a50b495a:
@@ -434,7 +434,7 @@ translate korean d14s06_feaac2eb:
 translate korean d14s06_2c0b3c43:
 
     # lc "Oh, what the hell. Why not?"
-    lc "아, 도대체 뭐람. 안 될 게 뭐 있겠어?"
+    lc "에라, 모르겠다. 안 될 거 뭐 있어?"
 
 # game/code/d14/d14s06.rpy:421
 translate korean d14s06_04eb08e7:
@@ -452,19 +452,19 @@ translate korean d14s06_48b22c21:
 translate korean d14s06_b05c1051:
 
     # mes "It's fine. You're doing great. Just think of my mouth as your toilet."
-    mes "괜찮아. 엄청 잘 하고 있어. 내 입을 그냥 널 위한 변기라고 생각해."
+    mes "괜찮아. 엄청 잘하고 있어. 내 입을 그냥 널 위한 변기라고 생각해."
 
 # game/code/d14/d14s06.rpy:427
 translate korean d14s06_dc72f3f1:
 
     # lc "First, that's not helping."
-    lc "첫 번째로 그런 말해도 도움 안 되는걸."
+    lc "첫 번째로 그런 말 해도 도움 안 되는걸."
 
 # game/code/d14/d14s06.rpy:428
 translate korean d14s06_9e9877b4:
 
     # lc "Second, can you back off a bit? This is weird enough without feeling your breath on my kitty."
-    lc "두 번째로 조금 물러 설 수 있겠어? 네 숨결이 내 소중이에 닿지 않아도 충분히 기분 이상하단 말야."
+    lc "두 번째로 조금 물러설 수 있겠어? 네 숨결이 내 소중이에 닿지 않아도 충분히 기분 이상하단 말이야."
 
 # game/code/d14/d14s06.rpy:430
 translate korean d14s06_0879ef7b:
@@ -482,13 +482,13 @@ translate korean d14s06_0a49bc94:
 translate korean d14s06_374dfe6d:
 
     # mc "You're feeling pee shy?"
-    mc "소변 쌀 것 같아?"
+    mc "남들이 보니까 안 나와?"
 
 # game/code/d14/d14s06.rpy:438
 translate korean d14s06_5bb79949:
 
     # lc "I've got to go. I'm ready to go. It's just not going."
-    lc "해야겠어. 할 준비됐어. 그냥 안 할래."
+    lc "마렵긴 해. 준비도 됐고. 근데 안 나와."
 
 # game/code/d14/d14s06.rpy:441
 translate korean d14s06_30b1be9b:
@@ -506,7 +506,7 @@ translate korean d14s06_a60e7065:
 translate korean d14s06_78be22d3:
 
     # lc "WHOA! WOAH! WHAT THE HELL?!"
-    lc "와아! 와아! 뭐야 망할?!"
+    lc "와아! 와아! 뭐야 도대체?!"
 
 # game/code/d14/d14s06.rpy:454
 translate korean d14s06_3e874d70:
@@ -518,7 +518,7 @@ translate korean d14s06_3e874d70:
 translate korean d14s06_28abeefc:
 
     # lc "WHAT THE HELL, MIN?!"
-    lc "뭐냐고 망할, 민?!"
+    lc "뭐냐고 도대체, 민?!"
 
 # game/code/d14/d14s06.rpy:459
 translate korean d14s06_07afe0e7:
@@ -530,7 +530,7 @@ translate korean d14s06_07afe0e7:
 translate korean d14s06_6f75123f:
 
     # lc "Nuh uh. I'm done. Sorry guys."
-    lc "안 돼. 난 됐어. 미안 애들아."
+    lc "안 돼. 난 여기까지. 미안, 얘들아."
 
 # game/code/d14/d14s06.rpy:464
 translate korean d14s06_e89c541e:
@@ -554,7 +554,7 @@ translate korean d14s06_190a7814:
 translate korean d14s06_1af33cf7:
 
     # mes "Lydia, come back!"
-    mes "리디아, 돌아 와!"
+    mes "리디아, 돌아와!"
 
 # game/code/d14/d14s06.rpy:474
 translate korean d14s06_f1b778f7:
@@ -578,7 +578,7 @@ translate korean d14s06_085722e2:
 translate korean d14s06_b1b80b35:
 
     # mes "My eyes were closed! Sort of."
-    mes "내 눈을 감고 있었다고! 그런 거 같다는 거지 정말 그런 건진 몰라."
+    mes "눈 감고 있었다고! 반쯤은."
 
 # game/code/d14/d14s06.rpy:485
 translate korean d14s06_1b60543c:
