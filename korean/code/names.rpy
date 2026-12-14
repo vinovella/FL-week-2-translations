@@ -46,7 +46,7 @@ translate korean strings:
     new "노라"
 
     old "Zach"
-    new "자크"
+    new "잭"
 
     old "Squizzie"
     new "스퀴지"
@@ -145,7 +145,7 @@ translate korean strings:
     new "에리카레드"
 
     old "SexyMinx"
-    new "섹시밍스"
+    new "섹시밍크스"
 
     old "SuperNova"
     new "슈퍼노바"
@@ -160,7 +160,7 @@ translate korean strings:
     new "아이오나"
 
     old "Shontae"
-    new "숀티"
+    new "숀테이"
 
     old "Mr. Melville"
     new "멜빌 씨"
