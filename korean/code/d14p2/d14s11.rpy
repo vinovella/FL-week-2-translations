@@ -14,7 +14,7 @@ translate korean d14s11_7ab7777a:
 translate korean d14s11_91d5a63c:
 
     # mc "Hello, ladies..."
-    mc "안녕하신가, 여성 분들..."
+    mc "안녕하신가, 숙녀분들..."
 
 # game/code/d14p2/d14s11.rpy:36
 translate korean d14s11_7f1e287e:
@@ -68,7 +68,7 @@ translate korean d14s11_10cca26f:
 translate korean d14s11_dd4786ce:
 
     # lc "Actually, that was AmRose."
-    lc "실은, 앰로즈 생각이였어."
+    lc "실은, 앰로즈 생각이었어."
 
 # game/code/d14p2/d14s11.rpy:63
 translate korean d14s11_7992145f:
@@ -98,13 +98,13 @@ translate korean d14s11_84972954:
 translate korean d14s11_6a800b5d:
 
     # lc "Careful, now."
-    lc "그 부분은 조심해야 돼."
+    lc "그 부분은 조심."
 
 # game/code/d14p2/d14s11.rpy:80
 translate korean d14s11_c40074c9:
 
     # aw "Sorry?"
-    aw "미안?"
+    aw "응? 뭐라고?"
 
 # game/code/d14p2/d14s11.rpy:83
 translate korean d14s11_aff72468:
@@ -146,7 +146,7 @@ translate korean d14s11_b01e9dc6:
 translate korean d14s11_75eb09fa:
 
     # aw "I literally never would have guessed that you two were related."
-    aw "너희 둘이 가족이라곤 정말 생각도 못했어."
+    aw "너희 둘이 가족이라곤 정말 생각하지도 못했어."
 
 # game/code/d14p2/d14s11.rpy:105
 translate korean d14s11_3a7380a4:
@@ -170,7 +170,7 @@ translate korean d14s11_87b7898f:
 translate korean d14s11_10bdbab7:
 
     # lc "Exactly."
-    lc "정확해."
+    lc "바로 그거야."
 
 # game/code/d14p2/d14s11.rpy:117
 translate korean d14s11_9940ce30:
@@ -200,19 +200,19 @@ translate korean d14s11_3119d14f:
 translate korean d14s11_bfd1507f:
 
     # sy "Sharing is caring."
-    sy "나누는 게 아끼는 거니까."
+    sy "좋은 건 나눠야지."
 
 # game/code/d14p2/d14s11.rpy:132
 translate korean d14s11_d06109e4:
 
     # lc "I just know exactly what I am looking for, and [mcname] doesn't leave me with any doubts."
-    lc "내가 바라는 건 정확히 알고 있어. 그리고 [mcname]란 사람은 나한테 구실을 주지 않아."
+    lc "난 내가 뭘 원하는지 정확히 알아. 그리고 [mcname]란 사람은 나한테 의심할 여지를 주지 않아."
 
 # game/code/d14p2/d14s11.rpy:135
 translate korean d14s11_2b42c941:
 
     # aw "So, you're not polygamous, but you're not monogamous either?"
-    aw "그래서, 넌 다자 연애는 아니지만, 그렇다고 양자 연애도 아니다?"
+    aw "그러니까, 다자 연애는 아니지만 그렇다고 일대일 연애도 아니다?"
 
 # game/code/d14p2/d14s11.rpy:137
 translate korean d14s11_1f095aa5:
@@ -248,7 +248,7 @@ translate korean d14s11_e5268b88:
 translate korean d14s11_9898e4e6:
 
     # sy "That explains a lot."
-    sy "그거 참 말 된다."
+    sy "그런 거 같더라."
 
 # game/code/d14p2/d14s11.rpy:153
 translate korean d14s11_4608fc30:
@@ -302,13 +302,13 @@ translate korean d14s11_eb806948:
 translate korean d14s11_96587a90:
 
     # arj "It's delicious, but intense."
-    arj "이거 맛있는데, 게다가 강렬해."
+    arj "맛있긴 한데, 꽤 독하네."
 
 # game/code/d14p2/d14s11.rpy:181
 translate korean d14s11_8c1a1119:
 
     # sy "Well, it should be. \"Khajiit has wares, if you have coin.\""
-    sy "음, 이렇게 해야지. \"카짓한테 상품 있다, 너한테 동전이 있으면.\""
+    sy "뭐, 그래야지. \"카짓은 물건 있다, 너한테 돈 있으면.\""
 
 # game/code/d14p2/d14s11.rpy:184
 translate korean d14s11_98067190:
@@ -380,7 +380,7 @@ translate korean d14s11_0c5cc308:
 translate korean d14s11_2b7938d6:
 
     # lc "You, AmRose. You haven't fucked him, yet. Why wait?"
-    lc "너 말이야, 앰로즈. 얘랑 아직 안 했잖아. 기다릴 게 뭐있어?"
+    lc "너 말이야, 앰로즈. 얘랑 아직 안 했잖아. 기다릴 게 뭐 있어?"
 
 # game/code/d14p2/d14s11.rpy:216
 translate korean d14s11_b063effb:
@@ -392,13 +392,13 @@ translate korean d14s11_b063effb:
 translate korean d14s11_61d771c9:
 
     # lc "Maybe even right now? I'm sure we'd all like to see that."
-    lc "지금 바로 하는 건 어때? 우리 모두 보고 싶은 텐데."
+    lc "지금 바로 하는 건 어때? 다들 보고 싶을 텐데."
 
 # game/code/d14p2/d14s11.rpy:222
 translate korean d14s11_ff43cafd:
 
     # arj "Lydia, do you remember that date you had at that fancy restaurant earlier this week?"
-    arj "리디아, 이번 주 초에 너희 고급 식당에서 데이트했었지?"
+    arj "리디아, 이번 주 초에 너희 둘이 고급 식당에서 데이트했었지?"
 
 # game/code/d14p2/d14s11.rpy:225
 translate korean d14s11_2a116c68:
@@ -470,7 +470,7 @@ translate korean d14s11_4611e42f:
 translate korean d14s11_8cc42f87:
 
     # sb "I know I'm not supposed to talk, but I've gotta ask."
-    sb "말하면 안 되는 건 알지만, 이건 물어보자."
+    sb "말하면 안 되는 건 알지만, 이건 물어봐야겠어."
 
 # game/code/d14p2/d14s11.rpy:262
 translate korean d14s11_237ff7d2:
@@ -494,7 +494,7 @@ translate korean d14s11_664b2a40:
 translate korean d14s11_968b22e3:
 
     # sy "Sorry, that was my bad."
-    sy "미안, 내 잘못이야"
+    sy "미안, 내 잘못이야."
 
 # game/code/d14p2/d14s11.rpy:274
 translate korean d14s11_7366d431:
@@ -512,7 +512,7 @@ translate korean d14s11_425d38e1:
 translate korean d14s11_861e6cff:
 
     # sb "Ah. {w}Fair enough. {w}I guess I won't kill you this time."
-    sb "아. {w}그러면 괜찮아. {w}이번엔 죽이진 않을게."
+    sb "아. {w}그럼 피장파장이네. {w}이 건으로 넌 안 죽일게."
 
 # game/code/d14p2/d14s11.rpy:283
 translate korean d14s11_e04dcfe7:
@@ -560,7 +560,7 @@ translate korean d14s11_6819de89:
 translate korean d14s11_4db7a48c:
 
     # sy "Wow! That is some fishy fishy fish!"
-    sy "와아! 이거 좀 비린내 나는 생선 같은 생선이네!"
+    sy "와아! 이거 비린내가 진동하는 생선이네!"
 
 # game/code/d14p2/d14s11.rpy:319
 translate korean d14s11_108e13b3:
@@ -578,19 +578,19 @@ translate korean d14s11_5078e78c:
 translate korean d14s11_e21d4f41:
 
     # sy "Open up and say, \"Ahhh\"."
-    sy "입 열어 그리고 \"아아아아\" 해."
+    sy "입 벌리고 \"아아아아\" 해."
 
 # game/code/d14p2/d14s11.rpy:334
 translate korean d14s11_044f405d:
 
     # sy "Millions of fish {w}deep in the sea..."
-    sy "수백 만의 물고기 {w}바다 깊숙이 있는..."
+    sy "수백만의 물고기 {w}바다 깊숙이 있는..."
 
 # game/code/d14p2/d14s11.rpy:337
 translate korean d14s11_4337e832:
 
     # sy "Millions of fish{w}, but none left for me."
-    sy "수백 만의 물고기{w}, 하지만 내겐 한 마리도 남지 않았다네."
+    sy "수백만의 물고기{w}, 하지만 내겐 한 마리도 남지 않았다네."
 
 # game/code/d14p2/d14s11.rpy:343
 translate korean d14s11_8c716c7b:
@@ -602,7 +602,7 @@ translate korean d14s11_8c716c7b:
 translate korean d14s11_5a99304d:
 
     # lc "Wow. {w}That's unexpected."
-    lc "와아. {w}그건 예상 못했어."
+    lc "와아. {w}그건 예상 못 했어."
 
 # game/code/d14p2/d14s11.rpy:363
 translate korean d14s11_beefab47:
@@ -632,7 +632,7 @@ translate korean d14s11_71ac8d3b:
 translate korean d14s11_00efec25:
 
     # mc "AmRose, would you kindly suck this fishy fish off my cock?"
-    mc "엠로즈, 내 자지에서 이 비린내 나는 생선을 빨아 먹는 친절을 배풀어 주겠니?"
+    mc "앰로즈, 내 자지에서 이 비린내 나는 생선을 빨아 먹는 친절을 베풀어 주겠니?"
 
 # game/code/d14p2/d14s11.rpy:377
 translate korean d14s11_f9b7e58c:
@@ -644,7 +644,7 @@ translate korean d14s11_f9b7e58c:
 translate korean d14s11_c05655d0:
 
     # sy "I'm sorry, would someone else like to suck this fishy fish off [mcname]'s cock?"
-    sy "유감이야, 이 수상한 생선을 [mcname] 녀석 자지에서 빨아 먹어 줄 사람?"
+    sy "아, 미안. 그럼 [mcname] 녀석 자지에서 이 비린 생선을 빨아 먹어 줄 다른 사람?"
 
 # game/code/d14p2/d14s11.rpy:384
 translate korean d14s11_1eaa8a1f:
@@ -680,7 +680,7 @@ translate korean d14s11_a676a656:
 translate korean d14s11_997f6e38:
 
     # aw "I'd be happy to-"
-    aw "기꺼이 기회-"
+    aw "나야 기꺼이-"
 
 # game/code/d14p2/d14s11.rpy:402
 translate korean d14s11_5bbb8089:
@@ -692,7 +692,7 @@ translate korean d14s11_5bbb8089:
 translate korean d14s11_e420294e:
 
     # mc "Ladies, let's give her a little encouragement."
-    mc "숙녀 분들, 작은 격려 부탁 드립니다."
+    mc "숙녀분들, 작은 격려 부탁드립니다."
 
 # game/code/d14p2/d14s11.rpy:408
 translate korean d14s11_a5ae81c9:
@@ -728,7 +728,7 @@ translate korean d14s11_22f38b9a:
 translate korean d14s11_17fa8880:
 
     # lc "That is the hottest thing I've ever seen."
-    lc "내가 평생 본 것 중 가장 핫 한 일이야."
+    lc "내가 평생 본 것 중에 제일 야한 장면이야."
 
 # game/code/d14p2/d14s11.rpy:433
 translate korean d14s11_977144a0:
@@ -746,13 +746,13 @@ translate korean d14s11_4e83ba05:
 translate korean d14s11_098d30e8:
 
     # sb "Amateurs..."
-    sb "비전문가들이란..."
+    sb "아마추어들이란..."
 
 # game/code/d14p2/d14s11.rpy:441
 translate korean d14s11_03b89041:
 
     # aw "No, I gotta agree with the amateurs."
-    aw "나도 비전문가들과 같은 생각이야."
+    aw "아니, 이번엔 아마추어들 말이 맞아."
 
 # game/code/d14p2/d14s11.rpy:444
 translate korean d14s11_e1581dd1:
@@ -764,7 +764,7 @@ translate korean d14s11_e1581dd1:
 translate korean d14s11_5a166097:
 
     # aw "Yeah. That was pretty damn hot."
-    aw "그래. 존나 핫 했어."
+    aw "그래. 존나 핫했어."
 
 # game/code/d14p2/d14s11.rpy:450
 translate korean d14s11_92cd28d6:
@@ -806,7 +806,7 @@ translate korean d14s11_46984ea3:
 translate korean d14s11_48c35581:
 
     # aw "What say that you & I take a little trip down memory lane?"
-    aw "너랑 내가 추억의 뒤안길로 짧은 여정을 떠나보는 건 어떨까?"
+    aw "우리 둘이 잠깐 추억 여행이나 떠나 볼까?"
 
 # game/code/d14p2/d14s11.rpy:468
 translate korean d14s11_80205b6a:
@@ -836,13 +836,13 @@ translate korean d14s11_aw_f800bed0:
 translate korean d14s11_aw_4d7606a2:
 
     # aw "Well said.{w} Just follow your penis..."
-    aw "잘 말했어.{w} 성기를 가지고 가 볼까..."
+    aw "말 잘했어.{w} 그럼 네 물건이 가자는 대로 따라와..."
 
 # game/code/d14p2/d14s11.rpy:492
 translate korean d14s11_aw_0903577c:
 
     # lc "The bedrooms are upstairs."
-    lc "침대는 위층에 있어."
+    lc "침실은 위층에 있어."
 
 # game/code/d14p2/d14s11.rpy:494
 translate korean d14s11_aw_71c744e2:
@@ -884,11 +884,11 @@ translate korean strings:
 
     # game/code/d14p2/d14s11.rpy:324
     old "Stacy feeds it to you"
-    new "스테이시가 당신에게 먹여 준다"
+    new "스테이시가 입에 먹여 준다"
 
     # game/code/d14p2/d14s11.rpy:324
     old "Stacy puts on your dick"
-    new "스테이시가 당신 좆에 둔다"
+    new "스테이시가 자지 위에 올려놓는다"
 
     # game/code/d14p2/d14s11.rpy:474
     old "Go with Allison"
