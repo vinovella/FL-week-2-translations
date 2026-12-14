@@ -44,7 +44,7 @@ translate korean d10p2s04_dd_75b0d0cb:
 translate korean d10p2s04_dd_ac9117f0:
 
     # mesfl "Sorry you couldn't enjoy it."
-    mesfl "즐길 수 없었다니 유감이야."
+    mesfl "재미를 못 봤다니 아쉽네."
 
 # game/code/d10p2/d10p2s04-dd.rpy:145
 translate korean d10p2s04_dd_ae31ede1:
@@ -62,7 +62,7 @@ translate korean d10p2s04_dd_08dc91cf:
 translate korean d10p2s04_dd_2e806df9:
 
     # mesfl "Sure. Have fun."
-    mesfl "그래. 재미 봐."
+    mesfl "그래. 재밌게 놀아."
 
 # game/code/d10p2/d10p2s04-dd.rpy:168
 translate korean d10p2s04_dd_c02bd047:
@@ -98,13 +98,13 @@ translate korean d10p2s04_dd_796d479a:
 translate korean d10p2s04_dd_ad0e1a08:
 
     # mc "Right on the first go. Nice seeing you here."
-    mc "한번에 맞췄네. 여기서 보니 반가워."
+    mc "한 번에 맞췄네. 여기서 보니 반갑네."
 
 # game/code/d10p2/d10p2s04-dd.rpy:192
 translate korean d10p2s04_dd_e03f8f27:
 
     # dd "*Sigh* Oh thank God."
-    dd "*한숨* 오 세상에 맙소사."
+    dd "*한숨* 아, 다행이다."
 
 # game/code/d10p2/d10p2s04-dd.rpy:194
 translate korean d10p2s04_dd_9194e4dd:
@@ -140,7 +140,7 @@ translate korean d10p2s04_dd_16288300:
 translate korean d10p2s04_dd_8d6ccde8:
 
     # dd "Being strapped here waiting for something to happen made me think, and uhm... Yeah."
-    dd "여기서 묶인 채로 무슨 일이 있을까 생각 하고 있으니 말야, 그러니까 어... 응."
+    dd "여기 묶인 채로 무슨 일이 일어나길 기다리다 보니 생각이 좀 많아져서, 음... 그래."
 
 # game/code/d10p2/d10p2s04-dd.rpy:208
 translate korean d10p2s04_dd_b0ca01c4:
@@ -164,7 +164,7 @@ translate korean d10p2s04_dd_e5c16aba:
 translate korean d10p2s04_dd_47ce2cb9:
 
     # mc "But you don't wanna get out now...?"
-    mc "그래도 지금 나가고 싶진 않진 않다...?"
+    mc "그래도 지금 나가고 싶진 않다...?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:217
 translate korean d10p2s04_dd_b228d90a:
@@ -194,7 +194,7 @@ translate korean d10p2s04_dd_96f6ea80:
 translate korean d10p2s04_dd_21c16306:
 
     # mc "All you need to do is say your safe word if you don't like what's happening and she'll probably barge in here carrying a battleaxe just wishing a motherfucker would."
-    mc "싫은 일이 생기면 안전어를 말하기만 하면 된다구. 그러면 스퀴즐이 전투 도끼를 들고 박차고 들어 와서 씹새끼한테 유언을 받아 낼 걸."
+    mc "싫은 일이 생기면 안전어를 말하기만 하면 된다구. 그러면 스퀴즐이 전투 도끼를 들고 문을 박차고 들어와서, 걸린 새끼 한 번 면상 좀 보자고 할걸."
 
 # game/code/d10p2/d10p2s04-dd.rpy:227
 translate korean d10p2s04_dd_4aceaa99:
@@ -206,7 +206,7 @@ translate korean d10p2s04_dd_4aceaa99:
 translate korean d10p2s04_dd_f8bde0c4:
 
     # mc "Hm... So many options."
-    mc "흠... 선택지는 많아."
+    mc "흠... 고를 게 너무 많네."
 
 # game/code/d10p2/d10p2s04-dd.rpy:232
 translate korean d10p2s04_dd_b4d747de:
@@ -218,13 +218,13 @@ translate korean d10p2s04_dd_b4d747de:
 translate korean d10p2s04_dd_1fa328fc:
 
     # mc "I'm in a spanking mood. And you can pick what I'll use."
-    mc "난 볼기를 치고 싶은 걸. 어떤 걸로 할지는 네가 골라."
+    mc "엉덩이를 때려 주고 싶은 기분이야. 뭘로 때릴지는 네가 골라."
 
 # game/code/d10p2/d10p2s04-dd.rpy:238
 translate korean d10p2s04_dd_708e9439:
 
     # dd "I dunno, man. Dealer's choice."
-    dd "모른다구, 친구. 패 돌리는 사람이 직접 골라."
+    dd "모른다구, 친구. 판 깐 사람이 고르는 거지."
 
 # game/code/d10p2/d10p2s04-dd.rpy:241
 translate korean d10p2s04_dd_c1e21195:
@@ -242,13 +242,13 @@ translate korean d10p2s04_dd_1ac07a93:
 translate korean d10p2s04_dd_71b7dc74:
 
     # mc "I guess you'll just have to wait and see. Or feel, in this case."
-    mc "기다려 보시라고 그러면 알게 될 테니까. 아니다 이 경우면, 느끼게 될 테니까."
+    mc "기다려 보면 알게 되겠지. 아니, 이 경우엔 느껴 보면 알겠지."
 
 # game/code/d10p2/d10p2s04-dd.rpy:272
 translate korean d10p2s04_dd_44faa513:
 
     # mc "You know what? I think I'm just gonna go with the ol' reliable and use my hand."
-    mc "내가 뭘 골랐을까? 오랜 친구로 할 생각이야. 바로 내 손 말야."
+    mc "있잖아, 그냥 믿음직한 옛 친구로 하려고. 바로 내 손."
 
 # game/code/d10p2/d10p2s04-dd.rpy:274
 translate korean d10p2s04_dd_ae7b44df:
@@ -260,7 +260,7 @@ translate korean d10p2s04_dd_ae7b44df:
 translate korean d10p2s04_dd_92aba49b:
 
     # mc "Now {i}this{/i} looks real {i}nice{/i}."
-    mc "지금은 {i}이게{/i} 정말 {i}알맞아{/i} 보이는 걸."
+    mc "오, {i}이게{/i} 진짜 {i}괜찮아{/i} 보이는데."
 
 # game/code/d10p2/d10p2s04-dd.rpy:284
 translate korean d10p2s04_dd_fe1667d9:
@@ -272,19 +272,19 @@ translate korean d10p2s04_dd_fe1667d9:
 translate korean d10p2s04_dd_3ce4410b:
 
     # mc "...A paddle."
-    mc "... 주걱이야."
+    mc "...주걱이야."
 
 # game/code/d10p2/d10p2s04-dd.rpy:288
 translate korean d10p2s04_dd_28a91139:
 
     # dd "...You're not telling me something."
-    dd "... 나한테 숨기는 거 있지."
+    dd "...나한테 숨기는 거 있지."
 
 # game/code/d10p2/d10p2s04-dd.rpy:290
 translate korean d10p2s04_dd_e990b4a4:
 
     # mc "Well... Let's just say it is a paddle of...prodigious size."
-    mc "음... 그저 주걱이... 육중하다고만 말씀 드리지요."
+    mc "음... 그저 주걱이... 육중하다고만 말씀드리지요."
 
 # game/code/d10p2/d10p2s04-dd.rpy:291
 translate korean d10p2s04_dd_4aec8a23:
@@ -296,7 +296,7 @@ translate korean d10p2s04_dd_4aec8a23:
 translate korean d10p2s04_dd_12a21b40:
 
     # mc "I dunno, just go with it."
-    mc "몰라, 그냥 이렇게 됐어."
+    mc "몰라, 그냥 맞춰 줘."
 
 # game/code/d10p2/d10p2s04-dd.rpy:294
 translate korean d10p2s04_dd_750c4f95:
@@ -314,7 +314,7 @@ translate korean d10p2s04_dd_7265daa3:
 translate korean d10p2s04_dd_17e61a09:
 
     # mc "Oh, ho, ho. I almost feel sorry for your ass."
-    mc "오, 호, 호. 네 엉덩이한테 미안할 지경인 걸."
+    mc "오, 호, 호. 네 엉덩이가 불쌍할 지경인걸."
 
 # game/code/d10p2/d10p2s04-dd.rpy:305
 translate korean d10p2s04_dd_e0711a20:
@@ -326,13 +326,13 @@ translate korean d10p2s04_dd_e0711a20:
 translate korean d10p2s04_dd_325cf6fa:
 
     # mc "Oh, you know, just some sticks."
-    mc "아, 별거 아냐, 그냥 무슨 막대기들."
+    mc "아, 별거 아냐, 그냥 막대기 몇 개."
 
 # game/code/d10p2/d10p2s04-dd.rpy:310
 translate korean d10p2s04_dd_79a31e9b:
 
     # dd "Oh fuck, I think I saw that when I came in here. "
-    dd "오 씨, 들어올 때 본 거 같은데 "
+    dd "오, 씨, 들어올 때 본 거 같은데."
 
 # game/code/d10p2/d10p2s04-dd.rpy:311
 translate korean d10p2s04_dd_9580692b:
@@ -344,7 +344,7 @@ translate korean d10p2s04_dd_9580692b:
 translate korean d10p2s04_dd_d2e553a0:
 
     # dd "What were my options anyway?"
-    dd "아무튼 선택지가 뭐라구?"
+    dd "근데 선택지가 뭐뭐였는데?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:314
 translate korean d10p2s04_dd_b27b1784:
@@ -356,13 +356,13 @@ translate korean d10p2s04_dd_b27b1784:
 translate korean d10p2s04_dd_c1933cd6:
 
     # dd "I could've gotten away with just your hand!? Fuck!"
-    dd "그냥 네 손으로 하면 안 되는 거야!? 씨발!"
+    dd "손바닥으로 끝날 수도 있었다고!? 씨발!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:318
 translate korean d10p2s04_dd_3ad7de10:
 
     # mc "Hey, don't blame me, I gave you a choice."
-    mc "야, 뭐라고 하지 말라구. 직접 고르지 않은 건 선생님이시니까."
+    mc "어이, 내 탓하지 말라고. 난 선택지를 분명히 줬으니까."
 
 # game/code/d10p2/d10p2s04-dd.rpy:320
 translate korean d10p2s04_dd_aa3c6a58:
@@ -392,13 +392,13 @@ translate korean d10p2s04_dd_aa3c6a58_1:
 translate korean d10p2s04_dd_ccce34cc:
 
     # mc "No, seriously. I can stop if you don't wanna continue."
-    mc "정말로, 진심으로 말야. 네가 계속하고 싶지 않으면 그만 두어도 돼."
+    mc "정말로, 진심으로 말야. 네가 계속하고 싶지 않으면 그만둬도 돼."
 
 # game/code/d10p2/d10p2s04-dd.rpy:332
 translate korean d10p2s04_dd_46492726:
 
     # dd "No, no, it's fine. I'm just playing along."
-    dd "아냐, 아냐, 괜찮아. 분위기 맞추려고 무서운 척 한 거뿐이야."
+    dd "아냐, 아냐, 괜찮아. 분위기 맞추려고 무서운 척한 것뿐이야."
 
 # game/code/d10p2/d10p2s04-dd.rpy:334
 translate korean d10p2s04_dd_979d0919:
@@ -410,13 +410,13 @@ translate korean d10p2s04_dd_979d0919:
 translate korean d10p2s04_dd_9f589531:
 
     # dd "Really? I'm told that I have a very expressive ass."
-    dd "정말? 사람들이 내 엉덩이를 보고 정말 말이 많다고 하던데."
+    dd "그래? 다들 내 엉덩이 표정이 풍부하다던데."
 
 # game/code/d10p2/d10p2s04-dd.rpy:343
 translate korean d10p2s04_dd_79056125:
 
     # dd "Oh? Is that all you've got? And here I was getting worried."
-    dd "오? 이게 다야? 이 정도면 걱정 없겠는데."
+    dd "오? 이게 다야? 괜히 걱정했네."
 
 # game/code/d10p2/d10p2s04-dd.rpy:345
 translate korean d10p2s04_dd_d6e49ead:
@@ -428,7 +428,7 @@ translate korean d10p2s04_dd_d6e49ead:
 translate korean d10p2s04_dd_43fbba0e:
 
     # mc "I don't want to break my little toy right away."
-    mc "내 귀여운 장난감을 바로 박살내고 싶진 않거든."
+    mc "내 귀여운 장난감을 바로 박살 내고 싶진 않거든."
 
 # game/code/d10p2/d10p2s04-dd.rpy:354
 translate korean d10p2s04_dd_cc21daf5:
@@ -446,19 +446,19 @@ translate korean d10p2s04_dd_77b080bf:
 translate korean d10p2s04_dd_18556c09:
 
     # dd "What the hell is that thing!? I can feel it in my spine!"
-    dd "망할 그거 도대체 뭐야!? 내 척추까지 느껴졌다구!"
+    dd "그거 대체 뭐야!? 내 척추까지 울린다고!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:372
 translate korean d10p2s04_dd_3a09b5b6:
 
     # dd "*Dramatic whimpering*"
-    dd "*극적인 훌쩍임*"
+    dd "*과장된 훌쩍임*"
 
 # game/code/d10p2/d10p2s04-dd.rpy:377
 translate korean d10p2s04_dd_46c81d36:
 
     # dd "I don't think I'll be able to walk for a month!"
-    dd "한 달은 걸어다니지도 못할 거야!"
+    dd "한 달은 걸어 다니지도 못할 거야!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:382
 translate korean d10p2s04_dd_43248f2b:
@@ -482,13 +482,13 @@ translate korean d10p2s04_dd_7bf6cd10:
 translate korean d10p2s04_dd_8f5c128f:
 
     # dd "You have one mean hand, heh."
-    dd "손이 참 못됐어, 헤."
+    dd "손이 참 맵네, 헤."
 
 # game/code/d10p2/d10p2s04-dd.rpy:392
 translate korean d10p2s04_dd_78f2ae67:
 
     # dd "You have one mean swing, heh."
-    dd "참 못되게 휘두른다니까, 헤."
+    dd "휘두르는 게 아주 매섭네, 헤."
 
 # game/code/d10p2/d10p2s04-dd.rpy:395
 translate korean d10p2s04_dd_789759c6:
@@ -500,13 +500,13 @@ translate korean d10p2s04_dd_789759c6:
 translate korean d10p2s04_dd_2b58bf41:
 
     # mc "Like you didn't enjoy it."
-    mc "이건 마음에 안 드는 모양이다."
+    mc "안 즐긴 척하기는."
 
 # game/code/d10p2/d10p2s04-dd.rpy:400
 translate korean d10p2s04_dd_cc2419f6:
 
     # dd "...{i}Maybe.{/i}"
-    dd "...{i}아마.{/i}"
+    dd "...{i}그럴지도.{/i}"
 
 # game/code/d10p2/d10p2s04-dd.rpy:401
 translate korean d10p2s04_dd_a19d2ac7:
@@ -536,7 +536,7 @@ translate korean d10p2s04_dd_f5fc5e4c:
 translate korean d10p2s04_dd_ebc49767:
 
     # dd "Slow down, cowboy. We've got time."
-    dd "천천히 해, 멋쟁이. 시간 있어."
+    dd "진정해, 멋쟁이. 시간은 많아."
 
 # game/code/d10p2/d10p2s04-dd.rpy:410
 translate korean d10p2s04_dd_c8c513ff:
@@ -560,13 +560,13 @@ translate korean d10p2s04_dd_20a555f4:
 translate korean d10p2s04_dd_bf08d2e2:
 
     # mc "Well, yeah. Obviously. It's fun."
-    mc "음, 그래. 눈에 보이네. 재밌는 걸."
+    mc "뭐, 그렇지. 당연하잖아. 재밌거든."
 
 # game/code/d10p2/d10p2s04-dd.rpy:418
 translate korean d10p2s04_dd_8913147b:
 
     # dd "*Indistinct grumbling* Will you at least fuck me already?"
-    dd "*투덜거림* 최소한 바로 박아 줄 순 있지?"
+    dd "*알아들을 수 없게 투덜거림* 박아 주기라도 하면 안 되냐?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:421
 translate korean d10p2s04_dd_45e4c203:
@@ -578,7 +578,7 @@ translate korean d10p2s04_dd_45e4c203:
 translate korean d10p2s04_dd_6c646709:
 
     # dd "{i}Gaaawd{/i}, fine! [mcname], will you please fuck me?"
-    dd "{i}그아아아악{/i}, 좋아! [mcname], 제발 박아 줄래?"
+    dd "{i}아, 진짜아아{/i}, 알았어! [mcname], 제발 박아 줄래?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:426
 translate korean d10p2s04_dd_0ca933e1:
@@ -590,19 +590,19 @@ translate korean d10p2s04_dd_0ca933e1:
 translate korean d10p2s04_dd_8b79e367:
 
     # dd "Oh please, you big-dicked, magnanimous bastard, take me already!"
-    dd "오 제발, 좆도 크시고, 도량도 크신 개자식아, 바로 날 가지라고!"
+    dd "오, 제발, 좆도 크시고, 도량도 크신 개자식아, 바로 날 가지라고!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:431
 translate korean d10p2s04_dd_34954a4a:
 
     # mc "...Alright, fine. If it'll shut you up."
-    mc "... 알겠어, 좋아. 그렇게 해서 입을 다문다면 말야."
+    mc "...알겠어, 좋아. 그렇게 해서 입을 다문다면 말야."
 
 # game/code/d10p2/d10p2s04-dd.rpy:434
 translate korean d10p2s04_dd_2fdfbaf4:
 
     # dd "Now that's what I'm talking about!"
-    dd "바로 그게 말하던 거야!"
+    dd "그래, 바로 그거지!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:455
 translate korean d10p2s04_dd_219d3cd7:
@@ -668,7 +668,7 @@ translate korean d10p2s04_dd_7752686f:
 translate korean d10p2s04_dd_1f1f867d:
 
     # mc "Fuck, you're sucking my God damn soul out."
-    mc "씹, 망할 내 영혼을 빨아내는 것 같잖아."
+    mc "씨발, 영혼까지 쏙 빨려 나가겠네."
 
 # game/code/d10p2/d10p2s04-dd.rpy:512
 translate korean d10p2s04_dd_a564adb8:
@@ -692,7 +692,7 @@ translate korean d10p2s04_dd_11c32863:
 translate korean d10p2s04_dd_bf038d39:
 
     # dd "Wait, why'd you take it out? Are you cumming?"
-    dd "잠깐만, 왜 빼는 거야? 싸기라도 했어?"
+    dd "잠깐, 왜 빼? 싸려고 그래?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:533
 translate korean d10p2s04_dd_91abd116:
@@ -704,13 +704,13 @@ translate korean d10p2s04_dd_91abd116:
 translate korean d10p2s04_dd_d2f879a6:
 
     # dd "Come on! What are you gonna do now?"
-    dd "자! 뭐가 하고 싶어서 그래?"
+    dd "뭐야! 이번엔 뭐 하려고?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:539
 translate korean d10p2s04_dd_5a78bf42:
 
     # mc "Tell me, have you ever had standing sex?"
-    mc "서서 섹스 한 적 있어?"
+    mc "말해 봐, 서서 해 본 적 있어?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:542
 translate korean d10p2s04_dd_1cc4851f:
@@ -734,7 +734,7 @@ translate korean d10p2s04_dd_8f97e6ba:
 translate korean d10p2s04_dd_267fbfde:
 
     # mc "Well, it's not like you have a choice."
-    mc "흠, 너한텐 선택권이 없는 거 같네."
+    mc "뭐, 너한테 선택권이 있는 것도 아니지만."
 
 # game/code/d10p2/d10p2s04-dd.rpy:552
 translate korean d10p2s04_dd_0add53c4:
@@ -746,7 +746,7 @@ translate korean d10p2s04_dd_0add53c4:
 translate korean d10p2s04_dd_65eaaeed:
 
     # dd "Nice, I'm standing now. My legs were starting to cramp up anyway."
-    dd "좋아, 섰네. 벌써부터 내 다리에 쥐가 나기 시작하는 거 같아."
+    dd "좋아, 이제 섰네. 안 그래도 다리에 쥐 나기 시작했는데."
 
 # game/code/d10p2/d10p2s04-dd.rpy:561
 translate korean d10p2s04_dd_ed74b330:
@@ -764,19 +764,19 @@ translate korean d10p2s04_dd_aa000278:
 translate korean d10p2s04_dd_bb7a7613:
 
     # dd "And that's another thing. That seat thing I was bound to is {i}not{/i} fucking comfortable if you have big tits. They really need a cutout or something."
-    dd "예쁜이들 하니 말인데. 내가 묶여 있던 저 대 같은 거 존나게 {i}불편했다고{/i}. 너도 큰 가슴이 있어 봐야 돼. 정말 저 대엔 가슴 구멍 같은 거라도 뚫어 놔야 한다니까."
+    dd "예쁜이들 하니 말인데. 내가 묶여 있던 저 대 같은 거 가슴 큰 사람한텐 존나게 {i}불편하다고{/i}. 가슴 들어갈 구멍 같은 거라도 뚫어 놔야 한다니까."
 
 # game/code/d10p2/d10p2s04-dd.rpy:569
 translate korean d10p2s04_dd_81646ac3:
 
     # mc "Speaking of your tits."
-    mc "가슴하니 말인데."
+    mc "가슴 하니 말인데."
 
 # game/code/d10p2/d10p2s04-dd.rpy:571
 translate korean d10p2s04_dd_17710731:
 
     # mc "I'm wonder if I should punish {i}them{/i} a little."
-    mc "{i}거기에{/i} 살짝 벌을 주면 어떨까 궁금하네."
+    mc "{i}그 녀석들{/i}한테도 살짝 벌을 줘 볼까."
 
 # game/code/d10p2/d10p2s04-dd.rpy:574
 translate korean d10p2s04_dd_d5df9e06:
@@ -794,7 +794,7 @@ translate korean d10p2s04_dd_c249ea0c:
 translate korean d10p2s04_dd_165023df:
 
     # dd "My tits are too sensitive!"
-    dd "내 가슴은 엄청 민감하다구!"
+    dd "내 가슴은 엄청 민감하단 말이야!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:584
 translate korean d10p2s04_dd_29618972:
@@ -830,7 +830,7 @@ translate korean d10p2s04_dd_46f1afbc:
 translate korean d10p2s04_dd_e55a82b8:
 
     # mc "Don't tell me I haven't done anything for you."
-    mc "너한테 뭘 하라는 거야."
+    mc "내가 해 준 게 있는데 이렇게 나오면 안 되지."
 
 # game/code/d10p2/d10p2s04-dd.rpy:615
 translate korean d10p2s04_dd_83fa573a:
@@ -890,31 +890,31 @@ translate korean d10p2s04_dd_f8edddd9_1:
 translate korean d10p2s04_dd_17379567:
 
     # dd "Okay... {i}That{/i} was great!"
-    dd "좋네... {i}이거{/i} 대단했어!"
+    dd "와... {i}이거{/i} 진짜 좋았어!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:705
 translate korean d10p2s04_dd_8991d7de:
 
     # mc "Oh? Found a new kink?"
-    mc "오? 새로운 성벽이라도 찾았어?"
+    mc "오? 새로운 취향이라도 찾았어?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:708
 translate korean d10p2s04_dd_46a4ecef:
 
     # dd "I dunno, maybe. I hate being choked usually, but that was different."
-    dd "모르겠어, 아마. 보통은 목 졸리는 거 싫어하는데, 이번엔 달랐어."
+    dd "글쎄, 그럴지도. 보통은 목 졸리는 거 싫어하는데, 이번엔 달랐어."
 
 # game/code/d10p2/d10p2s04-dd.rpy:711
 translate korean d10p2s04_dd_14a72362:
 
     # mc "You know, you could {i}try{/i} to act along with it at least."
-    mc "그건 그렇고, 최소한 같이 분위기라도 {i}제대로 잡았으면{/i} 좋았을 텐데 말야."
+    mc "근데 말이야, 적어도 분위기 맞춰 주는 {i}척{/i}이라도 하지 그랬어."
 
 # game/code/d10p2/d10p2s04-dd.rpy:714
 translate korean d10p2s04_dd_b0033fd7:
 
     # dd "I know! I'm sorry."
-    dd "알았어! 미안."
+    dd "그러게! 미안."
 
 # game/code/d10p2/d10p2s04-dd.rpy:715
 translate korean d10p2s04_dd_09db4471:
@@ -938,7 +938,7 @@ translate korean d10p2s04_dd_1e5000e2:
 translate korean d10p2s04_dd_f0f6c063:
 
     # dd "Oh thank fuck. My tits are getting squished here. And these nipple covers ain't helping."
-    dd "존나게 고마워. 바닥으로 누우니까 가슴이 눌려서 힘들었어. 게다가 이 젖꼭지 가리개는 전혀 쓸모도 없었고."
+    dd "아 씨발 다행이다. 엎드려 누우니까 가슴이 눌려서 힘들었어. 게다가 이 젖꼭지 가리개는 전혀 쓸모도 없었고."
 
 # game/code/d10p2/d10p2s04-dd.rpy:739
 translate korean d10p2s04_dd_290d361f:
@@ -950,7 +950,7 @@ translate korean d10p2s04_dd_290d361f:
 translate korean d10p2s04_dd_a9abf627:
 
     # dd "Do you need to?"
-    dd "그렇게 하고 싶어?"
+    dd "꼭 채워야 돼?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:745
 translate korean d10p2s04_dd_006b44ff:
@@ -986,7 +986,7 @@ translate korean d10p2s04_dd_26177977:
 translate korean d10p2s04_dd_00715895:
 
     # mc "That's not a cate—"
-    mc "그런 상은—"
+    mc "그런 부문은—"
 
 # game/code/d10p2/d10p2s04-dd.rpy:758
 translate korean d10p2s04_dd_bd6ea9fe:
@@ -1016,13 +1016,13 @@ translate korean d10p2s04_dd_aee11050:
 translate korean d10p2s04_dd_29caba48:
 
     # dd "It must be so exhausting dealing with all those rowdy prisoners."
-    dd "난폭한 죄수 상대로 정말 진이 다 빠지셨을 거에요."
+    dd "난폭한 죄수 상대로 정말 진이 다 빠지셨을 거예요."
 
 # game/code/d10p2/d10p2s04-dd.rpy:769
 translate korean d10p2s04_dd_57d8d798:
 
     # dd "Let me help you."
-    dd "기운을 되찾게 해 드릴 게요."
+    dd "제가 도와 드릴게요."
 
 # game/code/d10p2/d10p2s04-dd.rpy:770
 translate korean d10p2s04_dd_0ab0f2cb:
@@ -1070,13 +1070,13 @@ translate korean d10p2s04_dd_50e0494f:
 translate korean d10p2s04_dd_564855e8:
 
     # dd "I'm completely covered!"
-    dd "완전히 덮혔잖아!"
+    dd "완전히 뒤덮였잖아!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:840
 translate korean d10p2s04_dd_62113f99:
 
     # dd "You better help me clean up."
-    dd "치우는 거 도와 줘."
+    dd "닦는 것 좀 도와줘."
 
 # game/code/d10p2/d10p2s04-dd.rpy:846
 translate korean d10p2s04_dd_11c32863_1:
@@ -1088,7 +1088,7 @@ translate korean d10p2s04_dd_11c32863_1:
 translate korean d10p2s04_dd_485eb729:
 
     # dd "Fuck my mouth at last!!"
-    dd "내 목에 박아 줘!!"
+    dd "이제 내 입에 박아 줘!!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:889
 translate korean d10p2s04_dd_6308abe3:
@@ -1100,7 +1100,7 @@ translate korean d10p2s04_dd_6308abe3:
 translate korean d10p2s04_dd_cfd59e63:
 
     # dd "*Muffled words.*"
-    dd "*숨막힘.*"
+    dd "*웅얼거림.*"
 
 # game/code/d10p2/d10p2s04-dd.rpy:902
 translate korean d10p2s04_dd_640cb1d3:
@@ -1124,13 +1124,13 @@ translate korean d10p2s04_dd_f28b3ab9:
 translate korean d10p2s04_dd_f01fc3a8:
 
     # dd "It's in my fucking nose."
-    dd "씨발 코에 들어."
+    dd "씨발, 코로 들어갔어."
 
 # game/code/d10p2/d10p2s04-dd.rpy:929
 translate korean d10p2s04_ddmc_end_8682c891:
 
     # dd "My body just realized that I need blood for my legs I guess."
-    dd "이제 다리도 저리네."
+    dd "이제야 몸이 다리에도 피가 필요하다는 걸 깨달았나 봐."
 
 # game/code/d10p2/d10p2s04-dd.rpy:932
 translate korean d10p2s04_ddmc_end_ef594ab4:
@@ -1154,7 +1154,7 @@ translate korean d10p2s04_ddmc_end_23acb61f:
 translate korean d10p2s04_ddmc_end_3959fa11:
 
     # mc "That's a job well done in my book."
-    mc "그러면 일을 잘 마무리한 거 같네"
+    mc "내 기준으론 그 정도면 성공인데."
 
 # game/code/d10p2/d10p2s04-dd.rpy:944
 translate korean d10p2s04_ddmc_end_21fcf20f:
@@ -1166,13 +1166,13 @@ translate korean d10p2s04_ddmc_end_21fcf20f:
 translate korean d10p2s04_ddmc_end_45a482a2:
 
     # dd "Except for paddles. You don't get any paddles anymore."
-    dd "주걱 빼구. 앞으로 주걱은 쓸 생각도 하지 마."
+    dd "주걱 빼고. 앞으로 주걱은 쓸 생각도 하지 마."
 
 # game/code/d10p2/d10p2s04-dd.rpy:953
 translate korean d10p2s04_ddmc_end_7e753d54:
 
     # dd "Except for sticks. You don't get any sticks anymore."
-    dd "막대기 빼구. 앞으로 막대긴 쓸 생각도 하지 마."
+    dd "막대기 빼고. 앞으로 막대긴 쓸 생각도 하지 마."
 
 # game/code/d10p2/d10p2s04-dd.rpy:958
 translate korean d10p2s04_ddmc_end_54845d5b:
@@ -1184,7 +1184,7 @@ translate korean d10p2s04_ddmc_end_54845d5b:
 translate korean d10p2s04_ddmc_end_d644d16f:
 
     # mc "A good ol' spank is just what's needed to get you going."
-    mc "꼴리게 하려면 따끔한 맛이 있어야지"
+    mc "꼴리게 하려면 역시 찰싹 한 대가 최고지."
 
 # game/code/d10p2/d10p2s04-dd.rpy:962
 translate korean d10p2s04_ddmc_end_287ec19a:
@@ -1244,13 +1244,13 @@ translate korean d10p2s04_minmc_dw_dd_endtalk_ae15a75f:
 translate korean d10p2s04_minmc_dw_dd_endtalk_cb0da065:
 
     # mesfl "But it was just too much work and it was too expensive to get all the equipment for it."
-    mesfl "그래도 품도 많이 들었고 장비에 돈도 엄청 썼어."
+    mesfl "근데 너무 손이 많이 가고, 장비를 다 갖추려면 돈도 너무 많이 들어가더라."
 
 # game/code/d10p2/d10p2s04-dd.rpy:1004
 translate korean d10p2s04_minmc_dw_dd_endtalk_6198c386:
 
     # dd "That sucks. Could've been cool."
-    dd "그건 뭐 같네. 더 좋은 행사가 될 수 있었는데."
+    dd "아쉽다. 멋진 행사가 될 수도 있었는데."
 
 # game/code/d10p2/d10p2s04-dd.rpy:1007
 translate korean d10p2s04_minmc_dw_dd_endtalk_27d946d1:
@@ -1268,13 +1268,13 @@ translate korean d10p2s04_minmc_dw_dd_endtalk_6aade0c3:
 translate korean d10p2s04_minmc_dw_dd_endtalk_876165c2:
 
     # dd "Maybe next time we can all chip in and get something like that."
-    dd "다음번엔 우리 모두 각출해서 그런 필요한 건 다 갖추자구."
+    dd "다음번엔 다 같이 돈을 모아서 필요한 건 다 갖추자."
 
 # game/code/d10p2/d10p2s04-dd.rpy:1015
 translate korean d10p2s04_minmc_dw_dd_endtalk_ba600595:
 
     # mesfl "A community BDSM dungeon?"
-    mesfl "BDSM 마굴 공동체네?"
+    mesfl "BDSM 던전 계라도 만들자고?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:1018
 translate korean d10p2s04_minmc_dw_dd_endtalk_f728a310:
@@ -1328,7 +1328,7 @@ translate korean d10p2s04_minmc_dw_dd_endtalk_8e73603b:
 translate korean d10p2s04_minmc_dw_dd_endtalk_dfd9b715:
 
     # mc "Daisy? What's going on? Are you alright?"
-    mc "데이지? 무슨 일이야? 너 괜찮은 거 맞아?"
+    mc "데이지? 어떻게 된 거야? 너 괜찮은 거 맞아?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:1061
 translate korean d10p2s04_minmc_dw_dd_endtalk_84e8295b:
@@ -1358,7 +1358,7 @@ translate korean d10p2s04_minmc_dw_dd_endtalk_aca5d234:
 translate korean d10p2s04_minmc_dw_dd_endtalk_0474e74b:
 
     # dd "What happened?"
-    dd "무슨 일이었어?"
+    dd "어떻게 된 거야?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:1079
 translate korean d10p2s04_minmc_dw_dd_endtalk_8dd99027:
@@ -1376,7 +1376,7 @@ translate korean d10p2s04_minmc_dw_dd_endtalk_8b0ccff2:
 translate korean d10p2s04_minmc_dw_dd_endtalk_d4edbc70:
 
     # mc "Are you feeling alright?"
-    mc "기분은 이제 괜찮아졌어?"
+    mc "몸은 좀 괜찮아?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:1084
 translate korean d10p2s04_minmc_dw_dd_endtalk_22e61e20:
@@ -1406,13 +1406,13 @@ translate korean d10p2s04_minmc_dw_dd_endtalk_6dd0b009:
 translate korean d10p2s04_minmc_dw_dd_endtalk_f1cce811:
 
     # dd "I want that drink."
-    dd "뭐라도 마시고 싶어."
+    dd "나 마시고 싶어."
 
 # game/code/d10p2/d10p2s04-dd.rpy:1095
 translate korean d10p2s04_minmc_dw_dd_endtalk_a4eaba57:
 
     # mc "What are you doing? You should rest up a bit!"
-    mc "뭐하는 거야? 좀 쉬어야 한다니까!"
+    mc "뭐 하는 거야? 좀 쉬어야 한다니까!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:1097
 translate korean d10p2s04_minmc_dw_dd_endtalk_679ac3b2:
@@ -1442,19 +1442,19 @@ translate korean d10p2s04_minmc_dw_dd_endtalk_0512519d:
 translate korean d10p2s04_minmc_dw_dd_endtalk_55605c35:
 
     # dd "But I feel perfectly fine!"
-    dd "하지만 난 완전히 괜찮은 걸!"
+    dd "그치만 난 완전 멀쩡한걸!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:1108
 translate korean d10p2s04_minmc_dw_dd_endtalk_d9adb6d4:
 
     # mc "That's not the point!"
-    mc "그렇게 말할 게 아냐!"
+    mc "그런 문제가 아니잖아!"
 
 # game/code/d10p2/d10p2s04-dd.rpy:1109
 translate korean d10p2s04_minmc_dw_dd_endtalk_ac4a1868:
 
     # mc "You're passing out randomly, not that {i}fine{/i}."
-    mc "갑자기 기절을 했잖아, 그건 {i}괜찮은{/i} 게 아니라고."
+    mc "시도 때도 없이 기절하는데, 그게 무슨 {i}멀쩡한{/i} 거야."
 
 # game/code/d10p2/d10p2s04-dd.rpy:1110
 translate korean d10p2s04_minmc_dw_dd_endtalk_fa6a24af:
@@ -1466,7 +1466,7 @@ translate korean d10p2s04_minmc_dw_dd_endtalk_fa6a24af:
 translate korean d10p2s04_minmc_dw_dd_endtalk_d7d8537e:
 
     # dd "...No."
-    dd "... 없어."
+    dd "...없어."
 
 # game/code/d10p2/d10p2s04-dd.rpy:1115
 translate korean d10p2s04_minmc_dw_dd_endtalk_56c3991c:
@@ -1496,19 +1496,19 @@ translate korean d10p2s04_minmc_dw_dd_endtalk_9a117ed7:
 translate korean d10p2s04_minmc_dw_dd_endtalk_825cedf6:
 
     # mc "Just randomly like that?"
-    mc "그냥 갑자기 이렇게 기절하는 거야?"
+    mc "그냥 갑자기 그렇게 기절하는 거야?"
 
 # game/code/d10p2/d10p2s04-dd.rpy:1125
 translate korean d10p2s04_minmc_dw_dd_endtalk_bbf9d782:
 
     # dd "Well... It's usually when I do or see something intense, I don't know."
-    dd "음... 뭔가 강렬한 걸 하거나 보면 가끔, 왜 그런진 모르겠어."
+    dd "음... 보통 강렬한 걸 하거나 보면 가끔 그래. 왜 그런진 모르겠어."
 
 # game/code/d10p2/d10p2s04-dd.rpy:1128
 translate korean d10p2s04_minmc_dw_dd_endtalk_a7946848:
 
     # mc "You need to go to a doctor."
-    mc "진찰 받으러 가야 돼."
+    mc "진찰받으러 가야 돼."
 
 # game/code/d10p2/d10p2s04-dd.rpy:1131
 translate korean d10p2s04_minmc_dw_dd_endtalk_64a2de96:
@@ -1604,13 +1604,13 @@ translate korean d10p2s04_minmc_dw_dd_endtalk_06067d88:
 translate korean d10p2s04_minmc_dw_dd_endtalk_2fbca3c9:
 
     # mc "Great. See? That wasn't so hard. {w}Now let's go get that drink."
-    mc "훌륭해. 보라구? 그렇게 어려운 거 아니잖아. {w}이제 뭐라도 마시러 가자."
+    mc "좋아. 거 봐. 그렇게 어렵지 않잖아. {w}이제 뭐라도 마시러 가자."
 
 # game/code/d10p2/d10p2s04-dd.rpy:1163
 translate korean d10p2s04_minmc_dw_dd_endtalk_37ba6bd5:
 
     # dd "Oh God, finally."
-    dd "오 세상에, 드디어."
+    dd "아, 세상에, 드디어."
 
 translate korean strings:
 
@@ -1672,5 +1672,5 @@ translate korean strings:
 
     # game/code/d10p2/d10p2s04-dd.rpy:797
     old "Hold even more"
-    new "더욱 더 참는다"
+    new "더욱더 참는다"
 
