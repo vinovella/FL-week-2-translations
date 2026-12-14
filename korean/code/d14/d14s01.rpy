@@ -2,13 +2,13 @@
 translate korean d14s01_09b2c302:
 
     # "Sunday.{w} Day-14."
-    "일요일.{w} 14일차."
+    "일요일.{w} 14일 차."
 
 # game/code/d14/d14s01.rpy:18
 translate korean d14s01_ef9e584d:
 
     # mct "Dammit, why am I awake? It's the middle of the damn night."
-    mct "망할, 왜 지금 깬 거야? 염병 아직 한밤중이구만."
+    mct "젠장, 왜 지금 깬 거야? 빌어먹을, 아직 한밤중인데."
 
 # game/code/d14/d14s01.rpy:20
 translate korean d14s01_9ba0eafc:
@@ -44,7 +44,7 @@ translate korean d14s01_2847dbc0:
 translate korean d14s01_ecc1ea1d:
 
     # mct "Otherwise we'd run in our sleep like dogs."
-    mct "이런 화학 작용이 없으면 자다가 뛰어다니는 거라구. 개처럼 말이지."
+    mct "이런 화학 작용이 없으면 자다가 뛰어다니는 거지. 개처럼 말이지."
 
 # game/code/d14/d14s01.rpy:29
 translate korean d14s01_8226a6cb:
@@ -56,7 +56,7 @@ translate korean d14s01_8226a6cb:
 translate korean d14s01_136fdba2:
 
     # mct "Damn this is annoying. I've read this feels like it goes on for hours, but people who could see clocks noticed it only lasted a minute or two."
-    mct "망할 짜증나네. 그래, 이것도 읽어 본 적 있어. 시계를 보면 일이 분 흐른 건데, 체감상으론 몇 시간 지나는 것처럼 느껴지는 거야."
+    mct "젠장 짜증 나네. 그래, 이것도 읽어 본 적 있어. 시계를 보면 일이 분 흐른 건데, 체감상으론 몇 시간 지나는 것처럼 느껴지는 거야."
 
 # game/code/d14/d14s01.rpy:35
 translate korean d14s01_cbbc0dd4:
@@ -74,7 +74,7 @@ translate korean d14s01_848ed3ac:
 translate korean d14s01_f2b93e45:
 
     # mct "What the fuck is going on?! {w}GOD DAMMIT LET ME TURN MY HEAD!!!"
-    mct "씨발 무슨 일이 일어나는 거냐고?! {w}머리야 좆 같은 고개 좀 돌려!!!"
+    mct "씨발 이게 대체 무슨 일이야?! {w}젠장, 고개 좀 돌리게 해 달라고!!!"
 
 # game/code/d14/d14s01.rpy:45
 translate korean d14s01_da9984d3:
@@ -92,13 +92,13 @@ translate korean d14s01_bd7a48bf:
 translate korean d14s01_46ac031b:
 
     # mct "What does this Succuwhore want?"
-    mct "이 서큐버스 창녀가 뭘 원하는 거야?"
+    mct "이 서큐창녀가 뭘 원하는 거야?"
 
 # game/code/d14/d14s01.rpy:51
 translate korean d14s01_1a160631:
 
     # sb "That's not very polite. {w}Although, clever. I might start billing myself as a Succuwhore."
-    sb "거참 말 꼬라지 봐라. {w}그래도, 멋진데. 이제부터 날 서큐버스 창녀라고 홍보라도 해야겠네."
+    sb "거참 말하는 꼬라지 봐라. {w}그래도, 재치 있네. 이제부터 서큐창녀라고 내 홍보나 해 볼까."
 
 # game/code/d14/d14s01.rpy:54
 translate korean d14s01_b7aa79d6:
@@ -134,7 +134,7 @@ translate korean d14s01_217e8aa2:
 translate korean d14s01_382e360a:
 
     # sb "Not interested. {w}That's not the part of you I'm here to take."
-    sb "그딴 건 관심 없어. {w}가져 가려는 건 따로 있거든."
+    sb "그딴 건 관심 없어. {w}가져가려는 건 따로 있거든."
 
 # game/code/d14/d14s01.rpy:68
 translate korean d14s01_61856abc:
@@ -152,19 +152,19 @@ translate korean d14s01_968e10e1:
 translate korean d14s01_c83a8a83:
 
     # sb "The fucking challenge. The game is rigged."
-    sb "그 염병할 도전. 애초에 판이 조작됐어."
+    sb "그 염병할 도전에서 이길 기회. 애초에 이 판은 조작됐거든."
 
 # game/code/d14/d14s01.rpy:76
 translate korean d14s01_a8ab4edb:
 
     # mct "I could still win. I've already fucked [fl_w2_sex_count] people according to the app."
-    mct "난 잘 하고 있어. 앱을 봐 벌써 [fl_w2_sex_count]명이나 따 먹었다고."
+    mct "아직 이길 수 있어. 앱을 봐 벌써 [fl_w2_sex_count]명이나 따먹었다고."
 
 # game/code/d14/d14s01.rpy:79
 translate korean d14s01_e8e95017:
 
     # sb "Even if you somehow fucked 50 people, there would be some technicality to make sure you lose."
-    sb "네가 50명을 따먹든 몇 명을 따먹든, 넌 확실히 지게 되어 있다니까."
+    sb "어떻게 해서 네가 50명을 따먹어도, 무슨 꼬투리든 잡아서 지게 만들걸."
 
 # game/code/d14/d14s01.rpy:82
 translate korean d14s01_29f71f58:
@@ -176,7 +176,7 @@ translate korean d14s01_29f71f58:
 translate korean d14s01_80edfd68:
 
     # sb "Trust me, you could turn your ass over to be used by every Uni sports team and it wouldn't count."
-    sb "날 믿어, 대학교 운동선수들 전부한테 네 엉덩이를 대 줘도 지게 되어 있단 말야."
+    sb "날 믿어, 대학교 운동선수들 전부한테 네 엉덩이를 대 줘도 지게 되어 있단 말이지."
 
 # game/code/d14/d14s01.rpy:89
 translate korean d14s01_9fee6a9c:
@@ -218,19 +218,19 @@ translate korean d14s01_148b33a1:
 translate korean d14s01_c9099530:
 
     # sb "You've fucked more people than almost any eunuch in history. That's something for the record books."
-    sb "역사상 그 어떤 고자보다도 가장 많이 사람을 따 먹은 걸로 이름을 남길 거야."
+    sb "역사상 어떤 고자보다도 많은 사람을 따먹었잖아. 기록에 남을 일이지."
 
 # game/code/d14/d14s01.rpy:108
 translate korean d14s01_b0d517e0:
 
     # mct "I'M NOT A EUNUCH!"
-    mct "난 고자 안 돼!"
+    mct "난 고자 아니야!"
 
 # game/code/d14/d14s01.rpy:111
 translate korean d14s01_201ab45c:
 
     # sb "There's no point in fighting it anymore."
-    sb "네가 저항할 수 있는 수단은 없어."
+    sb "이제 와서 버텨 봤자 소용없어."
 
 # game/code/d14/d14s01.rpy:114
 translate korean d14s01_2f2315e4:
@@ -248,13 +248,13 @@ translate korean d14s01_b8c73032:
 translate korean d14s01_ae9021c3:
 
     # sb "Don't you get it? The only way to win is to not play. {w}So let me relieve you of your little trouble maker down there."
-    sb "아직도 이해를 못하겠어? 이기는 유일한 방법은 놀아나지 않는 거야. {w}그러니 아래에 있는 작은 골칫거리는 내가 챙겨 줄게."
+    sb "아직도 모르겠어? 이기는 유일한 방법은 이 판에서 놀지. {w}그러니 아래에 달린 그 조그만 말썽꾼은 내가 떼어 가 줄게."
 
 # game/code/d14/d14s01.rpy:123
 translate korean d14s01_786a2c17:
 
     # sb "There's one way to prevent that silly app from taking your prick away from you."
-    sb "그 바보 같은 게임이 네 좆을 가져가지 못하는 방법이지."
+    sb "그 바보 같은 앱이 네 좆을 가져가지 못하게 할 방법이 하나 있지."
 
 # game/code/d14/d14s01.rpy:128
 translate korean d14s01_f413f5fb:
@@ -278,7 +278,7 @@ translate korean d14s01_8767be72:
 translate korean d14s01_6d256c60:
 
     # mct "FUCK ME!!!{w} NO NO NO!!!"
-    mct "좆 까!!!{w} 안 돼 안 돼 안 돼!!!"
+    mct "차라리 날 죽여!!!{w} 안 돼 안 돼 안 돼!!!"
 
 # game/code/d14/d14s01.rpy:139
 translate korean d14s01_2835e914:
