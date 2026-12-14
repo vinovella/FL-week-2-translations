@@ -2,7 +2,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: AmRose"
-    new "8일차: 앰로즈"
+    new "8일 차: 앰로즈"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Transfer some points to ErikaRed"
@@ -10,7 +10,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Maria"
-    new "8일차: 마리아"
+    new "8일 차: 마리아"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Reject Maria"
@@ -18,7 +18,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Squizzle"
-    new "8일차: 스퀴즐"
+    new "8일 차: 스퀴즐"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Pee on Squizzle's face"
@@ -26,7 +26,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Stacy"
-    new "8일차: 스테이시"
+    new "8일 차: 스테이시"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Go to university with Stacy"
@@ -34,7 +34,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Dahlia"
-    new "8일차: 달리아"
+    new "8일 차: 달리아"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Submit"
@@ -42,7 +42,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Daisy"
-    new "8일차: 데이지"
+    new "8일 차: 데이지"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Dominate"
@@ -50,7 +50,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Allison - Pool"
-    new "8일차: 앨리슨 - 수영장"
+    new "8일 차: 앨리슨 - 수영장"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Find Allison near the pool"
@@ -58,7 +58,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Shontae"
-    new "8일차: 숀티"
+    new "8일 차: 숀테이"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Talk to Allison's coach"
@@ -66,7 +66,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Lydia & Min"
-    new "8일차: 리디아와 민"
+    new "8일 차: 리디아와 민"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Who is better?"
@@ -74,7 +74,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Stacy & AmRose"
-    new "8일차: 스테이시와 앰로즈"
+    new "8일 차: 스테이시와 앰로즈"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Make AmRose your secret girlfriend"
@@ -82,7 +82,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Hana"
-    new "8일차: 하나"
+    new "8일 차: 하나"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Meet Hana in the park"
@@ -90,7 +90,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Allison"
-    new "8일차: 앨리슨"
+    new "8일 차: 앨리슨"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Visit Allison in her dorm"
@@ -98,7 +98,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Lyssa - Court"
-    new "8일차: 리사 - 법정"
+    new "8일 차: 리사 - 법정"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Visit Lyssa in the court"
@@ -106,23 +106,23 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Lyssa - Office"
-    new "8일차: 리사 - 사무실"
+    new "8일 차: 리사 - 사무실"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Give some pleasure to Lyssa"
-    new "리사에게 약간의 즐거움을 준다"
+    new "리사를 약간 즐겁게 해 준다"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Polly & Nora"
-    new "8일차: 폴리와 노라"
+    new "8일 차: 폴리와 노라"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Be responsible"
-    new "책임을 진다"
+    new "책임감 있게 행동한다"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Polly & Nora - 2"
-    new "8일차: 폴리와 노라 - 2"
+    new "8일 차: 폴리와 노라 - 2"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Creampie Nora"
@@ -130,7 +130,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 8: Lydia"
-    new "8일차: 리디아"
+    new "8일 차: 리디아"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Don't lie to Lydia"
@@ -138,7 +138,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 9: Squizzle - Selfie"
-    new "9일차: 스퀴즐 - 셀카"
+    new "9일 차: 스퀴즐 - 셀카"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Be Squizzle's pee guru"
@@ -146,7 +146,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 9: Samiya"
-    new "9일차: 사미야"
+    new "9일 차: 사미야"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Straight to the point"
@@ -154,15 +154,15 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 9: Squizzle"
-    new "9일차: 스퀴즐"
+    new "9일 차: 스퀴즐"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 9: Lydia"
-    new "9일차: 리디아"
+    new "9일 차: 리디아"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 10: Maria"
-    new "10일차: 마리아"
+    new "10일 차: 마리아"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Warn Maria"
@@ -170,7 +170,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 10: Stacy"
-    new "10일차: 스테이시"
+    new "10일 차: 스테이시"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Try all of the tasks"
@@ -178,23 +178,23 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 10: Hana & Iona"
-    new "10일차: 하나와 아이오나"
+    new "10일 차: 하나와 아이오나"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 10: AmRose - Naked"
-    new "10일차: 앰로즈 - 나신"
+    new "10일 차: 앰로즈 - 알몸"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "You must have more than 50 FL Points"
-    new "50점 이상의 페티시 로케이터 점수 보유"
+    new "페티시 로케이터 점수 50점 초과 보유"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 10: AmRose - Maid"
-    new "10일차: 앰로즈 - 하녀"
+    new "10일 차: 앰로즈 - 하녀"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "You must have less than 50 FL Points"
-    new "50점 이하의 페티시 로케이터 점수 보유"
+    new "페티시 로케이터 점수 50점 미만 보유"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Party 2: Girls"
@@ -214,7 +214,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Safewords are for noobs"
-    new "초보를 위한 안전어"
+    new "안전어는 초보나 쓰는 거지"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Party 2: Iona - Bar"
@@ -226,7 +226,7 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 11: Min"
-    new "11일차: 민"
+    new "11일 차: 민"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Are you interested in Min?"
@@ -234,39 +234,39 @@ translate korean strings:
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 11: Stacy"
-    new "11일차: 스테이시"
+    new "11일 차: 스테이시"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 12: Lydia - Singing"
-    new "12일차: 리디아 - 노래"
+    new "12일 차: 리디아 - 노래"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Stop Lydia"
-    new "리디아를 멈춘다"
+    new "리디아를 말린다"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 12: Lydia - Pool"
-    new "12일차: 리디아 - 수영장"
+    new "12일 차: 리디아 - 수영장"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 13: The Prostitute"
-    new "13일차: 매춘부"
+    new "13일 차: 매춘부"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Don't stop Lydia"
-    new "리디아를 멈추지 않는다"
+    new "리디아를 말리지 않는다"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 13: Lydia"
-    new "13일차: 리디아"
+    new "13일 차: 리디아"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 13: Vanessa"
-    new "13일차: 버네사"
+    new "13일 차: 버네사"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Day 14: Dream"
-    new "14일차: 꿈"
+    new "14일 차: 꿈"
 
     # game/code/data/extended/cg_gallery.rpy:21
     old "Party 3: Pool Girls"
