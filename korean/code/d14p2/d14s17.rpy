@@ -56,13 +56,13 @@ translate korean d14s17_775288f7:
 translate korean d14s17_a532b49a:
 
     # op "...I have to give someone a blowjob and take a picture of it."
-    op "... 저 다른 사람한테 블로우잡을 해 주고 사진을 찍어해 돼요."
+    op "...저 다른 사람한테 블로우잡을 해 주고 사진을 찍어야 돼요."
 
 # game/code/d14p2/d14s17.rpy:79
 translate korean d14s17_302c3634:
 
     # mc "...Huh."
-    mc "... 허."
+    mc "...허."
 
 # game/code/d14p2/d14s17.rpy:82
 translate korean d14s17_ea5da414:
@@ -98,13 +98,13 @@ translate korean d14s17_e748a158:
 translate korean d14s17_266679ea:
 
     # mc "Oliver stop."
-    mc "올리버 멈춰."
+    mc "올리버, 그만."
 
 # game/code/d14p2/d14s17.rpy:107
 translate korean d14s17_4b6069cd:
 
     # mc "I'm...open to it."
-    mc "난... 개방적이니까."
+    mc "나... 해 볼 수도 있어."
 
 # game/code/d14p2/d14s17.rpy:114
 translate korean d14s17_6078ab79:
@@ -116,7 +116,7 @@ translate korean d14s17_6078ab79:
 translate korean d14s17_ddb949ec:
 
     # mc "I understand how you feel. This fucking app. *Sigh* I really wish I could help, but...yeah."
-    mc "네 감정은 이해해. 이 좆 같은 앱. *한숨* 나도 정말 돕고 싶긴 한데, 그런데... 그래."
+    mc "네 심정 이해해. 이 좆 같은 앱. *한숨* 정말 도와주고 싶은데... 좀 그렇네."
 
 # game/code/d14p2/d14s17.rpy:118
 translate korean d14s17_d91a07de:
@@ -164,7 +164,7 @@ translate korean d14s17_f790fd29:
 translate korean d14s17_a70e292e:
 
     # op "I'll see you later, [mcname]."
-    op "나중에 뵈요, [mcname] 형."
+    op "나중에 봬요, [mcname] 형."
 
 # game/code/d14p2/d14s17.rpy:137
 translate korean d14s17_1402901c:
@@ -200,7 +200,7 @@ translate korean d14s17_08c77f43:
 translate korean d14s17_51f914f7:
 
     # mc "I'm just saying that...I want to help. And...I wouldn't mind."
-    mc "그냥 내가 하고 싶은 말은... 돕고 싶다는 거야. 그래... 너만 괜찮다면."
+    mc "그냥 내 말은... 돕고 싶다는 거야. 그리고... 나는 괜찮아."
 
 # game/code/d14p2/d14s17.rpy:163
 translate korean d14s17_8f48776c:
@@ -218,7 +218,7 @@ translate korean d14s17_526f4c30:
 translate korean d14s17_415c0845:
 
     # op "...Okay. Just...Let me know if you want me to stop at any point and I will."
-    op "... 알겠습니다. 그러니까... 혹시 언제라도 멈추고 싶으시면 알려 주세요."
+    op "...알겠습니다. 그러니까... 혹시 언제라도 멈추고 싶으시면 알려 주세요."
 
 # game/code/d14p2/d14s17.rpy:171
 translate korean d14s17_bb0eeaf4:
@@ -248,7 +248,7 @@ translate korean d14s17_6b779a82:
 translate korean d14s17_73056c10:
 
     # mc "*Chuckles* It's alright. We can take it slow. Do you want to touch it?"
-    mc "*킬킬* 괜찮아. 천천해. 만지고 싶어?"
+    mc "*킬킬* 괜찮아. 천천히 하자. 만져 볼래?"
 
 # game/code/d14p2/d14s17.rpy:188
 translate korean d14s17_af5ff643:
@@ -278,13 +278,13 @@ translate korean d14s17_f800bed0:
 translate korean d14s17_b30fcfc4:
 
     # op "Sorry. I can't go too far in."
-    op "죄송해요. 깊게 넣는데 익숙하지 않아서요."
+    op "죄송해요. 깊게 넣는 데는 익숙하지 않아서요."
 
 # game/code/d14p2/d14s17.rpy:233
 translate korean d14s17_caae8425:
 
     # mc "That's alright, it still feels good."
-    mc "괜찮아, 그래도 기분만 좋은데."
+    mc "괜찮아, 그래도 기분 좋은데."
 
 # game/code/d14p2/d14s17.rpy:255
 translate korean d14s17_f02c5698:
@@ -392,7 +392,7 @@ translate korean d14s17_e5e5fd8b:
 translate korean d14s17_be0a36a7:
 
     # op "Oh... Oh, wow. Uh... Great!"
-    op "아... 아, 와아. 어... 대단해요!"
+    op "아... 아, 와아. 어... 좋아요!"
 
 # game/code/d14p2/d14s17.rpy:351
 translate korean d14s17_d0abe561:
@@ -458,7 +458,7 @@ translate korean strings:
 
     # game/code/d14p2/d14s17.rpy:100
     old "I'm...open to it"
-    new "나는... 열려 있다"
+    new "나는... 해 볼 의향이 있다"
 
     # game/code/d14p2/d14s17.rpy:100
     old "No, you don't have to apologize"
