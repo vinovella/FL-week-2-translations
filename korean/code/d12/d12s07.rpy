@@ -14,31 +14,31 @@ translate korean d12s07_46f1afbc:
 translate korean d12s07_c22fb26f:
 
     # mc "Hey Sexy. {w}How's my favorite girl?"
-    mc "안녕 섹시하신 분. {w}내가 가장 좋아하는 여성 분께서는 어떻게 지내고 계시나요?"
+    mc "안녕, 섹시한 자기. {w}내가 세상에서 가장 좋아하는 여성분께선 어떻게 지내셨어?"
 
 # game/code/d12/d12s07.rpy:31
 translate korean d12s07_eb224ea9:
 
     # mc "Hey Beautiful. {w}How's my favorite girl?"
-    mc "안녕 미인 분. {w}내가 가장 좋아하는 여성 분께서는 어떻게 지내고 계신가요?"
+    mc "안녕, 미인. {w}내가 세상에서 가장 좋아하는 여성분께선 어떻게 지내셨어?"
 
 # game/code/d12/d12s07.rpy:33
 translate korean d12s07_d457cd1b:
 
     # mc "Hey Lydia. {w}How's my girlfriend tonight?"
-    mc "안녕 리디아. {w}내 여자 친구께서는 오늘 저녁 어떻게 보내고 계신가요?"
+    mc "안녕, 리디아. {w}내 여자 친구분께서는 오늘 저녁 어떻게 지내셨어?"
 
 # game/code/d12/d12s07.rpy:40
 translate korean d12s07_5f5325ae:
 
     # lc "Oh, you know. Better now that I hear your voice."
-    lc "아, 알다시피. 네 목소리를 들어서 좋아하고 있지."
+    lc "아, 그냥 그랬지. 그래도 네 목소리 들으니까 한결 나아지네."
 
 # game/code/d12/d12s07.rpy:43
 translate korean d12s07_8e1c4797:
 
     # lc "But I need to see you now.{w} Can you switch to video call please?"
-    lc "그치만 지금은 눈으로 보고 싶어.{w} 영상 통화로 바꿔 줄 수 있어?"
+    lc "그런데 지금은 내 눈으로 널 보고 싶어.{w} 영상 통화로 바꿔 줄 수 있어?"
 
 # game/code/d12/d12s07.rpy:47
 translate korean d12s07_a49ed4f8:
@@ -56,7 +56,7 @@ translate korean d12s07_34cec937:
 translate korean d12s07_03adf476:
 
     # lc "Nothing important. I'd rather hear about you."
-    lc "대단한 일은 없었어. 네 이야길 듣고 싶어서 전화했지."
+    lc "별일 아냐. 그보다 네 얘기가 듣고 싶어."
 
 # game/code/d12/d12s07.rpy:57
 translate korean d12s07_1022e77c:
@@ -92,7 +92,7 @@ translate korean d12s07_6d3a4075:
 translate korean d12s07_d9217a50:
 
     # mc "Oh, you know. [fl_w2_sex_count] out of 20."
-    mc "아, 아시다시피 바빴죠. 20번 중에서 [fl_w2_sex_count]번만 달성한 상태니까."
+    mc "아, 그냥 그랬지. 20명 중에 [fl_w2_sex_count]명."
 
 # game/code/d12/d12s07.rpy:72
 translate korean d12s07_5a48cfa4:
@@ -110,7 +110,7 @@ translate korean d12s07_8d87f4ee:
 translate korean d12s07_8abdf5d2:
 
     # mc "Right, I forgot to mention it to you. {w}I've got a new goal that I'm working towards."
-    mc "맞다, 너한테 말하는 걸 잊고 있었네. {w}정진해야 하는 새로운 목표가 생겼거든."
+    mc "맞다, 너한테 말하는 걸 잊고 있었네. {w}요즘 새로운 목표가 생겼거든."
 
 # game/code/d12/d12s07.rpy:78
 translate korean d12s07_afad276e:
@@ -122,19 +122,19 @@ translate korean d12s07_afad276e:
 translate korean d12s07_e564104b:
 
     # mc "Exactly like that - except my current goal is through Fetish Locator. {w}I'm trying to fuck 20 people before Monday."
-    mc "정확해. 페티시 로케이터를 이용해서 목표를 추적한다는 점만 빼면. {w}월요일되기 전까지 20명이랑 하는 게 내 목표야."
+    mc "딱 그런 거야. 내 목표가 페티시 로케이터를 통한 거라는 점만 빼면. {w}월요일 되기 전까지 20명이랑 하는 게 목표거든."
 
 # game/code/d12/d12s07.rpy:85
 translate korean d12s07_7a342a2c:
 
     # lc "Wow! {w}I didn't even know you could set personal goals through the app like that."
-    lc "와아! {w}그 앱으로 그런 목표도 추적할 수 있다는 건 생각도 못했네."
+    lc "와아! {w}그 앱으로 그런 목표도 추적할 수 있는 줄은 몰랐네."
 
 # game/code/d12/d12s07.rpy:86
 translate korean d12s07_cb0c8e2b:
 
     # lc "You're even more competitive than Min with that thing."
-    lc "민보다도 훨씬 더 경쟁적인데."
+    lc "그 앱을 쓰는 데는 민보다도 훨씬 더 승부욕이 넘치는걸."
 
 # game/code/d12/d12s07.rpy:90
 translate korean d12s07_d0593de2:
@@ -146,7 +146,7 @@ translate korean d12s07_d0593de2:
 translate korean d12s07_caafa81f:
 
     # lc "Of course it is, stud!{w} Although, this is only a temporary thing, right?"
-    lc "괜찮아, 종마 아저씨!{w} 한 번으로 끝나는 거겠지만, 그치?"
+    lc "당연히 괜찮지, 종마님!{w} 그래도 이거 잠깐만 하는 거지, 그치?"
 
 # game/code/d12/d12s07.rpy:98
 translate korean d12s07_f9885ad3:
@@ -158,13 +158,13 @@ translate korean d12s07_f9885ad3:
 translate korean d12s07_660a8b24:
 
     # lc "Maybe next week I can help you set some challenge goals."
-    lc "다음 주엔 내가 도전 목표 세우는 걸 도와 줘야겠네."
+    lc "다음 주엔 내가 도전 목표 세우는 걸 도와줄 수도 있겠다."
 
 # game/code/d12/d12s07.rpy:105
 translate korean d12s07_f75e6391:
 
     # mct "Crap. {w}I can't let her know that these aren't my idea."
-    mct "젠장. {w}내가 하고 싶어서 이러는 게 아니라는 걸 알릴 수도 없고."
+    mct "젠장. {w}내가 하고 싶어서 이러는 게 아니라는 걸 알려 줄 수도 없고."
 
 # game/code/d12/d12s07.rpy:108
 translate korean d12s07_94f22cd2:
@@ -182,7 +182,7 @@ translate korean d12s07_294eb540:
 translate korean d12s07_0b76247c:
 
     # lc "Did what we did this afternoon in the theater-?"
-    lc "그 20번에 오늘 우리가 했던 것도 들어가는 거야-?"
+    lc "오늘 오후에 영화관에서 우리가 했던 것도 거기 들어가는 거야-?"
 
 # game/code/d12/d12s07.rpy:119
 translate korean d12s07_746f5271:
@@ -230,7 +230,7 @@ translate korean d12s07_50d148ee:
 translate korean d12s07_e9a28e46:
 
     # mc "Yeah!"
-    mc "아자!"
+    mc "앗싸!"
 
 # game/code/d12/d12s07.rpy:138
 translate korean d12s07_320933ae:
@@ -284,25 +284,25 @@ translate korean d12s07_aec0b0fe:
 translate korean d12s07_36f87373:
 
     # lc "I'd just like to hear you tell the story about us. Where I'm the girl in your story."
-    lc "난 우리 이야길 너한테 듣고 싶어. 내가 네 이야기 속의 여자가 되는 거잖아."
+    lc "난 우리 이야길 너한테 듣고 싶어. 네 이야기 속의 여자가 나니까."
 
 # game/code/d12/d12s07.rpy:160
 translate korean d12s07_4edd7703:
 
     # mc "I see. {w}I'd like that too."
-    mc "알겠어. {w}그렇게 말하니 마음에 드네."
+    mc "알겠어. {w}나도 마음에 드네."
 
 # game/code/d12/d12s07.rpy:163
 translate korean d12s07_182e97d9:
 
     # mc "She's the total package - smart, beautiful, talented."
-    mc "그 여자는 완벽했어. 똑똑하고, 아름답고, 재능이 있었지."
+    mc "그 여자는 모든 걸 다 갖췄어. 똑똑하고, 아름답고, 재능까지 있지."
 
 # game/code/d12/d12s07.rpy:165
 translate korean d12s07_a0894481:
 
     # mc "She is sexy as hell. You'd like her."
-    mc "말도 안 되게 섹시했어. 너처럼."
+    mc "말도 안 되게 섹시하기까지 해. 너도 걔가 마음에 들 거야."
 
 # game/code/d12/d12s07.rpy:167
 translate korean d12s07_30cd84b2:
@@ -314,5 +314,5 @@ translate korean d12s07_30cd84b2:
 translate korean d12s07_a8cbc9d9:
 
     # mc "We were in a crowded coffee shop and she got on stage to sing an amazing song just for me..."
-    mc "영화관에 가기 전에 우리는 붐비는 커피숍에 있었어. 그 커피숍에 준비된 무대에 서서 그녀는 노래를 불렀지. 오직 날 위해서 엄청난 노래를 불러 줬어..."
+    mc "사람들로 북적이는 커피숍이었는데, 걔가 무대에 서서 오직 날 위해 엄청난 노래를 불러 줬어..."
 
