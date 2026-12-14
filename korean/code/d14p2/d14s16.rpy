@@ -8,13 +8,13 @@ translate korean d14s16_d09c5d3d:
 translate korean d14s16_b60d4cdb:
 
     # mct "This party is great, but exhausting. {w}Just a quick breather and then I can get back-"
-    mct "오늘 파티는 대단하긴 해도, 지치네. {w}어서 숨 좀 돌리고 다시-"
+    mct "오늘 파티는 끝내주긴 해도, 지치네. {w}어서 숨 좀 돌리고 다시-"
 
 # game/code/d14p2/d14s16.rpy:21
 translate korean d14s16_ddd6eaa2:
 
     # lc "You don't get it! He's my boyfriend!"
-    lc "넌 이해를 못하고 있어! 걘 내 남자 친구야!"
+    lc "넌 이해를 못 하고 있어! 걘 내 남자 친구야!"
 
 # game/code/d14p2/d14s16.rpy:24
 translate korean d14s16_4a0765ca:
@@ -26,7 +26,7 @@ translate korean d14s16_4a0765ca:
 translate korean d14s16_4869cf64:
 
     # mct "What the hell?"
-    mct "뭐야 망할?"
+    mct "뭐야 대체?"
 
 # game/code/d14p2/d14s16.rpy:29
 translate korean d14s16_471fba4a:
@@ -62,7 +62,7 @@ translate korean d14s16_189ca403:
 translate korean d14s16_c2db1a5c:
 
     # mct "This isn't going to go well for me, but..."
-    mct "잘 하는 짓은 아니지만..."
+    mct "잘하는 짓은 아니지만..."
 
 # game/code/d14p2/d14s16.rpy:46
 translate korean d14s16_62112251:
@@ -98,19 +98,19 @@ translate korean d14s16_11455b53:
 translate korean d14s16_d0c91c62:
 
     # arj "Lay off him, you bitch!"
-    arj "얜 빼고 말해, 이 썅년아!"
+    arj "얘 건드리지 마, 이 썅년아!"
 
 # game/code/d14p2/d14s16.rpy:64
 translate korean d14s16_b66587e1:
 
     # lc "Why?! Are you going to whistle up your little helper so she can tackle me?!"
-    lc "왜?! 휘파람이라도 불어서 이 충견이 나한테 달려들게 만들려고?!"
+    lc "왜?! 휘파람이라도 불어서 네 충견을 나한테 달려들게 하려고?!"
 
 # game/code/d14p2/d14s16.rpy:67
 translate korean d14s16_8b46c56b:
 
     # arj "Anything that much fun I'd do it myself!"
-    arj "그렇게 재미있는 일이면 안 시켜도 내가 직접하겠어!"
+    arj "그렇게 재미있는 일이면 안 시켜도 내가 직접 하겠어!"
 
 # game/code/d14p2/d14s16.rpy:70
 translate korean d14s16_66ebf307:
@@ -122,7 +122,7 @@ translate korean d14s16_66ebf307:
 translate korean d14s16_660debec:
 
     # mc "Chill the fuck out, both of you. {w}Then will someone please tell me - CALMLY - what the hell is going on here?"
-    mc "씨발 둘 다 진정 좀 해. {w}진정했으면 제발 나한테 무슨 망할 일이 있던 건지 설명 좀 해 주겠어?"
+    mc "씨발 둘 다 진정 좀 해. {w}그다음에 누가 좀, 차분하게, 지금 이게 대체 무슨 일인지 설명해 줄래?"
 
 # game/code/d14p2/d14s16.rpy:74
 translate korean d14s16_fe80ef30:
@@ -146,13 +146,13 @@ translate korean d14s16_f2bdcd24:
 translate korean d14s16_cf11340f:
 
     # arj "Your \"significant other\" thinks that she can boss me around."
-    arj "네 \"소중한 반쪽\"께서 지가 상전인냥 굴잖아."
+    arj "네 \"소중한 반쪽\"께서 지가 상전인 양 굴잖아."
 
 # game/code/d14p2/d14s16.rpy:86
 translate korean d14s16_10574580:
 
     # lc "Your best friend and her little helper have been doing their best to keep me away from you all day today."
-    lc "네 절친이자 충견이 오늘 너한테서 날 떼어 놓으려고 발악을 하잖아."
+    lc "네 절친이랑 걔 충견이 오늘 하루 종일 너한테서 날 떼어 놓으려고 발악을 했잖아."
 
 # game/code/d14p2/d14s16.rpy:89
 translate korean d14s16_31b99572:
@@ -164,13 +164,13 @@ translate korean d14s16_31b99572:
 translate korean d14s16_73312afb:
 
     # lc "Please. You've both been saying you need my help with every minute detail, even though I'm not necessary."
-    lc "작작 좀 해. 너희 둘이 왠 사소한 구실을 잡아선 내 도움이 필요하다고 계속 불렀잖아. 내가 필요한 일도 전혀 아니었는데."
+    lc "작작 좀 해. 너희 둘이 온갖 사소한 일마다 내 도움이 필요하다고 계속 불렀잖아. 내가 필요한 일도 전혀 아니었는데."
 
 # game/code/d14p2/d14s16.rpy:95
 translate korean d14s16_11749bc1:
 
     # arj "Both?"
-    arj "둘?"
+    arj "둘이라니?"
 
 # game/code/d14p2/d14s16.rpy:98
 translate korean d14s16_7720e166:
@@ -212,7 +212,7 @@ translate korean d14s16_c4a1f1a4:
 translate korean d14s16_cc48d556:
 
     # lc "Was I the one greeting \"our\" guests as they arrived? Or was I stuck watching Stacy perform inane tasks?"
-    lc "내가 \"우리\" 손님을 맞이했어? 나는 처박혀서 스테이시가 미친 짓 하는 걸 보기만 했던 거 같은데?"
+    lc "\"우리\" 손님을 맞이한 게 나였어? 아니면 붙들려서 스테이시가 쓸데없는 일 하는 걸 지켜보고 있었나?"
 
 # game/code/d14p2/d14s16.rpy:119
 translate korean d14s16_53dac75a:
@@ -230,7 +230,7 @@ translate korean d14s16_7c0e9b09:
 translate korean d14s16_60e88bd0:
 
     # arj "AmRose, refill the sushi. AmRose, it's time for everyone to get in the pool for the fuck fight. AmRose, fuck [mcname] in front of everybody!"
-    arj "앰로즈, 초밥 좀 채워. 앰로즈 그 성적 대결을 보라고 모두 부를 시간이야. 앰로즈, 모두 보는 앞에서 [mcname] 얘랑 떡 쳐!"
+    arj "앰로즈, 초밥 좀 채워. 앰로즈, 그 성적 대결을 보라고 모두 부를 시간이야. 앰로즈, 모두 보는 앞에서 [mcname] 얘랑 떡 쳐!"
 
 # game/code/d14p2/d14s16.rpy:128
 translate korean d14s16_cd281184:
@@ -248,7 +248,7 @@ translate korean d14s16_d4f13b16:
 translate korean d14s16_caee5b01:
 
     # mc "Fair enough. Okay, so, Lydia - have you been ordering AmRose around?"
-    mc "잘 알겠어. 그래, 그렇지, 리디아, 앰로즈한테 명령한 적 있니?"
+    mc "그럴 만하네. 자, 그럼 리디아. 앰로즈한테 이래라저래라 했어?"
 
 # game/code/d14p2/d14s16.rpy:138
 translate korean d14s16_5a2e99fd:
@@ -260,7 +260,7 @@ translate korean d14s16_5a2e99fd:
 translate korean d14s16_2867e452:
 
     # lc "I reminded you of the time, because you're the hostess."
-    lc "그러니 채울 때를 상기시킨 것뿐이야, 네가 주최자니까?"
+    lc "시간 됐다고 알려 준 것도 네가 주최자니까 그런 거고."
 
 # game/code/d14p2/d14s16.rpy:142
 translate korean d14s16_6494f337:
@@ -380,7 +380,7 @@ translate korean d14s16_761a544b:
 translate korean d14s16_49a50cf3:
 
     # lc "Thanks. {w}I'm sorry for my part in this miscommunication."
-    lc "고마워. {w}이번 의사소통에서 내 잘못은 미안해."
+    lc "고마워. {w}서로 오해한 데는 내 탓도 있으니까, 미안해."
 
 # game/code/d14p2/d14s16.rpy:191
 translate korean d14s16_0e297967:
@@ -452,13 +452,13 @@ translate korean d14s16_df1af95a:
 translate korean d14s16_6662dc74:
 
     # lc "Lie of omission. You knew that I want to be able to trust you."
-    lc "빼먹은 것도 거짓말이야. 내가 널 믿길 바란다는 거 알잖아."
+    lc "말하지 않은 것도 거짓말이야. 내가 널 믿길 바란다는 거 알잖아."
 
 # game/code/d14p2/d14s16.rpy:225
 translate korean d14s16_48569549:
 
     # mc "You can."
-    mc "맞아."
+    mc "믿어도 돼."
 
 # game/code/d14p2/d14s16.rpy:228
 translate korean d14s16_4207b7ec:
@@ -482,13 +482,13 @@ translate korean d14s16_990f72a6:
 translate korean d14s16_08f877dd:
 
     # mc "In a way..."
-    mc "그런 건..."
+    mc "어떤 면에선..."
 
 # game/code/d14p2/d14s16.rpy:240
 translate korean d14s16_f8a2a347:
 
     # lc "So, I told you that you could have sex with any person you wanted, and you still found a way to cheat on me."
-    lc "그래서, 원하면 누구랑이든 섹스 해도 된다고 했잖아, 그런데도 온갖 방법으로 바람을 피우네."
+    lc "그러니까, 난 네가 원하면 누구랑이든 섹스해도 된다고 했는데, 그런데도 용케 바람피울 방법을 찾아냈네."
 
 # game/code/d14p2/d14s16.rpy:243
 translate korean d14s16_50ec5a11:
@@ -512,13 +512,13 @@ translate korean d14s16_c2e7b8a2:
 translate korean d14s16_f2cc9441:
 
     # mc "She knows that she'll always be #2 in my heart, and that you're #1."
-    mc "앰로즈는 내 마음 속에서 자기는 두 번째고, 첫 번째는 너라는 걸 알았단 말야."
+    mc "앰로즈는 내 마음속에서 자기는 두 번째고, 첫 번째는 너라는 걸 알았단 말이지."
 
 # game/code/d14p2/d14s16.rpy:253
 translate korean d14s16_bc13949b:
 
     # mc "I wasn't trying to hide her from you. {w}I was just trying to give her time to deal with that."
-    mc "너한테서 앰로즈를 숨기려던 게 아냐. {w}그저 앰로즈에게 그 사실을 받아들일 시간을 주려고 했던 뿐이었어."
+    mc "너한테서 앰로즈를 숨기려던 게 아냐. {w}그저 앰로즈에게 그 사실을 받아들일 시간을 주려고 했을 뿐이야."
 
 # game/code/d14p2/d14s16.rpy:256
 translate korean d14s16_1542f068:
@@ -530,7 +530,7 @@ translate korean d14s16_1542f068:
 translate korean d14s16_c4665170:
 
     # mc "I wanted to. There didn't ever seem to be a good time."
-    mc "그리고 싶었어. 그런데 말 꺼내기 좋은 때를 못 찾아서."
+    mc "그러고 싶었어. 그런데 말 꺼내기 좋은 때를 못 찾아서."
 
 # game/code/d14p2/d14s16.rpy:262
 translate korean d14s16_1542f068_1:
@@ -590,7 +590,7 @@ translate korean d14s16_59bbcfbc:
 translate korean d14s16_781c7672:
 
     # lc "Fair enough. {w}You probably don't want to mention anything like this in front of my parents."
-    lc "좋아. {w}우리 부모님 앞에선 이런 말은 하고 싶지도 않을 거야."
+    lc "좋아. {w}우리 부모님 앞에선 이런 얘기 안 꺼내는 게 좋을 거야."
 
 # game/code/d14p2/d14s16.rpy:293
 translate korean d14s16_9ff5eae8:
@@ -602,7 +602,7 @@ translate korean d14s16_9ff5eae8:
 translate korean d14s16_79901294:
 
     # lc "You're on probation, but yeah. {w}We're cool."
-    lc "보호 관찰이야, 그렇지만 그래. {w}우리 괜찮아."
+    lc "보호 관찰 대상이야. 그래도, 응. {w}우리 괜찮아."
 
 # game/code/d14p2/d14s16.rpy:304
 translate korean d14s16_5cba1abf:
@@ -620,7 +620,7 @@ translate korean d14s16_87a5c5d4:
 translate korean d14s16_c7a28387:
 
     # lc "...Show me you're sorry."
-    lc "... 얼마나 미안한지 보여 줘."
+    lc "...얼마나 미안한지 보여 줘."
 
 # game/code/d14p2/d14s16.rpy:317
 translate korean d14s16_039bbc15:
@@ -656,7 +656,7 @@ translate korean d14s16_f1c8d979:
 translate korean d14s16_f7f80eac:
 
     # lc "You better go see if the guests need anything else. I'm alright now."
-    lc "이제 가서 손님들한테 필요한 게 있는지 가서 확인해 봐. 이제 난 괜찮으니까."
+    lc "가서 손님들한테 필요한 게 더 없는지 확인해 봐. 이제 난 괜찮으니까."
 
 # game/code/d14p2/d14s16.rpy:345
 translate korean d14s16_52ee30c4:
