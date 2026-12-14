@@ -20,7 +20,7 @@ translate korean d12s03_378046a0:
 translate korean d12s03_974b759d:
 
     # mh "I am, your honor."
-    mh "그렇습니다. 존경하는 재판관님."
+    mh "그렇습니다, 재판장님."
 
 # game/code/d12/extended/d12s03.rpy:51
 translate korean d12s03_07152a1f:
@@ -74,7 +74,7 @@ translate korean d12s03_af7eb477:
 translate korean d12s03_10a9fcb0:
 
     # mc "You wanted to see me, your honor?"
-    mc "절 보자고 하셨습니까, 존경하는 판사님?"
+    mc "절 보자고 하셨습니까, 판사님?"
 
 # game/code/d12/extended/d12s03.rpy:87
 translate korean d12s03_2552805b:
@@ -86,13 +86,13 @@ translate korean d12s03_2552805b:
 translate korean d12s03_503fb64e:
 
     # jdg "You were rather difficult to track down. {w}Samiya didn't want to give me your name."
-    jdg "추적하기 좀 어렵던데. {w}사미야가 이름을 알려 주고 싶어하지 않아하더라."
+    jdg "추적하기 좀 어렵던데. {w}사미야가 네 이름을 알려 주려고 하지 않더라."
 
 # game/code/d12/extended/d12s03.rpy:92
 translate korean d12s03_6c75a323:
 
     # jdg "Even when I threatened her with 30 days for contempt she didn't give you up."
-    jdg "모독죄로 30일을 집어 넣겠다고 협박했는데도 말이야."
+    jdg "법정모독으로 삽심 일간 가두어 두겠다고 협박했는데도 끝까지 네 이름을 안 불더군."
 
 # game/code/d12/extended/d12s03.rpy:95
 translate korean d12s03_0b639f71:
@@ -110,7 +110,7 @@ translate korean d12s03_e268cce7:
 translate korean d12s03_21d841ee:
 
     # mc "I hate to ask, but how did you find me?"
-    mc "이런 걸 여쭙긴 싫습니다만, 어떻게 절 찾으신 거에요?"
+    mc "이런 걸 여쭙긴 싫습니다만, 어떻게 절 찾으신 거예요?"
 
 # game/code/d12/extended/d12s03.rpy:104
 translate korean d12s03_4154d63d:
@@ -122,7 +122,7 @@ translate korean d12s03_4154d63d:
 translate korean d12s03_96355288:
 
     # jdg "Samiya isn't the only one who understands discretion. {w}I have a few loyal friends who don't ask questions."
-    jdg "난 사미야만 알고 있는 게 아냐. {w}나한텐 묻지도 따지지도 않는 충직한 친구들이 있거든."
+    jdg "입이 무거운 게 사미야뿐만은 아니지. {w}나한텐 묻지도 따지지도 않는 충직한 친구들이 있거든."
 
 # game/code/d12/extended/d12s03.rpy:110
 translate korean d12s03_447d3f37:
@@ -134,7 +134,7 @@ translate korean d12s03_447d3f37:
 translate korean d12s03_2727171b:
 
     # jdg "Do you make a habit of raping women?"
-    jdg "여성을 강간하곤 하나?"
+    jdg "여성을 강간하는 게 습관인가?"
 
 # game/code/d12/extended/d12s03.rpy:117
 translate korean d12s03_391e2685:
@@ -152,7 +152,7 @@ translate korean d12s03_71d05eda:
 translate korean d12s03_efd8a202:
 
     # mc "To be perfectly honest, I don't know what happened. I was hired for some roleplay and..."
-    mc "정말 완전히 솔직하게 말씀 드리는데, 저는 무슨 일인지 몰랐어요. 저는 그냥 역할극 같은 걸 하라고 해서..."
+    mc "정말 완전히 솔직하게 말씀드리는데, 저는 무슨 일인지 몰랐어요. 저는 그냥 역할극 같은 걸 하라고 해서..."
 
 # game/code/d12/extended/d12s03.rpy:125
 translate korean d12s03_35bda94f:
@@ -194,13 +194,13 @@ translate korean d12s03_af4b921f:
 translate korean d12s03_79c9c6ea:
 
     # mc "I was kinda nauseous afterwards, but it was exciting at the time."
-    mc "그후엔 속이 좀 메스꺼웠는데, 할 때는 흥분됐어요."
+    mc "그 후엔 속이 좀 메스꺼웠는데, 할 때는 흥분됐어요."
 
 # game/code/d12/extended/d12s03.rpy:148
 translate korean d12s03_74409467:
 
     # jdg "I loved it."
-    jdg "마음에 들어."
+    jdg "난 아주 좋았어."
 
 # game/code/d12/extended/d12s03.rpy:151
 translate korean d12s03_2447c87a:
@@ -260,19 +260,19 @@ translate korean d12s03_054c5ee0:
 translate korean d12s03_820d9628:
 
     # jdg "Naturally, I expect discretion, and I can't pay you directly. {w}We wouldn't want either of us to go away for solicitation or prostitution."
-    jdg "물론 신중해야 돼. 너한테 직접 돈을 주진 않을 거야. {w}우리 둘 중 누구도 알선이나 성매매로 멀리 가게 하고 싶진 않으니까."
+    jdg "물론 신중해야 돼. 너한테 직접 돈을 주진 않을 거야. {w}우리 둘 중 누구도 성매수나 성매매로 감옥에 가는 건 원치 않으니까."
 
 # game/code/d12/extended/d12s03.rpy:178
 translate korean d12s03_777de8d3:
 
     # mc "Then what are we discussing?"
-    mc "그러면 지금 무슨 이야길 하는 거에요?"
+    mc "그러면 지금 무슨 이야길 하는 거예요?"
 
 # game/code/d12/extended/d12s03.rpy:181
 translate korean d12s03_336af094:
 
     # jdg "I believe I mentioned that I have a few loyal friends who don't ask questions.{w}.. What would you say to..."
-    jdg "나한텐 묻지도 따지지도 않는 충직한 친구들이 있다고 말한 걸로 기억하는데.{w}.. 마지막으로 하고 싶은 말이라도..."
+    jdg "나한텐 묻지도 따지지도 않는 충직한 친구들이 있다고 말한 걸로 기억하는데.{w}.. 이런 건 어떨까..."
 
 # game/code/d12/extended/d12s03.rpy:184
 translate korean d12s03_a4a7a98d:
@@ -290,7 +290,7 @@ translate korean d12s03_85cc49f1:
 translate korean d12s03_d7f9a2d1:
 
     # mct "Damn, she's right. {w}Even just access to someone like her could be very useful."
-    mct "젠장, 맞아. {w}판사 같은 사람을 볼 수 있는 것만으로도 엄청 도움이 되지."
+    mct "젠장, 맞아. {w}이런 사람한테 줄이 닿는 것만으로도 엄청난 도움이 되지."
 
 # game/code/d12/extended/d12s03.rpy:193
 translate korean d12s03_c31036b4:
@@ -302,7 +302,7 @@ translate korean d12s03_c31036b4:
 translate korean d12s03_98ae8680:
 
     # jdg "I'll give you my home address and a key. I would expect to see you at least once a month."
-    jdg "내 집 주소랑 열쇠를 주지. 적어도 한 달에 한 번을 보길 바라."
+    jdg "내 집 주소랑 열쇠를 주지. 적어도 한 달에 한 번은 널 보길 바라."
 
 # game/code/d12/extended/d12s03.rpy:198
 translate korean d12s03_0fe2f506:
@@ -344,7 +344,7 @@ translate korean d12s03_54dca20f:
 translate korean d12s03_3cc4d8a4:
 
     # jdg "You were wearing a mask. I can't be 100%% certain that you are the same person."
-    jdg "넌 발라클라바를 뒤집어 쓰고 있었지. 네가 같은 사람인지 100%% 확신하진 못하겠는데."
+    jdg "넌 복면을 뒤집어 쓰고 있었지. 네가 같은 사람인지 100%% 확신하진 못하겠는데."
 
 # game/code/d12/extended/d12s03.rpy:217
 translate korean d12s03_0a2b5735:
@@ -392,7 +392,7 @@ translate korean d12s03_255648ac:
 translate korean d12s03_c7f9bfe6:
 
     # mct "If I don't agree, I am certain that I can just walk away without any consequences... as long as I keep my mouth shut."
-    mct "안 한다고 해도, 무슨 후과 없이 그냥 이 자릴 뜰 순 있을 거야... 내가 입을 다물고 있기만 한다면."
+    mct "안 한다고 해도, 아무 탈 없이 그냥 이 자릴 뜰 순 있을 거야... 내가 입을 다물고 있기만 한다면."
 
 # game/code/d12/extended/d12s03.rpy:242
 translate korean d12s03_dbdc44a8:
@@ -416,13 +416,13 @@ translate korean d12s03_379983d6:
 translate korean d12s03_fca52711:
 
     # mc "No."
-    mc "안 돼요."
+    mc "싫습니다."
 
 # game/code/d12/extended/d12s03.rpy:262
 translate korean d12s03_3a937825:
 
     # jdg "No?"
-    jdg "안 돼?"
+    jdg "싫다고?"
 
 # game/code/d12/extended/d12s03.rpy:265
 translate korean d12s03_984a1032:
@@ -452,7 +452,7 @@ translate korean d12s03_1c7e002b:
 translate korean d12s03_5fce7108:
 
     # mc "Don't bother. {w}You would have more to lose than I would."
-    mc "말리진 않을게요. {w}저보다 판사님이 잃으실 게 더 많을 테니까요."
+    mc "그만 두시죠. {w}저보다 판사님이 잃으실 게 더 많을 텐데요."
 
 # game/code/d12/extended/d12s03.rpy:280
 translate korean d12s03_137b9921:
@@ -476,7 +476,7 @@ translate korean d12s03_bb0eeaf4:
 translate korean d12s03_aa1a2354:
 
     # jdg "Likewise. {w}It was fun while it lasted."
-    jdg "나도 그래. {w}지난 번엔 재미있었다."
+    jdg "나도 그래. {w}지난번엔 재미있었다."
 
 # game/code/d12/extended/d12s03.rpy:294
 translate korean d12s03_4a5cd6eb:
@@ -512,7 +512,7 @@ translate korean d12s03_240dd7bf:
 translate korean d12s03_b7ea46f3:
 
     # mc "Like I said - I would never mention this to anyone. {w}Ever."
-    mc "아까 말씀 드린 것처럼 이 일에 관해 누구한테도 절대 말하지 않을게요. {w}평생요."
+    mc "아까 말씀드린 것처럼 이 일에 관해 누구한테도 절대 말하지 않을게요. {w}평생요."
 
 # game/code/d12/extended/d12s03.rpy:314
 translate korean d12s03_b29ce9af:
@@ -530,7 +530,7 @@ translate korean d12s03_fake_rape_b6b63117:
 translate korean d12s03_fake_rape_56466df7:
 
     # jdg "This courtroom is sealed and soundproofed."
-    jdg "이 법정은 숨겨진 출입구도 없고 방음 처리가 되어 있지."
+    jdg "이 법정은 완전히 밀폐돼 있고 방음도 되어 있지."
 
 # game/code/d12/extended/d12s03.rpy:332
 translate korean d12s03_fake_rape_371d0a91:
@@ -560,7 +560,7 @@ translate korean d12s03_fake_rape_6eb5c71f:
 translate korean d12s03_fake_rape_f8d6864c:
 
     # jdg "The faraday cage is being installed next month."
-    jdg "다음 달에 페러데이 상자를 설치할 거야."
+    jdg "다음 달에 패러데이 상자를 설치할 거야."
 
 # game/code/d12/extended/d12s03.rpy:347
 translate korean d12s03_fake_rape_cb70afb1:
@@ -584,7 +584,7 @@ translate korean d12s03_fake_rape_a2e862a6:
 translate korean d12s03_fake_rape_a67ec575:
 
     # jdg "Exactly."
-    jdg "정확해."
+    jdg "바로 그거야."
 
 # game/code/d12/extended/d12s03.rpy:359
 translate korean d12s03_fake_rape_71905b67:
@@ -602,7 +602,7 @@ translate korean d12s03_fake_rape_6595c8d8:
 translate korean d12s03_fake_rape_cf9942f9:
 
     # mc "How will I know your limits?"
-    mc "그러면 어떻게 제가 멈춰요?"
+    mc "그럼 판사님 한계를 제가 어떻게 알죠?"
 
 # game/code/d12/extended/d12s03.rpy:370
 translate korean d12s03_fake_rape_8d148f56:
@@ -698,13 +698,13 @@ translate korean d12s03_fake_rape_f30c76e8:
 translate korean d12s03_fake_rape_7dda404c:
 
     # jdg "Cutting, broken bones, whatever gets you off."
-    jdg "베거나, 부러트리거나, 뭐든."
+    jdg "칼로 긋든 뼈를 부러뜨리든, 네가 꼴리는 거면 뭐든."
 
 # game/code/d12/extended/d12s03.rpy:418
 translate korean d12s03_fake_rape_cdf86b67:
 
     # mc "I don't think it will get that far."
-    mc "제가 그렇게까진 하지 않을 것 같은데요"
+    mc "제가 그렇게까진 하지 않을 것 같은데요."
 
 # game/code/d12/extended/d12s03.rpy:421
 translate korean d12s03_fake_rape_2ec52036:
@@ -716,7 +716,7 @@ translate korean d12s03_fake_rape_2ec52036:
 translate korean d12s03_fake_rape_fc0da3e0:
 
     # jdg "Samiya has good instincts. I've been waiting 2 years for her to find someone like you."
-    jdg "사미야 걘 감각이 있어. 너 같은 앨 2년 동안 기다렸는 걸."
+    jdg "사미야 걘 감각이 있어. 걔가 너 같은 애를 찾아내길 2년이나 기다렸는걸."
 
 # game/code/d12/extended/d12s03.rpy:428
 translate korean d12s03_fake_rape_fae8cc15:
@@ -758,13 +758,13 @@ translate korean d12s03_fake_rape_c8a0491e:
 translate korean d12s03_fake_rape_c109b73d:
 
     # jdg "Would it help if I insulted you, you pissant flaccid cuntface?"
-    jdg "욕을 하면 도움이 되겠니, 이 하찮고 좆 축 쳐진 씹 대가리야?"
+    jdg "욕을 하면 도움이 되겠니, 이 하찮고 좆 축 처진 씹 대가리야?"
 
 # game/code/d12/extended/d12s03.rpy:449
 translate korean d12s03_fake_rape_bfd4af3c:
 
     # mc "No, that really doesn't help at all."
-    mc "아뇨, 전혀 도움 안 되요."
+    mc "아뇨, 전혀 도움 안 돼요."
 
 # game/code/d12/extended/d12s03.rpy:452
 translate korean d12s03_fake_rape_bc2c601e:
@@ -824,19 +824,19 @@ translate korean d12s03_sex_399e4ca1:
 translate korean d12s03_sex_21530341:
 
     # jdg "No! {w}Anything but that!"
-    jdg "안 돼! {w}그것은 안 돼!"
+    jdg "안 돼! {w}그것만은 안 돼!"
 
 # game/code/d12/extended/d12s03.rpy:543
 translate korean d12s03_sex_4ba7a1e3:
 
     # mc "Don't lie. {w}Your cunt is so loose I can barely tell I've put my dick in something!"
-    mc "거짓말 마. {w}네년 씹은 너무 헐렁해서 재 좆을 박은 느낌도 안 들겠는데!"
+    mc "거짓말 마. {w}네년 씹은 너무 헐렁해서 내 좆을 어디 박았는지 느낌도 안 나는데!"
 
 # game/code/d12/extended/d12s03.rpy:547
 translate korean d12s03_sex_65876492:
 
     # jdg "It's a medical condition!"
-    jdg "이건 의학적 반응이라고!"
+    jdg "이건 질환 때문이라고!"
 
 # game/code/d12/extended/d12s03.rpy:558
 translate korean d12s03_sex_desk_9e19dbdd:
@@ -860,13 +860,13 @@ translate korean d12s03_sex_desk_84e6ea5d:
 translate korean d12s03_sex_desk_6abbc89a:
 
     # jdg "Yes, Sir! {w}But, please - LUBE!"
-    jdg "맞아요! {w}그렇지만, 제발 윤활제!"
+    jdg "네, 주인님! {w}그렇지만, 제발 윤활제요!"
 
 # game/code/d12/extended/d12s03.rpy:587
 translate korean d12s03_sex_desk_bcb95cf0:
 
     # mc "How much do you want it?"
-    mc "얼만큼 간절히 원했지?"
+    mc "얼마나 간절히 원하지?"
 
 # game/code/d12/extended/d12s03.rpy:588
 translate korean d12s03_sex_desk_ad9d0274:
@@ -914,7 +914,7 @@ translate korean d12s03_sex_floor_59d86c08:
 translate korean d12s03_sex_floor_ef9ff2a0:
 
     # mc "You are such a dirty cockslut. {w}I'm going to fuck the whore out of you!"
-    mc "이거 참 추잡한 좆 걸레 나셨군. {w}널 박아 주지!"
+    mc "이거 참 추잡한 좆 걸레 나셨군. {w}네년 안에 있는 걸레 근성을 박아서 빼내 주지!"
 
 # game/code/d12/extended/d12s03.rpy:639
 translate korean d12s03_sex_floor_e63c2153:
@@ -926,19 +926,19 @@ translate korean d12s03_sex_floor_e63c2153:
 translate korean d12s03_sex_floor_02f1e672:
 
     # mc "Time to clean your cunt off my cock, slut!"
-    mc "네년 씹에서 빼낸 좆 청소할 시간이다, 걸레!"
+    mc "이제 내 좆에 묻은 네년 씹물 좀 닦아 낼 시간이다, 걸레!"
 
 # game/code/d12/extended/d12s03.rpy:650
 translate korean d12s03_risingaction_bdf73357:
 
     # mc "Clean it up! {w}Lube it with your mouth!"
-    mc "깨끗히 빨아! {w}네년 입으로 들어가기 쉽게 만들라고!"
+    mc "깨끗이 빨아! {w}네년 입으로 들어가기 쉽게 만들라고!"
 
 # game/code/d12/extended/d12s03.rpy:652
 translate korean d12s03_risingaction_71e540f7:
 
     # mc "Clean it! {w}Suck your fuckhole's taste off my cock!"
-    mc "깨끗히 빨아! {w}네년 구멍 맛 본 좆을 빨라고!"
+    mc "깨끗이 빨아! {w}네년 구멍 맛본 좆을 빨라고!"
 
 # game/code/d12/extended/d12s03.rpy:653
 translate korean d12s03_risingaction_2a75a0aa:
@@ -950,13 +950,13 @@ translate korean d12s03_risingaction_2a75a0aa:
 translate korean d12s03_risingaction_ca3e1591:
 
     # jdg "Please! {w}Are you going to cum already?"
-    jdg "제발! {w}이제 쌀 거지?"
+    jdg "제발! {w}벌써 싸려고?"
 
 # game/code/d12/extended/d12s03.rpy:678
 translate korean d12s03_risingaction_d7222d97:
 
     # mc "You'd like that - wouldn't you?"
-    mc "정말 기대가 되나 보네?"
+    mc "그랬으면 좋겠지, 안 그래?"
 
 # game/code/d12/extended/d12s03.rpy:681
 translate korean d12s03_risingaction_b01efe29:
@@ -968,7 +968,7 @@ translate korean d12s03_risingaction_b01efe29:
 translate korean d12s03_risingaction_3c752607:
 
     # mc "I have other plans for you, fuckmeat!"
-    mc "난 다른 계획이 있거든, 좆 집!"
+    mc "난 다른 계획이 있거든, 좆집!"
 
 # game/code/d12/extended/d12s03.rpy:692
 translate korean d12s03_risingaction_7d5fd7f6:
@@ -1022,7 +1022,7 @@ translate korean d12s03_risingaction_4a79705e:
 translate korean d12s03_cum_mouth_8fd0098f:
 
     # mc "Suck it, Fuckmeat!"
-    mc "빨아, 좆 집!"
+    mc "빨아, 좆집!"
 
 # game/code/d12/extended/d12s03.rpy:800
 translate korean d12s03_cum_mouth_e71a3293:
@@ -1034,7 +1034,7 @@ translate korean d12s03_cum_mouth_e71a3293:
 translate korean d12s03_cum_mouth_221e649f:
 
     # mc "If I could shit or fart in your face right now I would!"
-    mc "네년 얼굴에 똥을 사거나 방귀를 끼면 참 볼만 했겠는데!"
+    mc "할 수만 있으면 지금 당장 네년 얼굴에 똥을 싸거나 방귀를 뀌어 주고 싶은데!"
 
 # game/code/d12/extended/d12s03.rpy:812
 translate korean d12s03_cum_mouth_a0c67ad6:
@@ -1064,7 +1064,7 @@ translate korean d12s03_end_69ede8cd:
 translate korean d12s03_end_33784a28:
 
     # jdg "You're telling me."
-    jdg "네가 하라고 한 거잖니."
+    jdg "내 말이."
 
 # game/code/d12/extended/d12s03.rpy:857
 translate korean d12s03_end_ff7ee68b:
@@ -1094,19 +1094,19 @@ translate korean d12s03_end_b2f83b8c:
 translate korean d12s03_end_03d80ec7:
 
     # jdg "What do you think?"
-    jdg "무슨 걱정이라도 있니?"
+    jdg "어떻게 될 것 같은데?"
 
 # game/code/d12/extended/d12s03.rpy:880
 translate korean d12s03_end_52b10334:
 
     # mc "I still think that the cops are going to burst in here at any moment and fit me up for an orange jumpsuit."
-    mc "아직도 언제라도 경찰이 쳐들어와서 저한테 쇠고랑을 채울 것 같다는 생각이 들어서요."
+    mc "언제라도 경찰이 쳐들어와서 저한테 쇠고랑을 채울 것 같다는 걱정이 지금도 여전해서요."
 
 # game/code/d12/extended/d12s03.rpy:886
 translate korean d12s03_end_ee7512df:
 
     # jdg "Ha! {w}That's something we'll have to..."
-    jdg "하! {w}그것도 해 봐야겠는데..."
+    jdg "하! {w}그건 앞으로 우리가 차차..."
 
 # game/code/d12/extended/d12s03.rpy:889
 translate korean d12s03_end_05500ff6:
@@ -1118,7 +1118,7 @@ translate korean d12s03_end_05500ff6:
 translate korean d12s03_end_2151802a:
 
     # jdg "Sorry. That was just such an excellent fuck.{w} I'm ready to fall asleep right here."
-    jdg "미안. 너무 휼륭하게 떡을 쳐서 그래.{w} 여기서 바로 자고 싶은 걸."
+    jdg "미안. 너무 휼륭하게 떡을 쳐서 그래.{w} 여기서 바로 자고 싶은걸."
 
 # game/code/d12/extended/d12s03.rpy:898
 translate korean d12s03_end_f0bb5df5:
@@ -1142,13 +1142,13 @@ translate korean d12s03_end_5073aa76:
 translate korean d12s03_end_e16b9e90:
 
     # jdg "I did say that I have loyal friends who don't ask questions."
-    jdg "나한텐 묻지고 따지지도 않는 충직한 친구들이 있다고 했지."
+    jdg "나한텐 묻지도 따지지도 않는 충직한 친구들이 있다고 했지."
 
 # game/code/d12/extended/d12s03.rpy:919
 translate korean d12s03_end_7aa1e37b:
 
     # mct "This is completely fucked up."
-    mct "이거 좆된 것 같은데."
+    mct "이거 완전히 막장인데."
 
 # game/code/d12/extended/d12s03.rpy:925
 translate korean d12s03_end_57dd896e:
@@ -1160,25 +1160,25 @@ translate korean d12s03_end_57dd896e:
 translate korean d12s03_end_d1e0caed:
 
     # jdg "I plan to keep you around for a long, long time."
-    jdg "내 계획은 널 오래오래 써 먹는 거야."
+    jdg "내 계획은 널 오래오래 써먹는 거야."
 
 # game/code/d12/extended/d12s03.rpy:933
 translate korean d12s03_end_6b57d9da:
 
     # mc "And when it is time to move on with my life?"
-    mc "그러면 언제가 되면 제 인생을 살아갈 수 있는 건가요?"
+    mc "그럼 제 인생을 살아야 할 때가 되면요?"
 
 # game/code/d12/extended/d12s03.rpy:939
 translate korean d12s03_end_b29a4a55:
 
     # jdg "Check the podium. There's a document for you there."
-    jdg "저기 단 확인해 봐. 거기에 널 위한 서류를 준비해 놨으니까."
+    jdg "저기 연단 확인해 봐. 거기에 널 위한 서류를 준비해 놨으니까."
 
 # game/code/d12/extended/d12s03.rpy:943
 translate korean d12s03_end_7d3d8ebc:
 
     # mc "Huh? What is this about?"
-    mc "어? 이거 무슨 서륜가요?"
+    mc "어? 이거 무슨 서류죠?"
 
 # game/code/d12/extended/d12s03.rpy:946
 translate korean d12s03_end_c9748f2e:
@@ -1190,13 +1190,13 @@ translate korean d12s03_end_c9748f2e:
 translate korean d12s03_end_e49a5de8:
 
     # mc "Is this what I think it is?"
-    mc "이거 제가 생각하는 그거에요?"
+    mc "이거 제가 생각하는 그거예요?"
 
 # game/code/d12/extended/d12s03.rpy:952
 translate korean d12s03_end_7ebdad4a:
 
     # jdg "A legal document absolving you of any guilt for our sexual adventures for the next year."
-    jdg "내년까지 우리 성적 여정에 관해서 너한테 어떠한 법적 책임도 묻지 않겠다는 법률 문서."
+    jdg "앞으로 일 년간 우리가 벌일 성적 모험에 대해 너한테 어떤 법적 책임도 묻지 않겠다는 문서."
 
 # game/code/d12/extended/d12s03.rpy:955
 translate korean d12s03_end_de0b7579:
@@ -1214,7 +1214,7 @@ translate korean d12s03_end_d5a34e18:
 translate korean d12s03_end_b57eb0b1:
 
     # mc "You signed this and even got it notarized?"
-    mc "서명도 하시고 거기다 공증까지 받으신 거에요?"
+    mc "서명도 하시고 거기다 공증까지 받으신 거예요?"
 
 # game/code/d12/extended/d12s03.rpy:964
 translate korean d12s03_end_4299eedd:
@@ -1238,7 +1238,7 @@ translate korean d12s03_end_2aea53c1:
 translate korean d12s03_end_95e0f7cd:
 
     # mc "Now I feel bad about tearing up your clothes."
-    mc "아까 옷 찢어져 죄송해요."
+    mc "아까 옷 찢어서 죄송해요."
 
 # game/code/d12/extended/d12s03.rpy:976
 translate korean d12s03_end_e5c1cd78:
@@ -1250,7 +1250,7 @@ translate korean d12s03_end_e5c1cd78:
 translate korean d12s03_end_84692943:
 
     # mc "I guess that's not anytime soon?"
-    mc "바로 퇴근하신 생각은 없나 보네요?"
+    mc "바로 퇴근하실 생각은 없나 보네요?"
 
 # game/code/d12/extended/d12s03.rpy:982
 translate korean d12s03_end_9908d33c:
@@ -1292,7 +1292,7 @@ translate korean d12s03_end_e5d3c12d:
 translate korean d12s03_end_d2e28ed3:
 
     # mct "Is this what my life has become?"
-    mct "내 인생이 어떻게 이렇게 되는 거야?"
+    mct "내 인생이 어쩌다 이렇게 된 거지?"
 
 # game/code/d12/extended/d12s03.rpy:1004
 translate korean d12s03_end_b68d5e9a:
@@ -1316,7 +1316,7 @@ translate korean strings:
 
     # game/code/d12/extended/d12s03.rpy:454
     old "Throw her onto the floor"
-    new "바닥으로 내동댕이를 친다"
+    new "바닥에 내동댕이친다"
 
     # game/code/d12/extended/d12s03.rpy:747
     old "Cum in her Ass"
