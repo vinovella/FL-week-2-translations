@@ -26,13 +26,13 @@ translate korean d14s14_9e42ddcd:
 translate korean d14s14_c2947e97:
 
     # dd "Representing the Male Gender - you know him, you love him, you want his hard manmeat pounding away at your uterus...{w} [mcname] the Fornicator!"
-    dd "남성 선수를 소개하겠습니다. 여러분 모두 아시고, 사랑하시는 사람입니다. 여러분 자궁에 이 사람의 단단한 육봉을 넣고 싶어하는 사람...{w} 사통자 [mcname]!"
+    dd "남성 선수를 소개하겠습니다. 여러분 모두 아시고, 사랑하시는 사람이죠. 그 단단한 육봉이 자궁을 두들겨 주길 여러분이 바라 마지않는 바로 그 남자...{w} 호색한 [mcname]!"
 
 # game/code/d14p2/d14s14.rpy:67
 translate korean d14s14_14bc14c7:
 
     # dd "Representing the Female Gender - that salacious succubus, that saccharine slitch, that scintillating seductress...{w} Slammin' Samiya!"
-    dd "여성 선수를 소개하겠습니다. 호색한 서큐버스, 아양 떠는 걸레년, 요사스런 유혹자...{w} 떡방아 사미야!"
+    dd "여성 선수를 소개하겠습니다. 음탕한 서큐버스, 아양 떠는 걸레년, 요사스러운 유혹자...{w} 떡방아 사미야!"
 
 # game/code/d14p2/d14s14.rpy:70
 translate korean d14s14_85c2b36a:
@@ -50,13 +50,13 @@ translate korean d14s14_f6a697be:
 translate korean d14s14_d1ac060c:
 
     # dd "In a moment I will go around to collect your wagers on who will win."
-    dd "돌아다니며 판돈을 모을 때로군요."
+    dd "잠시 후 제가 돌아다니며 누가 이길지 판돈을 걷겠습니다."
 
 # game/code/d14p2/d14s14.rpy:77
 translate korean d14s14_b4c7faea:
 
     # arj "I bet $20 on [mcname] to win!"
-    arj "[mcname] 영이 이긴다는데 20달러 걸게!"
+    arj "[mcname] 영이 이긴다는 데 20달러 걸게!"
 
 # game/code/d14p2/d14s14.rpy:80
 translate korean d14s14_f978e717:
@@ -68,13 +68,13 @@ translate korean d14s14_f978e717:
 translate korean d14s14_b67be5c4:
 
     # dd "Do you know why? Let me tell you!"
-    dd "무슨 이유 때문일까요? 그 이유를 말씀 드리죠!"
+    dd "무슨 이유 때문일까요? 그 이유를 말씀드리죠!"
 
 # game/code/d14p2/d14s14.rpy:84
 translate korean d14s14_5a4fc87c:
 
     # dd "The biggest winner - the person who wagers the most on the correct outcome - gets a special prize."
-    dd "승자를 맞추고 가장 많은 돈을 건 사람에게 특별상이 주어지기 때문입니다."
+    dd "승자를 맞히고 가장 많은 돈을 건 사람에게 특별상이 주어지기 때문입니다."
 
 # game/code/d14p2/d14s14.rpy:87
 translate korean d14s14_2c2431f4:
@@ -122,7 +122,7 @@ translate korean d14s14_fece8e64:
 translate korean d14s14_4815b826:
 
     # mct "Maybe it is just pure ego, but I am certain that I am stronger and could overpower her."
-    mct "억견일 수도 있겠지만, 내가 힘은 사미야보다 더 세겠지. 힘으로 누를 수 있을 거야."
+    mct "그냥 내 자만일 수도 있지만, 힘은 분명 내가 더 세. 힘으로 누를 수 있을 거야."
 
 # game/code/d14p2/d14s14.rpy:106
 translate korean d14s14_e3c98049:
@@ -134,13 +134,13 @@ translate korean d14s14_e3c98049:
 translate korean d14s14_b7778059:
 
     # mct "She's a sex worker - so it is almost certain she'll rely on her sex skills to beat me."
-    mct "앤 성 노동자잖아. 무슨 밤 기술 같은 걸로 날 박살낼 수 있도 있어."
+    mct "얜 성 노동자잖아. 거의 틀림없이 밤 기술로 날 이기려 들 거야."
 
 # game/code/d14p2/d14s14.rpy:109
 translate korean d14s14_48f4f370:
 
     # mct "How many people pay to make a prostitute climax? She's probably used to faking it."
-    mct "매춘부한테 절정해 달라고 돈을 낸 사람이 얼마나 많을까? 절정하는 척에는 익숙할 텐데."
+    mct "매춘부를 가게 해 주려고 돈 내는 놈이 몇이나 되겠어? 가는 척하는 데는 익숙할 거야."
 
 # game/code/d14p2/d14s14.rpy:110
 translate korean d14s14_72c98ca3:
@@ -152,7 +152,7 @@ translate korean d14s14_72c98ca3:
 translate korean d14s14_492e316f:
 
     # mct "Although, she might not have an explosive orgasm. {w}She might be able to cum and hide it from the ref."
-    mct "대놓고 절정을 하진 않을 거야. {w}싸도 심판한테 숨기면 그만이고."
+    mct "그래도 요란하게 가진 않을지도 몰라. {w}가고도 심판한테 숨길 수 있을 테니까."
 
 # game/code/d14p2/d14s14.rpy:114
 translate korean d14s14_3c993ac8:
@@ -200,7 +200,7 @@ translate korean d14s14_263f47e2:
 translate korean d14s14_1746b03b:
 
     # mc "Oh yeah? Well...{w} I'm going to make YOU pay!"
-    mc "아 그래? 흠...{w} 나한테 돈을 내게 만들어 주지!"
+    mc "아 그래? 흠...{w} 이번엔 네가 값을 치르게 해 주지!"
 
 # game/code/d14p2/d14s14.rpy:133
 translate korean d14s14_e6c545d2:
@@ -218,13 +218,13 @@ translate korean d14s14_7b3cf2c2:
 translate korean d14s14_233b1a2e:
 
     # sb "My strap-on is going to make your prostate EXPLODE!!!"
-    sb "내 스트랩-온으로 전립선이 터지게 만들어 주마!!!"
+    sb "내 스트랩온으로 전립선이 터지게 만들어 주마!!!"
 
 # game/code/d14p2/d14s14.rpy:142
 translate korean d14s14_8bbf65da:
 
     # mc "Huh? What strap-on? What are you talking about?"
-    mc "엉? 무슨 스트랩-온? 무슨 말을 하는 거야?"
+    mc "엉? 무슨 스트랩온? 무슨 말을 하는 거야?"
 
 # game/code/d14p2/d14s14.rpy:145
 translate korean d14s14_58a47215:
@@ -302,7 +302,7 @@ translate korean d14s14_c17fec6f:
 translate korean d14s14_cb71de0c:
 
     # mct "Slippery slut!"
-    mct "잘 빠져 나가잖아, 이 창녀가!"
+    mct "잘도 빠져나가네, 이 걸레가!"
 
 # game/code/d14p2/d14s14.rpy:216
 translate korean d14s14_47ffbb24:
@@ -314,13 +314,13 @@ translate korean d14s14_47ffbb24:
 translate korean d14s14_4400c468:
 
     # sb "You got lucky. I'm going to make you pay for that!"
-    sb "재수 좋은 줄 알아. 대가를 치루게 해 주지!"
+    sb "재수 좋은 줄 알아. 대가를 치르게 해 주지!"
 
 # game/code/d14p2/d14s14.rpy:222
 translate korean d14s14_2b546594:
 
     # mc "Yeah? Maybe I shouldn't wait to win before I fuck you."
-    mc "그래? 이런 식이면 금방 이겨서 널 따먹겠는데."
+    mc "그래? 그럼 이길 때까지 기다릴 것 없이 지금 따먹어 버릴까?"
 
 # game/code/d14p2/d14s14.rpy:225
 translate korean d14s14_70c12b9c:
@@ -338,7 +338,7 @@ translate korean d14s14_f838744d:
 translate korean d14s14_8db84dfe:
 
     # mct "Excellent. I've got a plan."
-    mct "훌륭해. 이제 계획이 생겼군."
+    mct "최고네. 이제 계획이 생겼군."
 
 # game/code/d14p2/d14s14.rpy:240
 translate korean d14s14_7ca22678:
@@ -374,7 +374,7 @@ translate korean d14s14_winner_9437fd55:
 translate korean d14s14_winner_44860ab8:
 
     # dd "Samiya won't last long like this!"
-    dd "이런 식이라면 사미야 선수는 오래 버티지 못하겠군요!"
+    dd "이런 식이라면 사미야 선수는 오래 버티지 못 하겠군요!"
 
 # game/code/d14p2/d14s14.rpy:276
 translate korean d14s14_winner_4f4dc8b6:
@@ -446,7 +446,7 @@ translate korean d14s14_winner_e8476728:
 translate korean d14s14_winner_784ee8c7:
 
     # mc "Go right ahead."
-    mc "바로 할 건데."
+    mc "얼마든지 발라."
 
 # game/code/d14p2/d14s14.rpy:310
 translate korean d14s14_winner_544c2575:
@@ -470,7 +470,7 @@ translate korean d14s14_winner_ba9c2c5c:
 translate korean d14s14_winner_bf63f7f9:
 
     # mc "Get it nice and wet for your dirtbox!"
-    mc "깨끗하게 청소하는 게 좋을 거야. 그리고 잘 적셔 두라고 네 더러운 상자에 들어갈 거니까!"
+    mc "네 더러운 구멍에 들어갈 거니까 잘 적셔 둬!"
 
 # game/code/d14p2/d14s14.rpy:337
 translate korean d14s14_winner_6faf59c6:
@@ -488,7 +488,7 @@ translate korean d14s14_winner_1f1e5f98:
 translate korean d14s14_winner_69226a9a:
 
     # sb "Fucking hell..."
-    sb "씨발 망할..."
+    sb "아, 씨..."
 
 # game/code/d14p2/d14s14.rpy:345
 translate korean d14s14_winner_e3d2b735:
@@ -500,7 +500,7 @@ translate korean d14s14_winner_e3d2b735:
 translate korean d14s14_winner_9280ac57:
 
     # mc "That's enough bitching from you!"
-    mc "불평은 그만 하시지!"
+    mc "불평은 그만하시지!"
 
 # game/code/d14p2/d14s14.rpy:352
 translate korean d14s14_winner_3cbc4100:
@@ -530,13 +530,13 @@ translate korean d14s14_winner_73109aee:
 translate korean d14s14_winner_f5438426:
 
     # sb "Fuckkkk youuuuu botthhhhh."
-    sb "조오오오오오옷 까아아아아 두우우우울 다아아아."
+    sb "두우우울 다아아 엿이나 머어어거어어."
 
 # game/code/d14p2/d14s14.rpy:389
 translate korean d14s14_winner_4ce66bdf:
 
     # mc "Fuck you? {w}Okay, I think I will!"
-    mc "좆 까라고? {w}좋아, 그렇게 해 주지!"
+    mc "엿 먹으라고? {w}좋아, 대신 내 걸 실컷 먹여 주지!"
 
 # game/code/d14p2/d14s14.rpy:397
 translate korean d14s14_winner_8719bb81:
@@ -584,7 +584,7 @@ translate korean d14s14_winner_ebd1837f:
 translate korean d14s14_winner_efcb8d1f:
 
     # dd "Holy gawddammm...{w} I didn't think a single guy could cum so much."
-    dd "세상에 맙소사아 망할...{w} 한 사람이 이렇게 많이 쌀 수 있는 줄은 몰랐군요."
+    dd "세상에 맙소사아...{w} 한 사람이 이렇게 많이 쌀 수 있는 줄은 몰랐군요."
 
 # game/code/d14p2/d14s14.rpy:443
 translate korean d14s14_winner_3643d23f:
@@ -620,7 +620,7 @@ translate korean d14s14_looser_0cfafa58:
 translate korean d14s14_looser_15f105ca:
 
     # dd "It looks like they're both trying to go down on each other!!!"
-    dd "두 선수 모두 서로를 싸게 만들 생각인가 보군요!!!"
+    dd "이번엔 두 선수가 서로를 입으로 공략하려는 모양입니다!!!"
 
 # game/code/d14p2/d14s14.rpy:490
 translate korean d14s14_looser_b97f0b1a:
@@ -662,7 +662,7 @@ translate korean d14s14_looser_940c1797:
 translate korean d14s14_looser_7e201591:
 
     # dd "This is going to be one for the judges!!!"
-    dd "심판이 확인할 결정해야 할 순간이군요!!!"
+    dd "심판이 결정해야 할 순간이군요!!!"
 
 # game/code/d14p2/d14s14.rpy:517
 translate korean d14s14_looser_0c0d0934:
@@ -752,13 +752,13 @@ translate korean d14s14_looser_faced97e:
 translate korean d14s14_looser_ff061baf:
 
     # sb "You should have thought of that when sucking my strap-on!"
-    sb "내 스트랩-온을 빨 때 제대로 침을 발라 두셨어야지!"
+    sb "내 스트랩온을 빨 때 제대로 침을 발라 두셨어야지!"
 
 # game/code/d14p2/d14s14.rpy:590
 translate korean d14s14_looser_d2eddbde:
 
     # mct "Actually..."
-    mct "정말..."
+    mct "사실은..."
 
 # game/code/d14p2/d14s14.rpy:610
 translate korean d14s14_looser_975ed90f:
@@ -854,13 +854,13 @@ translate korean d14s14_looser_1b1ff6ab:
 translate korean d14s14_looser_d1c29f72:
 
     # sb "Come along, when you can stand again. I'll show you how to soothe your sore ass."
-    sb "따라 와, 다시 설 수 있을 때. 아픈 엉덩이 어떻게 달래는지 알려 줄 테니까."
+    sb "따라와, 다시 설 수 있을 때. 아픈 엉덩이 어떻게 달래는지 알려 줄 테니까."
 
 # game/code/d14p2/d14s14.rpy:683
 translate korean d14s14_looser_46ddb95a:
 
     # mc "I'm afraid."
-    mc "두렵구만."
+    mc "두려워지는데."
 
 # game/code/d14p2/d14s14.rpy:698
 translate korean d14s14_end_4935aa9d:
