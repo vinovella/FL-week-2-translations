@@ -8,13 +8,13 @@ translate korean d10p2s08_42ace476:
 translate korean d10p2s08_b991534f:
 
     # mct "Either things are different for women, or she expects me to have a 24/7 erection."
-    mct "벗든 말든 여자랑은 다르다고, 일주일 내내 하루 종일 세울 수 있는 게 아니란 말야."
+    mct "벗든 말든 여자랑은 사정이 다르다고, 일주일 내내 하루 종일 세울 수 있는 게 아니란 말야."
 
 # game/code/d10p2/d10p2s08.rpy:32
 translate korean d10p2s08_b4551764:
 
     # mct "Maybe things will be easier{w} - or get harder -{w} when she gets here."
-    mct "말랑해 질 수도 있겠지.{w} 아니면 더 단단해지거나. {w} 일단 준비가 끝나면 말이야."
+    mct "앨리슨이 오면{w}, 좀 쉬워지겠지.{w} 아니, 좀 {i}단단해지려나{/i}."
 
 # game/code/d10p2/d10p2s08.rpy:38
 translate korean d10p2s08_3808941a:
@@ -26,13 +26,13 @@ translate korean d10p2s08_3808941a:
 translate korean d10p2s08_5bcf96b6:
 
     # lc "Hey sexy."
-    lc "안녕 섹시 남."
+    lc "안녕, 섹시한 자기."
 
 # game/code/d10p2/d10p2s08.rpy:45
 translate korean d10p2s08_a84ac6dd:
 
     # mc "Hey gorgeous, what's up?"
-    mc "안녕 미인 분, 무슨 일이라도 있어?"
+    mc "안녕, 예쁜이, 무슨 일이라도 있어?"
 
 # game/code/d10p2/d10p2s08.rpy:49
 translate korean d10p2s08_ce641ccb:
@@ -56,13 +56,13 @@ translate korean d10p2s08_94efb0d0:
 translate korean d10p2s08_91eed4a3:
 
     # mct "Well, one that I know of."
-    mct "흠, 이건 아는 이야기."
+    mct "뭐, 본 행사가 남아 있긴 하지."
 
 # game/code/d10p2/d10p2s08.rpy:56
 translate korean d10p2s08_a3f3e918:
 
     # lc "... but I just couldn't wait. I had to hear from you."
-    lc "... 하지만 기다릴 수가 없더라. 그래서 지금 전화한 거야."
+    lc "...그런데 기다릴 수가 없었어. 네 목소리를 들어야겠더라고."
 
 # game/code/d10p2/d10p2s08.rpy:57
 translate korean d10p2s08_fa4c4f3d:
@@ -104,7 +104,7 @@ translate korean d10p2s08_b32e9d86:
 translate korean d10p2s08_8abf30e1:
 
     # mc "I was just going to say that there's still a few hours left."
-    mc "그냥 끝나려면 몇 시간은 더 있어야 할 거라구."
+    mc "그냥 아직 몇 시간 남았다고 말하려던 거야."
 
 # game/code/d10p2/d10p2s08.rpy:74
 translate korean d10p2s08_bbd740a6:
@@ -122,25 +122,25 @@ translate korean d10p2s08_59943ab1:
 translate korean d10p2s08_b34b4690:
 
     # lc "Me too. {w}I'm a little conflicted about them, though."
-    lc "그렇지 규칙. {w} 그런데 좀 심난하네."
+    lc "나도 기억해. {w} 근데 마음이 좀 복잡해."
 
 # game/code/d10p2/d10p2s08.rpy:77
 translate korean d10p2s08_35ab8f09:
 
     # mc "How's that?"
-    mc "어떤데?"
+    mc "왜?"
 
 # game/code/d10p2/d10p2s08.rpy:80
 translate korean d10p2s08_2d2f2bd5:
 
     # lc "The rules - I'm not sure if I'm supposed to be jealous or not."
-    lc "규칙은 알아. 그런데 질투를 해야 할지, 아니면 말아야 할지 모르겠어."
+    lc "규칙 때문에. 내가 질투를 해야 하는 건지 말아야 하는 건지 모르겠어."
 
 # game/code/d10p2/d10p2s08.rpy:81
 translate korean d10p2s08_c1a10b87:
 
     # lc "I mean, according to the rules I shouldn't be jealous, because I said I wouldn't be."
-    lc "그러니까, 규칙은 내가 질투하지 않는 거지. 내가 그렇게 말했구."
+    lc "그러니까, 규칙대로라면 질투하면 안 되지. 안 하겠다고 내가 말했으니까."
 
 # game/code/d10p2/d10p2s08.rpy:82
 translate korean d10p2s08_e2babb55:
@@ -164,13 +164,13 @@ translate korean d10p2s08_0bace671:
 translate korean d10p2s08_6d696924:
 
     # mc "Who cares whether you should be this or should be that?"
-    mc "너한테 질투해야 한다, 하지 말아야 한다, 누가 정할 수 있겠어?"
+    mc "너한테 질투해야 한다고 하거나 하지 말아야 한다고 누가 정해 줄 수 있겠어?"
 
 # game/code/d10p2/d10p2s08.rpy:88
 translate korean d10p2s08_4ac5680d:
 
     # lc "I don't know. You?"
-    lc "모르겠어. 너라면 그렇게 말할 수 있잖아?"
+    lc "모르겠어. 너라면 그렇게 말해 줄 수 있잖아?"
 
 # game/code/d10p2/d10p2s08.rpy:89
 translate korean d10p2s08_50b680f2:
@@ -188,7 +188,7 @@ translate korean d10p2s08_c117bfaa:
 translate korean d10p2s08_6bd4a674:
 
     # mc "So, I care whether you are feeling jealous or not, but I don't care whether you should be or not."
-    mc "그래, 네가 질투심을 느끼는 건지, 아닌 건지는 나한테 중요한 문제야. 하지만, 질투심을 느껴야 하는 건지 아닌 건지는 내가 관여할 수 있는 문제가 아냐."
+    mc "그러니까, 난 네가 실제로 질투를 느끼는지는 신경 쓰지만, 질투를 해야 하는지는 신경 안 써."
 
 # game/code/d10p2/d10p2s08.rpy:94
 translate korean d10p2s08_b50a2be6:
@@ -236,7 +236,7 @@ translate korean d10p2s08_44e2aeeb:
 translate korean d10p2s08_427fad1e:
 
     # mc "First of all, I couldn't think less of you or our relationship - and I don't mean that the way it sounds."
-    mc "가장 먼저, 너도 우리 관계도 가볍게 보지 않을 거야. 절대로."
+    mc "우선, 난 리디아 너도 그리고 우리 관계도 지금보다 더 가볍게 생각하지 않을 거야. 말로 하니 이상하네, 지금 우리 사이가 가볍다는 뜻은 아냐."
 
 # game/code/d10p2/d10p2s08.rpy:106
 translate korean d10p2s08_16cf56e7:
@@ -278,7 +278,7 @@ translate korean d10p2s08_019199a7:
 translate korean d10p2s08_7583e939:
 
     # mct "SHIT! Would I actually leave this Party if she told me she was feeling jealous?"
-    mct "망할! 리디아가 질투심을 느겼다고 하면 정말로 이 파티를 떠나야 하는 건가?"
+    mct "망할! 리디아가 질투를 느꼈다고 하면 정말로 이 파티를 떠나야 하는 건가?"
 
 # game/code/d10p2/d10p2s08.rpy:120
 translate korean d10p2s08_47b69fbd:
@@ -302,7 +302,7 @@ translate korean d10p2s08_9f96cf62:
 translate korean d10p2s08_b663dac0:
 
     # lc "Are you still there?"
-    lc "아직 있는 거야?"
+    lc "여전히 듣고 있지?"
 
 # game/code/d10p2/d10p2s08.rpy:127
 translate korean d10p2s08_bb1e6e19:
@@ -332,7 +332,7 @@ translate korean d10p2s08_9fda5a00:
 translate korean d10p2s08_9f35d0cc:
 
     # lc "On the one hand, I don't want you to feel physically... {w}I mean, I know that guys have needs."
-    lc "그렇긴 하지만, 네가 육체적으로 만족하지 못하게 할 생각은 없... {w}그러니까, 남자들이 욕구가 있다는 건 알아."
+    lc "한편으로는, 네가 육체적으로 만족하지 못하게 할 생각은 없... {w}그러니까, 남자들이 욕구가 있다는 건 알아."
 
 # game/code/d10p2/d10p2s08.rpy:134
 translate korean d10p2s08_634b198d:
@@ -344,7 +344,7 @@ translate korean d10p2s08_634b198d:
 translate korean d10p2s08_b04d2141:
 
     # lc "Let me finish. {w}On that same hand, I really enjoy hearing your stories about your sexual adventures."
-    lc "일단 내 말 마칠게. {w}그래, 네 성적 모험에 관한 이야길 듣는 건 정말 즐거워."
+    lc "일단 내 말 마칠게. {w}그리고 같은 측면에서, 네 성적 모험에 관한 이야길 듣는 건 정말 즐거워."
 
 # game/code/d10p2/d10p2s08.rpy:138
 translate korean d10p2s08_a31340dd:
@@ -362,19 +362,19 @@ translate korean d10p2s08_bace1b36:
 translate korean d10p2s08_016bb478:
 
     # mc "About? {w}You kinda trailed off there."
-    mc "뭔가? {w}갑자기 이야기를 놓친 것 같아."
+    mc "뭔가? {w}말끝을 좀 흐린 거 같은데."
 
 # game/code/d10p2/d10p2s08.rpy:143
 translate korean d10p2s08_05e9ae08:
 
     # lc "Yeah, I did. I'm not sure what to say next."
-    lc "맞아, 다른 이야기로 새버렸네. 뭔진 잘 말을 못하겠어."
+    lc "맞아, 그래 버렸네. 뒤에 뭐라고 말해야 할지 모르겠어서."
 
 # game/code/d10p2/d10p2s08.rpy:144
 translate korean d10p2s08_b7614584:
 
     # lc "Anyway, on the other hand, it really bothers me that you have to seek physical affection elsewhere."
-    lc "아무튼, 흥미진진한 이야긴 차치하고, 네가 다른 곳에서 육체적 애정을 추구해야 한다는 점은 정말 괴로워."
+    lc "아무튼, 다른 한편으로는, 네가 다른 곳에서 육체적 애정을 추구해야 한다는 점은 정말 괴로워."
 
 # game/code/d10p2/d10p2s08.rpy:145
 translate korean d10p2s08_29ce2c28:
@@ -386,7 +386,7 @@ translate korean d10p2s08_29ce2c28:
 translate korean d10p2s08_3e7dbe44:
 
     # lc "I know. I'm not comfortable filling that role, and I've learned from experience that relationships don't last without it."
-    lc "알아. 내가 그런 일을 잘 할 수 없다는 것도, 그리고 그런 일 없이 관계가 지속될 수 없다는 것도 알고 있어."
+    lc "알아. 내가 그런 역할을 하는 게 편하지 않다는 것도, 그리고 그런 일 없이 관계가 지속될 수 없다는 것도 알고 있어."
 
 # game/code/d10p2/d10p2s08.rpy:148
 translate korean d10p2s08_a3df94b9:
@@ -404,13 +404,13 @@ translate korean d10p2s08_12002446:
 translate korean d10p2s08_4c9fb934:
 
     # mc "How could anyone cheat on you?"
-    mc "누가 바람이라도 폈던 거야?"
+    mc "어떻게 너한테 바람을 피울 수가 있어?"
 
 # game/code/d10p2/d10p2s08.rpy:154
 translate korean d10p2s08_3877b344:
 
     # lc "I think I've just been a trophy to be won, and when they realized that I wouldn't put out, then the rest was inevitable."
-    lc "내가 훈장처럼 보였던 거 같아, 막상 따고 나면 보여 주는 거 말곤 다른 쓸모가 없는 훈장 말이야. 걔들은 그 사실을 깨닫곤 다른 곳에서 쓸모를 찾았지."
+    lc "내가 트로피처럼 보였던 거 같아. 내가 잠자리를 안 한다는 걸 알고 나면, 그다음은 뻔했지."
 
 # game/code/d10p2/d10p2s08.rpy:155
 translate korean d10p2s08_23f67d7d:
@@ -422,19 +422,19 @@ translate korean d10p2s08_23f67d7d:
 translate korean d10p2s08_9cb19843:
 
     # mc "I... {w}I don't know what to say, except that you're definitely not that to me."
-    mc "난... {w}난 그런 사람이 되지 않겠다는 말 말고는 무슨 말을 하면 될지 모르겠어."
+    mc "난... {w}난 널 그렇게 취급하지 않겠다는 말 말고는 무슨 말을 하면 될지 모르겠어."
 
 # game/code/d10p2/d10p2s08.rpy:160
 translate korean d10p2s08_5e6ecbc5:
 
     # lc "I know. There's something different about you. You actually... like me?"
-    lc "알아. 너는 걔들이랑 다르다는 거. 넌 정말로... 날 좋아하는 거지?"
+    lc "알아. 너는 그런 애들이랑 다르다는 거. 넌 정말로... 날 좋아하는 거지?"
 
 # game/code/d10p2/d10p2s08.rpy:166
 translate korean d10p2s08_a2b40cf4:
 
     # mc "I do. I really do."
-    mc "맞아. 난 정말 널 좋아해."
+    mc "맞아. 난 정말로 널 좋아해."
 
 # game/code/d10p2/d10p2s08.rpy:167
 translate korean d10p2s08_e1d16706:
@@ -470,7 +470,7 @@ translate korean d10p2s08_b2ef9293:
 translate korean d10p2s08_8e194c8d:
 
     # mct "I guess I need to give her the choice."
-    mct "리디아한테 선택지를 줘야할 것 같은데."
+    mct "리디아한테 선택지를 제시해야 할 것 같은데."
 
 # game/code/d10p2/d10p2s08.rpy:184
 translate korean d10p2s08_e19168d4:
@@ -482,7 +482,7 @@ translate korean d10p2s08_e19168d4:
 translate korean d10p2s08_7ad88094:
 
     # mc "I think you'll be able to figure out which option I would prefer, but whichever way you decide I'll be perfectly happy with as long as you and I are still together."
-    mc "어떤 선택지가 나한테 맞을지는 네가 알 거라고 생각해. 우리가 함께할 수만 있다면 어떤 선택지를 고르든 나는 완전히 행복할 거라는 점만 기억해 줘."
+    mc "내가 어느 쪽을 더 바라는지는 너도 알 거야. 우리가 함께할 수만 있다면 어떤 선택지를 고르든 나는 완전히 행복할 거라는 점만 기억해 줘."
 
 # game/code/d10p2/d10p2s08.rpy:186
 translate korean d10p2s08_3a657ab8:
@@ -494,7 +494,7 @@ translate korean d10p2s08_3a657ab8:
 translate korean d10p2s08_179d6952:
 
     # mct "Damn the consequences, I gotta ask."
-    mct "망할, 물어 보고 선택지를 제시했어야 했는데."
+    mct "결과가 어떻게 되든, 말해야 해."
 
 # game/code/d10p2/d10p2s08.rpy:190
 translate korean d10p2s08_7aee58bb:
@@ -518,13 +518,13 @@ translate korean d10p2s08_153074b4:
 translate korean d10p2s08_b898a49a:
 
     # lc "I'm not sure what I'm trying to say. You really would stay with me either way?"
-    lc "어떻게 말하면 좋을까 모르겠네. 뭘 고르든 정말 나랑 함께할 거야?"
+    lc "내가 무슨 말을 하려는 건지 나도 잘 모르겠어. 내가 뭘 고르든 정말로 나랑 함께할 거야?"
 
 # game/code/d10p2/d10p2s08.rpy:196
 translate korean d10p2s08_706f0f7a:
 
     # mc "May I live a thousand years and never cum again."
-    mc "천년 지나도록 못 싼다고 해도."
+    mc "천 년이 지나도록 다시는 못 싼다고 해도."
 
 # game/code/d10p2/d10p2s08.rpy:199
 translate korean d10p2s08_683d70f4:
@@ -578,7 +578,7 @@ translate korean d10p2s08_b3579288:
 translate korean d10p2s08_3f67f6c8:
 
     # mc "Is it okay if I have?"
-    mc "가져도 괜찮은 거 맞지?"
+    mc "이미 가졌다고 해도 괜찮은 거 맞지?"
 
 # game/code/d10p2/d10p2s08.rpy:216
 translate korean d10p2s08_f04cce78:
@@ -668,19 +668,19 @@ translate korean d10p2s08_f99db784:
 translate korean d10p2s08_264c1b1b:
 
     # lc "Hot and sexy."
-    lc "뜨끈하고 성적이지."
+    lc "뜨겁고 성적이지."
 
 # game/code/d10p2/d10p2s08.rpy:245
 translate korean d10p2s08_e28ded28:
 
     # mc "Okay, but they were always about events that happened before we were together."
-    mc "그랬지. 하지만, 전에 한 이야기는 우리가 함께 하기 전에 있었던 일이었잖아."
+    mc "그랬지. 하지만, 전에 한 이야기는 우리가 사귀기 전에 있었던 일이었잖아."
 
 # game/code/d10p2/d10p2s08.rpy:247
 translate korean d10p2s08_fcf45ba9:
 
     # lc "I promise not to be jealous."
-    lc "질투하지 않을 거라고 약속해."
+    lc "질투 안 하겠다고 약속할게."
 
 # game/code/d10p2/d10p2s08.rpy:248
 translate korean d10p2s08_21104677:
@@ -728,7 +728,7 @@ translate korean d10p2s08_8a81a357:
 translate korean d10p2s08_218cc949:
 
     # mc "Is that too much to ask? {w}Wouldn't that prove that you're not jealous, not angry at me, and want to keep my attention?"
-    mc "너무 과한 부탁은 아니지? {w}그런 셀카라면 네가 질투하지 않는 것도, 나한테 화가 나지 않은 것도, 나한테 애정을 쏟을 거라는 것도 증명할 수 있지 않아?"
+    mc "너무 과한 부탁은 아니지? {w}그런 셀카라면 네가 질투하지 않는 것도, 나한테 화가 나지 않은 것도, 나한테 관심을 쏟을 거라는 것도 증명할 수 있지 않아?"
 
 # game/code/d10p2/d10p2s08.rpy:263
 translate korean d10p2s08_67ca84a7:
@@ -806,7 +806,7 @@ translate korean d10p2s08_aw_part1_e7dfc78e:
 translate korean d10p2s08_aw_part1_334d06af:
 
     # lc "Oh, no. We're friends by proxy, but really just kinda acquaintances."
-    lc "아, 아냐. 서로 친구인 사람이 있는 거니까, 굳이 말하면 지인 같은 거지."
+    lc "아, 친구의 친구 정도니까, 사실상 지인이지."
 
 # game/code/d10p2/d10p2s08.rpy:327
 translate korean d10p2s08_aw_part1_2e811485:
@@ -836,7 +836,7 @@ translate korean d10p2s08_aw_part1_21f92e98:
 translate korean d10p2s08_cl_part1_7aab5a70:
 
     # mct "Well, this is going to push some buttons, but let's see how Lydia reacts."
-    mct "흠, 리디아 역린을 건드리게 될 것 같은데. 일단 반응이나 한 번 보자구."
+    mct "흠, 리디아의 역린을 건드리게 될 것 같은데. 일단 반응이나 한 번 보자고."
 
 # game/code/d10p2/d10p2s08.rpy:341
 translate korean d10p2s08_cl_part1_9bd96228:
@@ -866,7 +866,7 @@ translate korean d10p2s08_cl_part1_896a3304:
 translate korean d10p2s08_cl_part1_a1c662e6:
 
     # mc "So, there was this girl who spent the past week at some religious retreat..."
-    mc "그렇다면야. 지난주 묵상회인가에서 갔던 애가 있잖아..."
+    mc "그러니까, 지난주 내내 무슨 묵상회에 가 있었던 애가 있잖아..."
 
 # game/code/d10p2/d10p2s08.rpy:352
 translate korean d10p2s08_cl_part1_8c53442e:
@@ -908,7 +908,7 @@ translate korean d10p2s08_cl_part1_b2aba0e3:
 translate korean d10p2s08_cl_part1_a68e7dff:
 
     # lc "I don't know, like you had sex outdoors, or went to the back door... not that you slept with someone I know."
-    lc "모르겠다. 그냥 밖에서 섹스를 했다거나 뒷문을 이용했다거나... 그런 이야길 기대했지, 내가 아는 사람이랑 잤다는 이야기는 생각도 못했어."
+    lc "모르겠다. 그냥 밖에서 섹스를 했다거나 뒷문을 이용했다거나... 그런 이야길 기대했지, 내가 아는 사람이랑 잤다는 이야기는 생각도 못 했어."
 
 # game/code/d10p2/d10p2s08.rpy:365
 translate korean d10p2s08_cl_part1_c14c584c:
@@ -968,7 +968,7 @@ translate korean d10p2s08_mh_part1_98bcc197:
 translate korean d10p2s08_mh_part1_bc890ad2:
 
     # lc "I don't know. There was just something off about her."
-    lc "말로 잘 못하겠네. 뭔가 있었던 거 같아."
+    lc "말로 잘 못하겠네. 그냥 뭔가 있었던 거 같아."
 
 # game/code/d10p2/d10p2s08.rpy:388
 translate korean d10p2s08_mh_part1_b2aba0e3:
@@ -980,13 +980,13 @@ translate korean d10p2s08_mh_part1_b2aba0e3:
 translate korean d10p2s08_mh_part1_84a7ce3a:
 
     # lc "I don't know. She was the oldest person there, but also the hottest girl in the crowd."
-    lc "모르겠어. 파티에 왔던 사람 중에선 가장 나이가 많았지만, 가장 핫 한 사람이었잖아."
+    lc "모르겠어. 파티에 왔던 사람 중에선 가장 나이가 많았지만, 가장 핫한 사람이었잖아."
 
 # game/code/d10p2/d10p2s08.rpy:391
 translate korean d10p2s08_mh_part1_8b4bf406:
 
     # mc "Well, maybe second hottest. I mean, you were there last week."
-    mc "음, 두 번째로 핫 했지. 내 말은, 지난주엔 네가 있었잖아."
+    mc "음, 두 번째로 핫했지. 내 말은, 지난주엔 네가 있었잖아."
 
 # game/code/d10p2/d10p2s08.rpy:394
 translate korean d10p2s08_mh_part1_56c3e88b:
@@ -998,7 +998,7 @@ translate korean d10p2s08_mh_part1_56c3e88b:
 translate korean d10p2s08_mh_part1_c2579430:
 
     # lc "I can't quite put my finger on what or why."
-    lc "뭔지는 콕 찝어서 말은 못하겠는데."
+    lc "뭔지, 왜 그렇게 느껴졌는지 콕 집어서 말 못 하겠지만."
 
 # game/code/d10p2/d10p2s08.rpy:396
 translate korean d10p2s08_mh_part1_bd5f0d8c:
@@ -1016,7 +1016,7 @@ translate korean d10p2s08_mh_part1_cf0ff015:
 translate korean d10p2s08_tm_part1_5a6f512e:
 
     # mc "So, like last week Mr.D1cky did his \"Magic and Mysticism\" thing."
-    mc "그래, 지난주처럼 미스터 ㄷ1키가 \"마술과 신비\" 같은 걸 했었어."
+    mc "그래, 지난주처럼 미스터 ㄷ1키가 \"마법과 비술\" 같은 걸 했었어."
 
 # game/code/d10p2/d10p2s08.rpy:408
 translate korean d10p2s08_tm_part1_ec817ce3:
@@ -1064,7 +1064,7 @@ translate korean d10p2s08_tm_part1_fe5a8f35:
 translate korean d10p2s08_tm_part1_e9dad22d:
 
     # mc "Okay... why were you singing it?"
-    mc "그렇구나... 그런데 이 노래를 부른 거야?"
+    mc "그렇구나... 근데 그 노래는 왜 부른 거야?"
 
 # game/code/d10p2/d10p2s08.rpy:423
 translate korean d10p2s08_tm_part1_59836a33:
@@ -1100,7 +1100,7 @@ translate korean d10p2s08_dw_part1_3672310f:
 translate korean d10p2s08_dw_part1_1d130707:
 
     # lc "I guess it depends on what you did. {w}Did you hurt someone?"
-    lc "한 일에 따라 다르겠지. {w}다른 사람을 때리기라도 한 거야?"
+    lc "한 일에 따라 다르겠지. {w}누구를 다치게 한 거야?"
 
 # game/code/d10p2/d10p2s08.rpy:438
 translate korean d10p2s08_dw_part1_513204ac:
@@ -1130,7 +1130,7 @@ translate korean d10p2s08_dw_part1_24434e2c:
 translate korean d10p2s08_dw_part1_30cbc23e:
 
     # mc "Sometimes maybe I kinda like... {w}to be dominated."
-    mc "가끔 난 그러니까... {w}지배 받는 게 좋아."
+    mc "가끔 난 그러니까... {w}지배당하는 게 좋아."
 
 # game/code/d10p2/d10p2s08.rpy:448
 translate korean d10p2s08_dw_part1_7e419cf5:
@@ -1154,19 +1154,19 @@ translate korean d10p2s08_dw_part1_864e84b0:
 translate korean d10p2s08_dw_part1_3703ee8f:
 
     # lc "Have you done a lot of this? When was your first time? Oh my goodness, I just have so many questions!"
-    lc "많이 해 봤어? 아니 처음으로 해 봤던 거야? 오 세상에, 정말 묻고 싶은 게 많아!"
+    lc "많이 해 봤어? 처음은 언제였어? 오, 세상에, 정말 묻고 싶은 게 많아!"
 
 # game/code/d10p2/d10p2s08.rpy:459
 translate korean d10p2s08_dd_part1_9c31692a:
 
     # mc "So... {w}hmm... {w}How do I even start this?"
-    mc "그래... {w}흐음... {w}어떻게 일이 이렇게 된 거더라?"
+    mc "그러니까... {w}흐음... {w}이걸 어디서부터 얘기해야 하려나?"
 
 # game/code/d10p2/d10p2s08.rpy:462
 translate korean d10p2s08_dd_part1_cb617cfa:
 
     # lc "I don't know? At the beginning?"
-    lc "나야 모르지? 계기를 말하는 거야?"
+    lc "글쎄? 처음부터?"
 
 # game/code/d10p2/d10p2s08.rpy:463
 translate korean d10p2s08_dd_part1_0d65bbef:
@@ -1178,7 +1178,7 @@ translate korean d10p2s08_dd_part1_0d65bbef:
 translate korean d10p2s08_dd_part1_92989312:
 
     # lc "What does that mean? Sounds disgusting."
-    lc "무슨 소리야? 속이 이상해 지는데."
+    lc "그게 뭔데? 역겹게 들리는데."
 
 # game/code/d10p2/d10p2s08.rpy:467
 translate korean d10p2s08_dd_part1_39e6f156:
@@ -1196,7 +1196,7 @@ translate korean d10p2s08_dd_part1_aed8461a:
 translate korean d10p2s08_dd_part1_345c8999:
 
     # mc "First one in gets tied up; second one in plays with the first one. Then they both leave."
-    mc "처음으로 그 방에 들어간 사람이 묶이게 돼. 그 다음에 방에 사람이 들어오면 놀이가 시작되는 거고. 끝나면 둘 다 방을 나는 식이야."
+    mc "처음으로 그 방에 들어간 사람이 묶이게 돼. 두 번째로 들어온 사람이 묶인 사람이랑 노는 거고. 끝나면 둘 다 나가는 식이야."
 
 # game/code/d10p2/d10p2s08.rpy:474
 translate korean d10p2s08_dd_part1_1043f62e:
@@ -1226,7 +1226,7 @@ translate korean d10p2s08_dd_part1_a6be913e:
 translate korean d10p2s08_dd_part1_99e6d468:
 
     # lc "So, like, at a sex party... room full of unprotected sex, with the chances of STDs or pregnancy?"
-    lc "그러니까, 섹스 파티라는 점을 고려하면... 피임 없이 하는 섹스하는 방이라서, 성병이나 임신이 될 가능성이 있는 거 아닌가 했지?"
+    lc "그러니까, 섹스 파티라는 점을 고려하면... 피임 없이 하는 섹스하는 방이라서, 성병이나 임신이 될 가능성이 있는 거 아닌가 했거든?"
 
 # game/code/d10p2/d10p2s08.rpy:483
 translate korean d10p2s08_dd_part1_6322f5f0:
@@ -1244,7 +1244,7 @@ translate korean d10p2s08_dd_part1_4fa50cda:
 translate korean d10p2s08_jf_part1_4f295302:
 
     # mc "This story is going to get really weird in a hurry."
-    mc "대충 말하면 정말 이상한 이야기겠다."
+    mc "이 얘기 듣자마자 엄청 이상하다 싶을 거야."
 
 # game/code/d10p2/d10p2s08.rpy:493
 translate korean d10p2s08_jf_part1_ba801f8c:
@@ -1256,7 +1256,7 @@ translate korean d10p2s08_jf_part1_ba801f8c:
 translate korean d10p2s08_jf_part1_0e936e3d:
 
     # mc "Like cosplay and sports."
-    mc "가장 의상 입고 운동을 했어."
+    mc "코스프레랑 스포츠 같은 건데."
 
 # game/code/d10p2/d10p2s08.rpy:497
 translate korean d10p2s08_jf_part1_8d23e65c:
@@ -1268,7 +1268,7 @@ translate korean d10p2s08_jf_part1_8d23e65c:
 translate korean d10p2s08_jf_part1_26047041:
 
     # mc "No. I mean, maybe. I don't know much about furries."
-    mc "아니. 그러니까, 아마. 그 털북숭이 의상 입고하는 건 잘 몰라서."
+    mc "아니. 그러니까, 아마. 털북숭이 의상 입고 하는 건 잘 몰라서."
 
 # game/code/d10p2/d10p2s08.rpy:501
 translate korean d10p2s08_jf_part1_4f6bf2e4:
@@ -1322,7 +1322,7 @@ translate korean d10p2s08_arj_part1_90525e85:
 translate korean d10p2s08_arj_part1_5255321b:
 
     # mc "Well, you know how it is. Pseudonyms and masks and all that."
-    mc "음, 여기가 어떤지 알지. 가명에 가면에 그런저런."
+    mc "음, 여기가 어떤지 알지. 가명에 가면에 뭐 그런 거."
 
 # game/code/d10p2/d10p2s08.rpy:520
 translate korean d10p2s08_arj_part1_b723e723:
@@ -1340,7 +1340,7 @@ translate korean d10p2s08_arj_part1_e453702d:
 translate korean d10p2s08_arj_part1_37a0bddf:
 
     # mct "It's too much like the other day when AmRose was under the table while Lydia & I were at that restaurant."
-    mct "리디아랑 내가 레스토랑에 갔을 때 앰로즈가 탁상 아래에서 했던 거랑 비슷하게 흘러갔잖아."
+    mct "리디아랑 내가 레스토랑에 갔을 때 앰로즈가 탁상 밑에서 했던 거랑 비슷하게 흘러갔잖아."
 
 # game/code/d10p2/d10p2s08.rpy:526
 translate korean d10p2s08_arj_part1_aad3f0f9:
@@ -1358,7 +1358,7 @@ translate korean d10p2s08_arj_part1_e53c735e:
 translate korean d10p2s08_arj_part1_7174a36b:
 
     # mc "Yeah, I was just thinking...{w} I want to tell you something really hot."
-    mc "그렇지, 그냥 생각을 해 보니까...{w} 너한텐 정말 핫 한 이야기를 해 주고 싶어서."
+    mc "그렇지, 그냥 생각을 해 보니까...{w} 너한텐 정말 야한 이야기를 해 주고 싶어서."
 
 # game/code/d10p2/d10p2s08.rpy:533
 translate korean d10p2s08_arj_part1_30897b74:
@@ -1388,7 +1388,7 @@ translate korean d10p2s08_part2_b2b9e19d:
 translate korean d10p2s08_part2_f39c71a0:
 
     # lc "I'm... {w}emotional."
-    lc "난... {w}감정적이야."
+    lc "나... {w}감정이 북받쳐."
 
 # game/code/d10p2/d10p2s08.rpy:549
 translate korean d10p2s08_part2_10029a1a:
@@ -1400,7 +1400,7 @@ translate korean d10p2s08_part2_10029a1a:
 translate korean d10p2s08_part2_109c578b:
 
     # lc "It's just a whole fascinating ball of complex emotions running through me right now."
-    lc "지금 여러 감정이 뒤섞인 엄청나게 매혹적인 덩어리되서 내 속에서 넘치는 거 같아.."
+    lc "지금 온갖 복잡한 감정이 한 덩어리로 뒤엉켜서 휘몰아치는데, 참 신기한 기분이야."
 
 # game/code/d10p2/d10p2s08.rpy:553
 translate korean d10p2s08_part2_860626d0:
@@ -1442,7 +1442,7 @@ translate korean d10p2s08_part2_7ac02be0:
 translate korean d10p2s08_aw_part3_a1a413b0:
 
     # mc "So, Allison and I found ourselves on the stairs and started messing around..."
-    mc "그리고 앨리슨이랑 난 계단 위로 가서 지분거리기 시작했어..."
+    mc "그리고 앨리슨이랑 난 어쩌다 계단에서 서로 만지작대기 시작했어..."
 
 # game/code/d10p2/d10p2s08.rpy:592
 translate korean d10p2s08_aw_part3_765219bd:
@@ -1460,19 +1460,19 @@ translate korean d10p2s08_aw_part3_7dc663e5:
 translate korean d10p2s08_aw_part3_96e8ed3a:
 
     # lc "I've never really thought about it."
-    lc "전혀 모르겠는데."
+    lc "생각해 본 적 없는데."
 
 # game/code/d10p2/d10p2s08.rpy:598
 translate korean d10p2s08_aw_part3_a3839847:
 
     # mc "She's a camgirl. She likes it when people watch her live streams."
-    mc "앨리슨은 몸캠 방송을 해. 사람들이 자기 생방송 보러 오는 걸 좋아하지."
+    mc "앨리슨은 캠걸이야. 사람들이 자기 생방송 보러 오는 걸 좋아하지."
 
 # game/code/d10p2/d10p2s08.rpy:601
 translate korean d10p2s08_aw_part3_d6c8831c:
 
     # lc "Really?? I didn't- {w}So, people pay to watch her do... {w}naughty things?"
-    lc "정말?? 난 생각도- {w}그래서 사람들이 앨리슨을 방송을 보고 돈을 낸단 말야... {w}야한 일을 하는 방송을 보고?"
+    lc "정말?? 난 생각도- {w}그러니까 사람들이 돈을 내고 앨리슨이... {w}야한 짓 하는 걸 본다는 거야?"
 
 # game/code/d10p2/d10p2s08.rpy:603
 translate korean d10p2s08_aw_part3_eb1bd569:
@@ -1484,25 +1484,25 @@ translate korean d10p2s08_aw_part3_eb1bd569:
 translate korean d10p2s08_aw_part3_264f49f5:
 
     # lc "I didn't think people like that really existed. {w}I mean, of course they exist, but that I actually knew one..."
-    lc "그런 일을 하는 사람이 실재한다곤 생각도 못했어. {w}그러니까, 물론 존재는 하겠지만, 그게 내가 아는 사람일 줄은..."
+    lc "그런 일을 하는 사람이 실재한다곤 생각도 못 했어. {w}그러니까, 물론 존재는 하겠지만, 그게 내가 아는 사람일 줄은..."
 
 # game/code/d10p2/d10p2s08.rpy:607
 translate korean d10p2s08_aw_part3_cd7c4a0a:
 
     # mct "I've met at least two. Although, AmRose is kinda reluctantly in that position."
-    mct "리디아가 아는 사람 중 적어도 두 명은 그 일을 하지. 물론, 앰로즈는 마지못해서 그 일을 하게 된 거지만."
+    mct "적어도 두 명은 알지. 앰로즈는 좀 마지못해 하게 된 거지만."
 
 # game/code/d10p2/d10p2s08.rpy:610
 translate korean d10p2s08_aw_part3_8cd3be6c:
 
     # lc "Anyway, so you were messing around with this camgirl on the stairs in the middle of the Party-"
-    lc "아무튼, 파티가 한창인데 계단 위에서 우리의 몸캠 방송자와 함께 야한 짓을 했단 소리-"
+    lc "아무튼, 파티가 한창인데 계단 위에서 그 캠걸이랑 야한 짓을 했단 소리-"
 
 # game/code/d10p2/d10p2s08.rpy:614
 translate korean d10p2s08_aw_part3_399fa741:
 
     # mc "Right. So, she was so hot & horny that I had barely touched her when she orgasmed."
-    mc "맞아. 그래서 앨리슨은 엄청 핫 하고 꼴리게 됐지. 내가 거의 만지지도 않았는데 절정에 이르렀다니까."
+    mc "맞아. 그래서 앨리슨은 엄청 야하고 꼴리게 됐지. 내가 거의 만지지도 않았는데 절정에 이르렀다니까."
 
 # game/code/d10p2/d10p2s08.rpy:617
 translate korean d10p2s08_aw_part3_67dc2863:
@@ -1538,13 +1538,13 @@ translate korean d10p2s08_aw_part3_559e28c7:
 translate korean d10p2s08_aw_part3_b97a3411:
 
     # mc "We started to kiss when suddenly someone passed us on the stairs."
-    mc "사람들이 우릴 지나서 위층으로 갈 땐 입을 맞췄고."
+    mc "입을 맞추기 시작했는데, 갑자기 누가 계단으로 우릴 지나갔지."
 
 # game/code/d10p2/d10p2s08.rpy:642
 translate korean d10p2s08_aw_part3_8458ca18:
 
     # mc "Allison and I ignored her and kept masturbating each other as they walked by..."
-    mc "앨리슨이랑 난 사람이 지나가든 말든 무시하고 계속 서로 만져 줬어..."
+    mc "사람이 지나가든 말든 무시하고 우린 서로를 계속 만졌어..."
 
 # game/code/d10p2/d10p2s08.rpy:647
 translate korean d10p2s08_cl_part3_8762c772:
@@ -1562,7 +1562,7 @@ translate korean d10p2s08_cl_part3_e07bd2e7:
 translate korean d10p2s08_cl_part3_68797e0d:
 
     # mc "Of course. At first she just wanted to tell me about the religious retreat she went on, but she was talking kinda weird."
-    mc "진짜로. 처음엔 신시아가 자기가 갔던 묵상회 이야기를 하고 싶은가 보다 했는데, 갑자기 이상하게 말을 하는 거야"
+    mc "진짜로. 처음엔 신시아가 자기가 갔던 묵상회 이야기를 하고 싶은가 보다 했는데, 말투가 좀 이상한 거야."
 
 # game/code/d10p2/d10p2s08.rpy:655
 translate korean d10p2s08_cl_part3_956ded28:
@@ -1580,7 +1580,7 @@ translate korean d10p2s08_cl_part3_c40545ec:
 translate korean d10p2s08_cl_part3_25ab30fc:
 
     # lc "Huh. That does sound unusual, even for her. What happened at the retreat?"
-    lc "허. 신시아라고 해도 보통은 아닌데. 묵상회에서 무슨 일이라도 있던 건가?"
+    lc "허. 신시아라고 해도 보통은 아닌데. 묵상회에서 무슨 일이 있었던 건가?"
 
 # game/code/d10p2/d10p2s08.rpy:662
 translate korean d10p2s08_cl_part3_df638fe9:
@@ -1598,7 +1598,7 @@ translate korean d10p2s08_cl_part3_c9a10ab4:
 translate korean d10p2s08_cl_part3_963236c9:
 
     # mc "Yeah, we were standing outside when she stripped buck naked and then some guy ran by..."
-    mc "응, 밖에서 서서 신시아가 자기 궁둥이를 까는 순간 어떤 녀석이 달려와선..."
+    mc "응, 밖에 서 신시아가 홀딱 벗은 순간 어떤 녀석이 달려와선..."
 
 # game/code/d10p2/d10p2s08.rpy:670
 translate korean d10p2s08_cl_part3_052a0a5e:
@@ -1610,7 +1610,7 @@ translate korean d10p2s08_cl_part3_052a0a5e:
 translate korean d10p2s08_cl_part3_6637fff4:
 
     # mc "Yeah, he had lost a bet and had to run naked around the house. It was kinda distracting, but we persevered."
-    mc "응, 그 녀석은 내기에서 져서 알몸으로 집을 한 바퀴 돌고 와야 했지. 정신이 팔리긴 했지만, 계속 하던 일을 했어."
+    mc "응, 그 녀석은 내기에서 져서 알몸으로 집을 한 바퀴 돌고 와야 했지. 정신이 팔리긴 했지만, 하던 걸 계속했지."
 
 # game/code/d10p2/d10p2s08.rpy:678
 translate korean d10p2s08_cl_part3_309e99a2:
@@ -1622,13 +1622,13 @@ translate korean d10p2s08_cl_part3_309e99a2:
 translate korean d10p2s08_cl_part3_0c38c0b6:
 
     # lc "The one for people to wash the chlorine off when they use the pool, before they come back inside?"
-    lc "수영하고 다시 실내로 들어갈 때 염소 씻어내려고 쓰는 그거?"
+    lc "수영하고 다시 실내로 들어갈 때 염소 씻어 내려고 쓰는 그거?"
 
 # game/code/d10p2/d10p2s08.rpy:687
 translate korean d10p2s08_cl_part3_48c3c6fd:
 
     # mc "That's the one. Cynthia stepped into that shower and spread her ass for me."
-    mc "그게 맞을 거야. 신시아는 샤워기 쪽으로 가더니, 내 쪽으로 엉덩이를 벌렸어."
+    mc "그래, 그거. 신시아는 샤워기 쪽으로 가더니, 내 쪽으로 엉덩이를 벌렸어."
 
 # game/code/d10p2/d10p2s08.rpy:691
 translate korean d10p2s08_cl_part3_cf122cf1:
@@ -1646,7 +1646,7 @@ translate korean d10p2s08_cl_part3_6733cbcc:
 translate korean d10p2s08_mh_part3_46bbbfcf:
 
     # mc "There was this proximity event. I got the notice from my device."
-    mc "근접 행사라는 게 있었어. 내 폰으로 알람을 받았지."
+    mc "근접 행사라는 게 있었어. 기기로 알림이 왔지."
 
 # game/code/d10p2/d10p2s08.rpy:703
 translate korean d10p2s08_mh_part3_006b2c13:
@@ -1658,7 +1658,7 @@ translate korean d10p2s08_mh_part3_006b2c13:
 translate korean d10p2s08_mh_part3_601a5d84:
 
     # mc "Kinda like \"Hot or Cold\" where you have to find someone else at the Party."
-    mc "\"숫자 맞추기\" 같은 행사야. 숫자가 아니라 정해진 사람을 파티에서 찾아야 한다는 건 다르지만."
+    mc "\"뜨거워 차가워\" 같은 행사야. 물건 대신 파티에 있는 사람을 찾아야 한다는 게 다르지만."
 
 # game/code/d10p2/d10p2s08.rpy:707
 translate korean d10p2s08_mh_part3_4576a09c:
@@ -1682,7 +1682,7 @@ translate korean d10p2s08_mh_part3_fefe1891:
 translate korean d10p2s08_mh_part3_4f2cc688:
 
     # mc "Allison's friend? Blue-purple hair?"
-    mc "앨리슨 친구? 파랑-보라 머리?"
+    mc "앨리슨 친구 말이야. 청보라색 머리."
 
 # game/code/d10p2/d10p2s08.rpy:717
 translate korean d10p2s08_mh_part3_cfc2f32a:
@@ -1718,7 +1718,7 @@ translate korean d10p2s08_mh_part3_5407d716:
 translate korean d10p2s08_mh_part3_6db0b50e:
 
     # mc "We got some alone time and closed the door."
-    mc "둘이 있을 시간이 있게 되었고 문을 닫았지"
+    mc "둘만 있게 돼서 문을 닫았지."
 
 # game/code/d10p2/d10p2s08.rpy:732
 translate korean d10p2s08_mh_part3_a273c05e:
@@ -1772,7 +1772,7 @@ translate korean d10p2s08_mh_part3_c3c0ebe8:
 translate korean d10p2s08_mh_part3_afa95f8d:
 
     # mc "We took it very slow, savoring every minute, and by the time I fully penetrated her we were both ready to explode."
-    mc "엄청 천천히 시간을 들였어. 일분 일분 맛봤지. 그렇게 내가 완전히 리사를 뚫었을 때 둘 다 터트릴 준비가 끝났어."
+    mc "엄청 천천히 시간을 들였어. 일 분 일 분을 음미했지. 그렇게 내가 완전히 리사를 뚫었을 때 둘 다 터트릴 준비가 끝났어."
 
 # game/code/d10p2/d10p2s08.rpy:759
 translate korean d10p2s08_mh_part3_6ac5ff14:
@@ -1784,7 +1784,7 @@ translate korean d10p2s08_mh_part3_6ac5ff14:
 translate korean d10p2s08_mh_part3_52e41c3d:
 
     # mc "She immediately dropped to her knees and started hungrily swallowing my cock."
-    mc "리사는 바로 무릎을 꿇었고 걸신 들린 것처럼 내 자지를 삼켰어."
+    mc "리사는 바로 무릎을 꿇었고 걸신들린 것처럼 내 자지를 삼켰어."
 
 # game/code/d10p2/d10p2s08.rpy:768
 translate korean d10p2s08_mh_part3_04c455aa:
@@ -1820,19 +1820,19 @@ translate korean d10p2s08_tm_part3_f7e19426:
 translate korean d10p2s08_tm_part3_de111dc1:
 
     # mc "He was floating in mid-air above the pool!"
-    mc "걔가 수영장 위 허공에서 떠 있었어!"
+    mc "걔가 수영장 위 허공에 떠 있었어!"
 
 # game/code/d10p2/d10p2s08.rpy:789
 translate korean d10p2s08_tm_part3_ca0fdca8:
 
     # lc "Huh. That's new."
-    lc "허. 그건 새롭네."
+    lc "허. 그건 처음 듣네."
 
 # game/code/d10p2/d10p2s08.rpy:791
 translate korean d10p2s08_tm_part3_e45b77dc:
 
     # mc "Then he pulled an old pirate ship out of nothingness and it drifted down and floated on the water."
-    mc "그리곤 아무것도 없는데 오래된 해적선을 꺼냈어. 해적선은 물에 잠기더니 갑자기 떠올랐고."
+    mc "그러더니 허공에서 낡은 해적선을 꺼냈어. 해적선은 스르르 내려와서 물 위에 떴고."
 
 # game/code/d10p2/d10p2s08.rpy:794
 translate korean d10p2s08_tm_part3_fb95a296:
@@ -1868,7 +1868,7 @@ translate korean d10p2s08_tm_part3_09b48071:
 translate korean d10p2s08_tm_part3_f59a89e9:
 
     # mc "I found myself close to the old pirate ship, but now it was full sized, and there was someone on it."
-    mc "난 그 오래된 해적선 근처에 있었어. 하지만 해적선은 진짜가 되어 있었고, 그 위에 누가 타고 있었어."
+    mc "난 그 오래된 해적선 근처에 있었어. 근데 이제 해적선이 실물 크기가 되어 있었고, 그 위에 누가 타고 있었어."
 
 # game/code/d10p2/d10p2s08.rpy:807
 translate korean d10p2s08_tm_part3_2f4a1e96:
@@ -1952,7 +1952,7 @@ translate korean d10p2s08_dw_part3_fc46fb96:
 translate korean d10p2s08_dw_part3_b391f5b4:
 
     # mc "It was kinda like a massage table, but all leather, with leather cuffs for my wrists and ankles."
-    mc "전부 가죽으로 된 안마대 같은 거 였어. 내 손목이랑 발목에 채울 가죽 수갑도 있었고."
+    mc "전부 가죽으로 된 안마대 같은 거였어. 내 손목이랑 발목에 채울 가죽 수갑도 있었고."
 
 # game/code/d10p2/d10p2s08.rpy:851
 translate korean d10p2s08_dw_part3_6f279e8c:
@@ -1964,7 +1964,7 @@ translate korean d10p2s08_dw_part3_6f279e8c:
 translate korean d10p2s08_dw_part3_5f9285bd:
 
     # mc "Yeah. At first it was just Squizzle, but then she left the room and I sat there waiting and wondering who might come in."
-    mc "그렇지. 처음엔 스퀴즐이 있었는데, 일 마치곤 방을 나갔어. 난 거기에 누워서 누가 들어올까 궁금해 하고 있었고."
+    mc "그렇지. 처음엔 스퀴즐이 있었는데, 일 마치곤 방을 나갔어. 난 거기에 누워서 누가 들어올까 궁금해하고 있었고."
 
 # game/code/d10p2/d10p2s08.rpy:855
 translate korean d10p2s08_dw_part3_79f0b8a0:
@@ -1976,7 +1976,7 @@ translate korean d10p2s08_dw_part3_79f0b8a0:
 translate korean d10p2s08_dw_part3_92fcd23d:
 
     # lc "Oh my."
-    lc "오 이런."
+    lc "오, 이런."
 
 # game/code/d10p2/d10p2s08.rpy:860
 translate korean d10p2s08_dw_part3_d6c28a21:
@@ -2000,7 +2000,7 @@ translate korean d10p2s08_dw_part3_1d7bd82c:
 translate korean d10p2s08_dw_part3_50158806:
 
     # lc "Sounds... {w}fascinating."
-    lc "그거 참... {w}매력적인 제안인 걸."
+    lc "그거 참... {w}흥미진진하네."
 
 # game/code/d10p2/d10p2s08.rpy:876
 translate korean d10p2s08_dw_part3_c98ae7a9:
@@ -2024,7 +2024,7 @@ translate korean d10p2s08_dw_part3_cb16c600:
 translate korean d10p2s08_dw_part3_aeb64d35:
 
     # mc "She started stroking my cock with her hand and applied a vibrator to my balls, but I held out as long as I could."
-    mc "여왕님은 내 자지를 쓰다듬으면서 내 불알엔 바이브레이터를 대기 시작했어. 하지만 난 가능한 오래 참았지."
+    mc "여왕님은 내 자지를 쓰다듬으면서 내 불알에 바이브레이터를 대기 시작했어. 하지만 난 최대한 오래 버텼지."
 
 # game/code/d10p2/d10p2s08.rpy:894
 translate korean d10p2s08_dw_part3_a28cc02f:
@@ -2048,7 +2048,7 @@ translate korean d10p2s08_dd_part3_b663fcc3:
 translate korean d10p2s08_dd_part3_cf01f117:
 
     # mc "I placed my hand on her ass and let her squirm a little before letting her know it was me."
-    mc "걔 엉덩이에 손을 올렸어. 걘 비명을 좀 질렀지만 나라는 걸 알곤 비명을 멈췄지."
+    mc "걔 엉덩이에 손을 올리고, 나라는 걸 알려 주기 전에 좀 꼼지락거리게 내버려 뒀지."
 
 # game/code/d10p2/d10p2s08.rpy:908
 translate korean d10p2s08_dd_part3_e95326ab:
@@ -2102,13 +2102,13 @@ translate korean d10p2s08_dd_part3_9679c8c4:
 translate korean d10p2s08_dd_part3_87a9b000:
 
     # lc "I was thinking... nevermind. Tell me more."
-    lc "난 생각도... 못해 본 것들이네. 더 말해 줘."
+    lc "난 또... 아니다. 더 얘기해 줘."
 
 # game/code/d10p2/d10p2s08.rpy:933
 translate korean d10p2s08_dd_part3_7afa3db5:
 
     # mc "I decided to spank her, and chose the appropriate implement for the job."
-    mc "볼기를 치기로 하고 적절한 도구 골랐지."
+    mc "엉덩이를 때려 주기로 하고, 거기 알맞은 도구를 골랐지."
 
 # game/code/d10p2/d10p2s08.rpy:938
 translate korean d10p2s08_dd_part3_b6e324e7:
@@ -2156,7 +2156,7 @@ translate korean d10p2s08_jf_part3_b49a9044:
 translate korean d10p2s08_jf_part3_4dc101f1:
 
     # lc "Aren't jockeys for full sized real horses like half your size? Who was your horse???"
-    lc "다 큰 말을 타는 기수는 너 몸집의 절반만 하지 않아? 네가 탄 말은 누구였는데???"
+    lc "진짜 말 타는 기수들도 네 덩치의 절반쯤 되지 않아? 네가 탄 말은 누구였는데???"
 
 # game/code/d10p2/d10p2s08.rpy:966
 translate korean d10p2s08_jf_part3_010f7e48:
@@ -2210,7 +2210,7 @@ translate korean d10p2s08_jf_part3_a86ed687:
 translate korean d10p2s08_jf_part3_e1e21c92:
 
     # mc "Echo and Bravo made it to the halfway point first and started having sex in the cowgirl position."
-    mc "에코랑 브라보가 중반까지 선두였고 카우걸 자세로 섹스를 하기 시작했지."
+    mc "에코랑 브라보가 반환점에 먼저 도착해서 카우걸 자세로 섹스를 하기 시작했지."
 
 # game/code/d10p2/d10p2s08.rpy:986
 translate korean d10p2s08_jf_part3_889406bb:
@@ -2234,7 +2234,7 @@ translate korean d10p2s08_jf_part3_2eb36ec5:
 translate korean d10p2s08_jf_part3_c1b63891:
 
     # lc "You don't know? Did you ask her?"
-    lc "어떻게 아는 거야? 물어보기라도 했어?"
+    lc "모른다고? 안 물어봤어?"
 
 # game/code/d10p2/d10p2s08.rpy:996
 translate korean d10p2s08_jf_part3_615d8fb9:
@@ -2246,13 +2246,13 @@ translate korean d10p2s08_jf_part3_615d8fb9:
 translate korean d10p2s08_jf_part3_3b53d5e7:
 
     # mc "But she turned around an presented, and didn't complain when I pulled her panties to the side."
-    mc "그치만 내가 팬티를 옆으로 당겼을 때 가져 달라는 듯이 바로 돌고는 불평하나 하지 않았단 말이지."
+    mc "그치만 내가 팬티를 옆으로 당겼을 때 가져 달라는 듯이 바로 돌고는 불평 하나 안 했단 말이지."
 
 # game/code/d10p2/d10p2s08.rpy:1002
 translate korean d10p2s08_jf_part3_89f5da50:
 
     # lc "That's... {w}That's kinda hot."
-    lc "그건... {w}그건 핫 한 것 같아."
+    lc "그건... {w}그건 핫한 것 같아."
 
 # game/code/d10p2/d10p2s08.rpy:1006
 translate korean d10p2s08_jf_part3_668e328c:
@@ -2264,7 +2264,7 @@ translate korean d10p2s08_jf_part3_668e328c:
 translate korean d10p2s08_jf_part3_126ee15d:
 
     # mc "It was an intense race to see which team's jockey would climax first."
-    mc "어떤 조의 기수가 먼서 절정에 이르는지 확인하는 격렬한 경기였지."
+    mc "어느 조 기수가 먼저 절정에 이르는지 확인하는 격렬한 경기였지."
 
 # game/code/d10p2/d10p2s08.rpy:1014
 translate korean d10p2s08_jf_part3_11ed5a0a:
@@ -2276,7 +2276,7 @@ translate korean d10p2s08_jf_part3_11ed5a0a:
 translate korean d10p2s08_jf_part3_2f652389:
 
     # mc "... so while she was chomping at the bit I shot my load all over her lower back."
-    mc "... 걔가 어물거리는 동안 나도 걔 뒤에 한 발 비웠지."
+    mc "...그래서 걔가 재갈을 질겅질겅 씹는 사이에, 난 걔 허리 아래에 잔뜩 쏟아 냈지."
 
 # game/code/d10p2/d10p2s08.rpy:1068
 translate korean d10p2s08_aw_part5_3e8f0a42:
@@ -2300,13 +2300,13 @@ translate korean d10p2s08_aw_part5_58d88371:
 translate korean d10p2s08_aw_part5_b793755c:
 
     # mc "That's when I noticed the butt plug sticking out of her ass."
-    mc "그때 앨리슨 엉덩이에 벗 플러그가 있다는 게 눈에 들어왔어."
+    mc "그때 앨리슨 엉덩이에 애널 플러그가 꽂혀 있는 게 눈에 들어왔어."
 
 # game/code/d10p2/d10p2s08.rpy:1081
 translate korean d10p2s08_cl_part5_b1b9dd09:
 
     # mc "Anyway, so we were both in the outside shower and I was balls deep in her bare ass."
-    mc "아무튼, 그리고 우린 둘 다 실외 샤워기가 있는 쪽에서 신시아의 엉덩이에 뿌리까지 박았어."
+    mc "아무튼, 그리고 우린 둘 다 실외 샤워기가 있는 쪽에 있었고, 난 신시아 맨 엉덩이에 뿌리까지 박고 있었지."
 
 # game/code/d10p2/d10p2s08.rpy:1082
 translate korean d10p2s08_cl_part5_f7feac20:
@@ -2324,7 +2324,7 @@ translate korean d10p2s08_cl_part5_4fadbf48:
 translate korean d10p2s08_mh_part5_9e70f021:
 
     # mc "I climaxed hard. After I finished there was just cum everywhere."
-    mc "난 강한 절정을 했어. 내가 끝낸 다음엔 사방에 정액이 있었지."
+    mc "난 엄청 세게 싸 버렸어. 내가 끝낸 다음엔 사방에 정액이 있었지."
 
 # game/code/d10p2/d10p2s08.rpy:1095
 translate korean d10p2s08_mh_part5_230aa7e8:
@@ -2342,13 +2342,13 @@ translate korean d10p2s08_mh_part5_903efb88:
 translate korean d10p2s08_mh_part5_b58399af:
 
     # mc "At the Party last week she had given me half a blowjob, then left me with blue balls."
-    mc "지난주 파티에서 리사나 나한테 블로우잡을 해 주다 말았지, 내 불알이 파랄 정도였는데도 날 두고 갔어."
+    mc "지난주 파티에서 리사가 입으로 해 주다 말고 가 버려서, 불알이 터질 것 같았거든."
 
 # game/code/d10p2/d10p2s08.rpy:1101
 translate korean d10p2s08_mh_part5_be6d1553:
 
     # mc "Tonight was different. I came down her throat while she shivered in a silent orgasm."
-    mc "오늘 밤은 달랐어. 난 리사 목 깊숙이 넣고 샀고 리사는 조용하게 절정에 이르며 몸을 떨었지."
+    mc "오늘 밤은 달랐어. 난 리사 목구멍 깊숙이 쌌고 리사는 조용하게 절정에 이르며 몸을 떨었지."
 
 # game/code/d10p2/d10p2s08.rpy:1104
 translate korean d10p2s08_mh_part5_231c093d:
@@ -2360,19 +2360,19 @@ translate korean d10p2s08_mh_part5_231c093d:
 translate korean d10p2s08_tm_part5_b593bf64:
 
     # mc "So, one moment she was sucking my cock, and the next moment she was straddling me and I was balls deep in her pussy."
-    mc "그리고 한 순간은 걔가 내 좆을 빨았고, 다음 순간엔 걔가 날 탔고 난 걔 보지에 뿌리까지 넣었지."
+    mc "그리고 한순간은 걔가 내 좆을 빨고 있었는데, 다음 순간엔 걔가 날 탔고 난 걔 보지에 뿌리까지 넣었어."
 
 # game/code/d10p2/d10p2s08.rpy:1113
 translate korean d10p2s08_tm_part5_7812f4f1:
 
     # mc "Then we were everywhere at once. I was fucking her, she was riding me, she was sucking me off... all at the same time."
-    mc "그다음엔 우리가 한 번에 사방에 있었어. 난 걜 박고, 걘 날 타고, 걔가 빨고... 동시에 모든 게 일어났지."
+    mc "그다음엔 우리가 한 번에 사방에 있었지. 난 걜 박고, 걘 날 타고, 걔가 빨고... 동시에 모든 게 일어났어."
 
 # game/code/d10p2/d10p2s08.rpy:1116
 translate korean d10p2s08_tm_part5_0f4098c2:
 
     # mc "I couldn't tell which one of them were me, or if they all were, but when I came all over her face I was back to being just one person."
-    mc "그중에 내가 누구였는진 모르겠어, 모두 나였는지도 모르겠고. 그치만 내가 걔 얼굴에 샀을 땐 난 다시 한 사람이 되었어."
+    mc "그중에 내가 누구였는진 모르겠어, 모두 나였는지도 모르겠고. 그치만 내가 걔 얼굴에 쌌을 때 난 다시 한 사람이 되었어."
 
 # game/code/d10p2/d10p2s08.rpy:1117
 translate korean d10p2s08_tm_part5_5506694a:
@@ -2408,7 +2408,7 @@ translate korean d10p2s08_dw_part5_2d51d8a7:
 translate korean d10p2s08_dw_part5_4f4e1606:
 
     # mc "So, finally, after I held out as long as I could, the dam burst."
-    mc "그리고 마침내 내가 가능한 오래 참았을 때, 둑이 무너졌지."
+    mc "그리고 결국, 최대한 버티다가 둑이 터져 버렸지."
 
 # game/code/d10p2/d10p2s08.rpy:1134
 translate korean d10p2s08_dw_part5_0178cab7:
@@ -2426,7 +2426,7 @@ translate korean d10p2s08_dw_part5_93282b67:
 translate korean d10p2s08_dd_part5_f80050e4:
 
     # mc "So, I was fucking Daisy while she was bound doggystyle."
-    mc "그리고 난 데이지를 박았어. 데이지는 개 자세로 묶여 있었고"
+    mc "그리고 난 개 자세로 묶인 데이지를 박고 있었어."
 
 # game/code/d10p2/d10p2s08.rpy:1147
 translate korean d10p2s08_dd_part5_f7365378:
@@ -2438,7 +2438,7 @@ translate korean d10p2s08_dd_part5_f7365378:
 translate korean d10p2s08_dd_part5_fce961c7:
 
     # mc "After that I removed her bindings and helped her get feeling back."
-    mc "일을 마치고 묶인 걸 풀어 주고 기운 차리게 도와줬지."
+    mc "일이 끝나고 풀어 준 다음, 저린 팔다리에 감각이 돌아오게 도와줬지."
 
 # game/code/d10p2/d10p2s08.rpy:1152
 translate korean d10p2s08_dd_part5_31fe8f1b:
@@ -2462,13 +2462,13 @@ translate korean d10p2s08_dd_part5_6160408b:
 translate korean d10p2s08_dd_part5_6ea3d9f4:
 
     # mc "Then I returned to my implement and prepared to punish those gorgeous tits of hers."
-    mc "도구를 다시 챙겨서 개의 멋진 가슴을 괴롭힐 준비를 했지."
+    mc "도구를 다시 챙겨서 걔의 멋진 가슴을 괴롭힐 준비를 했지."
 
 # game/code/d10p2/d10p2s08.rpy:1169
 translate korean d10p2s08_jf_part5_b1b42c33:
 
     # mc "After that she had the energy of like 5 stallions."
-    mc "일을 마치니 무슨 종마 다섯 마리 분의 힘을 가지더라고."
+    mc "그러고 나니까 무슨 종마 다섯 마리분의 힘이 솟더라고."
 
 # game/code/d10p2/d10p2s08.rpy:1170
 translate korean d10p2s08_jf_part5_3b486f92:
@@ -2480,13 +2480,13 @@ translate korean d10p2s08_jf_part5_3b486f92:
 translate korean d10p2s08_jf_part5_6e27356e:
 
     # mc "URLittlePony was rewarded with a drink from the Trough of Ultimate Sexual Deviancy."
-    mc "유어리틀포니는 궁극 성적 일탈의 구유로부터 물을 마시고 상을 받았어."
+    mc "유어리틀포니는 상으로 궁극 성적 일탈의 구유에서 한 모금 마실 수 있었지."
 
 # game/code/d10p2/d10p2s08.rpy:1185
 translate korean d10p2s08_end_127fa758:
 
     # mc "I can hear you breathing... {w}It kinda sounds like you're asleep."
-    mc "숨소리가 들리네... {w}잠에 든 모양이구나."
+    mc "숨소리가 들리네... {w}왠지 잠든 것 같은데."
 
 # game/code/d10p2/d10p2s08.rpy:1187
 translate korean d10p2s08_end_fbf01f78:
@@ -2534,7 +2534,7 @@ translate korean d10p2s08_end_86b8f857:
 translate korean d10p2s08_end_23584fa3:
 
     # mc "Got the feeling I've been talking to a dead, dead, line."
-    mc "시간이 다된 모양이네."
+    mc "아무래도 끊긴 전화에 대고 혼자 떠든 것 같은데."
 
 # game/code/d10p2/d10p2s08.rpy:1208
 translate korean d10p2s08_end_c9f2e7f7:
@@ -2552,7 +2552,7 @@ translate korean strings:
 
     # game/code/d10p2/d10p2s08.rpy:162
     old "I do."
-    new "나는 리디아를 좋아한다."
+    new "나는 리디아를 좋아한다"
 
     # game/code/d10p2/d10p2s08.rpy:162
     old "I Love You"
