@@ -1466,7 +1466,7 @@ translate korean d09s07_sb_talk_809253e6:
 translate korean d09s07_sb_talk_e6294543:
 
     # sb "Damn it.{w} Alright, give me the mask. I've got a strap-on in my glove compartment."
-    sb "망할.{w} 됐고, 복면 내놔. 글로브 박스에 스트랩-온 챙겨 왔으니까."
+    sb "망할.{w} 됐고, 복면 내놔. 글로브 박스에 스트랩온 챙겨 왔으니까."
 
 # game/code/d09/extended/d09s07.rpy:954
 translate korean d09s07_sb_talk_e8c335f5:
