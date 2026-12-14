@@ -2,7 +2,7 @@
 translate korean d14s12_3528b61a:
 
     # aw "Doesn't seem like anyone's using this one right now."
-    aw "당장 여길 쓰는 사람은 없는 것 같네."
+    aw "지금은 여길 쓰는 사람이 없는 것 같네."
 
 # game/code/d14p2/d14s12.rpy:68
 translate korean d14s12_ab94f8a6:
@@ -86,7 +86,7 @@ translate korean d14s12_4cf96c64:
 translate korean d14s12_15617b49:
 
     # aw "And no hand, alright? Just the beads for now... {w}Unless you've bought me a ring."
-    aw "그리고 손은 쓰지 마, 알겠지? 지금은 그냥 구슬만... {w}나한테 반지 사줄 생각 아니면 손가락 넣을 생각은 하지도 마."
+    aw "그리고 손은 넣지 마, 알겠지? 지금은 그냥 구슬만... {w}나한테 반지라도 사 왔다면 모를까."
 
 # game/code/d14p2/d14s12.rpy:139
 translate korean d14s12_7ecae2b5:
@@ -110,7 +110,7 @@ translate korean d14s12_47806529:
 translate korean d14s12_9318c4a8:
 
     # aw "*Giggles*"
-    aw "*피식*"
+    aw "*킥킥*"
 
 # game/code/d14p2/d14s12.rpy:188
 translate korean d14s12_aef73a00:
@@ -176,7 +176,7 @@ translate korean d14s12_32dbbf03:
 translate korean d14s12_d09e2509:
 
     # mc "Amazing."
-    mc "놀라웠어."
+    mc "최고야."
 
 # game/code/d14p2/d14s12.rpy:293
 translate korean d14s12_481365ed:
@@ -188,7 +188,7 @@ translate korean d14s12_481365ed:
 translate korean d14s12_ca5d63b8:
 
     # mc "Where did you even...? {w}Nevermind."
-    mc "그런 건 어디서 가져 온 거야...? {w}대답 안 해도 돼."
+    mc "그런 건 어디서 가져온 거야...? {w}대답 안 해도 돼."
 
 # game/code/d14p2/d14s12.rpy:301
 translate korean d14s12_f60e7509:
@@ -200,7 +200,7 @@ translate korean d14s12_f60e7509:
 translate korean d14s12_ca35c5d6:
 
     # aw "Like a snack."
-    aw "무슨 과자 같네."
+    aw "먹음직스러운데."
 
 # game/code/d14p2/d14s12.rpy:306
 translate korean d14s12_41aea3ed:
@@ -218,7 +218,7 @@ translate korean d14s12_e89e7d64:
 translate korean d14s12_ccaf7487:
 
     # aw "Mm... It feels so much better when you do it."
-    aw "으음... 뺄 때 느낌이 훨씬 더 좋다니까."
+    aw "으음... 네가 해 주니까 훨씬 더 좋다니까."
 
 # game/code/d14p2/d14s12.rpy:335
 translate korean d14s12_dd515c03:
@@ -242,7 +242,7 @@ translate korean d14s12_00977813:
 translate korean d14s12_fec403bb:
 
     # aw "You seem to have a knack for making me dirty."
-    aw "날 더럽히는 버릇이라도 들인 모양이다."
+    aw "넌 날 더럽히는 데 재주가 있나 봐."
 
 # game/code/d14p2/d14s12.rpy:404
 translate korean d14s12_100db273:
@@ -290,7 +290,7 @@ translate korean d14s12_vw_caught_9e40915d:
 translate korean d14s12_vw_caught_1352ff36:
 
     # aw "What are you even doing here!?"
-    aw "여기서 뭐 하시는 거에요!?"
+    aw "여기서 뭐 하시는 거예요!?"
 
 # game/code/d14p2/d14s12.rpy:461
 translate korean d14s12_vw_caught_9561b760:
@@ -302,7 +302,7 @@ translate korean d14s12_vw_caught_9561b760:
 translate korean d14s12_vw_caught_9a43ac16:
 
     # vw "And with...with..."
-    vw "그리고 게다가... 게다가..."
+    vw "그것도... 그것도..."
 
 # game/code/d14p2/d14s12.rpy:465
 translate korean d14s12_vw_caught_91c5c248:
@@ -326,13 +326,13 @@ translate korean d14s12_vw_caught_17266d58:
 translate korean d14s12_vw_caught_81fce23f:
 
     # vw "That's none of your business, young lady!"
-    vw "그건 네가 상관할 일 아냐, 애야!"
+    vw "그건 네가 상관할 일 아냐, 얘야!"
 
 # game/code/d14p2/d14s12.rpy:477
 translate korean d14s12_vw_caught_4b4f2461:
 
     # vw "I—! I only came for [mcname]! I wasn't aware that this was a sex party!"
-    vw "난—! 난 그저 [mcname] 얘 때문에 온 거라고! 이게 섹스 파티라곤 알고 온 건 줄 아니!"
+    vw "난—! 난 그저 [mcname] 얘 때문에 온 거라고! 섹스 파티인 줄은 몰랐어!"
 
 # game/code/d14p2/d14s12.rpy:479
 translate korean d14s12_vw_caught_43fcb688:
@@ -356,13 +356,13 @@ translate korean d14s12_vw_caught_d2274d2b:
 translate korean d14s12_vw_caught_e96a4c8e:
 
     # aw "And what the fuck do you mean you were here for [mcname]!?"
-    aw "그리고 여기에 [mcname] 때문에 왔다는 건 씨발 무슨 소리에요!?"
+    aw "그리고 [mcname] 때문에 여기 왔다는 건 씨발 무슨 소리예요!?"
 
 # game/code/d14p2/d14s12.rpy:494
 translate korean d14s12_vw_caught_2dcaa51a:
 
     # mct "Shit, I think I forgot to tell her."
-    mct "망할, 알려 주는 걸 까먹었어."
+    mct "젠장, 알려 주는 걸 까먹었어."
 
 # game/code/d14p2/d14s12.rpy:497
 translate korean d14s12_vw_caught_aa1b732a:
@@ -386,7 +386,7 @@ translate korean d14s12_vw_caught_3e457de2:
 translate korean d14s12_vw_caught_59d97c18:
 
     # aw "You know what? Fuck you. Fuck your fat cunt."
-    aw "이거 알아요? 좆 까라구요. 씨발 투실한 보지로 떡이나 치라지."
+    aw "아, 몰라요. 좆 까라고요. 씨발 그 투실한 보지로 떡이나 치시든가."
 
 # game/code/d14p2/d14s12.rpy:507
 translate korean d14s12_vw_caught_a2401d2f:
@@ -422,7 +422,7 @@ translate korean d14s12_vw_caught_caac0d02:
 translate korean d14s12_vw_caught_cdb12aed:
 
     # vw "I'm just...{w}I knew her father."
-    vw "난 그냥...{w} 쟤 아빠랑 아는 사이야."
+    vw "난 그냥...{w}쟤 아빠랑 알던 사이였어."
 
 # game/code/d14p2/d14s12.rpy:530
 translate korean d14s12_vw_caught_c6bdc28f:
@@ -434,7 +434,7 @@ translate korean d14s12_vw_caught_c6bdc28f:
 translate korean d14s12_vw_caught_3895733c:
 
     # vw "Oh God... Am I really gonna do this?"
-    vw "오 세상에... 정말 어떻게 말을 꺼내야 할까?"
+    vw "오 세상에... 이걸 어떻게 말하지?"
 
 # game/code/d14p2/d14s12.rpy:535
 translate korean d14s12_vw_caught_0476013e:
@@ -458,13 +458,13 @@ translate korean d14s12_vw_caught_ebf9e68e:
 translate korean d14s12_vw_caught_66ac7085:
 
     # vw "Allison was my life. She was the only thing I had left in this...this shitty, unfair world."
-    vw "앨리슨이 내 삶이었지. 앨리슨이 내게 남은 유일한 존재였어... 이 병신 같이, 불공편한 세계에서."
+    vw "앨리슨이 내 삶이었지. 이... 이 병신 같고 불공평한 세상에서 내게 남은 건 앨리슨뿐이었어."
 
 # game/code/d14p2/d14s12.rpy:543
 translate korean d14s12_vw_caught_fe6eaa43:
 
     # vw "I wanted the world for her. I did whatever needed to be done to make sure she grew up comfortable."
-    vw "난 앨리슨을 위해 안식처를 마련해 주고 싶었어. 앨리슨이 편하게 자랄 수 있도록 필요한 건 뭐든지 했지."
+    vw "앨리슨한테 세상 모든 걸 다 해 주고 싶었어. 앨리슨이 편하게 자랄 수 있도록 필요한 건 뭐든지 했지."
 
 # game/code/d14p2/d14s12.rpy:545
 translate korean d14s12_vw_caught_7f7948c8:
@@ -500,7 +500,7 @@ translate korean d14s12_vw_caught_64c2bac3:
 translate korean d14s12_vw_caught_d360e90a:
 
     # vw "She means so much to me... I lost her once, I don't want to lose her again."
-    vw "앨리슨은 나에게 정말 소중한 존재야... 벌써 큰 상처를 줬는데, 또다시 큰 상처를 줄 순 없어."
+    vw "앨리슨은 나에게 정말 소중한 존재야... 한 번 잃었는데, 또다시 잃고 싶지 않아."
 
 # game/code/d14p2/d14s12.rpy:557
 translate korean d14s12_vw_caught_7907cd4a:
@@ -512,7 +512,7 @@ translate korean d14s12_vw_caught_7907cd4a:
 translate korean d14s12_vw_caught_3e63b28c:
 
     # mc "What caused this?"
-    mc "무슨 일이 있었던 거에요"
+    mc "무슨 일이 있었던 거예요?"
 
 # game/code/d14p2/d14s12.rpy:561
 translate korean d14s12_vw_caught_a27a4538:
@@ -530,13 +530,13 @@ translate korean d14s12_vw_caught_1436e30e:
 translate korean d14s12_vw_caught_03ae59eb:
 
     # vw "I wanted her to grow up to be a strong, independent, respectable woman."
-    vw "난 앨리슨이 강하고, 독립적이고, 존경 받는 여성으로 자랐으면 했는데."
+    vw "난 앨리슨이 강하고, 독립적이고, 존경받는 여성으로 자랐으면 했는데."
 
 # game/code/d14p2/d14s12.rpy:565
 translate korean d14s12_vw_caught_e34a965b:
 
     # vw "But... All I did was push her away."
-    vw "그런데... 내가 한 일은 전부 앨리슨을 몰아 세우는 거였지."
+    vw "그런데... 결국 난 앨리슨을 밀어내기만 했어."
 
 # game/code/d14p2/d14s12.rpy:568
 translate korean d14s12_vw_caught_3522a4d7:
@@ -584,7 +584,7 @@ translate korean d14s12_vw_caught_d6aa4ea3:
 translate korean d14s12_vw_caught_4c2200a4:
 
     # mc "I can probably get her to agree to at least meet you. You'll have to figure everything out from there."
-    mc "적어도 앨리슨이 버네사를 만날 수 있게는 할 수 있을 거에요. 거기서부터 시작해 보라구요."
+    mc "적어도 앨리슨이 버네사를 만날 수 있게는 할 수 있을 거예요. 거기서부터 시작해 보라고요."
 
 # game/code/d14p2/d14s12.rpy:588
 translate korean d14s12_vw_caught_f67d9a35:
@@ -644,7 +644,7 @@ translate korean d14s12_vw_caught_ac0e3db3:
 translate korean d14s12_vw_caught_499a1ccf:
 
     # mc "I'll let you know when I talk with Allison."
-    mc "앨리슨이랑 이야기해 보고 말씀 드릴게요."
+    mc "앨리슨이랑 이야기해 보고 말씀드릴게요."
 
 # game/code/d14p2/d14s12.rpy:615
 translate korean d14s12_vw_caught_8684f7e6:
