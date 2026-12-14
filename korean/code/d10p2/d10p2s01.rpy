@@ -20,7 +20,7 @@ translate korean d10p2s01_15111b24:
 translate korean d10p2s01_c10d8e8c:
 
     # sy "Bio break."
-    sy "생물학적 휴식을 가졌지."
+    sy "생리 현상 좀 해결했지."
 
 # game/code/d10p2/d10p2s01.rpy:68
 translate korean d10p2s01_bbeeb44e:
@@ -32,7 +32,7 @@ translate korean d10p2s01_bbeeb44e:
 translate korean d10p2s01_c630a4e6:
 
     # arjfl "She was powdering her nose."
-    arjfl "코에 분칠했단 소리지."
+    arjfl "화장 좀 고치고 왔단 소리지."
 
 # game/code/d10p2/d10p2s01.rpy:72
 translate korean d10p2s01_bc4fd44d:
@@ -86,13 +86,13 @@ translate korean d10p2s01_79809f16:
 translate korean d10p2s01_8798726c:
 
     # mc "No reason."
-    mc "몰라."
+    mc "딱히 이유는 없어."
 
 # game/code/d10p2/d10p2s01.rpy:97
 translate korean d10p2s01_90930a40:
 
     # sy "Hey [mcname], are you going to any of the events?"
-    sy "어이 [mcname], 행사에 참가할 거야?"
+    sy "어이, [mcname], 행사에 참가할 거야?"
 
 # game/code/d10p2/d10p2s01.rpy:100
 translate korean d10p2s01_17a6a509:
@@ -104,7 +104,7 @@ translate korean d10p2s01_17a6a509:
 translate korean d10p2s01_fa62c19a:
 
     # sy "Cool, well, get to it. {w}At least one of us should enjoy everything this Party has to offer."
-    sy "멋지네, 그럼, 시작해. {w}우리 중 한 사람이라도 이 파티에서 즐길 수 있는 건 전부 즐겨야지."
+    sy "좋네, 그럼, 얼른 가 봐. {w}우리 중 한 사람이라도 이 파티에서 즐길 수 있는 건 전부 즐겨야지."
 
 # game/code/d10p2/d10p2s01.rpy:106
 translate korean d10p2s01_e865c1bd:
@@ -116,7 +116,7 @@ translate korean d10p2s01_e865c1bd:
 translate korean d10p2s01_e18e21f8:
 
     # mc "Oh, hey Daisy. What's up?"
-    mc "아, 그래 데이지. 무슨 일이야?"
+    mc "아, 안녕, 데이지. 무슨 일이야?"
 
 # game/code/d10p2/d10p2s01.rpy:110
 translate korean d10p2s01_5f9730d0:
@@ -164,13 +164,13 @@ translate korean replay_d10p2s01_633178d4:
 translate korean replay_d10p2s01_e9dd73b4:
 
     # mc "You need to learn your place."
-    mc "네 위치를 알아야지."
+    mc "네 주제를 알아야지."
 
 # game/code/d10p2/d10p2s01.rpy:203
 translate korean replay_d10p2s01_bf43530c:
 
     # arjfl "Excuse me?"
-    arjfl "실례지만 뭐라구?"
+    arjfl "뭐라고?"
 
 # game/code/d10p2/d10p2s01.rpy:205
 translate korean replay_d10p2s01_75ae8e55:
@@ -194,19 +194,19 @@ translate korean replay_d10p2s01_b9047ae5:
 translate korean replay_d10p2s01_8e069de8:
 
     # mc "You were being a snarky bitch giving me a hard time about Stacy, but I understand why you did it."
-    mc "쌍년처럼 굴면서 스테이시에 관한 일로 날 짜증나게 만들긴 했지만, 왜 그렇게 굴었던 건지 이해하니까."
+    mc "스테이시 일로 쌍년처럼 비꼬면서 날 들들 볶긴 했지만, 왜 그렇게 굴었던 건지는 이해하니까."
 
 # game/code/d10p2/d10p2s01.rpy:214
 translate korean replay_d10p2s01_bc845402:
 
     # mc "You want to be whatever I need, and at the time I needed a swift kick in the pants."
-    mc "넌 내가 바라는 게 뭐든 되줄 수 있잖아, 내가 뿔났을 때도 말이지."
+    mc "넌 나한테 필요한 역할을 해 주잖아. 그때 난 누가 엉덩이를 한 대 걷어차 줘야 정신을 차릴 상황이었고."
 
 # game/code/d10p2/d10p2s01.rpy:217
 translate korean replay_d10p2s01_1f19eee0:
 
     # mc "Metaphorically speaking, of course."
-    mc "물론, 바지 속에서 나는 뿔 이야긴 아냐."
+    mc "물론, 비유적으로 말하면 그렇다는 거지."
 
 # game/code/d10p2/d10p2s01.rpy:219
 translate korean replay_d10p2s01_73deb4bb:
@@ -218,19 +218,19 @@ translate korean replay_d10p2s01_73deb4bb:
 translate korean replay_d10p2s01_4e29f529:
 
     # mc "This isn't really a punishment.{w} It's just a way you can be nice and make it up to me."
-    mc "이건 벌 같은 게 아냐.{w} 나한테 제대로 감사를 표하는 기회를 주는 거니까."
+    mc "이건 딱히 벌은 아냐.{w} 나한테 제대로 만회할 기회를 주는 거지."
 
 # game/code/d10p2/d10p2s01.rpy:226
 translate korean replay_d10p2s01_f6452c6e:
 
     # mc "What are we doing out here?"
-    mc "여기서 뭐 할 거라도 있어?"
+    mc "우리 여기서 뭐 할 거야?"
 
 # game/code/d10p2/d10p2s01.rpy:229
 translate korean replay_d10p2s01_01ecec14:
 
     # arjfl "I want you to win that main event."
-    arjfl "네가 본 행사에 나가면 좋겠어."
+    arjfl "네가 본 행사에서 우승했으면 좋겠어."
 
 # game/code/d10p2/d10p2s01.rpy:231
 translate korean replay_d10p2s01_5197e1e3:
@@ -254,7 +254,7 @@ translate korean replay_d10p2s01_e53e671f:
 translate korean replay_d10p2s01_2eb14c28:
 
     # mc "Oh hell yes."
-    mc "오 망할 그래."
+    mc "오, 씨발, 좋지."
 
 # game/code/d10p2/d10p2s01.rpy:244
 translate korean replay_d10p2s01_bb4aacb6:
@@ -272,7 +272,7 @@ translate korean replay_d10p2s01_76bf39dd:
 translate korean replay_d10p2s01_5549b1ae:
 
     # mc "Right, right. {w}Obviously I meant ErikaRed."
-    mc "맞다, 그렇지. {w}에리카레드 말했던 거야."
+    mc "그래, 그래. {w}당연히 에리카레드가."
 
 # game/code/d10p2/d10p2s01.rpy:259
 translate korean replay_d10p2s01_0a1564c1:
@@ -290,19 +290,19 @@ translate korean replay_d10p2s01_b8904bb3:
 translate korean replay_d10p2s01_e32fa69a:
 
     # mc "Hey Terrell. What can I do for you?"
-    mc "그래 테럴. 뭐 해 줄 거라도 있어?"
+    mc "그래, 테럴. 무슨 일이야? 뭐 필요한 거 있냐?"
 
 # game/code/d10p2/d10p2s01.rpy:270
 translate korean replay_d10p2s01_bc74a8ad:
 
     # tr "Um, uh... {w}It looks like you're busy."
-    tr "음, 어... {w}바쁜 모양이다."
+    tr "음, 어... {w}바쁜가 봐."
 
 # game/code/d10p2/d10p2s01.rpy:273
 translate korean replay_d10p2s01_e4f8604b:
 
     # mc "Sorry, did you want to stay and watch?"
-    mc "미안, 거기서 보고 싶어서 그래?"
+    mc "미안, 남아서 구경하고 갈래?"
 
 # game/code/d10p2/d10p2s01.rpy:280
 translate korean replay_d10p2s01_29045c5b:
@@ -314,7 +314,7 @@ translate korean replay_d10p2s01_29045c5b:
 translate korean replay_d10p2s01_c63ab54b:
 
     # mct "Just kicking back, sipping my drink, having a conversation while AmRose sucks my dick..."
-    mct "그냥 긴장 풀고, 한 잔 마신 다음, 앰로즈가 내 좆을 빠는 중에 대화를 나눈다라..."
+    mct "긴장 풀고 느긋하게, 술을 홀짝이면서, 앰로즈가 좆을 빠는 중에 수다를 떤다라..."
 
 # game/code/d10p2/d10p2s01.rpy:283
 translate korean replay_d10p2s01_7ae3411c:
@@ -326,25 +326,25 @@ translate korean replay_d10p2s01_7ae3411c:
 translate korean replay_d10p2s01_9c9d823e:
 
     # mc "It's a good time for me. What about you, ErikaRed? Do you mind if Terrell and I shoot the shit while you work?"
-    mc "나는 좋아. 넌 어때, 에리카레드? 네가 일하는 동안 테럴이랑 잡담 좀 씨부려도 괜찮겠어?"
+    mc "나는 좋아. 넌 어때, 에리카레드? 네가 일하는 동안 테럴이랑 노가리 좀 까도 괜찮겠어?"
 
 # game/code/d10p2/d10p2s01.rpy:290
 translate korean replay_d10p2s01_343b485e:
 
     # arjfl "Mmmpphhmmm"
-    arjfl "으으으음프프흐흐으으음"
+    arjfl "으음프흐음"
 
 # game/code/d10p2/d10p2s01.rpy:293
 translate korean replay_d10p2s01_19a5396b:
 
     # mc "She says she's fine with it."
-    mc "애도 괜찮다고 하네."
+    mc "얘도 괜찮다고 하네."
 
 # game/code/d10p2/d10p2s01.rpy:296
 translate korean replay_d10p2s01_5b33f47f:
 
     # tr "Damn, man. How do you do it?"
-    tr "망할, 야. 어떻게 한 거야?"
+    tr "와, 씨. 대체 어떻게 하는 거냐?"
 
 # game/code/d10p2/d10p2s01.rpy:299
 translate korean replay_d10p2s01_f1411890:
@@ -362,13 +362,13 @@ translate korean replay_d10p2s01_c1d3b347:
 translate korean replay_d10p2s01_7c78e8ea:
 
     # mc "Ha! Yeah, we even got caught by Nordin in the middle of the lecture."
-    mc "하! 그래, 노딘 교수 강의였는데 거의 걸릴 뻔 했다니까."
+    mc "하! 그래, 강의 도중에 노딘 교수한테 걸리기까지 했다니까."
 
 # game/code/d10p2/d10p2s01.rpy:307
 translate korean replay_d10p2s01_9ebb09e1:
 
     # tr "And that thing you arranged for me in the bathroom with her..."
-    tr "그리고 화장실에서 마리아가 나한테 그런 일도 하게 해 줬잖아..."
+    tr "그리고 네가 화장실에서 마리아랑 주선해 줬던 그 일도...."
 
 # game/code/d10p2/d10p2s01.rpy:312
 translate korean replay_d10p2s01_87271c5a:
@@ -398,31 +398,31 @@ translate korean replay_d10p2s01_209d1fbe:
 translate korean replay_d10p2s01_8278dce4:
 
     # mct "Huh. Maria was pretty crazy and suggestible for about a week there."
-    mct "허. 이번 주에 마리아가 상당히 정신이 나간 상태였으니 제안할 수야 있겠지."
+    mct "허. 한 일주일 동안은 마리아가 꽤 제정신이 아니었고 남 말에 쉽게 휩쓸리긴 했지."
 
 # game/code/d10p2/d10p2s01.rpy:320
 translate korean replay_d10p2s01_bea91a5f:
 
     # mct "She was incredibly hungry for my cock, and she was trying to make it up to AmRose."
-    mct "마리아는 내 좆에 대해서 말도 안 될 정도로 굶주려 했고, 앰로즈한테 사과를 하고 싶어 했으니까."
+    mct "내 좆에 미친 듯이 굶주려 있었고, 앰로즈한테 만회하려고 애쓰는 중이었으니까."
 
 # game/code/d10p2/d10p2s01.rpy:321
 translate korean replay_d10p2s01_c6e83769:
 
     # mct "But Maria seems to be coming to her senses and..."
-    mct "그렇지만 마리아는 이성을 되찾은 거처럼 보였는데..."
+    mct "그렇지만 마리아는 요즘 정신을 차리는 것 같고..."
 
 # game/code/d10p2/d10p2s01.rpy:322
 translate korean replay_d10p2s01_c6f3c262:
 
     # mct "Although, she did still decide to strip naked and shower with me when she told me she was coming to her senses."
-    mct "그렇긴 해도, 자기 정신에 관해 이야기하려고 발가벗고 나랑 같이 샤워도 했잖아."
+    mct "하긴, 정신 차리는 중이라고 말하러 와서는 정작 홀딱 벗고 나랑 같이 샤워했지만."
 
 # game/code/d10p2/d10p2s01.rpy:325
 translate korean replay_d10p2s01_eb5ad3a1:
 
     # tr "You seem occupied. It's okay, we can discuss this later."
-    tr "한창 나쁜 모양이니까. 괜찮아, 나중에 이야기하자."
+    tr "한창 바쁜 모양이네. 괜찮아, 나중에 이야기하자."
 
 # game/code/d10p2/d10p2s01.rpy:328
 translate korean replay_d10p2s01_0e86ce48:
@@ -446,7 +446,7 @@ translate korean replay_d10p2s01_9adf5502:
 translate korean replay_d10p2s01_d2d8848b:
 
     # tr "I can imagine. I've tried talking her up and trying to... ya'know."
-    tr "그렇긴 해. 나도 마리아한테 말을 걸거서 부탁을 좀 해 보려고... 결과야 너도 알겠지만."
+    tr "그랬겠지. 나도 마리아한테 말도 걸어 보고 좀... 알잖아, 그런 거."
 
 # game/code/d10p2/d10p2s01.rpy:336
 translate korean replay_d10p2s01_7a6d6edf:
@@ -458,13 +458,13 @@ translate korean replay_d10p2s01_7a6d6edf:
 translate korean replay_d10p2s01_ccb191ed:
 
     # mc "I bet. {w}I don't know what to tell you. I don't think I could arrange something like that again."
-    mc "그렇겠지. {w}어떻게 말하면 될지 모르겠네. 주선할 수는 없을 거 같아."
+    mc "그렇겠지. {w}뭐라고 해야 할지 모르겠네. 또 그런 걸 주선하긴 힘들 것 같아."
 
 # game/code/d10p2/d10p2s01.rpy:343
 translate korean replay_d10p2s01_343b485e_1:
 
     # arjfl "Mmmpphhmmm"
-    arjfl "으으음프프흐흐으으음"
+    arjfl "으음프흐음"
 
 # game/code/d10p2/d10p2s01.rpy:345
 translate korean replay_d10p2s01_845c4c57:
@@ -476,19 +476,19 @@ translate korean replay_d10p2s01_845c4c57:
 translate korean replay_d10p2s01_9e645d5a:
 
     # arjfl "You totally could."
-    arjfl "완전히 할 수 있다고."
+    arjfl "충분히 할 수 있잖아."
 
 # game/code/d10p2/d10p2s01.rpy:351
 translate korean replay_d10p2s01_35ab8f09:
 
     # mc "How's that?"
-    mc "어떻게 가능한데?"
+    mc "어떻게?"
 
 # game/code/d10p2/d10p2s01.rpy:353
 translate korean replay_d10p2s01_f27a2e8a:
 
     # arjfl "Trust me. We could get Maria to do just about anything or anyone."
-    arjfl "날 믿어. 마리아한테 그런 일이든 누구랑이든 하게 만들 수 있으니까."
+    arjfl "날 믿어. 마리아한테는 무슨 짓이든, 누구랑이든 시킬 수 있어."
 
 # game/code/d10p2/d10p2s01.rpy:356
 translate korean replay_d10p2s01_daa7373d:
@@ -512,25 +512,25 @@ translate korean replay_d10p2s01_ce38a974:
 translate korean replay_d10p2s01_fd25dfda:
 
     # tr "But since then I've had all sorts of ideas and fantasies about what I might do with her if I had the chance."
-    tr "그런 일을 겪고 나니까 내 머리 속에서 마리아랑 할 수도 있지 않을까 하는 생각이 잊혀지지가 않는 거야."
+    tr "그런데 그 뒤로 기회만 있으면 마리아랑 뭘 하는 상상이 머릿속을 떠나질 않는 거야."
 
 # game/code/d10p2/d10p2s01.rpy:364
 translate korean replay_d10p2s01_fd9515d7:
 
     # tr "Like, do you think you could, I don't know... maybe could you arrange a blowjob or something like that?"
-    tr "그러니까, 하게 해 줄 수 있을까... 그 뭐냐... 빨아 주는 거나 그런 일을 하게 주선해 줄 수 있어?"
+    tr "그러니까, 혹시... 뭐랄까... 입으로 해 주는 거라든가, 그런 걸 좀 주선해 줄 수 있을까?"
 
 # game/code/d10p2/d10p2s01.rpy:367
 translate korean replay_d10p2s01_f34e5c78:
 
     # mct "If he knew how bad Maria is at sucking cock he wouldn't ask for that."
-    mct "마리아가 좆을 못 빠는 지 알면 그런 부탁은 하지도 않을 텐데."
+    mct "마리아가 좆을 얼마나 못 빠는지 알면 그런 부탁은 하지도 않을 텐데."
 
 # game/code/d10p2/d10p2s01.rpy:368
 translate korean replay_d10p2s01_ef287759:
 
     # mct "He'd probably be better off with a handjob. She did that like a pro."
-    mct "손으로 시작하는 게 좋겠지. 마리아가 손 쓰는 덴 전문가니까."
+    mct "차라리 손으로 해 달라는 게 나은 선택이겠지. 그건 완전 프로급이었으니까."
 
 # game/code/d10p2/d10p2s01.rpy:369
 translate korean replay_d10p2s01_93b0e28d:
@@ -542,7 +542,7 @@ translate korean replay_d10p2s01_93b0e28d:
 translate korean replay_d10p2s01_50004a0f:
 
     # mct "Would that make me Maria's pimp or something? I mean, I suppose I should get something out of it."
-    mct "마리아 포주 노릇 같은 걸 하게 되는 거잖아? 그러니까, 억지로 그렇고 저렇고 한 일을 하게 만들어야 한다라."
+    mct "그럼 내가 마리아 포주 같은 게 되는 건가? 뭐, 그렇다면 나도 뭔가 얻는 게 있어야겠지."
 
 # game/code/d10p2/d10p2s01.rpy:374
 translate korean replay_d10p2s01_690ed523:
@@ -560,7 +560,7 @@ translate korean replay_d10p2s01_1999dada:
 translate korean replay_d10p2s01_84ab5901:
 
     # mc "Woah, woah, woah! {w}I said I'd think about it and MAYBE after I think about it I'll talk to her. I'm not agreeing to anything yet."
-    mc "워, 워, 워! {w}생각을 해 보고 그 다음에 말은 해 볼 수 있을 거라고 했잖아. 아직 하겠다고 한 게 아니라고."
+    mc "워, 워, 워! {w}생각은 해 보겠다고 했어, {b}어쩌면{/b} 말은 꺼내 볼 수도 있다고."
 
 # game/code/d10p2/d10p2s01.rpy:381
 translate korean replay_d10p2s01_2a2ae341:
@@ -572,19 +572,19 @@ translate korean replay_d10p2s01_2a2ae341:
 translate korean replay_d10p2s01_e8813225:
 
     # arjfl "Mmmpphhmmm?"
-    arjfl "으으음프프흐흐으으음?"
+    arjfl "으음프흐음?"
 
 # game/code/d10p2/d10p2s01.rpy:387
 translate korean replay_d10p2s01_c9bfbfc8:
 
     # mc "Not much longer now. {w}Did you want to stick around for the cumshot?"
-    mc "이제 얼마 안 남았어. {w}곧 쌀 건데 그대로 있고 싶어?"
+    mc "이제 얼마 안 남았어. {w}싸는 것까지 보고 갈래?"
 
 # game/code/d10p2/d10p2s01.rpy:389
 translate korean replay_d10p2s01_9bfaaf14:
 
     # tr "No thanks, man. I'll leave you two to your fun."
-    tr "괜찮아, 친구. 둘이서 재미 잘 보라구."
+    tr "괜찮아, 친구. 둘이서 재미 잘 보라고."
 
 # game/code/d10p2/d10p2s01.rpy:395
 translate korean replay_d10p2s01_63093fcb:
@@ -626,7 +626,7 @@ translate korean replay_d10p2s01_857c3e2a:
 translate korean replay_d10p2s01_df5b5dce:
 
     # arjfl "I'm ready. Cover my face with your hot cum."
-    arjfl "준비됐어. 뜨거운 정액으로 네 얼굴을 칠하라고."
+    arjfl "준비됐어. 네 뜨거운 정액으로 내 얼굴을 덮어 줘."
 
 # game/code/d10p2/d10p2s01.rpy:436
 translate korean replay_d10p2s01_779c051a:
@@ -638,7 +638,7 @@ translate korean replay_d10p2s01_779c051a:
 translate korean replay_d10p2s01_cac01cae:
 
     # mc "You look so damn sexy like that."
-    mc "너 정말 존나게 섹시해 보인데."
+    mc "그러고 있으니까 존나 섹시하다."
 
 # game/code/d10p2/d10p2s01.rpy:446
 translate korean replay_d10p2s01_5b1b02a0:
@@ -650,13 +650,13 @@ translate korean replay_d10p2s01_5b1b02a0:
 translate korean replay_d10p2s01_eaa3d112:
 
     # arjfl "Covered in your cum? On my knees before your massive cock?"
-    arjfl "정액으로 뒤덮은 채로 두고 싶어? 네 거대한 자지 앞에 무릎 꿇린 채로 두고 싶어?"
+    arjfl "네 정액을 뒤집어쓴 채로? 네 거대한 자지 앞에 무릎 꿇은 채로?"
 
 # game/code/d10p2/d10p2s01.rpy:450
 translate korean replay_d10p2s01_6c4b47fa:
 
     # mc "Covered in my cum. {w}Now you can get back to work."
-    mc "정액으로 뒤덮은 채로. {w}이제 일하러 가야지."
+    mc "내 정액을 뒤집어쓴 채로. {w}이제 일하러 가야지."
 
 # game/code/d10p2/d10p2s01.rpy:452
 translate korean replay_d10p2s01_32ba8f31:
@@ -674,7 +674,7 @@ translate korean replay_d10p2s01_d61051ad:
 translate korean replay_d10p2s01_ffa1e9f7:
 
     # arjfl "Yes, master."
-    arjfl "해야죠, 주인님."
+    arjfl "네, 주인님."
 
 # game/code/d10p2/d10p2s01.rpy:455
 translate korean replay_d10p2s01_87e26eb2:
@@ -686,7 +686,7 @@ translate korean replay_d10p2s01_87e26eb2:
 translate korean replay_d10p2s01_6d46cafb:
 
     # mc "I wish you could stay just like that forever."
-    mc "이렇게 영원히 있으면 좋겠다."
+    mc "네가 그렇게 영원히 있으면 좋겠다."
 
 # game/code/d10p2/d10p2s01.rpy:460
 translate korean replay_d10p2s01_eaa3d112_1:
@@ -698,19 +698,19 @@ translate korean replay_d10p2s01_eaa3d112_1:
 translate korean replay_d10p2s01_36ce7328:
 
     # mc "Exactly, but I guess you need to get back to work."
-    mc "그렇게 두고 싶지, 그래도 일하러 가야 하잖아."
+    mc "딱 그렇게, 근데 일하러 가야 하잖아."
 
 # game/code/d10p2/d10p2s01.rpy:465
 translate korean replay_d10p2s01_e2f86f41:
 
     # arjfl "I think I'll wash up first. {w}You wouldn't want me to..."
-    arjfl "먼저 씻어야겠다. {w}네가 바라면 이대로..."
+    arjfl "먼저 좀 씻어야겠다. {w}설마 너... 내가 이대로 가길 바라는 건 아니지?"
 
 # game/code/d10p2/d10p2s01.rpy:467
 translate korean replay_d10p2s01_b2b78069:
 
     # mc "Would you? {w}Really?"
-    mc "그럴 거야? {w}정말로?"
+    mc "그렇게 해 줄 거야? {w}정말로?"
 
 # game/code/d10p2/d10p2s01.rpy:468
 translate korean replay_d10p2s01_5bc8d254:
