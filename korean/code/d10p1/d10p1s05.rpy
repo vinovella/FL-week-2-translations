@@ -8,25 +8,25 @@ translate korean d10p1s05_1cee2083:
 translate korean d10p1s05_93aed3e7:
 
     # mct "Clearly I need to put on my best James Bond act"
-    mct "최선을 다해서 제임스 본드처럼 처리하는 거야."
+    mct "아무래도 제임스 본드 연기를 제대로 한번 해 봐야겠군."
 
 # game/code/d10p1/d10p1s05.rpy:36
 translate korean d10p1s05_248e335c:
 
     # mct "I need to cleverly seduce the Squizzle, and swipe a Fetish Tracker while she's too busy orgasming."
-    mct "스퀴즐을 제대로 유혹해서, 절정으로 혼이 나간 중에 페티시 추적기를 훔치는 거지."
+    mct "교묘하게 스퀴즐을 유혹해서, 절정으로 정신없는 사이에 페티시 추적기를 훔치는 거지."
 
 # game/code/d10p1/d10p1s05.rpy:41
 translate korean d10p1s05_67cbd9ca:
 
     # mct "Or better yet, Mr.D1cky can do the James Bond act."
-    mct "아니면 미스터 ㄷ1키가 제임스 본드처럼 처리하는 게 더욱 좋을 수도 있겠네."
+    mct "아니, 그보다는 미스터 ㄷ1키한테 제임스 본드 역을 맡기는 게 낫겠어."
 
 # game/code/d10p1/d10p1s05.rpy:43
 translate korean d10p1s05_128c9971:
 
     # mct "Tango, tango, tango, scan the ballroom of the Cuban embassy for the double agent you're supposed to meet."
-    mct "탱고, 탱고, 탱고, 내가 만나야 되는 이중 첩자를 찾기 위해 쿠바 대사관의 영접실을 잘 살펴봐라."
+    mct "탱고, 탱고, 탱고, 네가 만나야 할 이중 첩자를 찾기 위해 쿠바 대사관의 무도회장을 잘 살펴봐라."
 
 # game/code/d10p1/d10p1s05.rpy:45
 translate korean d10p1s05_9818d7c3:
@@ -50,7 +50,7 @@ translate korean d10p1s05_e133c2d5:
 translate korean d10p1s05_4d2cf5e9:
 
     # mct "The package is in the clear. Now's my chance!"
-    mct "화물은 깨끗하다. 이제 내 차례!"
+    mct "목표물 주변에 아무도 없다. 지금이 기회로군!"
 
 # game/code/d10p1/d10p1s05.rpy:65
 translate korean d10p1s05_5528ead1:
@@ -74,7 +74,7 @@ translate korean d10p1s05_c601092a:
 translate korean d10p1s05_16193be8:
 
     # cl "Naughty, naughty boy. You thought you could get away with it."
-    cl "맹랑한, 맹랑한 꼬맹아. 넌 그걸 챙겨서 갈 수 있다고 생각한 모양인데."
+    cl "맹랑한, 맹랑한 꼬맹아. 그냥 무사히 넘어갈 수 있을 줄 알았어?"
 
 # game/code/d10p1/d10p1s05.rpy:79
 translate korean d10p1s05_528accdb:
@@ -86,7 +86,7 @@ translate korean d10p1s05_528accdb:
 translate korean d10p1s05_f0f63d18:
 
     # cl "You should have been issued a blue tracker, but here you are wearing black."
-    cl "너한텐 파란색 추적기가 있어야 되는데, 지금 네가 차고 있는 건 검은색이잖니."
+    cl "넌 파란색 추적기를 받았어야 하는데, 지금 차고 있는 건 검은색이잖니."
 
 # game/code/d10p1/d10p1s05.rpy:84
 translate korean d10p1s05_779e1d67:
@@ -110,13 +110,13 @@ translate korean d10p1s05_3601591d:
 translate korean d10p1s05_d7ec6435:
 
     # cl "I said, \"Come with me.\""
-    cl "난 \"따라와\"라고 말했어."
+    cl "\"따라와\"라고 했잖아."
 
 # game/code/d10p1/d10p1s05.rpy:103
 translate korean d10p1s05_a9099e69:
 
     # cl "And that's non-negotiable."
-    cl "그리고 타협의 여진 없단다."
+    cl "토 달지 말고."
 
 # game/code/d10p1/d10p1s05.rpy:113
 translate korean d10p1s05_6c940a2b:
@@ -128,7 +128,7 @@ translate korean d10p1s05_6c940a2b:
 translate korean d10p1s05_fe2e612b:
 
     # cl "It's stuffy in there, huh? This is much better."
-    cl "저긴 붐비잖아, 그치? 여기가 더 낫네."
+    cl "안은 답답하잖아, 그치? 여기가 훨씬 낫네."
 
 # game/code/d10p1/d10p1s05.rpy:118
 translate korean d10p1s05_07235a8d:
@@ -140,25 +140,25 @@ translate korean d10p1s05_07235a8d:
 translate korean d10p1s05_e60ddb89:
 
     # mc "So, I heard you went on some sort of retreat with your mother?"
-    mc "그런데, 너네 어머니랑 같이 묵상회 같은 데 간 거 아니었어?"
+    mc "그런데, 너희 어머니랑 묵상회 같은 데 다녀왔다며?"
 
 # game/code/d10p1/d10p1s05.rpy:122
 translate korean d10p1s05_701b8250:
 
     # cl "You could say that. I didn't see much of her there."
-    cl "같이 갔다고 할 수도 있겠네. 거기서 어머니를 볼 수는 거의 없었지만."
+    cl "그렇다고 할 수 있지. 거기선 어머니를 거의 못 봤지만."
 
 # game/code/d10p1/d10p1s05.rpy:124
 translate korean d10p1s05_ee87e6f3:
 
     # mc "Oh?"
-    mc "어?"
+    mc "그래?"
 
 # game/code/d10p1/d10p1s05.rpy:127
 translate korean d10p1s05_dfbc63bc:
 
     # cl "We might have been together, but it's hard to say. I was blindfolded at the time."
-    cl "같이 가긴 했다고 할 수 있지만, 그렇다고 같이 있었다고 하긴 어렵다는 거야. 거기서 난 눈을 가리고 있었으니까."
+    cl "같이 있었을 수도 있는데, 확실히는 모르겠어. 그때 난 눈을 가리고 있었으니까."
 
 # game/code/d10p1/d10p1s05.rpy:129
 translate korean d10p1s05_5693a819:
@@ -170,7 +170,7 @@ translate korean d10p1s05_5693a819:
 translate korean d10p1s05_f2d1840d:
 
     # cl "Although, you might say I felt more than just her presence deep inside me..."
-    cl "그렇지만, 내 깊숙한 곳에선 어머니의 존재 이상의 걸 느낄 수 있었다고 할 수도 있지..."
+    cl "그래도, 내 안 깊숙이 어머니의 존재 이상의 것을 느꼈다고 할 수는 있겠네..."
 
 # game/code/d10p1/d10p1s05.rpy:132
 translate korean d10p1s05_cbe7f073:
@@ -182,7 +182,7 @@ translate korean d10p1s05_cbe7f073:
 translate korean d10p1s05_ae1ce99b:
 
     # cl "...and vice-versa."
-    cl "...그 역도 그렇고."
+    cl "...그 반대도 그렇고."
 
 # game/code/d10p1/d10p1s05.rpy:134
 translate korean d10p1s05_3536cf3e:
@@ -206,7 +206,7 @@ translate korean d10p1s05_a9e0069d:
 translate korean d10p1s05_435b3909:
 
     # cl "The entire week."
-    cl "그 주 전체가."
+    cl "일주일 내내가."
 
 # game/code/d10p1/d10p1s05.rpy:144
 translate korean d10p1s05_84f16542:
@@ -218,13 +218,13 @@ translate korean d10p1s05_84f16542:
 translate korean d10p1s05_ac793728:
 
     # cl "The master said, \"Your stature is like that of a palm tree, and your breasts like its clusters..."
-    cl "스승님께서 말씀하시길, \"너의 키는 야자수 같고, 너의 가슴은 야자수의 야자와 같으니..."
+    cl "스승님께서 말씀하시길, \"네 키는 종려나무 같고, 네 가슴은 그 열매송이 같으니..."
 
 # game/code/d10p1/d10p1s05.rpy:147
 translate korean d10p1s05_c6fab90d:
 
     # cl "...and I will climb your palm tree; I will grasp its branches.\""
-    cl "... 나는 야자수에 올라, 그 가지를 잡으리라.\""
+    cl "...나는 종려나무에 올라 그 가지를 잡으리라.\""
 
 # game/code/d10p1/d10p1s05.rpy:150
 translate korean d10p1s05_e2b7485a:
@@ -242,7 +242,7 @@ translate korean d10p1s05_039f6a2a:
 translate korean d10p1s05_d932449d:
 
     # cl "The master is a real man. You could be a master."
-    cl "스승님은 진짜 사람이야. 너도 스승이 될 수 있지."
+    cl "스승님은 진짜 남자야. 너도 스승님이 될 수 있어."
 
 # game/code/d10p1/d10p1s05.rpy:157
 translate korean d10p1s05_4c877593:
@@ -254,13 +254,13 @@ translate korean d10p1s05_4c877593:
 translate korean d10p1s05_9c25e700:
 
     # mc "I... think so."
-    mc "난... 그렇게 생각하는데."
+    mc "아마... 그럴걸?"
 
 # game/code/d10p1/d10p1s05.rpy:163
 translate korean d10p1s05_70321269:
 
     # cl "I go down smoothly and sweetly for my master, gliding gently over his hips while he sleeps."
-    cl "난 내 스승님을 위해 부드럽게 달콤하게 내려가네, 몽중에 있는 그의 둔부를 다정하게 활강하며."
+    cl "난 스승님을 위해 부드럽고 달콤하게 흘러내리네, 잠든 그의 허리 위로 살며시 미끄러지며."
 
 # game/code/d10p1/d10p1s05.rpy:164
 translate korean d10p1s05_4ef25d91:
@@ -272,19 +272,19 @@ translate korean d10p1s05_4ef25d91:
 translate korean d10p1s05_6504f0fe:
 
     # cl "I renewed my virginity and was born afresh from my mother's womb."
-    cl "내 처녀성을 새롭게 하고 내 어머니의 자궁에서 새롭게 다시 태어났다네."
+    cl "처녀성을 되찾고 어머니의 자궁에서 새로이 태어났다네."
 
 # game/code/d10p1/d10p1s05.rpy:169
 translate korean d10p1s05_dff451ba:
 
     # cl "I renewed my virginity."
-    cl "내 처녀성을 새롭게 했어."
+    cl "처녀성을 되찾았다는 이야기."
 
 # game/code/d10p1/d10p1s05.rpy:171
 translate korean d10p1s05_dab7447b:
 
     # mc "I didn't know that...{w} was a thing."
-    mc "무슨 소린지 모르겠는데...{w} 그런 일이 말야."
+    mc "난 그런 게...{w} 실제로 존재하는 줄은 몰랐네."
 
 # game/code/d10p1/d10p1s05.rpy:177
 translate korean d10p1s05_569e9d92:
@@ -302,13 +302,13 @@ translate korean d10p1s05_579490a1:
 translate korean d10p1s05_2c90d4e3:
 
     # tr "Sorry guys."
-    tr "미안 애들아."
+    tr "미안, 얘들아."
 
 # game/code/d10p1/d10p1s05.rpy:185
 translate korean d10p1s05_c4a1e9e8:
 
     # mc "What the hell, dude?"
-    mc "망할 뭐 하는 거야, 짜샤?"
+    mc "이게 뭐 하는 짓이야, 인마?"
 
 # game/code/d10p1/d10p1s05.rpy:189
 translate korean d10p1s05_cc9c7437:
@@ -320,13 +320,13 @@ translate korean d10p1s05_cc9c7437:
 translate korean d10p1s05_5a129791:
 
     # mc "Ah. {w}Have fun."
-    mc "아. {w}재미 잘 봐."
+    mc "아. {w}즐거운 시간 보내라."
 
 # game/code/d10p1/d10p1s05.rpy:195
 translate korean d10p1s05_2fd6c277:
 
     # cl "I might have to find him up later."
-    cl "나중에 쟤를 찾아 가야 겠네."
+    cl "나중에 쟤를 찾아가야겠네."
 
 # game/code/d10p1/d10p1s05.rpy:197
 translate korean d10p1s05_38a52e74:
@@ -344,25 +344,25 @@ translate korean d10p1s05_replay_3342b1d9:
 translate korean d10p1s05_replay_623d4dc2:
 
     # cl "Oh, yes.{w} Miraculous experience. You should try it sometime."
-    cl "아, 그래.{w} 기적적인 경험이었지. 가끔은 너도 체험해 봐."
+    cl "아, 그래.{w} 기적 같은 경험이었지. 너도 언제 한번 해 봐."
 
 # game/code/d10p1/d10p1s05.rpy:211
 translate korean d10p1s05_replay_c872847d:
 
     # cl "There's nothing like the purity of fresh virginity."
-    cl "새로운 처녀성의 순수함에 비할 건 없으니까."
+    cl "갓 되찾은 처녀성의 순수함에 비할 만한 건 없거든."
 
 # game/code/d10p1/d10p1s05.rpy:214
 translate korean d10p1s05_replay_203397c4:
 
     # mc "Are you planning to refresh your virginity again soon?"
-    mc "또 처녀성을 새롭게 할 생각이야?"
+    mc "조만간 또 처녀성을 되찾을 생각이야?"
 
 # game/code/d10p1/d10p1s05.rpy:216
 translate korean d10p1s05_replay_814b4faa:
 
     # cl "My secret of secrets is hidden away awaiting the touch of my only beloved, but there is a loophole."
-    cl "내 비밀 중 비밀은 내 유일한 사랑을 기다리며 숨겨 두었지만, 헛점이 있지."
+    cl "내 비밀 중의 비밀은 유일한 사랑의 손길을 기다리며 감춰져 있지만, 허점이 하나 있지."
 
 # game/code/d10p1/d10p1s05.rpy:218
 translate korean d10p1s05_replay_38d0e822:
@@ -374,7 +374,7 @@ translate korean d10p1s05_replay_38d0e822:
 translate korean d10p1s05_replay_6dd03204:
 
     # cl "Ha! {w}Sorry, no... {w}The loophole."
-    cl "하! {w}미안, 아니... {w}헛점, 그러니까 구멍."
+    cl "하! {w}미안, 아니... {w}허점, 그러니까 구멍."
 
 # game/code/d10p1/d10p1s05.rpy:223
 translate korean d10p1s05_replay_ee87e6f3:
@@ -386,13 +386,13 @@ translate korean d10p1s05_replay_ee87e6f3:
 translate korean d10p1s05_replay_8be18e48:
 
     # cl "Everything but."
-    cl "전부 안 되지만."
+    cl "앞만 아니면 돼."
 
 # game/code/d10p1/d10p1s05.rpy:227
 translate korean d10p1s05_replay_6ff4d278:
 
     # mc "Does that mean, \"Everything except\" or \"Everything anal\"?"
-    mc "이런 소리네, \"전부 안 되지만 이것만 빼고\" 아니면 \"전부 안 되지만 뒷구멍만 빼고\"?"
+    mc "그 말은 \"그것만 빼고 다 된다\"는 거야, 아니면 \"뒤로는 된다\"는 거야?"
 
 # game/code/d10p1/d10p1s05.rpy:230
 translate korean d10p1s05_replay_327a8500:
@@ -410,7 +410,7 @@ translate korean d10p1s05_replay_f27635e5:
 translate korean d10p1s05_replay_ba4a9dc8:
 
     # cl "You may fill my loophole with your firm manhood, if it pleases you."
-    cl "너의 단단한 남성성으로 내 헛점을 채울 수도 있어, 즐거울 것 같다면 그렇게 해."
+    cl "원한다면 네 단단한 남성으로 내 허점을 채워도 좋아."
 
 # game/code/d10p1/d10p1s05.rpy:243
 translate korean d10p1s05_replay_f98f12af:
@@ -434,7 +434,7 @@ translate korean d10p1s05_replay_7fe6e37f:
 translate korean d10p1s05_replay_8cb0f5ff:
 
     # cl "Come and show me that you're a master."
-    cl "와 그리고 나한테 보여 줘. 네가 내 스승님이 될 수 있다는 걸 말야."
+    cl "이리 와서 네가 스승님이라는 걸 보여 줘."
 
 # game/code/d10p1/d10p1s05.rpy:253
 translate korean d10p1s05_replay_95f5d6ed:
@@ -446,7 +446,7 @@ translate korean d10p1s05_replay_95f5d6ed:
 translate korean d10p1s05_replay_121ecdca:
 
     # mc "I'm afraid I'm going to pass."
-    mc "아쉽지만 넘겨야 겠어."
+    mc "아쉽지만 사양할게."
 
 # game/code/d10p1/d10p1s05.rpy:263
 translate korean d10p1s05_replay_40bc8ebb:
@@ -458,7 +458,7 @@ translate korean d10p1s05_replay_40bc8ebb:
 translate korean d10p1s05_replay_91d04bee:
 
     # mc "Don't get me wrong - you're gorgeous, and I'd love to fuck you-"
-    mc "오해하진 마. 넌 아주 예뻐 그리고 나도 널 박고 싶고-"
+    mc "오해하지는 마. 넌 엄청 예쁘고, 나도 널 박고 싶은 건 맞는데-"
 
 # game/code/d10p1/d10p1s05.rpy:265
 translate korean d10p1s05_replay_d4ba396d:
@@ -470,7 +470,7 @@ translate korean d10p1s05_replay_d4ba396d:
 translate korean d10p1s05_replay_72d5f418:
 
     # mc "Uh... {w}It's not you, it's me."
-    mc "어... {w}너 때문에 이러는 건 아냐, 내 처지 때문이지."
+    mc "어... {w}네 문제가 아니라, 내 문제야."
 
 # game/code/d10p1/d10p1s05.rpy:269
 translate korean d10p1s05_replay_cdbc2ce7:
@@ -488,19 +488,19 @@ translate korean d10p1s05_sex_e07ed4ed:
 translate korean d10p1s05_sex_e84fe212:
 
     # cl "Take me as I am, my master!"
-    cl "있는 그대로 하세요, 스승님!"
+    cl "있는 그대로의 저를 취해 주세요, 스승님!"
 
 # game/code/d10p1/d10p1s05.rpy:281
 translate korean d10p1s05_sex_e40109b3:
 
     # mct "Seriously? {w}Well, she asked for it."
-    mct "진심으로 하는 소린가? {w}모르겠다, 얘가 그렇게 하라고 하니까."
+    mct "진심인가? {w}뭐, 본인이 원하는 거니까."
 
 # game/code/d10p1/d10p1s05.rpy:289
 translate korean d10p1s05_sex_e3e30314:
 
     # cl "Yes! {w}Become my master, even if only for a little while."
-    cl "그래! {w}제 스승님이 되어 주세요, 잠시 동안만이라도."
+    cl "네! {w}잠시만이라도, 제 스승님이 되어 주세요."
 
 # game/code/d10p1/d10p1s05.rpy:292
 translate korean d10p1s05_sex_7d1dacd1:
@@ -512,7 +512,7 @@ translate korean d10p1s05_sex_7d1dacd1:
 translate korean d10p1s05_sex_c17734a4:
 
     # cl "Plow my acres with your furious oxen."
-    cl "스승님의 성난 숫소로 제 밭을 갈아 주세요."
+    cl "스승님의 성난 수소로 제 밭을 갈아 주세요."
 
 # game/code/d10p1/d10p1s05.rpy:299
 translate korean d10p1s05_sex_37c23512:
@@ -530,7 +530,7 @@ translate korean d10p1s05_sex_fef968e5:
 translate korean d10p1s05_sex_728b8a30:
 
     # cl "Yes! Press your vine deep in my cask and extract the wine of my lust."
-    cl "그럼요! 스승님의 포도를 제 통 깊숙이 넣고 눌러서 제 욕정의 포도주를 짜내 주세요."
+    cl "그럼요! 스승님의 포도를 제 통 깊숙이 밀어 넣어서 제 욕정의 포도주를 짜내 주세요."
 
 # game/code/d10p1/d10p1s05.rpy:311
 translate korean d10p1s05_sex_f5e7976f:
@@ -542,19 +542,19 @@ translate korean d10p1s05_sex_f5e7976f:
 translate korean d10p1s05_sex_fcfade92:
 
     # cl "Thrust your might into my belligerent cavern."
-    cl "제 도발적인 동굴 안으로 스승님의 힘을 퍼트려 주세요."
+    cl "제 도발적인 동굴 속으로 스승님의 힘을 퍼트려 주세요."
 
 # game/code/d10p1/d10p1s05.rpy:317
 translate korean d10p1s05_sex_60a8bb97:
 
     # cl "Lash me with your tongue of the great cow!"
-    cl "위대한 암소의 혀, 스승님의 혀로 저를 채찍질해요!"
+    cl "위대한 암소의 혀로, 스승님의 혀로 저를 채찍질해 주세요!"
 
 # game/code/d10p1/d10p1s05.rpy:321
 translate korean d10p1s05_sex_894b0480:
 
     # cl "Lay your vengeance upon me with carnal pleasures!!!"
-    cl "육신의 쾌락으로 스승님의 복수를 제 몸에 아로새겨요!!!"
+    cl "육신의 쾌락으로 제게 스승님의 복수를 내려 주세요!!!"
 
 # game/code/d10p1/d10p1s05.rpy:327
 translate korean d10p1s05_sex_95672ec5:
@@ -566,13 +566,13 @@ translate korean d10p1s05_sex_95672ec5:
 translate korean d10p1s05_sex_3d76e6e4:
 
     # cl "Have I driven your oxen to the precipice of ecstasy?"
-    cl "제가 스승님의 숫소를 절정의 벼랑으로 잘 이끌었나요?"
+    cl "제가 스승님의 수소를 절정의 벼랑 끝까지 잘 몰아갔나요?"
 
 # game/code/d10p1/d10p1s05.rpy:334
 translate korean d10p1s05_sex_107b2116:
 
     # mc "Yes indeed! How do you want it?"
-    mc "응 정말로! 어떻게 하면 좋겠어?"
+    mc "그래, 제대로! 어디에 싸 줄까?"
 
 # game/code/d10p1/d10p1s05.rpy:337
 translate korean d10p1s05_sex_1766dedf:
@@ -590,13 +590,13 @@ translate korean d10p1s05_sex_26aa9343:
 translate korean d10p1s05_sex_8d79cca6:
 
     # cl "The rooster crows when the sun rises wherever he shall be!"
-    cl "어디에 처하든 수탉은 해가 떠오르면 우는 법!"
+    cl "수탉은 어디에 있든 해가 뜨면 우는 법!"
 
 # game/code/d10p1/d10p1s05.rpy:342
 translate korean d10p1s05_sex_247c2156:
 
     # mct "Holy fuck! {w}This chick is nasty!"
-    mct "세상에 씨발! {w}이 애는 정말 추잡한데!"
+    mct "세상에 씨발! {w}얘 진짜 변태잖아!"
 
 # game/code/d10p1/d10p1s05.rpy:356
 translate korean d10p1s05_creampie_73aebebc:
@@ -608,7 +608,7 @@ translate korean d10p1s05_creampie_73aebebc:
 translate korean d10p1s05_creampie_1dc069a8:
 
     # cl "YES! Flood my embankments with your river of debauchery!"
-    cl "그래요! 스승님의 방탕한 강으로 제 둑을 범람하게 하세요!"
+    cl "그래요! 스승님의 방탕한 강물로 제 둑을 넘치게 해 주세요!"
 
 # game/code/d10p1/d10p1s05.rpy:359
 translate korean d10p1s05_creampie_89c7eca6:
@@ -626,19 +626,19 @@ translate korean d10p1s05_creampie_b8491933:
 translate korean d10p1s05_asstomouth_0194df77:
 
     # mc "Swallow me whole, my succubus!"
-    mc "전부 다 삼켜라, 내 색마야!"
+    mc "남김없이 삼켜라, 나의 음마야!"
 
 # game/code/d10p1/d10p1s05.rpy:382
 translate korean d10p1s05_asstomouth_89c7eca6:
 
     # mc "TAKE IT ALL!!"
-    mc "전부 다!!"
+    mc "전부 다 받아라!!"
 
 # game/code/d10p1/d10p1s05.rpy:395
 translate korean d10p1s05_asstomouth_2a731110:
 
     # mc "Well done. Now finish it."
-    mc "잘 했어. 이제 끝이네."
+    mc "잘했어. 이제 마무리해."
 
 # game/code/d10p1/d10p1s05.rpy:401
 translate korean d10p1s05_asstomouth_bca94606:
@@ -668,7 +668,7 @@ translate korean d10p1s05_afterglow_57184c13:
 translate korean d10p1s05_afterglow_312465ba:
 
     # cl "Ha! Well cum indeed."
-    cl "하! 정말 잘 쌌는데."
+    cl "하! 천만에라니, 천만 번은 싸 준 것 같던데."
 
 # game/code/d10p1/d10p1s05.rpy:422
 translate korean d10p1s05_afterglow_8c9dfa6a:
@@ -692,7 +692,7 @@ translate korean d10p1s05_afterglow_35ab8f09:
 translate korean d10p1s05_afterglow_63760992:
 
     # cl "Where you decided to climax."
-    cl "절정한 위치 말이야."
+    cl "네가 어디다 쌀지 정한 거 말이야."
 
 # game/code/d10p1/d10p1s05.rpy:429
 translate korean d10p1s05_afterglow_6668ee0b:
@@ -710,19 +710,19 @@ translate korean d10p1s05_afterglow_893349cf:
 translate korean d10p1s05_afterglow_4d344bc8:
 
     # cl "Exactly. {w}I'm planning on kissing a lot of people this evening..."
-    cl "정확해. {w}오늘 저녁은 많은 사람들한테 입을 맞출 생각인데..."
+    cl "바로 그거야. {w}오늘 밤엔 여러 사람이랑 키스할 생각인데..."
 
 # game/code/d10p1/d10p1s05.rpy:434
 translate korean d10p1s05_afterglow_1c08fb7f:
 
     # cl "...and I didn't bring a toothbrush."
-    cl "... 칫솔을 안 챙겨 왔거든."
+    cl "...칫솔을 안 챙겨 왔거든."
 
 # game/code/d10p1/d10p1s05.rpy:437
 translate korean d10p1s05_afterglow_0da1b3ff:
 
     # mc "Wow. You can be really nasty."
-    mc "와아. 너 정말 지저분할 수도 있구나."
+    mc "와아. 너 진짜 지저분하구나."
 
 # game/code/d10p1/d10p1s05.rpy:439
 translate korean d10p1s05_afterglow_fe1c31e0:
@@ -740,7 +740,7 @@ translate korean d10p1s05_afterglow_4e8f454d:
 translate korean d10p1s05_afterglow_a84fc661:
 
     # mc "So, this was fun and all..."
-    mc "그래서, 재미있었고 전부..."
+    mc "그럼, 뭐, 재밌긴 했는데..."
 
 # game/code/d10p1/d10p1s05.rpy:446
 translate korean d10p1s05_afterglow_3030e60b:
@@ -758,7 +758,7 @@ translate korean d10p1s05_afterglow_0f90bee5:
 translate korean d10p1s05_afterglow_ff85f9b7:
 
     # mc "I'm [mcname], by the way."
-    mc "난 [mcname], 이런 이름인데."
+    mc "그나저나 내 이름은 [mcname]."
 
 # game/code/d10p1/d10p1s05.rpy:451
 translate korean d10p1s05_afterglow_dbab2c0a:
@@ -788,13 +788,13 @@ translate korean d10p1s05_end_478b9bf1:
 translate korean d10p1s05_end_dcea96ba:
 
     # mesfl "It's not a big deal unless you make it one."
-    mesfl "네가 직접 안 하는 거면 그렇게 소리칠 문제도 아니잖아."
+    mesfl "그렇게 대수로운 일도 아닌데, 일 크게 만들 필요 없잖아."
 
 # game/code/d10p1/d10p1s05.rpy:471
 translate korean d10p1s05_end_1f66d112:
 
     # amfl "I am just so fucking disgusted with you right now, I can't even-"
-    amfl "지금 너랑 같이 있는 것도 너무 역겨워서, 내가 세상에-"
+    amfl "지금 네가 씨발 너무 역겨워서, 진짜 말도-"
 
 # game/code/d10p1/d10p1s05.rpy:474
 translate korean d10p1s05_end_95ba9f42:
@@ -848,7 +848,7 @@ translate korean d10p1s05_end_b8de06d3:
 translate korean d10p1s05_end_da2fe9dc:
 
     # mesfl "She knew her boyfriend wouldn't like what she had to do, so she tried to hide it from him."
-    mesfl "그 누구는 자기 남자 친구가 그 규칙을 좋아하지 않을 걸 알았고, 그래서 그 규칙을 숨기려고 했어."
+    mesfl "그 누구는 자기가 해야 하는 일을 남자 친구가 싫어할 걸 알았고, 그래서 숨기려고 했어."
 
 # game/code/d10p1/d10p1s05.rpy:493
 translate korean d10p1s05_end_7c3fa1ae:
@@ -878,13 +878,13 @@ translate korean d10p1s05_end_a44d0b48:
 translate korean d10p1s05_end_e8b03348:
 
     # mc "So, she spat piss all over him?"
-    mc "그래서, 입에 머금었던 오줌을 남자 친구한테 뱉어 버렸다?"
+    mc "그래서, 입에 머금고 있던 오줌을 남자 친구한테 뿜어 버렸다?"
 
 # game/code/d10p1/d10p1s05.rpy:502
 translate korean d10p1s05_end_f4cc092a:
 
     # mesfl "Hypothetically. {w}I'm not saying anything like that actually happened, but..."
-    mesfl "추측하자면 그렇게 된 모양이라는 거야. {w}실제로 그런 일이 있었던 건지는 모르지만..."
+    mesfl "추측하자면 그렇게 된 모양이라는 거야. {w}실제로 그런 일이 있었다는 건 아니지만..."
 
 # game/code/d10p1/d10p1s05.rpy:504
 translate korean d10p1s05_end_3417aad1:
@@ -908,7 +908,7 @@ translate korean d10p1s05_end_035a7bb6:
 translate korean d10p1s05_end_edd92838:
 
     # mesfl "It's not your fault. I'll deal with it."
-    mesfl "네 잘못도 아닌 걸. 내가 감당할 수 있어."
+    mesfl "네 잘못도 아닌걸. 내가 알아서 할게."
 
 # game/code/d10p1/d10p1s05.rpy:510
 translate korean d10p1s05_end_bcfa8da9:
@@ -932,7 +932,7 @@ translate korean d10p1s05_end_66c67459:
 translate korean d10p1s05_end_b435fc9e:
 
     # mesfl "I decided to do what I've decided to do. It has nothing to do with you."
-    mesfl "내가 한다고 내가 결정한 거야. 너랑은 상관없어."
+    mesfl "한다고 나 스스로 결정한 거야. 너랑은 상관없어."
 
 # game/code/d10p1/d10p1s05.rpy:515
 translate korean d10p1s05_end_1c40ee85:
@@ -944,7 +944,7 @@ translate korean d10p1s05_end_1c40ee85:
 translate korean d10p1s05_end_55c49403:
 
     # mesfl "Yeah, that's the weird part... {w}I'm not sure that I am."
-    mesfl "그래, 이거 참 이상하네... {w}그 누구가 나인지도 모르는데 말이지."
+    mesfl "그래, 그게 참 이상한 부분이지... {w}난 딱히 그럴 만한 일인지도 잘 모르겠거든."
 
 # game/code/d10p1/d10p1s05.rpy:520
 translate korean d10p1s05_end_cb157d41:
@@ -968,7 +968,7 @@ translate korean d10p1s05_end_b85a959a:
 translate korean d10p1s05_end_4bc8de66:
 
     # mesfl "It's all good. Don't worry about it."
-    mesfl "괜찮아. 문제없어."
+    mesfl "괜찮아. 신경 쓰지 마."
 
 # game/code/d10p1/d10p1s05.rpy:529
 translate korean d10p1s05_end_cc32b9f5:
@@ -992,7 +992,7 @@ translate korean d10p1s05_end_c76ea871:
 translate korean d10p1s05_end_0e53e96a:
 
     # mct "Fuck it, serves Stacy right. {w}Maybe it will even help her stay away from the Party games."
-    mct "좆 까, 바로 스테이시한테 주는 거야. {w}스테이시한테 다른 놈들이 못 다가오게 하는 데 이게 도움이 될 수도 있잖아."
+    mct "에라, 모르겠다. 스테이시 꼴좋지 뭐. {w}어쩌면 이거 덕분에 스테이시가 파티 게임에서 빠지게 될지도 모르고."
 
 translate korean strings:
 
@@ -1006,9 +1006,9 @@ translate korean strings:
 
     # game/code/d10p1/d10p1s05.rpy:343
     old "Creampie her ass"
-    new "엉덩이를 크림파이 한다"
+    new "엉덩이 안에 싼다"
 
     # game/code/d10p1/d10p1s05.rpy:343
     old "ATM FTW"
-    new "그대로 승리를 쟁취한다"
+    new "뒤에서 입으로, 이게 최고지"
 
