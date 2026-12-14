@@ -2,25 +2,25 @@
 translate korean d10p2s09_9a54df39:
 
     # mesfl "And now for what you've all been waiting for!"
-    mesfl "드디어 우리가 기다리던 순간이 왔습니다!"
+    mesfl "드디어 여러분 모두가 기다리던 순간입니다!"
 
 # game/code/d10p2/d10p2s09.rpy:97
 translate korean d10p2s09_4c67f438:
 
     # mesfl "Our dear contest winners would like to put on a show for you."
-    mesfl "친애하는 승리자들이 여러분을 위해 공연을 선보입니다."
+    mesfl "친애하는 우승자들이 여러분을 위해 공연을 선보입니다."
 
 # game/code/d10p2/d10p2s09.rpy:98
 translate korean d10p2s09_779b7d0b:
 
     # mesfl "Be warned however. Those of you on the first rows just might get wet!"
-    mesfl "하지만 주의하십시오. 첫 줄에 계신 분들은 젖을 수도 있으니 말이죠!"
+    mesfl "하지만 주의하십시오. 앞줄에 계신 분들은 젖을 수도 있으니까요!"
 
 # game/code/d10p2/d10p2s09.rpy:104
 translate korean d10p2s09_e98cdf1e:
 
     # mesfl "And here comes our contest winners!"
-    mesfl "우리의 승리자들을 이 자리에 소개합니다!"
+    mesfl "우승자들이 입장합니다!"
 
 # game/code/d10p2/d10p2s09.rpy:107
 translate korean d10p2s09_76564a0a:
@@ -92,7 +92,7 @@ translate korean d10p2s09_4ee5abcb:
 translate korean d10p2s09_10f0b954:
 
     # mesfl "...Alright."
-    mesfl "... 괜찮아."
+    mesfl "...알겠어."
 
 # game/code/d10p2/d10p2s09.rpy:164
 translate korean d10p2s09_a9654626:
@@ -140,7 +140,7 @@ translate korean d10p2s09_continue_a368cbf7:
 translate korean d10p2s09_continue_c91d145e:
 
     # aw "Oh, honey... We can help you with that!"
-    aw "오, 자기야... 그런 건 우리가 도와 줄 수 있어!"
+    aw "어머, 자기야... 그거라면 우리가 도와줄 수 있지!"
 
 # game/code/d10p2/d10p2s09.rpy:572
 translate korean d10p2s09_continue_ea942305:
@@ -164,13 +164,13 @@ translate korean d10p2s09_continue_4170e6a6:
 translate korean d10p2s09_continue_e817b770:
 
     # aw "Don't mind if I do."
-    aw "괜찮으면 나도 할게."
+    aw "그럼 사양하지 않고."
 
 # game/code/d10p2/d10p2s09.rpy:610
 translate korean d10p2s09_continue_bd944598:
 
     # mesfl "*Muffled moans*"
-    mesfl "*숨막힌 신음*"
+    mesfl "*막힌 입으로 새어 나오는 신음*"
 
 # game/code/d10p2/d10p2s09.rpy:625
 translate korean d10p2s09_continue_688fd16d:
@@ -236,7 +236,7 @@ translate korean d10p2s09_continue_1db26999:
 translate korean d10p2s09_continue_f68b27e6:
 
     # mc "So let's give her a show shall we?"
-    mc "그럼 이제 공연을 보여 줄까요?"
+    mc "그럼 이분을 위해서라도 제대로 된 공연을 보여 드릴까요?"
 
 # game/code/d10p2/d10p2s09.rpy:671
 translate korean d10p2s09_continue_01785616:
@@ -302,13 +302,13 @@ translate korean d10p2s09_continue_c2773da4:
 translate korean d10p2s09_continue_945d60d4:
 
     # aw "Oh! Lyssa! Sorry, I was, ehm...{i}preoccupied.{/i}"
-    aw "아! 리사! 미안, 날, 어흠...{i}이미 쓰고있는 사람이 있어서.{/i}"
+    aw "아! 리사! 미안, 날, 어흠...{i}이미 누가 쓰고 있어서.{/i}"
 
 # game/code/d10p2/d10p2s09.rpy:722
 translate korean d10p2s09_continue_ac383378:
 
     # mh "I saw...{w} May I?"
-    mh "알아...{w} 괜찮겠어?"
+    mh "봤어...{w} 괜찮겠어?"
 
 # game/code/d10p2/d10p2s09.rpy:724
 translate korean d10p2s09_continue_446d1dea:
@@ -326,7 +326,7 @@ translate korean d10p2s09_continue_afbce4ec:
 translate korean d10p2s09_continue_93df2891:
 
     # aw "*Yelps*"
-    aw "*날카로운 비명*"
+    aw "*꺅*"
 
 # game/code/d10p2/d10p2s09.rpy:746
 translate korean d10p2s09_continue_dd1a634c:
