@@ -68,7 +68,7 @@ translate korean d10s05_6e668ae1:
 translate korean d10s05_320432c6:
 
     # sy "Wow, Am, I didn't know you were such a fetish connoisseuse."
-    sy "와아, 앰, 네가 변태적인 물건 전문가일 거라곤 생각도 못했어."
+    sy "와아, 앰, 네가 변태적인 물건 전문가일 거라곤 생각도 못 했어."
 
 # game/code/d10/d10s05.rpy:34
 translate korean d10s05_ce0a38b4:
@@ -428,13 +428,13 @@ translate korean d10s05_replay_7a1c514c:
 translate korean d10s05_replay_b2b759c8:
 
     # sy "Relax, nobody saw me coming in and I didn't see any obvious cameras."
-    sy "진정해, 내가 여기 들어오는 거 본 사람 아무도 없으니까. 그리고 눈에 띄는 카메라도 못 봤다구."
+    sy "진정해, 내가 여기 들어오는 거 본 사람 아무도 없으니까. 그리고 눈에 띄는 카메라도 못 봤다고."
 
 # game/code/d10/d10s05.rpy:193
 translate korean d10s05_replay_4769afa3:
 
     # mc "What about the unobvious cameras then?"
-    mc "눈에 띄지 않은 카메라는 어쩌려구?"
+    mc "눈에 띄지 않은 카메라는 어쩌고?"
 
 # game/code/d10/d10s05.rpy:195
 translate korean d10s05_replay_10880304:
