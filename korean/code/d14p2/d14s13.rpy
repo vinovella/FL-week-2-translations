@@ -2,7 +2,7 @@
 translate korean d14s13_d2c80bad:
 
     # mc "Where are we going?"
-    mc "우리 어디로 가는 거야"
+    mc "우리 어디로 가는 거야?"
 
 # game/code/d14p2/d14s13.rpy:10
 translate korean d14s13_d60bae26:
@@ -56,7 +56,7 @@ translate korean d14s13_7e6cdc3d:
 translate korean d14s13_57512541:
 
     # sy "In my defense, it was a very interesting story."
-    sy "변명을 하자면, 정말 재미있는 이야기였단 말야."
+    sy "변명을 하자면, 정말 재미있는 이야기였단 말이야."
 
 # game/code/d14p2/d14s13.rpy:47
 translate korean d14s13_e4dc9609:
@@ -74,7 +74,7 @@ translate korean d14s13_3d13ffbe:
 translate korean d14s13_e0b4e4ed:
 
     # hr "You wouldn't think so, but absolutely."
-    hr "아니라도 생각할 수도 있겠지만, 정말 있어."
+    hr "없을 것 같겠지만, 정말 있어."
 
 # game/code/d14p2/d14s13.rpy:55
 translate korean d14s13_ad1eaa57:
@@ -92,7 +92,7 @@ translate korean d14s13_4001faa4:
 translate korean d14s13_2fd657e6:
 
     # mc "Oh, right. If you somehow couldn't tell already, we all wanted to talk with you for a reason."
-    mc "아, 맞다. 벌써 말은 들었는지 모르겠는데, 사실 우린 너랑 하고 싶은 이야기가 있었거든."
+    mc "아, 맞다. 벌써 눈치챘겠지만, 우린 할 얘기가 있어서 널 찾아온 거야."
 
 # game/code/d14p2/d14s13.rpy:64
 translate korean d14s13_ac78dfe3:
@@ -104,7 +104,7 @@ translate korean d14s13_ac78dfe3:
 translate korean d14s13_ff42d29a:
 
     # mc "Alright. We {i}should{/i} be able to talk now; the water will block most signals."
-    mc "맞아. 지금은 이야기{i}해도 돼{/i}. 물이 전파를 막을 테니까."
+    mc "좋아. 지금은 얘기해도 {i}될 거야{/i}. 물이 웬만한 전파는 막아 줄 테니까."
 
 # game/code/d14p2/d14s13.rpy:73
 translate korean d14s13_a873591a:
@@ -122,7 +122,7 @@ translate korean d14s13_f800bed0:
 translate korean d14s13_bc9de016:
 
     # hr "I didn't know that you told anyone else about this."
-    hr "다른 사람한테 이 일을 말할 줄은 몰랐는 걸."
+    hr "다른 사람한테도 이 일을 말한 줄은 몰랐는걸."
 
 # game/code/d14p2/d14s13.rpy:82
 translate korean d14s13_1c6cd08c:
@@ -158,25 +158,25 @@ translate korean d14s13_0c3aa530:
 translate korean d14s13_fc5c13b3:
 
     # arj "What she means is that we're trying to take FL down."
-    arj "하나는 페티시 로케이터를 무너뜨릴 생각이냐고 묻는 거야."
+    arj "스테이시 말은, 우리가 페티시 로케이터를 무너뜨리려 한다는 거야."
 
 # game/code/d14p2/d14s13.rpy:99
 translate korean d14s13_2abde1da:
 
     # arj "What she means is that we're trying to win The VIP Challenge as well."
-    arj "하나는 VIP 도전에서도 이길 생각이냐고 묻는 거야."
+    arj "스테이시 말은, 우리도 VIP 도전에서 이기려 한다는 거야."
 
 # game/code/d14p2/d14s13.rpy:100
 translate korean d14s13_14c32c40:
 
     # arj "And [mcname] has told us a bit about you. We thought you'd be a good addition to the team."
-    arj "그래 [mcname] 얘가 네 사정에 관해서 좀 알려 줬어. 난 네가 우리 편이 될 수 있다고 봐."
+    arj "그리고 [mcname] 얘가 네 얘기를 좀 해 줬거든. 네가 우리 팀에 들어오면 좋겠다고 생각했어."
 
 # game/code/d14p2/d14s13.rpy:103
 translate korean d14s13_50076216:
 
     # hr "...Hm."
-    hr "... 흠."
+    hr "...흠."
 
 # game/code/d14p2/d14s13.rpy:104
 translate korean d14s13_806d6129:
@@ -194,19 +194,19 @@ translate korean d14s13_8e093193:
 translate korean d14s13_d7f77a7d:
 
     # mc "You want FL to go down as much as we do, working together is the only way we can do it at this point."
-    mc "우리도 너만큼이나 페티시 로케이터를 쓰러트리길 원해. 그건 함께해야지만 가능한 일이야."
+    mc "너도 우리만큼 페티시 로케이터가 무너지길 바라잖아. 지금으로선 힘을 합치는 게 유일한 방법이야."
 
 # game/code/d14p2/d14s13.rpy:111
 translate korean d14s13_f725c244:
 
     # mc "Hana, you want this as much as we do. But the only way we're getting it is if we work together."
-    mc "우리도 너만큼이나 이기길 원해. 하지만 우리가 함께해야지만 이길 수 있다고."
+    mc "하나, 너도 우리만큼 이기고 싶잖아. 하지만 그러려면 힘을 합쳐야 해."
 
 # game/code/d14p2/d14s13.rpy:114
 translate korean d14s13_f840e339:
 
     # hr "...What is your game plan even?"
-    hr "... 그래서 너희들 계획은 뭔데?"
+    hr "...그래서 너희들 계획은 뭔데?"
 
 # game/code/d14p2/d14s13.rpy:117
 translate korean d14s13_d67d5397:
@@ -218,7 +218,7 @@ translate korean d14s13_d67d5397:
 translate korean d14s13_f1cb5078:
 
     # sy "So we made my whole apartment into a faraday cage. Nothing can track us there."
-    sy "그래서 내 아파트 전체를 페러데이 상자로 만들었지. 거기선 우릴 추적할 수 없어."
+    sy "그래서 내 아파트 전체를 패러데이 케이지로 만들었지. 거기선 우릴 추적할 수 없어."
 
 # game/code/d14p2/d14s13.rpy:123
 translate korean d14s13_ea8b8cb6:
@@ -242,7 +242,7 @@ translate korean d14s13_88c68147:
 translate korean d14s13_ec34b552:
 
     # arj "Well, you're the closest to this out of the four of us. You've already dug up a lot of dirt on them. We were thinking we'd get you and then see what our options are from there."
-    arj "우리 넷 중에서 내가 이 건에 관해서 가장 많이 조사했을 테니까, 너와 힘을 합쳐서 다음 계획을 세울 생각이었어."
+    arj "우리 넷 중에선 네가 이 일에 제일 깊이 들어가 있잖아. 놈들 뒤도 벌써 많이 캤고. 그래서 일단 너를 끌어들이고, 거기서부터 방법을 찾아볼 생각이었어."
 
 # game/code/d14p2/d14s13.rpy:134
 translate korean d14s13_86a23163:
@@ -254,7 +254,7 @@ translate korean d14s13_86a23163:
 translate korean d14s13_884f0583:
 
     # sy "Got any ideas we should hear about?"
-    sy "우리가 귀를 기울일 만한 좋을 생각 있어?"
+    sy "우리가 귀를 기울일 만한 좋은 생각 있어?"
 
 # game/code/d14p2/d14s13.rpy:139
 translate korean d14s13_fd73814e:
@@ -272,13 +272,13 @@ translate korean d14s13_cf1adef2:
 translate korean d14s13_9cf46758:
 
     # hr "Alright, well there you go."
-    hr "좋아, 거기서부터 시작하자."
+    hr "그럼, 음, 그게 다야."
 
 # game/code/d14p2/d14s13.rpy:146
 translate korean d14s13_e6c9c5f4:
 
     # hr "That was what I was hoping we could get something out of, but it didn't work out, so, to be honest, I'm as lost as you guys right now."
-    hr "난 그 녀석이 단초가 될 수 있을 거라고 생각했어. 뭐라도 나오길 바랐지만, 잘 되지 않았지. 솔직히 말해서 나도 너희들이랑 같은 상황이야. 길을 잃었다고 할 수 있지."
+    hr "난 그 녀석이 단초가 될 수 있을 거라고 생각했어. 뭐라도 나오길 바랐지만, 잘되지 않았지. 솔직히 말해서 나도 너희들이랑 같은 상황이야. 길을 잃었다고 할 수 있지."
 
 # game/code/d14p2/d14s13.rpy:149
 translate korean d14s13_6b83cdf5:
@@ -308,7 +308,7 @@ translate korean d14s13_152bfbe5:
 translate korean d14s13_0b8d7722:
 
     # arj "That's still a win then. I'm sure the four of us can come up with something."
-    arj "그래도 승산은 있네. 우리 넷이면 뭔가 생각해 낼 수 있을 거야."
+    arj "그럼 그것만으로도 소득은 있는 거지. 우리 넷이면 뭔가 생각해 낼 수 있을 거야."
 
 # game/code/d14p2/d14s13.rpy:164
 translate korean d14s13_70d5b507:
@@ -332,7 +332,7 @@ translate korean d14s13_ba4f64e7:
 translate korean d14s13_fc1c26b4:
 
     # mc "Fetish Locator gets semi-regularly updated, right? And it needs to be online to send the pictures and stuff wherever the hell it's sending them."
-    mc "페티시 로케이터는 거의 정기적으로 갱신을 하잖아, 그치? 그러니까 사진 같은 걸 어디 좆 같은 곳으로 보내든 간에 온라인 상태로 있어야 하니까."
+    mc "페티시 로케이터는 꽤 주기적으로 갱신되잖아, 그치? 그리고 사진 같은 걸 대체 어디로 보내든, 보내려면 온라인 상태여야 하고."
 
 # game/code/d14p2/d14s13.rpy:175
 translate korean d14s13_fbf98aa7:
@@ -344,7 +344,7 @@ translate korean d14s13_fbf98aa7:
 translate korean d14s13_9649a8f0:
 
     # mc "Exactly.{w} If everything goes amazingly, it might just give us everything we need to find out where whoever runs the app lives."
-    mc "바로 그거야.{w} 추적이 잘 된다면, 이 앱을 굴리는 인간이 사는 곳을 알아낼 만한 정보를 확보할 수 있을 거야."
+    mc "바로 그거야.{w} 추적이 잘된다면, 이 앱을 굴리는 인간이 사는 곳을 알아낼 만한 정보를 확보할 수 있을 거야."
 
 # game/code/d14p2/d14s13.rpy:181
 translate korean d14s13_0b770f75:
@@ -386,19 +386,19 @@ translate korean d14s13_63cf3e95:
 translate korean d14s13_a049b238:
 
     # arj "I can make something to catch the packets externally. It'd tell us everything we need to know and FL wouldn't be the wiser."
-    arj "외부에서 패킷을 포착할 수 있는 걸 만들어야 돼. 그러면 우리가 정보를 알아내도 페티시 로케이터가 무슨 이상할 짓을 할 순 없겠지."
+    arj "외부에서 패킷을 잡아내는 장치는 내가 만들 수 있어. 그러면 필요한 건 다 알아내면서도 페티시 로케이터는 눈치도 못 챌 거야."
 
 # game/code/d14p2/d14s13.rpy:200
 translate korean d14s13_55a7f681:
 
     # sy "Ooh, and I can help with the software side of things!"
-    sy "어허. 그러면 난 소프트웨어를 담당할게!"
+    sy "오오, 그럼 난 소프트웨어 쪽을 도울게!"
 
 # game/code/d14p2/d14s13.rpy:203
 translate korean d14s13_2b1009fe:
 
     # arj "That'd be great!"
-    arj "훌륭해!"
+    arj "아주 좋아!"
 
 # game/code/d14p2/d14s13.rpy:206
 translate korean d14s13_7ce556a8:
@@ -410,7 +410,7 @@ translate korean d14s13_7ce556a8:
 translate korean d14s13_3f33e4ec:
 
     # hr "I won't lie, I was kinda discouraged after [mcname] didn't find anything in Pete's laptop."
-    hr "솔직히 난, [mcname] 얘가 피트의 노트북에서 아무것도 찾지 못했다는 걸 알고 막막한 상태였거든."
+    hr "솔직히 난, [mcname] 얘가 피트의 노트북에서 아무것도 찾지 못 했다는 걸 알고 막막한 상태였거든."
 
 # game/code/d14p2/d14s13.rpy:209
 translate korean d14s13_a892bbc5:
@@ -428,19 +428,19 @@ translate korean d14s13_1c556650:
 translate korean d14s13_8edce6a2:
 
     # mc "And I'll try not to lose my dick and help out in any way I can as well."
-    mc "그래 나는 내 자지나 안 털리게 조심이나 할게. 그리고 내가 할 수 있는 일이 있으면 너흴 돕고."
+    mc "그리고 난 자지 안 털리게 조심하면서, 할 수 있는 건 뭐든 도울게."
 
 # game/code/d14p2/d14s13.rpy:218
 translate korean d14s13_3bbb3149:
 
     # mc "And I'll try to stay on top of my challenge to not get booted."
-    mc "그래 난 탈락하지나 않게 도전에 초점을 맞추고 있을게."
+    mc "그리고 난 탈락하지 않게 도전부터 제대로 챙길게."
 
 # game/code/d14p2/d14s13.rpy:226
 translate korean d14s13_ddd03b4b:
 
     # sy "I wish I could fuck 20 people and call it work. Got the best job out of the four of us."
-    sy "나도 20명이랑 떡 치는 게 일이었으면 좋겠네. 네가 우리 넷 중에 가장 형편 좋은 일을 하잖아."
+    sy "나도 20명이랑 떡 치는 게 일이었으면 좋겠다. 우리 넷 중에 네가 제일 꿀 빠는 일을 맡았네."
 
 # game/code/d14p2/d14s13.rpy:231
 translate korean d14s13_76535f03:
@@ -458,7 +458,7 @@ translate korean d14s13_8603d4ee:
 translate korean d14s13_4942e9f8:
 
     # arj "[mcname], we have to go, we need to get you ready."
-    arj "[mcname], 우리 가야 돼, 준비해야 된다구."
+    arj "[mcname], 우리 가야 돼, 준비해야 된다고."
 
 # game/code/d14p2/d14s13.rpy:239
 translate korean d14s13_d880e853:
@@ -476,7 +476,7 @@ translate korean d14s13_cffa1039:
 translate korean d14s13_f1c3b155:
 
     # mc "Christ, alright. I'll talk to you guys later."
-    mc "세상에, 알겠어. 나중에 이야기하자구."
+    mc "세상에, 알겠어. 나중에 이야기하자."
 
 # game/code/d14p2/d14s13.rpy:251
 translate korean d14s13_7f70d931:
@@ -494,7 +494,7 @@ translate korean d14s13_f3260ed4:
 translate korean d14s13_3e582d3e:
 
     # sy "Anyway, forget about them. Pirates!"
-    sy "아무튼, 쟤들은 잊구. 해적 이야기나 계속해 줘!"
+    sy "아무튼, 쟤들은 잊고. 해적 이야기나 계속해 줘!"
 
 # game/code/d14p2/d14s13.rpy:261
 translate korean d14s13_79eb6901:
