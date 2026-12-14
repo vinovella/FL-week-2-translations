@@ -34,7 +34,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:318
     old "Continue from week [FLSS.week.prev]"
-    new "[FLSS.week.prev]주차에 이어서"
+    new "[FLSS.week.prev]주차에서 이어 하기"
 
     # game/code/screens/screens.rpy:322
     old "Start"
@@ -54,7 +54,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:354
     old "Support on Patreon"
-    new "Patreon을 통한 도움"
+    new "Patreon에서 후원하기"
 
     # game/code/screens/screens.rpy:358
     old "Join Discord"
@@ -102,7 +102,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:855
     old "Made with {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]\n"
-    new "제작 도구 {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]\n"
+    new "{a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only] 기반 제작.\n\n[renpy.license!t]\n"
 
     # game/code/screens/screens.rpy:1004
     old "Naming save file:"
@@ -118,7 +118,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1049
     old "{#file_time}%A, %B %d %Y, %H:%M"
-    new "{#file_time}%Y %B %d, %A, %H:%M"
+    new "{#file_time}%Y년 %m월 %d일 %A %H:%M"
 
     # game/code/screens/screens.rpy:1049
     old "empty slot"
@@ -162,7 +162,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1148
     old "Unseen Text"
-    new "보지 않은 텍스트"
+    new "읽지 않은 텍스트"
 
     # game/code/screens/screens.rpy:1149
     old "After Choices"
@@ -170,7 +170,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1150
     old "Transitions"
-    new "전환"
+    new "화면 전환"
 
     # game/code/screens/screens.rpy:1155
     old "Taboo Mode"
@@ -182,7 +182,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1171
     old "Auto-Forward Time"
-    new "자동 앞으로 가기 속도"
+    new "자동 진행 시간"
 
     # game/code/screens/screens.rpy:1179
     old "Low Memory Mode"
@@ -198,7 +198,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1199
     old "Test"
-    new "시험"
+    new "테스트"
 
     # game/code/screens/screens.rpy:1203
     old "Voice Volume"
@@ -238,11 +238,11 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1423
     old "Advances dialogue without selecting choices."
-    new "선택지를 고르지 않는 대화 진행."
+    new "선택지를 고르지 않고 대화 진행."
 
     # game/code/screens/screens.rpy:1426
     old "Arrow Keys"
-    new "화살표"
+    new "화살표 키"
 
     # game/code/screens/screens.rpy:1427
     old "Navigate the interface."
@@ -270,7 +270,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1439
     old "Toggles dialogue skipping."
-    new "대화 넘기기 활성화."
+    new "대화 넘기기 전환."
 
     # game/code/screens/screens.rpy:1442
     old "Page Up"
@@ -286,7 +286,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1447
     old "Rolls forward to later dialogue."
-    new "직후 다음 대화로 가기."
+    new "이후 대화로 다시 가기."
 
     # game/code/screens/screens.rpy:1451
     old "Hides the user interface."
@@ -298,7 +298,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1459
     old "Toggles assistive {a=https://www.renpy.org/l/voicing}self-voicing{/a}."
-    new "보조 {a=https://www.renpy.org/l/voicing}셀프-보이싱{/a} 활성화."
+    new "보조 기능 {a=https://www.renpy.org/l/voicing}음성 읽기{/a} 전환."
 
     # game/code/screens/screens.rpy:1465
     old "Left Click"
@@ -346,7 +346,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1512
     old "Calibrate"
-    new "조정"
+    new "보정"
 
     # game/code/screens/screens.rpy:1577
     old "Yes"
@@ -354,7 +354,7 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1624
     old "Skipping"
-    new "넘기기"
+    new "넘기는 중"
 
     # game/code/screens/screens.rpy:1850
     old "Menu"
@@ -363,8 +363,8 @@ translate korean strings:
 
     # game/code/screens/screens.rpy:1085
     old "Ren'Py Save Sync"
-    new "Ren'Py Save Sync"
+    new "Ren'Py 저장 동기화"
 
     # game/code/screens/screens.rpy:1244
     old "Dialogue Box Opacity"
-    new "Dialogue Box Opacity"
+    new "대화창 불투명도"
