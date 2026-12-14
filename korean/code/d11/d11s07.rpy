@@ -2,13 +2,13 @@
 translate korean d11s07_a362d45b:
 
     # "Later at AmRose's house"
-    "늦게 앰로즈의 집"
+    "얼마 뒤, 앰로즈의 집"
 
 # game/code/d11/d11s07.rpy:67
 translate korean d11s07_f6e37b8c:
 
     # arj "I'm going to slip into something more cozy, but don't worry - I'll be back."
-    arj "편한 옷으로 갈아입을게. 그래도 걱정 마. 금방 올테니까."
+    arj "편한 옷으로 갈아입을게. 그래도 걱정 마. 금방 올 테니까."
 
 # game/code/d11/d11s07.rpy:69
 translate korean d11s07_30689b53:
@@ -20,7 +20,7 @@ translate korean d11s07_30689b53:
 translate korean d11s07_a0fac5e2:
 
     # arj "She keeping you on a leash?"
-    arj "리디아가 전화하라고 강요하도 하는 거야?"
+    arj "리디아가 너한테 목줄이라도 채웠냐?"
 
 # game/code/d11/d11s07.rpy:74
 translate korean d11s07_bf8f6abe:
@@ -32,7 +32,7 @@ translate korean d11s07_bf8f6abe:
 translate korean d11s07_0a2dd2f0:
 
     # arj "Okay, I'll take a little extra time and let you enjoy her voice before-"
-    arj "알겠어, 난 여유 시간이나 즐길테니까. 걔 목소리 즐겨. 우리가-"
+    arj "알겠어, 난 남는 시간이나 때울 테니까. 걔 목소리 즐겨. 우리가-"
 
 # game/code/d11/d11s07.rpy:80
 translate korean d11s07_37b8f89c:
@@ -44,7 +44,7 @@ translate korean d11s07_37b8f89c:
 translate korean d11s07_02289b2e:
 
     # arj "Speak of the Devil, and she shall appear."
-    arj "호랑이도 제말하면 온다더니, 나타나셨군."
+    arj "호랑이도 제 말 하면 온다더니, 나타나셨군."
 
 # game/code/d11/d11s07.rpy:87
 translate korean d11s07_11455b53:
@@ -98,7 +98,7 @@ translate korean d11s07_ef6ab527:
 translate korean d11s07_ee3c5669:
 
     # mc "Of course! I want everyone to know that you're my girlfriend."
-    mc "물론이지! 만나는 사람이면 만나는 사람마다 네가 내 여자 친구라고 말하는 걸."
+    mc "물론이지! 만나는 사람이면 만나는 사람마다 네가 내 여자 친구라고 말하는걸."
 
 # game/code/d11/d11s07.rpy:124
 translate korean d11s07_599c177b:
@@ -170,7 +170,7 @@ translate korean d11s07_f5e5c079:
 translate korean d11s07_2fef8237:
 
     # mc "I was the Ringleader."
-    mc "내가 당사자였는걸."
+    mc "내가 판을 벌였지."
 
 # game/code/d11/d11s07.rpy:163
 translate korean d11s07_c9f782f4:
@@ -206,13 +206,13 @@ translate korean d11s07_deea4a41:
 translate korean d11s07_30968c8b:
 
     # lc "That sounds hot."
-    lc "핫 한데."
+    lc "핫한데."
 
 # game/code/d11/d11s07.rpy:179
 translate korean d11s07_4ea6064f:
 
     # mc "So I brought Allison out onto the roof where everyone was gathered, and presented her for their inspection."
-    mc "그래서 난 앨리슨을 끌고 옥상으로 갔어. 옥상엔 관객이 모여 있었고, 사람들 앞에서 갤 선보였지."
+    mc "그래서 난 앨리슨을 끌고 옥상으로 갔어. 옥상엔 관객이 모여 있었고, 난 사람들이 앞에 걜 제대로 선보였지."
 
 # game/code/d11/d11s07.rpy:182
 translate korean d11s07_a4f08442:
@@ -278,7 +278,7 @@ translate korean d11s07_fd0a6312:
 translate korean d11s07_3a23943e:
 
     # lc "Before that, Antony sent me that horrible email. He called her a cheating piss-slut, among other things."
-    lc "그 전에 앤토니가 나한테 끔직한 이메일을 보냈어. 걘 꼭 집어서 민을 오줌이나 먹으려고 바람이나 피우는 창녀라고 부르더라."
+    lc "그 전에 앤토니가 나한테 끔찍한 이메일을 보냈어. 민을 바람이나 피우는 오줌 걸레라고 하질 않나, 별소리를 다 적어 놨더라."
 
 # game/code/d11/d11s07.rpy:208
 translate korean d11s07_b6ce03f3:
@@ -290,7 +290,7 @@ translate korean d11s07_b6ce03f3:
 translate korean d11s07_87e0a508:
 
     # lc "If it wasn't that, it would have been something else. Don't worry about it."
-    lc "너 때문이 아니더라도, 다른 이유 때문에 헤어지게 되었을 거야. 너무 걱정하지 마."
+    lc "너 때문이 아니더라도, 다른 이유 때문에 헤어지게 되었을 거야. 너무 신경 쓰지 마."
 
 # game/code/d11/d11s07.rpy:212
 translate korean d11s07_2bc82720:
@@ -386,7 +386,7 @@ translate korean d11s07_2c5c525f:
 translate korean d11s07_4b81a709:
 
     # mc "Just the watersports. I hadn't had sex with her until last night. And she had a very strict rule that \"Squizzle\" was not \"Min\"."
-    mc "워터스포츠만. 어젯밤까진 섹스를 하진 않았어. 그리고 민은 \"스퀴즐\"이랑 \"민\"을 철처히 구분하니까. 그런 점에선 나랑 섹스한 건 스퀴즐이지."
+    mc "워터스포츠만. 어젯밤까진 섹스를 하진 않았어. 그리고 민은 \"스퀴즐\"이랑 \"민\"을 철저히 구분한다는 철칙이 있었거든. 그런 점에선 나랑 섹스한 건 스퀴즐이지."
 
 # game/code/d11/d11s07.rpy:252
 translate korean d11s07_081ed8f7:
@@ -398,7 +398,7 @@ translate korean d11s07_081ed8f7:
 translate korean d11s07_92754ba9:
 
     # mct "It would..."
-    mct "되니 다행이네..."
+    mct "이해하는 사람은 드물걸..."
 
 # game/code/d11/d11s07.rpy:254
 translate korean d11s07_a05195d5:
@@ -416,13 +416,13 @@ translate korean d11s07_e5ac7c6e:
 translate korean d11s07_6d76c5cb:
 
     # mc "Allison pissed in Squizzle's mouth while I was fucking her. Then I pissed in Squizzle's mouth while Allison did something. Or maybe it was the other way around."
-    mc "내가 박고 있는 동안 앨리슨이 스퀴즐의 입에 오줌을 샀어. 그다음엔 앨리슨이 하는 동안 내가 스퀴즐 입에 오줌을 샀지. 아니, 거꾸로 했던가."
+    mc "내가 박고 있는 동안 앨리슨이 스퀴즐 입에 오줌을 쌌어. 그다음엔 앨리슨이 하는 동안 내가 스퀴즐 입에 쌌지. 아니, 거꾸로 했던가."
 
 # game/code/d11/d11s07.rpy:262
 translate korean d11s07_dd985d2a:
 
     # mc "I forget the order. It was all kinda a crazy blur of threesome."
-    mc "순서는 까먹었네. 셋이서 해서 그런가 모든 게 미친듯이 흐릿해."
+    mc "순서는 까먹었네. 셋이서 한 게 통째로 이상하게 흐릿해."
 
 # game/code/d11/d11s07.rpy:265
 translate korean d11s07_6e2f07ea:
@@ -500,7 +500,7 @@ translate korean replay_d11s07_43517fa6:
 translate korean replay_d11s07_713319c5:
 
     # mc "Exactly. That's what I'm talking about."
-    mc "그렇지. 그래서 아까 그 말이 절로 나오더라구."
+    mc "바로 그거야. 내가 하려던 말."
 
 # game/code/d11/d11s07.rpy:326
 translate korean replay_d11s07_177d3eb2:
@@ -530,7 +530,7 @@ translate korean replay_d11s07_8b802c34:
 translate korean replay_d11s07_22b421a4:
 
     # lc "I was just thinking about the way you held me close when I leapt into your arms after singing on stage."
-    lc "무대에서 노래를 부른 후에 난 네 품에 뛰어 들었지. 넌 날 꼭 안아 줬지. 방금 그때 생각이 났어."
+    lc "무대에서 노래를 부른 후에 난 네 품에 뛰어들었어. 넌 날 꼭 안아 줬지. 방금 그때 생각이 났어."
 
 # game/code/d11/d11s07.rpy:340
 translate korean replay_d11s07_4839a417:
@@ -554,7 +554,7 @@ translate korean replay_d11s07_3558d353:
 translate korean replay_d11s07_6b34db27:
 
     # mc "Yeah, yeah. {w}So, by this point I felt like I was about to cum to a finish, so I needed a distraction."
-    mc "응, 알겠어. {w}그래서, 그때가 되니까 쌀 것 같아서, 주의를 돌릴 게 필요했어"
+    mc "응, 알겠어. {w}그래서, 그때쯤 되니 끝까지 가 버릴 것 같아서, 주의를 돌릴 게 필요했어."
 
 # game/code/d11/d11s07.rpy:356
 translate korean replay_d11s07_29c9c118:
@@ -614,7 +614,7 @@ translate korean replay_d11s07_24e9175d:
 translate korean replay_d11s07_e3756f77:
 
     # mc "Oh, the money shot?"
-    mc "아, 머니 샷 말야? 포르노나 영화에서 절정이나 사정을 보여 주는 장면?"
+    mc "아, 머니 샷 말이야?"
 
 # game/code/d11/d11s07.rpy:386
 translate korean replay_d11s07_9e7b179c:
@@ -632,25 +632,25 @@ translate korean replay_d11s07_f0b8e73d:
 translate korean replay_d11s07_55687ce4:
 
     # mc "I know she gave me some options where I could jizz on her so the audience would enjoy the view, but damn. I can't even remember."
-    mc "앨리슨한테 고르라고 했던 거 같아. 어디에 좆물을 싸서 관객들 눈을 즐겁게 할지 말이야. 젠장 어딘지 기억도 안 나네."
+    mc "앨리슨이 나한테 선택지를 줬던 건 기억나. 관객들이 보기 좋게 어디에 싸면 될지 말이야. 근데 젠장, 어딘지는 기억도 안 나네."
 
 # game/code/d11/d11s07.rpy:392
 translate korean replay_d11s07_4635e923:
 
     # lc "I'm sure the audience loved every moment of it."
-    lc "괜객들이 모든 순간을 마음에 들어했겠네."
+    lc "관객들은 그 모든 순간이 좋았겠지."
 
 # game/code/d11/d11s07.rpy:395
 translate korean replay_d11s07_2d22c8be:
 
     # mc "I imagine they did, but I had kinda forgotten about them. Everything just poured out of me all at once, ya'know?"
-    mc "그랬을 거야. 그런데 난 관객들도 잊고 있었어. 그 한 순간에 내 모든 게 쏟아져 나왔으니까. 상상이 돼지?"
+    mc "그랬을 거야. 그런데 난 관객들도 잊고 있었어. 그 한 순간에 내 모든 게 쏟아져 나왔으니까. 무슨 말인지 알지?"
 
 # game/code/d11/d11s07.rpy:396
 translate korean replay_d11s07_25f25523:
 
     # lc "I think I do."
-    lc "그랬을 거야."
+    lc "알 것 같아."
 
 # game/code/d11/d11s07.rpy:398
 translate korean replay_d11s07_f45c3288:
@@ -752,7 +752,7 @@ translate korean replay_d11s07_d0326d78:
 translate korean replay_d11s07_aafc4acf:
 
     # arj "The hardest part about watching you last night was not being the one you were fucking at the time."
-    arj "어젯밤에 널 보면서 가장 힘들었던 점은 네가 떡 친다는 게 아니었어."
+    arj "어젯밤에 널 보면서 제일 힘들었던 건, 그때 네가 박고 있는 사람이 내가 아니라는 거였어."
 
 # game/code/d11/d11s07.rpy:456
 translate korean replay_d11s07_f6336745:
@@ -770,7 +770,7 @@ translate korean replay_d11s07_b2fcb046:
 translate korean replay_d11s07_ff64e386:
 
     # arj "I want to be yours - always. I don't want you to need anyone else."
-    arj "항상 니 게 되고 싶어. 나 말고 다른 사람은 필요하지 않게."
+    arj "항상 네 것이 되고 싶어. 나 말고 다른 사람은 필요하지 않게."
 
 # game/code/d11/d11s07.rpy:460
 translate korean replay_d11s07_472a0d52:
@@ -842,19 +842,19 @@ translate korean replay_d11s07_f962bb7e:
 translate korean replay_d11s07_e3e3486f:
 
     # arj "YES! Fuck that twat!"
-    arj "좋아! 소중이에 박아 버려!"
+    arj "좋아! 이 씹에 박아 버려!"
 
 # game/code/d11/d11s07.rpy:484
 translate korean replay_d11s07_6fc57749:
 
     # mc "You like this hard cock crushing your pussy?"
-    mc "이 단단한 좆이 보지를 박살내는 게 마음에 드나 봐?"
+    mc "이 단단한 좆이 네 보지를 박살 내는 게 마음에 드나 봐?"
 
 # game/code/d11/d11s07.rpy:487
 translate korean replay_d11s07_7d1aca6f:
 
     # arj "It's tearing me apart! {w}I LOVE IT!"
-    arj "날 반으로 찢어 버리는 거 같아! {w}정말 마음에 들어!"
+    arj "날 반으로 갈라 버리는 거 같아! {w}정말 마음에 들어!"
 
 # game/code/d11/d11s07.rpy:490
 translate korean replay_d11s07_69cde867:
@@ -884,13 +884,13 @@ translate korean replay_d11s07_f41beb9b:
 translate korean replay_d11s07_ce2a4f36:
 
     # arj "Anything you want to do to me - or want me to do to you - that is my fetish!"
-    arj "나한테 하고 싶은 게 뭐든 나한테 시키고 싶은 게 뭐든 그게 내 성벽이야!"
+    arj "나한테 하고 싶은 게 뭐든 나한테 시키고 싶은 게 뭐든 그게 내 페티시야!"
 
 # game/code/d11/d11s07.rpy:496
 translate korean replay_d11s07_a51b2a3e:
 
     # arj "YOU ARE MY FETISH!"
-    arj "네가 내 성벽이라고!"
+    arj "네가 하는 게 내 페티시라고!"
 
 # game/code/d11/d11s07.rpy:500
 translate korean replay_d11s07_9ca7d070:
@@ -962,7 +962,7 @@ translate korean replay_d11s07_c42fc013:
 translate korean replay_d11s07_49912778:
 
     # mc "Nicely done, slave."
-    mc "잘 했어, 노예."
+    mc "잘했어, 노예."
 
 # game/code/d11/d11s07.rpy:571
 translate korean replay_d11s07_a0251157:
@@ -980,7 +980,7 @@ translate korean replay_d11s07_57392357:
 translate korean replay_d11s07_e38604df:
 
     # arj "I meant every word of it. You're my fetish, and I am entirely yours."
-    arj "한 마디 한 마디 모두 진심이야. 넌 네 성벽이고, 난 전부 니 거야."
+    arj "한 마디 한 마디 모두 진심이야. 네가 내 성벽이고, 난 전부 네 거야."
 
 # game/code/d11/d11s07.rpy:605
 translate korean replay_d11s07_d3a78310:
@@ -1016,7 +1016,7 @@ translate korean replay_d11s07_b955e9b5:
 translate korean replay_d11s07_847f5644:
 
     # arj "Alright, I need to go get cleaned up. I'll meet you in bed in 4 minutes."
-    arj "좋아, 난 정리 좀 해야겠다. 4분 뒤에 침대에 보자."
+    arj "좋아, 난 좀 씻고 와야겠다. 4분 뒤에 침대에서 보자."
 
 # game/code/d11/d11s07.rpy:655
 translate korean replay_d11s07_42456c8c:
@@ -1034,7 +1034,7 @@ translate korean replay_d11s07_4380c480:
 translate korean replay_d11s07_05c33913:
 
     # mct "It's almost a shame I can't just fuck AmRose twenty times to meet this challenge."
-    mct "도전 달성할 때까지 앰로즈를 스무 번 박을 수 없다는 게 정말 아쉽네."
+    mct "앰로즈를 스무 번 박아서 도전을 달성할 수 없다는 게 좀 아쉽긴 하네."
 
 # game/code/d11/d11s07.rpy:662
 translate korean replay_d11s07_577cc8a0:
