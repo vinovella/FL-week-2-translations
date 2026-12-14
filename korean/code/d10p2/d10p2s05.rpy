@@ -20,7 +20,7 @@ translate korean d10p2s05_4d6ee40c:
 translate korean d10p2s05_2acb222c:
 
     # fl "You will not be informed about who your partner will be. You will have to go out in search of them."
-    fl "동반자의 신분에 대한 정보는 제공되지 않습니다. 당신이 직접 동반자를 찾아야 합니다."
+    fl "동반자가 누구인지는 알려 드리지 않습니다. 본인이 직접 찾아야 합니다."
 
 # game/code/d10p2/d10p2s05.rpy:68
 translate korean d10p2s05_8a32419e:
@@ -134,7 +134,7 @@ translate korean d10p2s05_pool_fe32ea90:
 translate korean d10p2s05_pool_e3fdaca2:
 
     # mct "No vibrations though."
-    mct "그건 그렇고 진동은 없어."
+    mct "그래도 진동은 없네."
 
 # game/code/d10p2/d10p2s05.rpy:352
 translate korean d10p2s05_fr_cb_kb_0a1476bc:
@@ -164,13 +164,13 @@ translate korean d10p2s05_fr_cb_kb_return_b56a9721:
 translate korean d10p2s05_fr_cl_chat_f0fefa6e:
 
     # mct "Is she...?"
-    mct "얜...?"
+    mct "혹시 얘가...?"
 
 # game/code/d10p2/d10p2s05.rpy:375
 translate korean d10p2s05_fr_cl_chat_7884c2dd:
 
     # mct "Guess not."
-    mct "아니겠네."
+    mct "아닌가 보네."
 
 # game/code/d10p2/d10p2s05.rpy:380
 translate korean d10p2s05_fr_cl_chat_7d53d232:
@@ -206,7 +206,7 @@ translate korean d10p2s05_fr_cl_chat_1a74a5d3:
 translate korean d10p2s05_fr_cl_chat_4f3e165d:
 
     # mc "Hey... Sorry I ran away last time, by the way."
-    mc "있잖아... 아무튼, 아깐 빼서 미안해."
+    mc "저기... 그나저나, 전에 가 버려서 미안해."
 
 # game/code/d10p2/d10p2s05.rpy:395
 translate korean d10p2s05_fr_cl_chat_825b7334:
@@ -266,13 +266,13 @@ translate korean d10p2s05_fr_cl_chat_a856ba42:
 translate korean d10p2s05_fr_op_chat_4c22be04:
 
     # op "Huh!{w} Oh, hi."
-    op "헉!{w}. 아, 안녕하세요."
+    op "헉!{w} 아, 안녕하세요."
 
 # game/code/d10p2/d10p2s05.rpy:425
 translate korean d10p2s05_fr_op_chat_bb14ea7e:
 
     # mc "Hey, man. You alright?"
-    mc "그래. 별일 없니?"
+    mc "어이. 괜찮아?"
 
 # game/code/d10p2/d10p2s05.rpy:427
 translate korean d10p2s05_fr_op_chat_076c5213:
@@ -302,25 +302,25 @@ translate korean d10p2s05_sy_chat_681c0a83:
 translate korean d10p2s05_give_up_16b3dc27:
 
     # mct "There's no use. I'll never find them."
-    mct "이건 쓸모가 없어. 절대로 상대를 못 찾을 거야."
+    mct "소용없어. 절대로 상대를 못 찾을 거야."
 
 # game/code/d10p2/d10p2s05.rpy:460
 translate korean d10p2s05_give_up_9ab0441d:
 
     # mct "Even if I did, there's no way I'd be able to do anything in the remaining time."
-    mct "상대를 찾았어도, 남은 시간 안에 할 수 있는 방법이 없어."
+    mct "찾는다 해도 남은 시간 안에 뭘 할 수가 없잖아."
 
 # game/code/d10p2/d10p2s05.rpy:461
 translate korean d10p2s05_give_up_52c9c205:
 
     # mct "Might as well cut my losses and see if I can do something else."
-    mct "지금이라도 그만 두고 할 수 있는 다른 일이나 알아보는 게 나아."
+    mct "지금이라도 그만두고 할 수 있는 다른 일이나 알아보는 게 나아."
 
 # game/code/d10p2/d10p2s05.rpy:476
 translate korean d10p2s05_fr_end_55ed74ca:
 
     # mct "Great... So it's either Lyssa or Min."
-    mct "훌륭한데... 이렇게 되면 리사나 민이라는 건데."
+    mct "잘됐네... 그럼 리사나 민이라는 거잖아."
 
 # game/code/d10p2/d10p2s05.rpy:477
 translate korean d10p2s05_fr_end_d92edcd4:
@@ -356,7 +356,7 @@ translate korean d10p2s05_fr_end_76359310:
 translate korean d10p2s05_fr_end_7f099cd0:
 
     # mh "Yeah, I just went to the ladies room and don't remember where I left it."
-    mh "응. 아까 화장실에 갔었는데 가면 둔 곳을 찾을 수가 없더라."
+    mh "응. 아까 화장실에 갔었는데, 가면 둔 곳을 찾을 수가 없더라."
 
 # game/code/d10p2/d10p2s05.rpy:506
 translate korean d10p2s05_fr_end_7ea11328:
@@ -380,7 +380,7 @@ translate korean d10p2s05_fr_end_b180829a:
 translate korean d10p2s05_fr_end_b338d017:
 
     # mh "...Proximity event?"
-    mh "... 근접 행사?"
+    mh "...근접 행사?"
 
 # game/code/d10p2/d10p2s05.rpy:516
 translate korean d10p2s05_fr_end_3cbb285e:
@@ -404,7 +404,7 @@ translate korean replay_d10p2s05_3fd8e5e4:
 translate korean replay_d10p2s05_f425f8fd:
 
     # mc "Like Squizzle said, we need to make each other cum in 20 minutes."
-    mc "스퀴즐이 말한 대로, 20분 안에 서로 사정을 하게 만들면 돼."
+    mc "스퀴즐이 말한 대로, 20분 안에 서로 가게 만들면 돼."
 
 # game/code/d10p2/d10p2s05.rpy:543
 translate korean replay_d10p2s05_3ea03779:
@@ -422,13 +422,13 @@ translate korean replay_d10p2s05_a43c4dbc:
 translate korean replay_d10p2s05_ca50ed50:
 
     # mh "Do you want me to give you a blowjob then?{w} That'll probably be the fastest."
-    mh "그러면 당신한테 블로우잡을 해 주길 바라?{w} 이 편이 가장 빠를 텐데."
+    mh "그럼 입으로 해 줄까?{w} 이 편이 가장 빠를 텐데."
 
 # game/code/d10p2/d10p2s05.rpy:550
 translate korean replay_d10p2s05_27f46eea:
 
     # mc "Sure. If it isn't like last time..."
-    mc "물론이지. 지난 번 같지만 않다면..."
+    mc "물론이지. 지난번 같지만 않다면..."
 
 # game/code/d10p2/d10p2s05.rpy:553
 translate korean replay_d10p2s05_abef735e:
@@ -446,13 +446,13 @@ translate korean replay_d10p2s05_1f88cc25:
 translate korean replay_d10p2s05_ef7580ab:
 
     # mh "*Muffled encouragement*"
-    mh "*숨죽인 격려*"
+    mh "*입에 문 채 웅얼거리는 격려*"
 
 # game/code/d10p2/d10p2s05.rpy:587
 translate korean replay_d10p2s05_0b1a568b:
 
     # mh "So? Was that better than last time?"
-    mh "그래서? 지난 번보단 나아?"
+    mh "그래서? 지난번보단 나아?"
 
 # game/code/d10p2/d10p2s05.rpy:590
 translate korean replay_d10p2s05_7ca08ae0:
@@ -476,7 +476,7 @@ translate korean replay_d10p2s05_e57afe98:
 translate korean replay_d10p2s05_72894bdb:
 
     # mc "The event? I need to check my phone."
-    mc "행사말야? 폰 확인해 볼게."
+    mc "행사 말이야? 폰 확인해 볼게."
 
 # game/code/d10p2/d10p2s05.rpy:600
 translate korean replay_d10p2s05_2313fda2:
@@ -518,7 +518,7 @@ translate korean replay_d10p2s05_26c93eb6:
 translate korean replay_d10p2s05_28a95b50:
 
     # mh "I think I'm gonna go get freshen up a bit.{w} I can't exactly walk around like this."
-    mh "난 잠시 쉬어야겠어.{w} 이렇겐 돌아다닐 수 없겠네."
+    mh "난 잠시 단장을 해야겠어.{w} 이렇게 돌아다닐 순 없으니까."
 
 # game/code/d10p2/d10p2s05.rpy:623
 translate korean replay_d10p2s05_9f2fd07a:
@@ -560,7 +560,7 @@ translate korean replay_d10p2s05_b6181f12:
 translate korean replay_d10p2s05_91642610:
 
     # mh "...Ah, alright."
-    mh "...아, 괜찮아."
+    mh "...아, 알겠어."
 
 # game/code/d10p2/d10p2s05.rpy:642
 translate korean replay_d10p2s05_15f6cc4a:
@@ -578,7 +578,7 @@ translate korean replay_d10p2s05_d4964cde:
 translate korean replay_d10p2s05_8ed7092c:
 
     # mh "Nothing to be sorry about."
-    mh "미안해 할 일 없어."
+    mh "미안해하지 않아도 돼."
 
 # game/code/d10p2/d10p2s05.rpy:647
 translate korean replay_d10p2s05_0e09cba4:
@@ -596,13 +596,13 @@ translate korean replay_d10p2s05_89e1ebe9:
 translate korean replay_d10p2s05_7a4af0ef:
 
     # mh "Oh?{w} Do I?"
-    mh "아?{w} 내가 알고 있을까?"
+    mh "아?{w} 내가 안다고?"
 
 # game/code/d10p2/d10p2s05.rpy:664
 translate korean replay_d10p2s05_d73c2166:
 
     # mc "Oh you do."
-    mc "오 그럼 알고 말고."
+    mc "그럼, 알고말고."
 
 # game/code/d10p2/d10p2s05.rpy:666
 translate korean replay_d10p2s05_9af06648:
@@ -614,7 +614,7 @@ translate korean replay_d10p2s05_9af06648:
 translate korean replay_d10p2s05_a6f44076:
 
     # mh "Now tell me you want it, baby."
-    mh "이제 원하는 걸 말해, 자기."
+    mh "이제 원하는 걸 말해 봐, 자기."
 
 # game/code/d10p2/d10p2s05.rpy:674
 translate korean replay_d10p2s05_fff11a07:
@@ -650,13 +650,13 @@ translate korean replay_d10p2s05_7c820176:
 translate korean replay_d10p2s05_72068500:
 
     # mh "I'm getting addicted to your cock, you know?"
-    mh "당신 자지에서 빠져 나오질 못하겠어, 알고 있어?"
+    mh "나 당신 자지에 중독될 것 같아, 당신도 알지?"
 
 # game/code/d10p2/d10p2s05.rpy:686
 translate korean replay_d10p2s05_837419db:
 
     # mc "And I just might get addicted to you!"
-    mc "난 리사한테 빠져 나오질 못하겠는걸!"
+    mc "난 리사한테 중독될지도 모르겠는데!"
 
 # game/code/d10p2/d10p2s05.rpy:695
 translate korean replay_d10p2s05_cbda9a8d:
@@ -800,7 +800,7 @@ translate korean replay_d10p2s05_776540c5:
 translate korean replay_d10p2s05_e7e2b355:
 
     # mh "It can't wait to be stretched by you!"
-    mh "당신이 어서 넓혀 줘!"
+    mh "당신이 넓혀 주기만을 기다리고 있어!"
 
 # game/code/d10p2/d10p2s05.rpy:776
 translate korean replay_d10p2s05_dcd935c5:
@@ -812,7 +812,7 @@ translate korean replay_d10p2s05_dcd935c5:
 translate korean replay_d10p2s05_ff1e3fa6:
 
     # mh "Nah, I prefer the real thing right away!"
-    mh "아니, 실물로 바로 하는 쪽이 좋아!"
+    mh "아니, 바로 진짜로 하는 게 좋아!"
 
 # game/code/d10p2/d10p2s05.rpy:782
 translate korean replay_d10p2s05_7e88f8d1:
@@ -848,7 +848,7 @@ translate korean replay_d10p2s05_3bd00545:
 translate korean replay_d10p2s05_1bb47070:
 
     # mh "Your... {w} Dick... {w} Even better!"
-    mh "당신... {w} 자지... {w} 정말 좋아!"
+    mh "당신... {w} 자지는... {w} 더 좋아!"
 
 # game/code/d10p2/d10p2s05.rpy:806
 translate korean replay_d10p2s05_b007b238:
@@ -866,7 +866,7 @@ translate korean replay_d10p2s05_c1c70d14:
 translate korean replay_d10p2s05_6ca03fba:
 
     # mc "Stay like this!"
-    mc "자 이렇게 하자고!"
+    mc "그대로 있어!"
 
 # game/code/d10p2/d10p2s05.rpy:829
 translate korean replay_d10p2s05_560f9b70:
@@ -896,7 +896,7 @@ translate korean replay_d10p2s05_74fc6761:
 translate korean replay_d10p2s05_4860fa18:
 
     # mc "Where do you—"
-    mc "어디에서 하면—"
+    mc "어디에 싸면—"
 
 # game/code/d10p2/d10p2s05.rpy:878
 translate korean replay_d10p2s05_5f74942c:
@@ -908,7 +908,7 @@ translate korean replay_d10p2s05_5f74942c:
 translate korean replay_d10p2s05_7ad288c5:
 
     # mc "Your ass is getting a treat!"
-    mc "네 엉덩이는 정말 대단해!"
+    mc "네 엉덩이한테 주는 선물이다!"
 
 # game/code/d10p2/d10p2s05.rpy:883
 translate korean replay_d10p2s05_b64a2483:
@@ -956,7 +956,7 @@ translate korean replay_d10p2s05_d8ae21f4:
 translate korean replay_d10p2s05_0f88ef6c:
 
     # mh "It's...it's been a while."
-    mh "정말... 정말 오랜만에."
+    mh "그게... 오랜만에."
 
 # game/code/d10p2/d10p2s05.rpy:927
 translate korean replay_d10p2s05_14435632:
@@ -968,7 +968,7 @@ translate korean replay_d10p2s05_14435632:
 translate korean replay_d10p2s05_72eb8b58:
 
     # mc "We need to do that again sometime. {w}Without a time restriction hanging over us next time."
-    mc "그럼 또 해야지. {w}다음엔 숨막히는 시간 제한 없이 즐기자구."
+    mc "언제 또 하자. {w}다음엔 시간제한에 쫓기지 말고."
 
 # game/code/d10p2/d10p2s05.rpy:932
 translate korean replay_d10p2s05_b2c84e9c:
@@ -1046,7 +1046,7 @@ translate korean strings:
 
     # game/code/d10p2/d10p2s05.rpy:479
     old "If you continue, the free roam will end here. What do you want to do?"
-    new "이대로 진행하게 되면, 수색이 끝나게 됩니다. 어떻게 하시겠습니까?"
+    new "계속 진행하면 자유 탐색이 여기서 끝납니다. 어떻게 하시겠습니까?"
 
     # game/code/d10p2/d10p2s05.rpy:534
     old "Go for it"
