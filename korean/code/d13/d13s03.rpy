@@ -20,13 +20,13 @@ translate korean d13s03_50f3c846:
 translate korean d13s03_48f2fd91:
 
     # mc "Thanks, but I'm good. Maybe later."
-    mc "감사하지만, 지금은 괜찮아요. 나중에 기회가 되면 부탁 드릴게요."
+    mc "고맙지만, 지금은 괜찮아요. 나중에 기회가 되면 부탁드릴게요."
 
 # game/code/d13/d13s03.rpy:70
 translate korean d13s03_4bb0efb0:
 
     # nk "Sure. Just holler if you need me."
-    nk "알겠어. 필요하면 바로 부르라구."
+    nk "알겠어. 필요하면 바로 불러."
 
 # game/code/d13/d13s03.rpy:74
 translate korean d13s03_0d05e33b:
@@ -44,7 +44,7 @@ translate korean d13s03_a82e1e1e:
 translate korean d13s03_78aa853d:
 
     # mc "Right in two."
-    mc "바로 맞췄네."
+    mc "두 번 만에 맞혔네."
 
 # game/code/d13/d13s03.rpy:83
 translate korean d13s03_09b10e59:
@@ -80,7 +80,7 @@ translate korean d13s03_92cd2c5b:
 translate korean d13s03_fb6c4e68:
 
     # ir "So what's up, what's happening? AmRose contacted me and set this up. Something about a party and me being its bartender?"
-    ir "그래서 어떻게 지냈어, 별일 없었고? 앰로즈 전화를 해서 만나자고 하던데. 파티랑 바텐더 건?"
+    ir "그래서 어떻게 지냈어, 별일 없었고? 앰로즈가 전화를 해서 만나자고 하던데. 파티랑 바텐더 건으로?"
 
 # game/code/d13/d13s03.rpy:99
 translate korean d13s03_ef655e71:
@@ -92,13 +92,13 @@ translate korean d13s03_ef655e71:
 translate korean d13s03_3d7bc13d:
 
     # ir "Oh, cool. I'm gonna take a wild guess and say that you want me to be the bartender for that?"
-    ir "오, 멋진데. 그러면 나보고 그 파티 바텐더를 맡으라?"
+    ir "오, 멋진데. 그러면 나보고 그 파티 바텐더를 맡아 달라?"
 
 # game/code/d13/d13s03.rpy:105
 translate korean d13s03_cf124b05:
 
     # mc "How, oh how did you figure that out?"
-    mc "어떻게, 다 어떻게 알았어?"
+    mc "세상에, 그걸 대체 어떻게 알았어?"
 
 # game/code/d13/d13s03.rpy:108
 translate korean d13s03_1ff7af4a:
@@ -128,7 +128,7 @@ translate korean d13s03_adbf2d3c:
 translate korean d13s03_680db1ff:
 
     # ir "Cool. Do you have a menu ready to go? Any signature drinks or whatever?"
-    ir "훌륭해. 음식은 어떤 걸로 준비했어? 음료는?"
+    ir "좋아. 메뉴는 정했어? 시그니처 칵테일 같은 건?"
 
 # game/code/d13/d13s03.rpy:123
 translate korean d13s03_8ef88241:
@@ -170,7 +170,7 @@ translate korean d13s03_40a2662d:
 translate korean d13s03_4dcbb7ee:
 
     # ir "You'll provide the drinks and menu, I'll take care of the rest."
-    ir "음료랑 식사만 준비해 주면, 나머진 내가 처리하지."
+    ir "술이랑 메뉴만 준비해 주면, 나머진 내가 처리하지."
 
 # game/code/d13/d13s03.rpy:140
 translate korean d13s03_02690991:
@@ -206,13 +206,13 @@ translate korean d13s03_ce138d6f:
 translate korean d13s03_4dd8e908:
 
     # ir "Alright. Cool. That works for me."
-    ir "좋아. 멋지네. 나한테 딱 맞는 일인걸."
+    ir "좋아. 그래. 그 조건이면 난 괜찮아."
 
 # game/code/d13/d13s03.rpy:156
 translate korean d13s03_3f4636f0:
 
     # ir "Great then. Looks like you got yourself a bartender."
-    ir "그리고 좋은 건수고 말야. 바텐더 고용하셨습니다."
+    ir "그럼 됐네. 바텐더 구하셨습니다."
 
 # game/code/d13/d13s03.rpy:159
 translate korean d13s03_8f894371:
@@ -236,13 +236,13 @@ translate korean d13s03_ae44cc93:
 translate korean d13s03_29b55451:
 
     # mc "Look at that. A text from AmRose, at just the right time."
-    mc "이것 봐. 딱 맞춰서 앰로즈가 문제를 보냈네."
+    mc "이것 봐. 딱 맞춰서 앰로즈가 문자를 보냈네."
 
 # game/code/d13/d13s03.rpy:168
 translate korean d13s03_af772366:
 
     # ir "She's got impeccable timing, huh?"
-    ir "시간 관념이 흠잡을 데가 없는 걸?"
+    ir "타이밍 한번 기가 막힌데?"
 
 # game/code/d13/d13s03.rpy:171
 translate korean d13s03_bff42c4f:
@@ -254,7 +254,7 @@ translate korean d13s03_bff42c4f:
 translate korean d13s03_cc27aa49:
 
     # "Yep. I'm here. She's in."
-    "응. 와 있어. 아이오나도 왔고."
+    "응. 와 있어. 아이오나도 하겠대."
 
 # game/code/d13/d13s03.rpy:174
 translate korean d13s03_8aebaed0:
@@ -284,7 +284,7 @@ translate korean d13s03_871f3c97:
 translate korean d13s03_d416c262:
 
     # mct "Fuck. It costs [d12_cost_of_blitz] points..."
-    mct "망할. [d12_cost_of_blitz]점이나 들잖아..."
+    mct "씨발. [d12_cost_of_blitz]점이나 들잖아..."
 
 # game/code/d13/d13s03.rpy:204
 translate korean d13s03_a14916be:
@@ -296,19 +296,19 @@ translate korean d13s03_a14916be:
 translate korean d13s03_blitz_b9f27362:
 
     # mct "Wow, she's very forward... Just like her sis, I guess."
-    mct "와아, 얜 엄청 진취적인데... 딱 자기 언니 같잖아."
+    mct "와아, 얜 엄청 적극적인데... 딱 자기 언니 같잖아."
 
 # game/code/d13/d13s03.rpy:217
 translate korean d13s03_blitz_11084a66:
 
     # mct "Wow, she's very forward... Just like her girlfriend, I guess."
-    mct "와아, 얜 엄청 진취적인데... 딱 자기 여자 친구 같잖아."
+    mct "와아, 얜 엄청 적극적인데... 딱 자기 여자 친구 같잖아."
 
 # game/code/d13/d13s03.rpy:219
 translate korean d13s03_blitz_f8b81c1f:
 
     # mct "Wow, she's very forward... It's kinda hot."
-    mct "와아, 얜 엄청 진취적인데... 좀 핫 한데."
+    mct "와아, 얜 엄청 적극적인데... 좀 꼴리는데."
 
 # game/code/d13/d13s03.rpy:225
 translate korean replay_d13s03_66dacb72:
@@ -356,7 +356,7 @@ translate korean replay_d13s03_b2b1b1cc:
 translate korean replay_d13s03_55d606a7:
 
     # ir "So excitable."
-    ir "정말 흥분돼."
+    ir "흥분도 참 잘하네."
 
 # game/code/d13/d13s03.rpy:268
 translate korean replay_d13s03_bcbb2310:
@@ -434,7 +434,7 @@ translate korean replay_d13s03_cf91446d:
 translate korean replay_d13s03_ce21402a:
 
     # ir "Yeah you taste good. We can meet again some time."
-    ir "그래 너 맛 좋네. 가끔 보자고."
+    ir "그래, 너 맛 좋네. 언제 또 보자."
 
 # game/code/d13/d13s03.rpy:347
 translate korean replay_d13s03_2dacc73c:
@@ -500,5 +500,5 @@ translate korean d13s03_end_12faf2ac:
 translate korean d13s03_end_a95fe941:
 
     # mct "*Sign* Well there goes [d12_cost_of_blitz] points down the drain."
-    mct "*한숨* [d12_cost_of_blitz]점이 무로 돌아가는구만."
+    mct "*한숨* [d12_cost_of_blitz]점이 그냥 날아갔네."
 
