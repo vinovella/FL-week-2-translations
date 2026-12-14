@@ -236,7 +236,7 @@ translate korean d08s08_b46e9e80:
 translate korean d08s08_b1569257:
 
     # pb "Okay. So, I woke up late. I thought to myself, \"Where did I meet Samiya last night?\""
-    pb "좋아. 그래 늦게 일어났지. 마음 속으로, \"사미야랑 어젯밤에 어디에서 만났더라?\"라는 생각을 하면서 말이지."
+    pb "좋아. 그래 늦게 일어났지. 마음속으로, \"사미야랑 어젯밤에 어디에서 만났더라?\"라는 생각을 하면서 말이지."
 
 # game/code/d08/d08s08.rpy:134
 translate korean d08s08_169eaddc:
