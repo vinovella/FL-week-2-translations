@@ -22,7 +22,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Nora develops - This will close off Nora's solo path, but open up a polyamorous path with both Polly and Nora."
-    new "중요한 선택지입니다. 노라와의 관계를 바꿉니다. 노라 단독 분기가 차단됩니다. 하지만. 폴리와 노라와 함께하는 다자 연애 분기가 개방됩니다."
+    new "중요한 선택지입니다. 노라와의 관계를 바꿉니다. 노라 단독 분기가 차단됩니다. 하지만 폴리, 노라 두 사람과 함께하는 다자 연애 분기가 개방됩니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Stacy develops - You will completely close off Stacy's path."
@@ -66,11 +66,11 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "She will suck your cock, but you will receive less points."
-    new "리사가 당신의 성기를 빨아 줍니다. 하지만 적은 점수를 받게 됩니다."
+    new "리사가 당신의 성기를 빨아 줍니다. 하지만 점수를 덜 받게 됩니다."
 
     # game/code/hints.rpy:5
     old "You will give Lyssa a handjob, but you will receive less points."
-    new "당신이 리사에게 손으로 해 줍니다. 하지만 적은 점수를 받게 됩니다."
+    new "당신이 리사에게 손으로 해 줍니다. 하지만 점수를 덜 받게 됩니다."
 
     # game/code/hints.rpy:5
     old "You will get the highest number of FL points and give Lyssa a blowjob"
@@ -118,15 +118,15 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You will have some unconsensual fun with a certain Judge in the future and get a Golden Star."
-    new "추후에 어떤 판사에게 상호 동의를 구하지 않고 재미를 보게 됩니다. 황금 별을 받게 됩니다."
+    new "추후에 어떤 판사와 합의 없이 재미를 보고 황금 별을 받게 됩니다."
 
     # game/code/hints.rpy:5
     old "Pick this and continue picking the first most option if you want to not look like a psycho in front of Lydia and get the highest number of points."
-    new "계속 첫 번째 선택지를 고르면, 리디아에게 정신병자처럼 보이지 않게 됩니다."
+    new "이 선택지를 고르고 이후에도 계속 첫 번째 선택지를 고르면, 리디아 앞에서 정신병자처럼 보이지 않고 가장 많은 점수를 받습니다."
 
     # game/code/hints.rpy:5
     old "Pick this if you want to be weird and not get the highest number of points."
-    new "계속 두 번째 선택지를 고르면, 리디아에게 이상한 인간처럼 보이게 됩니다."
+    new "이 선택지를 고르면 리디아 앞에서 이상한 사람처럼 보이고, 가장 많은 점수는 받지 못합니다."
 
     # game/code/hints.rpy:5
     old "Pick this and continue picking the third most option if you want to look like a psycho in front of Lydia and get the highest number of points."
@@ -134,7 +134,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "Pick this if you want to not look like a psycho in front of Lydia and get the highest number of points."
-    new "이 선택지를 고르면, 리디아에게 정신병자처럼 보이고 가장 많은 점수를 받을 수 있습니다."
+    new "이 선택지를 고르면 리디아 앞에서 정신병자처럼 보이지 않고 가장 많은 점수를 받을 수 있습니다."
 
     # game/code/hints.rpy:5
     old "The scene will progress as usual."
@@ -142,7 +142,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You will get bailed out and get the option to do something else for Samiya."
-    new "발을 빼고 사미야에게 다른 일을 받습니다."
+    new "당신은 곤경을 면하고, 사미야에게 다른 일을 받을 기회가 생깁니다."
 
     # game/code/hints.rpy:5
     old "Samiya will dominate you."
@@ -170,7 +170,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You will face fuck the Judge."
-    new "판사의 얼굴에 박습니다."
+    new "판사의 입에 박습니다."
 
     # game/code/hints.rpy:5
     old "You will skull fuck the Judge."
@@ -178,7 +178,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You will go on to fuck the Judge."
-    new "판사를 침대에서 박습니다"
+    new "이어서 판사를 박습니다."
 
     # game/code/hints.rpy:5
     old "You will fuck the Judge."
@@ -194,11 +194,11 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "This is an important choice that can change the way your relationship with Pete, Samiya, and Dahlia develops - This path can lead to both you and Pete getting dominated by Samiya and Dahlia."
-    new "중요한 선택지입니다. 피트, 사미야, 달리아와의 관계를 바꿉니다. 당신과 피트가 사미야와 달리아에게 지배되는 분기를 개방합니다."
+    new "중요한 선택지입니다. 피트, 사미야, 달리아와의 관계를 바꿉니다. 당신과 피트가 사미야와 달리아에게 지배당하는 분기를 개방합니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that can change the way your relationship with Pete, Samiya, and Dahlia develops - This path will close off the path of you and Pete getting dominated by Samiya and Dahlia."
-    new "중요한 선택지입니다. 피트, 사미야, 달리아와의 관계를 바꿉니다. 당신과 피트가 사미야와 달리아에게 지배되는 분기를 차단합니다."
+    new "중요한 선택지입니다. 피트, 사미야, 달리아와의 관계를 바꿉니다. 당신과 피트가 사미야와 달리아에게 지배당하는 분기를 차단합니다."
 
     # game/code/hints.rpy:5
     old "You will continue to frot with Lyssa."
@@ -234,11 +234,11 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You will walk away from the holy ass - You will miss some future content with Cynthia because of this."
-    new "신시아의 성스런 엉덩이를 외면하고 자리를 떠납니다. 이로 인해 신시아와의 콘텐츠 일부를 놓치게 됩니다."
+    new "신시아의 성스러운 엉덩이를 외면하고 자리를 떠납니다. 이로 인해 신시아와의 콘텐츠 일부를 놓치게 됩니다."
 
     # game/code/hints.rpy:5
     old "You will keep watching Chloe get throat fucked by Antony."
-    new "앤토니가 클로이 목에 박는 장면을 보게 됩니다."
+    new "앤토니가 클로이의 목구멍에 박는 모습을 계속 지켜봅니다."
 
     # game/code/hints.rpy:5
     old "You will bail."
@@ -246,11 +246,11 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You will keep watching Chloe get throat fucked then vomit."
-    new "앤토니로 인해 클로이가 구토하는 장면을 보게 됩니다."
+    new "계속 지켜보다가 클로이가 목구멍에 박히고 토하는 모습까지 보게 됩니다."
 
     # game/code/hints.rpy:5
     old "You will go on a magical adventure where you have some fun with Talia - Better prepare your sea legs."
-    new "마술적인 모험을 하러 가게 됩니다. 탈리아와 재미를 봅니다. 배멀미 조심하세요."
+    new "마법 같은 모험을 떠나 탈리아와 재미를 봅니다. 뱃멀미 조심하세요."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Daisy or Dahlia develops - You will either get to toy with Daisy or get toyed with by Dahlia depending on what path you're on. You'll get kicked from their paths if you don't go."
@@ -262,7 +262,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Jessie develops - You will \"ride\" Jessie in more than one way - You will get kicked from her path if you don't go."
-    new "중요한 선택지입니다. 여러 의미로 제시를 \"타게\" 됩니다. 가지 않으면 분기가 차단됩니다."
+    new "중요한 선택지입니다. 제시와의 관계를 바꿉니다. 여러 의미로 제시를 \"타게\" 됩니다. 가지 않으면 분기가 차단됩니다."
 
     # game/code/hints.rpy:5
     old "You will skip any remaining events and prepare for the main event with Allison and Squizzle."
@@ -282,7 +282,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Daisy develops - You will go check up on Daisy and get a sex scene."
-    new "중요한 선택지입니다. 데이지와의 관계를 바꿉니다. 데이지를 확인하고 섹스 장면을 보게 됩니다."
+    new "중요한 선택지입니다. 데이지와의 관계를 바꿉니다. 데이지의 상태를 살피러 가서 섹스 장면을 보게 됩니다."
 
     # game/code/hints.rpy:5
     old "You will fondle her ass and pussy."
@@ -306,7 +306,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You cum, but you miss the chance to stand Daisy up and fuck her that way."
-    new "사정합니다. 데이지와 서서 할 기회를 놓치게 됩니다. 그대로 데이지를 박습니다."
+    new "사정합니다. 하지만 데이지를 일으켜 세워 박을 기회는 놓치게 됩니다."
 
     # game/code/hints.rpy:5
     old "You'll stand Daisy up and fuck her that way."
@@ -322,19 +322,19 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You cum, but you miss the chance to fuck Daisy doggy style."
-    new "사정합니다. 개 자세를 한 데이지를 박을 기회를 놓치게 됩니다."
+    new "사정합니다. 하지만 데이지를 뒤로 박을 기회는 놓치게 됩니다."
 
     # game/code/hints.rpy:5
     old "You'll turn Daisy around and fuck her doggy style."
-    new "데이지를 돌리고 개 자세를 한 데이지를 박습니다."
+    new "데이지를 돌려 세우고 뒤로 박습니다."
 
     # game/code/hints.rpy:5
     old "You cum, but you miss the chance to fuck Daisy's mouth."
-    new "사정합니다. 데이지의 입을 박을 기회를 놓치게 됩니다."
+    new "사정합니다. 하지만 데이지의 입에 박을 기회는 놓치게 됩니다."
 
     # game/code/hints.rpy:5
     old "You'll switch to Daisy's mouth and cum down her throat."
-    new "데이지의 입으로 바꿉니다. 목에 사정합니다."
+    new "데이지의 입으로 옮겨 목구멍 깊이 사정합니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Dahlia develops - You will get kicked from her path if you don't submit."
@@ -386,7 +386,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You will cum and Dahlia will be slightly impressed."
-    new "사정합니다. 달리아가 약간 감명을 받게 됩니다."
+    new "사정합니다. 달리아가 조금은 흡족해합니다."
 
     # game/code/hints.rpy:5
     old "You will annoy Dahlia by not cumming fast enough. She will just leave you there."
@@ -394,11 +394,11 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "The free roam will end and you'll have sex with Lyssa."
-    new "배회를 마치고 리사와 섹스를 하게 됩니다."
+    new "자유 탐색을 마치고 리사와 섹스를 하게 됩니다."
 
     # game/code/hints.rpy:5
     old "You will go back to the free roam section."
-    new "뒤로 돌아가 배회합니다."
+    new "자유 탐색 구간으로 돌아갑니다."
 
     # game/code/hints.rpy:5
     old "You will have anal sex with Lyssa."
@@ -418,11 +418,11 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You won't get any cum garnish content."
-    new "정액 고명 콘텐츠를 하지 않습니다."
+    new "정액 고명 콘텐츠를 보지 않게 됩니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Min develops - This will start a relationship with Min, not Squizzle."
-    new "중요한 선택지입니다. 민과의 관계를 바꿉니다. 스퀴즐과 아니라 민과의 관계를 시작합니다."
+    new "중요한 선택지입니다. 민과의 관계를 바꿉니다. 스퀴즐이 아니라 민과 관계를 시작합니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Squizzle develops - This will end Min's path."
@@ -434,7 +434,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You won't get to fuck Terrell's partner and you won't get to see Maria get humiliated by Terrell, but you'll keep Maria to yourself."
-    new "테럴의 상대를 박지 않습니다. 마리아가 테럴에게 창피를 당하는 장면을 보지 않게 됩니다. 당신 혼자 마리아를 간직합니다."
+    new "테럴의 상대를 박지 않습니다. 마리아가 테럴에게 창피를 당하는 장면을 보지 않게 됩니다. 마리아를 당신 혼자 차지합니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Maria develops - You won't get anything content with Terrell or Maria and this will end Maria's path."
@@ -442,19 +442,19 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "If you play along, you'll get to fuck Cynthia and humiliate her later on."
-    new "맞춰 줍니다, 추후 신시아를 박고 창피를 주게 됩니다."
+    new "맞춰 주면 추후 신시아를 박고 창피를 줄 수 있습니다."
 
     # game/code/hints.rpy:5
     old "You won't get to fuck Cynthia, you'll just humiliate Cynthia and right now and that's it."
-    new "신시아를 박지 못하게 됩니다. 바로 신시아에게 창피를 줍니다."
+    new "신시아를 박지 못합니다. 지금 당장 신시아에게 창피를 주는 것으로 끝납니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Pete, Lydia, and Hana develops - You won't push your friend under the bus, but you won't have any concrete evidence for Hana."
-    new "중요한 선택지입니다. 피트, 리디아, 하나의 관계를 바꿉니다. 당신은 친구를 트럭으로 밀어 넣지 않습니다. 하나를 위한 구체적인 증거를 확보하지 못합니다."
+    new "중요한 선택지입니다. 피트, 리디아, 하나와의 관계를 바꿉니다. 친구를 팔아넘기지는 않지만, 하나에게 줄 확실한 증거를 확보하지 못합니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Pete, Lydia, and Hana develops - You'll put Pete into the retention program and get conclusive proof that he isn't working with FL."
-    new "중요한 선택지입니다. 피트, 리디아, 하나의 관계를 바꿉니다. 피트를 유지 계획에 집어 넣어, 피트가 페티시 로케이터를 위해 일하지 않는다는 결정적인 증거를 확보합니다."
+    new "중요한 선택지입니다. 피트, 리디아, 하나와의 관계를 바꿉니다. 피트를 유지 계획에 집어넣어, 피트가 페티시 로케이터를 위해 일하지 않는다는 결정적인 증거를 확보합니다."
 
     # game/code/hints.rpy:5
     old "You'll kiss her while she has your cum in her mouth."
@@ -466,11 +466,11 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You'll see squirting action in the future."
-    new "추후 여성이 액체를 분출하는 행동을 보게 됩니다."
+    new "추후 여자가 물을 뿜는 장면을 보게 됩니다."
 
     # game/code/hints.rpy:5
     old "You won't see any squirting action in the future."
-    new "추후 여성이 액체를 분출하는 행동을 보지 않게 됩니다."
+    new "추후 여성이 물을 뿜는 장면을 보지 않게 됩니다."
 
     # game/code/hints.rpy:5
     old "You'll get pictures of what Maria does with Terrell."
@@ -490,7 +490,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You'll give Hana the password and completely betray your friend, but it'll make Hana happy and more willing to fuck you."
-    new "하나에게 비밀번호를 줍니다. 친구를 완전히 배신합니다. 하나를 기뻐하고 기꺼이 당신과 합니다."
+    new "하나에게 비밀번호를 주고 친구를 완전히 배신합니다. 하지만 하나는 기뻐하며 당신과 더 적극적으로 섹스하려 합니다."
 
     # game/code/hints.rpy:5
     old "You won't betray your friend even more, but Hana will be kinda pissed and you won't get to have sex with her during the Blitz challenge if you didn't help Iona."
@@ -530,7 +530,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "You'll get to fuck Chloe in the ass and see Kevin eat out your creampie from her ass, but you'll have a much harder time come the exams."
-    new "클로이의 엉덩이를 박습니다. 케빈은 클로이의 엉덩이에서 흘러나온 정액을 먹게 됩니다. 시험이 더 어려워집니다."
+    new "클로이의 엉덩이를 박고, 케빈이 클로이의 엉덩이에서 흘러나온 당신의 정액을 먹는 모습을 봅니다. 하지만 시험 때 훨씬 고생하게 됩니다."
 
     # game/code/hints.rpy:5
     old "You'll study hard for the exams so that you don't flunk."
@@ -558,7 +558,7 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "Vanessa will wear the cum covered shoe later."
-    new "추후 버네사가 정액으로 덮힌 신발을 신게 됩니다."
+    new "추후 버네사가 정액으로 덮인 신발을 신게 됩니다."
 
     # game/code/hints.rpy:5
     old "You will fist Polly's ass."
@@ -590,15 +590,15 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "Samiya wins and fucks you with a strap-on."
-    new "사미야가 이기게 됩니다. 사미야가 당신의 엉덩이를 허리에 차는 딜도로 박습니다."
+    new "사미야가 이깁니다. 사미야가 스트랩온으로 당신의 엉덩이를 박습니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Dahlia develops - She will be more open to doing dangerous stuff with you."
-    new "중요한 선택지입니다. 달리아와의 관계를 바꿉니다. 달리아가 당신과 더 위험한 일을 하게 됩니다."
+    new "중요한 선택지입니다. 달리아와의 관계를 바꿉니다. 달리아가 당신과 더 위험한 플레이도 받아들이게 됩니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Dahlia develops - She will, from now on, do tamer BDSM stuff with you."
-    new "중요한 선택지입니다. 달리와의 관계를 바꿉니다. 앞으로 달리아가 당신과 통제된 BDSM 행위를 하게 됩니다."
+    new "중요한 선택지입니다. 달리아와의 관계를 바꿉니다. 앞으로 달리아는 당신과 수위가 낮은 BDSM 플레이만 하게 됩니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Oliver develops - You will start a relationship with Oliver."
@@ -614,15 +614,15 @@ translate korean strings:
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Stacy develops - You might get to live the dream life with Stacy."
-    new "중요한 선택지입니다. 스테이시와의 관계를 바꿉니다. 스테이시의 꿈과 같은 삶을 살게 될 수도 있습니다."
+    new "중요한 선택지입니다. 스테이시와의 관계를 바꿉니다. 스테이시와 꿈같은 삶을 살게 될 수도 있습니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Stacy develops - You might get to live the dream life with Stacy—sans kids."
-    new "중요한 선택지입니다. 스테이시와의 관계를 바꿉니다. 스테이시의 꿈과 같은 삶을 살게 될 수도 있습니다. 아이는 없습니다."
+    new "중요한 선택지입니다. 스테이시와의 관계를 바꿉니다. 아이 없이 스테이시와 꿈같은 삶을 살게 될 수도 있습니다."
 
     # game/code/hints.rpy:5
     old "This is an important choice that changes the way your relationship with Stacy develops - You might get to live the dream life with Stacy, just fucking her over and over again."
-    new "중요한 선택지입니다. 스테이시와의 관계를 바꿉니다. 그저 계속해서 스테이시를 박으며 스테이시의 꿈과 같은 삶을 살게 될 수 있습니다."
+    new "중요한 선택지입니다. 스테이시와의 관계를 바꿉니다. 그저 몇 번이고 스테이시를 박으며 스테이시와 꿈같은 삶을 살게 될 수도 있습니다."
 
     # game/code/hints.rpy:5
     old "No hints available."
