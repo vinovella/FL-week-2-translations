@@ -20,13 +20,13 @@ translate korean d11s06_df5397d4:
 translate korean d11s06_9b3ab300:
 
     # mc "I am... {w}Aren't you excited?"
-    mc "저... {w}노라 들떠 보이네요?"
+    mc "왔죠... {w}노라는 되게 들떠 보이시네요?"
 
 # game/code/d11/d11s06.rpy:84
 translate korean d11s06_f2be3240:
 
     # nk "Sorry. I've been planning this for a bit now."
-    nk "미안. 계획을 하다 보니 말이지."
+    nk "미안. 꽤 전부터 이걸 계획해 와서."
 
 # game/code/d11/d11s06.rpy:86
 translate korean d11s06_6f1debbd:
@@ -38,7 +38,7 @@ translate korean d11s06_6f1debbd:
 translate korean d11s06_bc8e7f6c:
 
     # mc "So what's the grand plan to take down Polly then?"
-    mc "그래서 폴리는 쓰러트릴 장대한 계획은 뭐에요?"
+    mc "그래서 폴리를 쓰러뜨릴 그 거창한 계획이 뭐예요?"
 
 # game/code/d11/d11s06.rpy:91
 translate korean d11s06_6b9975b2:
@@ -104,7 +104,7 @@ translate korean replay_d11s06_b0c97cb6:
 translate korean replay_d11s06_51ef5cb5:
 
     # mc "You'll see, just go to that back room. I'll be right behind you."
-    mc "보면 알테니까, 뒷방으로 가 보라구. 난 바로 뒤에 있을테니까."
+    mc "보면 알 테니까, 뒷방으로 가 보라고. 난 바로 뒤에 있을 테니까."
 
 # game/code/d11/d11s06.rpy:142
 translate korean replay_d11s06_5f62acb6:
@@ -158,13 +158,13 @@ translate korean replay_d11s06_b49edb0b:
 translate korean replay_d11s06_1851a091:
 
     # nk "I can't believe you had the guts to trick me like that. {w}I'd be pissed at you if I didn't enjoy it."
-    nk "네가 이렇게 날 속일 배짱이 있을 거라곤 생각도 못했네. {w}재미없으면 화낼 거야."
+    nk "네가 이렇게 날 속일 배짱이 있을 거라곤 생각도 못 했네. {w}내가 즐기지 않았더라면 너한테 화냈을 거야."
 
 # game/code/d11/d11s06.rpy:178
 translate korean replay_d11s06_6f3dc119:
 
     # nk "Oh, wait, no, I'm still fucking pissed, so I'm gonna make you understand what it's like to be someone else's toy for a day."
-    nk "아, 잠깐만, 아니다, 나 졸라게 화가 났거든, 그러니 하루 동안 다른 사람의 장난감이 되는 기분이 어떤 건지 알게 해 줄게."
+    nk "아, 잠깐, 아니다, 나 아직 졸라 화났거든, 그러니 하루 동안 다른 사람의 장난감이 되는 기분이 어떤 건지 알게 해 줄게."
 
 # game/code/d11/d11s06.rpy:182
 translate korean replay_d11s06_34005327:
@@ -182,7 +182,7 @@ translate korean replay_d11s06_ec23f09c:
 translate korean replay_d11s06_3d677c68:
 
     # nk "You had your way with me, and now I'm practically doing what you wanted all along."
-    nk "날 가지고 원하는 대로 했으니, 나도 네가 하던 대로 해 줄게."
+    nk "넌 날 가지고 놀았는데, 난 네가 원하는 걸 해 주는 꼴이라니."
 
 # game/code/d11/d11s06.rpy:195
 translate korean replay_d11s06_964451ef:
@@ -218,7 +218,7 @@ translate korean replay_d11s06_2dfa861d:
 translate korean replay_d11s06_231450a7:
 
     # nk "Well, I wasn't into girls either. And look at me now!"
-    nk "음, 나도 여자가 취향은 아니었어. 그러니 당장 시킨 대로 해!"
+    nk "뭐, 나도 여자는 취향이 아니었거든. 그런데 지금 내 꼴 좀 봐!"
 
 # game/code/d11/d11s06.rpy:235
 translate korean replay_d11s06_2df55a64:
@@ -266,7 +266,7 @@ translate korean replay_d11s06_84b85878:
 translate korean replay_d11s06_67e1b453:
 
     # nk "Lay down, on the floor. Facing up."
-    nk "누워, 바닥에 등 대고. 얼굴 위로."
+    nk "누워, 바닥에 등 대고. 머리는 위로 하고."
 
 # game/code/d11/d11s06.rpy:310
 translate korean replay_d11s06_5f2992b8:
@@ -284,7 +284,7 @@ translate korean replay_d11s06_33d905ad:
 translate korean replay_d11s06_649786fd:
 
     # mc "Oh? Don't mind if I do."
-    mc "아? 폴리, 이렇게 해도 괜찮길 바라."
+    mc "오? 그럼 사양하지 않을게요."
 
 # game/code/d11/d11s06.rpy:335
 translate korean replay_d11s06_421ba0c7:
@@ -308,7 +308,7 @@ translate korean replay_d11s06_61dcc047:
 translate korean replay_d11s06_c9f36a1e:
 
     # nk "[mcname], get back here and fuck me."
-    nk "[mcname], 내 뒤로 와서 박아 줘."
+    nk "[mcname], 이리로 와서 박아 줘."
 
 # game/code/d11/d11s06.rpy:447
 translate korean replay_d11s06_d45e7c91:
@@ -374,7 +374,7 @@ translate korean replay_d11s06_a0f10498:
 translate korean replay_d11s06_c3efbb29:
 
     # pw "Your cum doesn't taste bad—with enough coffee."
-    pw "커피랑 같이 마시면 네 정액 맛도 나쁘진 않네."
+    pw "네 정액 맛도 나쁘진 않네. 커피가 충분히 많으면."
 
 # game/code/d11/d11s06.rpy:546
 translate korean replay_d11s06_f82a247b:
@@ -392,7 +392,7 @@ translate korean replay_d11s06_a7778080_1:
 translate korean replay_d11s06_5d92fd53:
 
     # nk "I want you to cover her completely!"
-    nk "완전히 덮어버려!"
+    nk "완전히 뒤덮어 버려!"
 
 # game/code/d11/d11s06.rpy:565
 translate korean replay_d11s06_01b93319:
@@ -410,7 +410,7 @@ translate korean replay_d11s06_50e0494f:
 translate korean replay_d11s06_ee4aa368:
 
     # pw "The jig is up I guess."
-    pw "볼장 다 본 거 같아요."
+    pw "결국 들통난 것 같네요."
 
 # game/code/d11/d11s06.rpy:575
 translate korean replay_d11s06_a8533818:
@@ -428,7 +428,7 @@ translate korean replay_d11s06_011b9371:
 translate korean replay_d11s06_a45c67a0:
 
     # nk "Honestly, I should fucking report you to the police."
-    nk "솔직히 말하면, 넌 씨발 경찰한테 신고 당해야 돼."
+    nk "솔직히 말하면, 넌 씨발 경찰에 신고당해야 돼."
 
 # game/code/d11/d11s06.rpy:584
 translate korean replay_d11s06_ab234c13:
@@ -446,11 +446,11 @@ translate korean replay_d11s06_2b35b6fe:
 translate korean replay_d11s06_e9d0af5e:
 
     # nk "...But my dumbass decided to go and like it, so yeah. Whatever. {w}All is forgiven I guess."
-    nk "... 그래도 즐겨나 보자고 했어. 그러고 나니 좋았어. 아무튼. {w}용서할게."
+    nk "...근데 멍청한 내가 하필 그걸 좋아해 버렸지 뭐야. 그래, 뭐. 됐다. {w}용서할게."
 
 # game/code/d11/d11s06.rpy:593
 translate korean replay_d11s06_c0680056:
 
     # pw "...Thank you."
-    pw "... 고마워요."
+    pw "...고마워요."
 
