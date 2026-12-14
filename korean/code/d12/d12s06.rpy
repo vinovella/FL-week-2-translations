@@ -2,7 +2,7 @@
 translate korean d12s06_b479bc74:
 
     # "After a short train journey"
-    "짧게 지하철로 이동한 뒤"
+    "짧게 전철로 이동한 뒤"
 
 # game/code/d12/d12s06.rpy:104
 translate korean d12s06_dw_40511e6c:
@@ -14,7 +14,7 @@ translate korean d12s06_dw_40511e6c:
 translate korean d12s06_dw_34cc2ba5:
 
     # mct "Pete came in clutch or else I wouldn't have even found this place."
-    mct "피트가 마침 와서 다행이지, 아니었으면 여길 찾지도 못했을 거야."
+    mct "피트가 도움이 되서 다행이지, 아니었으면 여길 찾지도 못 했을 거야."
 
 # game/code/d12/d12s06.rpy:111
 translate korean d12s06_dw_526a2aa5:
@@ -26,7 +26,7 @@ translate korean d12s06_dw_526a2aa5:
 translate korean d12s06_dw_25e88b7f:
 
     # dd "Your boytoy's here, D."
-    dd "니 노리개 왔어, 디."
+    dd "네 노리개 왔어, 디."
 
 # game/code/d12/d12s06.rpy:119
 translate korean d12s06_dw_57a687ae:
@@ -68,7 +68,7 @@ translate korean d12s06_dw_8c25079a:
 translate korean d12s06_dw_631b2afd:
 
     # dw "Why do you think, pissface?"
-    dw "네가 왜 생각을 하지, 똥싸개?"
+    dw "왜일까, 이 오줌싸개야?"
 
 # game/code/d12/d12s06.rpy:146
 translate korean d12s06_dw_0cdff5a2:
@@ -98,7 +98,7 @@ translate korean d12s06_dw_6560ecee:
 translate korean d12s06_dw_4d1ec8b3:
 
     # mc "M—Mistress!"
-    mc "여—여왕님!"
+    mc "여, 여왕님!"
 
 # game/code/d12/d12s06.rpy:166
 translate korean d12s06_dw_4346fd8b:
@@ -122,7 +122,7 @@ translate korean d12s06_dw_24af4a7a:
 translate korean d12s06_dw_fb78245d:
 
     # dw "This is the last time I'm gonna bother reminding your pea brain your place."
-    dw "네 콩 만한 뇌에 네 녀석의 위치를 새겨 넣는 건 이번 마지막이다."
+    dw "네 콩알 만한 뇌에 네 주제를 새겨 넣어 주는 건 이번이 마지막이다."
 
 # game/code/d12/d12s06.rpy:174
 translate korean d12s06_dw_5aacb5cc:
@@ -146,7 +146,7 @@ translate korean d12s06_dw_720f74b7:
 translate korean d12s06_dw_4153a6bb:
 
     # dw "Now, have you ever eaten out a woman before?"
-    dw "자, 여자를 빨아 준 적은 있나"
+    dw "자, 여자를 빨아 준 적은 있나?"
 
 # game/code/d12/d12s06.rpy:186
 translate korean d12s06_dw_dee957ac:
@@ -164,19 +164,19 @@ translate korean d12s06_dw_8239dfdd:
 translate korean d12s06_dw_59d395aa:
 
     # dw "You better put your all into this or I swear to God I'm gonna kill you."
-    dw "최선을 다하는 게 좋을 거다. 그렇지 않으면 맹세하건데 널 죽여 버리겠다."
+    dw "최선을 다하는 게 좋을 거다. 안 그러면 맹세코 널 죽여 버리겠다."
 
 # game/code/d12/d12s06.rpy:193
 translate korean d12s06_dw_0083c2c3:
 
     # dw "I want you to clean it all like a good little pet, understood?"
-    dw "착하고 귀여운 암캐답게 깨끗히 핥아라, 이해했나?"
+    dw "착하고 귀여운 암캐답게 깨끗이 핥아라, 알겠나?"
 
 # game/code/d12/d12s06.rpy:195
 translate korean d12s06_dw_7347369d:
 
     # mc "*Muffled sounds*"
-    mc "*숨 막히는 소리*"
+    mc "*웅얼거리는 소리*"
 
 # game/code/d12/d12s06.rpy:198
 translate korean d12s06_dw_fe679f77:
@@ -206,7 +206,7 @@ translate korean d12s06_dw_bdf7c96f:
 translate korean d12s06_dw_6f6091c4:
 
     # dd "Don't. You could get a UTI."
-    dd "그러지 마. 요로 감염증 걸릴 수 있어."
+    dd "그러지 마. 요로 감염 걸릴 수 있어."
 
 # game/code/d12/d12s06.rpy:210
 translate korean d12s06_dw_4f88f07d:
@@ -224,13 +224,13 @@ translate korean d12s06_dw_8848736c:
 translate korean d12s06_dw_ea1dc3bf:
 
     # dw "I actually wanna fucking cum today, so I guess I'll put off turning you into my little toilet for now."
-    dw "난 오늘 존나게 싸고 싶다. 그러니 널 지금부터 내 전용 변기로 만드는 계획은 유보하겠다."
+    dw "난 오늘 존나게 싸고 싶다. 그러니 널 내 전용 변기로 만드는 건 당분간 미뤄 두겠다."
 
 # game/code/d12/d12s06.rpy:219
 translate korean d12s06_dw_780fe623:
 
     # dw "I want you to put that sissy tongue to use, you hear me?"
-    dw "네 사내구실 못하는 혀를 잘 넣어라, 알아들었나?"
+    dw "네 사내구실 못하는 혀를 제대로 써라, 알아들었나?"
 
 # game/code/d12/d12s06.rpy:223
 translate korean d12s06_dw_c9bf818c:
@@ -260,7 +260,7 @@ translate korean d12s06_dw_c0a5f004:
 translate korean d12s06_dw_e7d62747:
 
     # dw "Yes, pet right there! "
-    dw "그래, 암캐 바로 그곳이다!"
+    dw "그래, 암캐야, 바로 거기다!"
 
 # game/code/d12/d12s06.rpy:274
 translate korean d12s06_dw_ee111f3c:
@@ -272,7 +272,7 @@ translate korean d12s06_dw_ee111f3c:
 translate korean d12s06_dw_ad7a716b:
 
     # dw "Don't you dare do something different!"
-    dw "감히 벗어나려고 하다니!"
+    dw "감히 벗어날 생각하지 마라!"
 
 # game/code/d12/d12s06.rpy:287
 translate korean d12s06_dw_4ac1e460:
@@ -350,7 +350,7 @@ translate korean d12s06_dw_f06d2704:
 translate korean d12s06_dw_d3651657:
 
     # dw "Oh give it a rest, pussy. You're fine."
-    dw "아 쉬어라 그럼, 겁쟁아. 그래도 괜찮으니까."
+    dw "아 좀 그만해라, 겁쟁아. 멀쩡하잖아."
 
 # game/code/d12/d12s06.rpy:364
 translate korean d12s06_dw_ffc84030:
@@ -380,7 +380,7 @@ translate korean d12s06_dw_5adb7423_1:
 translate korean d12s06_dw_a5eed78e:
 
     # mct "She could've fucking killed me! And all she could say was \"Give it a rest\"!?"
-    mct "씨발 날 죽일 뻔 했잖아! 그런데 고작 하는 말이 \"쉬어라 그럼\"!?"
+    mct "씨발 날 죽일 뻔 했잖아! 그런데 고작 하는 말이 \"좀 그만해라\"!?"
 
 # game/code/d12/d12s06.rpy:399
 translate korean d12s06_dw_3cdd0f94:
@@ -392,7 +392,7 @@ translate korean d12s06_dw_3cdd0f94:
 translate korean d12s06_dw_f7f5801a:
 
     # mct "I...I might need to get away from her."
-    mct "후우... 한동안 거리를 둬야겠어."
+    mct "나... 나 저 여자랑 좀 거리를 둬야 할지도 모르겠어."
 
 # game/code/d12/d12s06.rpy:415
 translate korean d12s06_dd_d97f7387:
@@ -458,7 +458,7 @@ translate korean d12s06_dd_cf1adef2:
 translate korean d12s06_dd_d18812f6:
 
     # dd "Same thing. I have it as well it seems."
-    dd "같은 거야. 나도 같은 병을 가지고 있었나 봐."
+    dd "같은 거야. 나도 같은 병을 가지고 있나 봐."
 
 # game/code/d12/d12s06.rpy:456
 translate korean d12s06_dd_cd44eadf:
@@ -470,7 +470,7 @@ translate korean d12s06_dd_cd44eadf:
 translate korean d12s06_dd_a9a4f225:
 
     # dd "I mean... Shit. It's not exactly a huge surprise."
-    dd "난... 젠장. 놀랄 일도 아니지."
+    dd "뭐... 젠장. 딱히 놀랄 일도 아니지."
 
 # game/code/d12/d12s06.rpy:460
 translate korean d12s06_dd_1ed21942:
@@ -482,13 +482,13 @@ translate korean d12s06_dd_1ed21942:
 translate korean d12s06_dd_2f318e4e:
 
     # dd "In the back of my mind, I had a hunch that something might be up when this first started."
-    dd "돌이켜 보면, 처음 그랬을 때 나한테 문제가 있을 거라는 생각이 들긴 했지만."
+    dd "마음 한구석으로는, 처음 이랬을 때부터 뭔가 잘못됐다는 예감이 들긴 했어."
 
 # game/code/d12/d12s06.rpy:463
 translate korean d12s06_dd_e816e406:
 
     # dd "I guess it's nice to figure it out for real."
-    dd "정말 문제가 있다는 걸 알게 되니 정말 좋다."
+    dd "뭐, 확실하게 알게 된 건 좋은 거겠지."
 
 # game/code/d12/d12s06.rpy:466
 translate korean d12s06_dd_cf7b216a:
@@ -542,7 +542,7 @@ translate korean d12s06_dd_677550c9:
 translate korean d12s06_dd_6694e16a:
 
     # dd "Welcome one, welcome all to my humble abode."
-    dd "환영합니다, 환영해요. 제 소박한 거처 어서 오세요."
+    dd "어서 오세요, 누구든 환영입니다. 저의 누추한 거처에 오신 걸 환영합니다."
 
 # game/code/d12/d12s06.rpy:496
 translate korean d12s06_dd_04d281a2:
@@ -554,13 +554,13 @@ translate korean d12s06_dd_04d281a2:
 translate korean d12s06_dd_c52c746b:
 
     # mct "Thank God..."
-    mct "세상에..."
+    mct "다행이군..."
 
 # game/code/d12/d12s06.rpy:506
 translate korean d12s06_dd_8965047f:
 
     # dd "God, I feel filthy."
-    dd "세상에, 나 더럽네."
+    dd "세상에, 몸이 찝찝해."
 
 # game/code/d12/d12s06.rpy:508
 translate korean d12s06_dd_c0902dae:
@@ -602,7 +602,7 @@ translate korean replay_d12s06_dd_533d4206:
 translate korean replay_d12s06_dd_92fdbaac:
 
     # dd "Comfortable for me is being naked. I'm one of those weird naked sleepers—well, when Dahlia's gone anyway."
-    dd "나한테 편한 건 벗은 거야. 난 알몸으로 자는 게 편한 이상한 사람 중 하나니까. 달리아가 가 버렸을 때는 그렇게 하지."
+    dd "난 벗은 게 편해. 난 알몸으로 자는 게 편한 이상한 사람 중 하나니까. 뭐, 달리아가 가 버렸을 때 얘기지만."
 
 # game/code/d12/d12s06.rpy:546
 translate korean replay_d12s06_dd_27f0f08a:
@@ -638,7 +638,7 @@ translate korean replay_d12s06_dd_6d050fae:
 translate korean replay_d12s06_dd_1b7b451a:
 
     # dd "If she brings someone around or whatever, I don't wanna bother with those questions."
-    dd "달리아가 누굴 데려 오거나 하면, 왜 알몸이냐는 질문이 달가운 건 아니니까 말이지."
+    dd "달리아가 누굴 데려오거나 하면, 왜 알몸이냐는 식의 질문에 일일이 답하는 것까지 편한 건 아니니까."
 
 # game/code/d12/d12s06.rpy:559
 translate korean replay_d12s06_dd_99a6dbdf:
@@ -662,7 +662,7 @@ translate korean replay_d12s06_dd_2ce01822:
 translate korean replay_d12s06_dd_d96a01ff:
 
     # dd "—here right now."
-    dd "—있는 게 아니까."
+    dd "—없단 말이지."
 
 # game/code/d12/d12s06.rpy:571
 translate korean replay_d12s06_dd_ae14a73c:
@@ -728,7 +728,7 @@ translate korean replay_d12s06_dd_7e349792:
 translate korean replay_d12s06_dd_2a3267f6:
 
     # mc "Still, it's not like I don't wanna do it, but I'm worried."
-    mc "그래도, 해도 되는지 모르겠어. 네가 걱정돼."
+    mc "그래도, 하기 싫다는 게 아니라 네가 걱정돼서 그래."
 
 # game/code/d12/d12s06.rpy:624
 translate korean replay_d12s06_dd_ad36558e:
@@ -740,7 +740,7 @@ translate korean replay_d12s06_dd_ad36558e:
 translate korean replay_d12s06_dd_5d15fd4b:
 
     # mc "...How about this?"
-    mc "... 이렇게 하면 어떨까?"
+    mc "...이렇게 하면 어떨까?"
 
 # game/code/d12/d12s06.rpy:628
 translate korean replay_d12s06_dd_7a4bc00a:
@@ -806,7 +806,7 @@ translate korean replay_d12s06_dd_ba9c16ce:
 translate korean replay_d12s06_dd_018c2f6f:
 
     # mc "Uhm, looks like you might need to get cleaned up again."
-    mc "으흠, 또 씻어야겠다"
+    mc "으흠, 또 씻어야 할 것 같은데."
 
 # game/code/d12/d12s06.rpy:750
 translate korean replay_d12s06_dd_068cbae8:
