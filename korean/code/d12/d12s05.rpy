@@ -26,7 +26,7 @@ translate korean d12s05_ab1ce2da:
 translate korean d12s05_cf868d79:
 
     # mct "She really didn't appreciate the extra cream that I served her."
-    mct "내가 준 크림을 정말 마음에 안 들어 했지."
+    mct "내가 서비스로 얹어 준 크림을 영 마음에 안 들어 했지."
 
 # game/code/d12/d12s05.rpy:40
 translate korean d12s05_11831ab5:
@@ -38,13 +38,13 @@ translate korean d12s05_11831ab5:
 translate korean d12s05_2f0ac085:
 
     # mct "I can't help feeling nervous."
-    mct "긴장이 멈추질 않는 걸."
+    mct "긴장이 멈추질 않는데."
 
 # game/code/d12/d12s05.rpy:43
 translate korean d12s05_a14e80d7:
 
     # mct "I hope this doesn't blow up in my face."
-    mct "이번엔 망치지 말아야 하는데."
+    mct "이번엔 등신 짓 말아야 하는데."
 
 # game/code/d12/d12s05.rpy:48
 translate korean d12s05_8dd56798:
@@ -56,7 +56,7 @@ translate korean d12s05_8dd56798:
 translate korean d12s05_d0d6f88d:
 
     # mct "Hopefully Nora hasn't spilled the beans. {w}No pun intended."
-    mct "노라가 실수로 그걸 말해 버린 건 아니면 좋겠는데. {w}장난으로도."
+    mct "노라가 흘린 건 아니면 좋겠는데. {w}장난도 아니었고."
 
 # game/code/d12/d12s05.rpy:53
 translate korean d12s05_03640fae:
@@ -68,7 +68,7 @@ translate korean d12s05_03640fae:
 translate korean d12s05_c2477e2d:
 
     # mct "I still have trouble believing that she's not jealous or angry that I'm messing around with other women."
-    mct "아직도 믿을 수가 없단 말이야. 리디아는 내가 다른 여자들이랑 놀고 다녀고 질투나 화가 나지 않는 건가."
+    mct "아직도 믿을 수가 없단 말이야. 내가 다른 여자들이랑 놀아나는데도 리디아가 질투도 화도 안 낸다는 게 말이야."
 
 # game/code/d12/d12s05.rpy:60
 translate korean d12s05_615e9d5b:
@@ -104,7 +104,7 @@ translate korean d12s05_43c3e7dc:
 translate korean d12s05_929a42c7:
 
     # mct "I guess I've lingered here long enough."
-    mct "여기서 너무 꾸물거린다."
+    mct "여기선 충분히 꾸물거린 것 같은데."
 
 # game/code/d12/d12s05.rpy:73
 translate korean d12s05_aab7ba59:
@@ -122,7 +122,7 @@ translate korean d12s05_d6750a6a:
 translate korean d12s05_13366b94:
 
     # mc "Your request is my command."
-    mc "네 바람이 내 운명이니까."
+    mc "분부만 내리시면 언제든지."
 
 # game/code/d12/d12s05.rpy:107
 translate korean d12s05_a40e3b14:
@@ -158,13 +158,13 @@ translate korean d12s05_9a932d26:
 translate korean d12s05_78e24719:
 
     # nk "I might need to hire a few helpers."
-    nk "도와 줄 사람을 채용해야 할 정도라니까."
+    nk "도와줄 사람을 고용해야 할 정도라니까."
 
 # game/code/d12/d12s05.rpy:126
 translate korean d12s05_b019de83:
 
     # lc "Oh! [mcname]! You'll never guess!"
-    lc "아! [mcname]! 넌 무슨 일이 생겼는지 짐작도 못할 걸!"
+    lc "아! [mcname]! 무슨 일인지 짐작도 못 할걸!"
 
 # game/code/d12/d12s05.rpy:129
 translate korean d12s05_c17ef8ec:
@@ -176,13 +176,13 @@ translate korean d12s05_c17ef8ec:
 translate korean d12s05_21b5b491:
 
     # lc "I have a surprise for you."
-    lc "깜짝 놀랄 소식이 있어."
+    lc "내가 깜짝 놀랄 걸 준비했어."
 
 # game/code/d12/d12s05.rpy:135
 translate korean d12s05_671ee319:
 
     # lc "We have a surprise for you."
-    lc "깜짝 놀랄 소식이 있어."
+    lc "우리가 깜짝 놀랄 걸 준비했어."
 
 # game/code/d12/d12s05.rpy:138
 translate korean d12s05_cd0c1bcc:
@@ -260,19 +260,19 @@ translate korean d12s05_62ac6924:
 translate korean d12s05_e03d71e1:
 
     # lc "Keep on staring into my eyes."
-    lc "너한테 눈을 떼지 않을게."
+    lc "계속 내 눈을 바라봐 줘."
 
 # game/code/d12/d12s05.rpy:171
 translate korean d12s05_b93c8612:
 
     # lc "Be mine.. even if just for the night."
-    lc "널 가질 거야.. 오늘 하룻밤이라도."
+    lc "내 것이 되어 줘.. 오늘 하룻밤만이라도."
 
 # game/code/d12/d12s05.rpy:172
 translate korean d12s05_ab7a60f7:
 
     # lc "It's when you own me."
-    lc "날 가질 순간이야."
+    lc "네가 날 가지는 순간이니까."
 
 # game/code/d12/d12s05.rpy:174
 translate korean d12s05_3980ae64:
@@ -284,7 +284,7 @@ translate korean d12s05_3980ae64:
 translate korean d12s05_d262cb86:
 
     # lc "Oh maybe then, no I know then."
-    lc "오, 만약 그때가 온다면, 언제 올 줄 모를 그 때가 온다면."
+    lc "오, 어쩌면 그때, 아니, 난 그때를 알아."
 
 # game/code/d12/d12s05.rpy:177
 translate korean d12s05_9c96fc53:
@@ -314,7 +314,7 @@ translate korean d12s05_b1b7a716:
 translate korean d12s05_c58dfefe:
 
     # mc "I'm speechless! {w}You are phenomenal beyond words!"
-    mc "말문이 막힐 정도야! {w}놀라서 말이 안 나올 정도였어! 넌 대단해!"
+    mc "말문이 막힐 정도야! {w}넌 말로는 표현이 안 될 만큼 대단해!"
 
 # game/code/d12/d12s05.rpy:198
 translate korean d12s05_6b737af1:
@@ -410,13 +410,13 @@ translate korean d12s05_7ffa80b4:
 translate korean d12s05_a1ef874a:
 
     # mc "And here I thought you just got so bored you fell asleep."
-    mc "그런데 노라는 너무 지루해서 잠이라도 든 건가 했어요."
+    mc "어젯밤 통화하면서 너무 지루해서 네가 잠든 줄 알았는데."
 
 # game/code/d12/d12s05.rpy:250
 translate korean d12s05_32c134cb:
 
     # nk "Ha! {w}sorry, pretend I'm not here."
-    nk "하! {w}미안, 없는 척해 봤어."
+    nk "하! {w}미안, 난 없는 셈 쳐."
 
 # game/code/d12/d12s05.rpy:253
 translate korean d12s05_c7247a2e:
@@ -446,7 +446,7 @@ translate korean d12s05_a21f2e1b:
 translate korean d12s05_53e08647:
 
     # mc "Hey. I just wanted to say again that I'm really sorry."
-    mc "저기. 정말 죄송하다고 말씀 드리고 싶었어요."
+    mc "저기. 정말 죄송하다고 말씀드리고 싶었어요."
 
 # game/code/d12/d12s05.rpy:272
 translate korean d12s05_d726734f:
@@ -458,13 +458,13 @@ translate korean d12s05_d726734f:
 translate korean d12s05_5a2d1d7c:
 
     # nk "Look - I don't want to ruin your evening, but we really should talk soon."
-    nk "있지. 네 저녁을 망치고 싶지 않아. 하지만, 우리 바로 이야기할 일이 있어."
+    nk "있잖아. 네 저녁을 망치고 싶진 않은데, 조만간 꼭 얘기 좀 하자."
 
 # game/code/d12/d12s05.rpy:277
 translate korean d12s05_b45c3ca3:
 
     # mc "I know, I know. {w}I'm a little busy at the moment, but..."
-    mc "알아요, 알겠어요. {w}지금은 조금 바쁘긴 하겠지만..."
+    mc "알아요, 알겠어요. {w}지금은 좀 바쁘긴 한데..."
 
 # game/code/d12/d12s05.rpy:279
 translate korean d12s05_144b12c0:
@@ -476,7 +476,7 @@ translate korean d12s05_144b12c0:
 translate korean d12s05_0832a3a1:
 
     # nk "Busy - thanks to you.{w} But drop by anytime. I'll make time to talk to you."
-    nk "바쁘구나. 고마워.{w} 언제든지 들러. 바로 이야기할 수 있으니까."
+    nk "바쁘지. 네 덕분에.{w} 그래도 언제든 들러. 얘기할 시간은 낼 테니까."
 
 # game/code/d12/d12s05.rpy:285
 translate korean d12s05_f4fc70d4:
@@ -512,7 +512,7 @@ translate korean d12s05_653355b9:
 translate korean d12s05_1fc2458a:
 
     # mct "That was quick. {w}I thought women always took forever to powder their noses."
-    mct "빨리 오네. {w}여자들은 코에 분칠하려면 평생이 걸려도 부족하다고 생각했는데."
+    mct "빨리 오네. {w}여자들은 화장 고치러 가면 한참 걸리는 줄 알았는데."
 
 # game/code/d12/d12s05.rpy:301
 translate korean d12s05_7b658d8a:
@@ -536,7 +536,7 @@ translate korean d12s05_451f9ada:
 translate korean d12s05_e36d666b:
 
     # mc "We do?"
-    mc "그랬어?"
+    mc "우리가?"
 
 # game/code/d12/d12s05.rpy:312
 translate korean d12s05_e902a30a:
@@ -548,7 +548,7 @@ translate korean d12s05_e902a30a:
 translate korean d12s05_db0cb087:
 
     # mc "I thought the song was really special."
-    mc "노래만으로도 특별했는 걸."
+    mc "노래만으로도 특별했는데."
 
 # game/code/d12/d12s05.rpy:318
 translate korean d12s05_2c75917e:
@@ -572,7 +572,7 @@ translate korean d12s05_part2_3e4003e4:
 translate korean d12s05_part2_b3f20d2b:
 
     # mc "I don't think I've ever been to this theater before."
-    mc "이 영화관에는 처음 와 보는 걸."
+    mc "이 영화관에는 처음 와 보는데."
 
 # game/code/d12/d12s05.rpy:353
 translate korean d12s05_part2_aea22ee6:
@@ -620,7 +620,7 @@ translate korean d12s05_part2_820faca2:
 translate korean d12s05_part2_f988d2dd:
 
     # mct "Oh no. I'm going to have to sit through \"Hello Dolly\" or something."
-    mct "오 이런. \"헬로, 달리!\" 같은 영화를 처음부터 끝까지 봐야 하는 건가."
+    mct "오 이런. \"헬로, 돌리!\" 같은 영화를 처음부터 끝까지 봐야 하는 건가."
 
 # game/code/d12/d12s05.rpy:370
 translate korean d12s05_part2_63ed7a36:
@@ -686,7 +686,7 @@ translate korean d12s05_part2_3448432f:
 translate korean d12s05_part2_3d8c1e7a:
 
     # mc "I'd love to - especially if we can snuggle up on a couch together while we watch it."
-    mc "기대되는 걸. 소파에서 파묻혀서 같이 영화를 보는 거야."
+    mc "기대되네. 소파에 파묻혀서 같이 영화를 보는 거야."
 
 # game/code/d12/d12s05.rpy:402
 translate korean d12s05_part2_fc87b1ff:
@@ -722,7 +722,7 @@ translate korean d12s05_part2_829344a9:
 translate korean d12s05_part2_6c257185:
 
     # mc "When I was telling you about being with Allison on the stairs?"
-    mc "앨리슨이랑 층계참에서 있었던 일을 들려 줬을 때였어?"
+    mc "앨리슨이랑 계단에서 있었던 일을 들려줬을 때였어?"
 
 # game/code/d12/d12s05.rpy:418
 translate korean d12s05_part2_fc4ba8ee:
@@ -770,7 +770,7 @@ translate korean d12s05_part2_1f0314cb:
 translate korean d12s05_part2_243c91a7:
 
     # lc "Exactly! That story was so incredibly HOT!{w} I just couldn't contain myself."
-    lc "정확해! 그 이야긴 너무 정말 핫 했어!{w} 나 자신을 주체할 수가 없더라구."
+    lc "정확해! 그 이야긴 정말 말도 안 되게 야했어!{w} 나 자신을 주체할 수가 없더라."
 
 # game/code/d12/d12s05.rpy:436
 translate korean d12s05_part2_3b41876e:
@@ -782,7 +782,7 @@ translate korean d12s05_part2_3b41876e:
 translate korean d12s05_part2_b44b4685:
 
     # lc "Do you think that's okay?"
-    lc "괜찮은걸까?"
+    lc "괜찮은 걸까?"
 
 # game/code/d12/d12s05.rpy:440
 translate korean d12s05_part2_2e55f623:
@@ -806,7 +806,7 @@ translate korean d12s05_part2_972eec12:
 translate korean d12s05_part2_5f0fea93:
 
     # mc "Lately, yes.{w} I mean, before a couple weeks ago-"
-    mc "최근엔 그랬지.{w} 그러니까, 보름 전만 해도-"
+    mc "최근엔 그랬지.{w} 그러니까, 몇 주 전만 해도-"
 
 # game/code/d12/d12s05.rpy:450
 translate korean d12s05_part2_1448efbc:
@@ -818,7 +818,7 @@ translate korean d12s05_part2_1448efbc:
 translate korean d12s05_part2_fceba225:
 
     # mc "I don't understand. How would I lose control?"
-    mc "이해를 못하겠어. 어떻게 절제력을 잃게 되는 거야?"
+    mc "이해를 못 하겠어. 어쩌다 절제력을 잃는다는 거야?"
 
 # game/code/d12/d12s05.rpy:455
 translate korean d12s05_part2_036ae085:
@@ -842,7 +842,7 @@ translate korean d12s05_part2_a0798811:
 translate korean d12s05_part2_a9b6e738:
 
     # lc "Like, where does it stop? What happens if it doesn't stop?"
-    lc "이렇게 되면, 어디서 끝내야 하는 걸까? 끝내게 되면 무슨 일이 생기게 될까?"
+    lc "그러니까, 어디서 멈추게 될까? 안 멈추면 무슨 일이 생기게 될까?"
 
 # game/code/d12/d12s05.rpy:461
 translate korean d12s05_part2_458b7cd3:
@@ -854,19 +854,19 @@ translate korean d12s05_part2_458b7cd3:
 translate korean d12s05_part2_213533a4:
 
     # mct "It's not like I'm really in control right now, but I can't say that... can I?"
-    mct "지금 당장도 내가 절제할 수 있는 상황은 아니니까. 애초에 이야기가 성립하지 않지... 그런가?"
+    mct "지금도 내가 절제가 되는 상황은 아니지만, 그 사정을 다 말할 순 없잖아... 그렇지?"
 
 # game/code/d12/d12s05.rpy:464
 translate korean d12s05_part2_f7f6822d:
 
     # mc "I see what you're saying. {w}Sometimes I wonder if I might get addicted to Fetish Locator."
-    mc "무슨 말은 하는진 알겠어. {w}가끔은 페티시 로케이터에 너무 빠지게 된 건 아닌가 하는 생각이 들긴 해."
+    mc "무슨 말을 하는지는 알겠어. {w}가끔은 페티시 로케이터에 너무 빠지게 된 건 아닌가 하는 생각이 들긴 해."
 
 # game/code/d12/d12s05.rpy:467
 translate korean d12s05_part2_b5231666:
 
     # lc "Are you? {w}Does it feel like an addiction or compulsion?"
-    lc "그랬어? {w}중독이나 강박 같은 종류의 느낌이 드는 거야?"
+    lc "정말 그래? {w}중독이나 강박 같은 느낌이 들어?"
 
 # game/code/d12/d12s05.rpy:469
 translate korean d12s05_part2_4b7209f6:
@@ -884,7 +884,7 @@ translate korean d12s05_part2_bea65db4:
 translate korean d12s05_part2_d2f89647:
 
     # mc "But, I think a little compulsion now & then might be a very good thing."
-    mc "그치만, 전이나 지금이나 약간의 강박은 좋다고 생각해."
+    mc "그치만, 가끔씩 느껴지는 약간의 강박은 아주 좋은 거라고 생각해."
 
 # game/code/d12/d12s05.rpy:476
 translate korean d12s05_part2_16cf56e7:
@@ -914,7 +914,7 @@ translate korean d12s05_part2_f1a002ca:
 translate korean d12s05_part2_62274acd:
 
     # lc "I need to learn how to do that. {w}I obsess about things until I feel like they are eating me alive."
-    lc "나도 그 방식을 배워야겠어. {w}난 내 자신이 목표에 압도될 때까지 집착을 해."
+    lc "나도 그 방식을 배워야겠어. {w}난 목표에 산 채로 잡아먹힌다고 느껴질 때까지 집착해."
 
 # game/code/d12/d12s05.rpy:488
 translate korean d12s05_part2_a7a6d4f1:
@@ -962,7 +962,7 @@ translate korean d12s05_part2_9f358fa6:
 translate korean replay_d12s05_c96c4835:
 
     # lc "I want this."
-    lc "이걸 원했어."
+    lc "이게 하고 싶어."
 
 # game/code/d12/d12s05.rpy:523
 translate korean replay_d12s05_2e29f150:
@@ -974,7 +974,7 @@ translate korean replay_d12s05_2e29f150:
 translate korean replay_d12s05_a967a52c:
 
     # lc "I want this so badly."
-    lc "이걸 정말 몹시 원했어."
+    lc "이게 너무 하고 싶어."
 
 # game/code/d12/d12s05.rpy:539
 translate korean replay_d12s05_6a093463:
@@ -986,7 +986,7 @@ translate korean replay_d12s05_6a093463:
 translate korean replay_d12s05_cd3c7dce:
 
     # lc "I want this too much."
-    lc "이걸 너무나도 원했어."
+    lc "너무 하고 싶어서 안 되겠어."
 
 # game/code/d12/d12s05.rpy:557
 translate korean replay_d12s05_11091733:
@@ -1016,7 +1016,7 @@ translate korean replay_d12s05_054d9457:
 translate korean replay_d12s05_61b50881:
 
     # mc "... what?"
-    mc "... 뭐?"
+    mc "...뭐?"
 
 # game/code/d12/d12s05.rpy:573
 translate korean replay_d12s05_6678b814:
@@ -1070,7 +1070,7 @@ translate korean d12s05_hjcum_2a60131d:
 translate korean d12s05_hjcum_fae3dd2f:
 
     # mct "I hate to see her go, but I love to watch her leave."
-    mct "리디아가 떠나는 건 싫지만, 배웅하는 건 정말 좋아."
+    mct "가는 건 아쉽지만, 걸어 나가는 뒷모습은 참 좋단 말이지."
 
 # game/code/d12/d12s05.rpy:656
 translate korean d12s05_stop_96ef0c34:
@@ -1112,7 +1112,7 @@ translate korean d12s05_stop_f05db5ad:
 translate korean d12s05_stop_92c98c98:
 
     # mct "I am certain to have a massive case of blue balls{w}, but I can deal with that."
-    mct "불알이 파랗게 되는 일은 많았으니까{w}, 이 정돈 감당할 수 있지."
+    mct "오늘 밤 불알이 터지도록 쑤실 건 분명하지만{w}, 그 정도는 감당할 수 있지."
 
 # game/code/d12/d12s05.rpy:674
 translate korean d12s05_stop_0ba3c149:
@@ -1124,7 +1124,7 @@ translate korean d12s05_stop_0ba3c149:
 translate korean d12s05_stop_f59dbc2e:
 
     # lc "I would love to spend the rest of the day with you, but something has come up."
-    lc "남은 하루를 같이 보내고 싶지만, 할 일이 생각나서."
+    lc "남은 하루를 같이 보내고 싶지만, 갑자기 일이 생겨서."
 
 # game/code/d12/d12s05.rpy:681
 translate korean d12s05_stop_17008257:
@@ -1136,7 +1136,7 @@ translate korean d12s05_stop_17008257:
 translate korean d12s05_stop_b8825c8b:
 
     # lc "You're so awesome. {w}Thanks, but some things a girl has to do for herself."
-    lc "함께 해 준 것만으로도 충분했어. {w}고마워. 그치만 여자에겐 스스로 해야 하는 일도 있는 법이라구."
+    lc "함께 해 준 것만으로도 충분했어. {w}고마워. 그치만 여자한테도 혼자 해야 하는 일이 있는 법이야."
 
 # game/code/d12/d12s05.rpy:697
 translate korean d12s05_end_311077a0:
@@ -1148,7 +1148,7 @@ translate korean d12s05_end_311077a0:
 translate korean d12s05_end_2be66ccc:
 
     # dd "Hey can you pick me up?{w} Done with tests."
-    dd "저기 나 좀 데려다 줄래?{w} 검사 끝났어."
+    dd "저기 나 좀 데리러 와 줄래?{w} 검사 끝났어."
 
 # game/code/d12/d12s05.rpy:699
 translate korean d12s05_end_38cb890c:
@@ -1204,7 +1204,7 @@ translate korean strings:
 
     # game/code/d12/d12s05.rpy:574
     old "Let Lydia Complete this Handjob"
-    new "리디아가 핸드잡을 계속하게 한다"
+    new "리디아가 핸드잡을 끝까지 하게 둔다"
 
     # game/code/d12/d12s05.rpy:574
     old "Stop Lydia Before You Cum"
