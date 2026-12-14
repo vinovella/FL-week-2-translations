@@ -62,13 +62,13 @@ translate korean d14s03_4aeb46a7:
 translate korean d14s03_025bde24:
 
     # sy "Weeell, \"{i}forgot{/i}\" is a strong word. Let's just say {i}strategically misplaced{/i}."
-    sy "으으음, \"{i}잊었다{/i}\"는 말씀은 과한 표현이네요. {i}전략적 이탈{/i}이라고 하죠."
+    sy "으으음, \"{i}잊었다{/i}\"는 말씀은 과한 표현이네요. {i}전략적 분실{/i}이라고 하죠."
 
 # game/code/d14/d14s03.rpy:39
 translate korean d14s03_098bc526:
 
     # mc "*Chuckles* You'd be great at PR management or something."
-    mc "*빙그레* 홍보 담당 같은 거 하면 잘하겠는데."
+    mc "*낄낄* 홍보 담당 같은 거 하면 잘하겠는데."
 
 # game/code/d14/d14s03.rpy:42
 translate korean d14s03_b3a68688:
@@ -104,13 +104,13 @@ translate korean d14s03_f3a24b7e:
 translate korean d14s03_fc5d14d5:
 
     # arj "Do you think we should've maybe gotten the tent or the cage?"
-    arj "사는 편이 나았으려나?"
+    arj "그냥 텐트나 케이지를 사는 편이 나았으려나?"
 
 # game/code/d14/d14s03.rpy:59
 translate korean d14s03_d364b7c1:
 
     # sy "Eh, it might've been cheaper and easier to set up, but where's the fun in that? DIY is king!"
-    sy "에이, 이 편이 더 싸기도 하고 만들기도 쉬울 거야, 그리고 재미있잖아? 자기가 직접 만드는 게 최고라구!"
+    sy "에이, 그게 더 싸고 설치도 쉬웠을지 모르지만, 그럼 무슨 재미야? 직접 만드는 게 최고라고!"
 
 # game/code/d14/d14s03.rpy:61
 translate korean d14s03_a2030354:
@@ -122,7 +122,7 @@ translate korean d14s03_a2030354:
 translate korean d14s03_aa19b268:
 
     # sy "Oh, nothing. {w}We were just talking about how even a small apartment looks daunting when you gotta cover the whole thing."
-    sy "아, 별일 아냐. {w}아무리 아파트가 작다고 해도 집 전체를 다 칠하려면 큰 일이구나 하는 이야길 하고 있었어."
+    sy "아, 별일 아냐. {w}아무리 아파트가 작다고 해도 집 전체를 다 칠하려면 큰일이구나 하는 이야길 하고 있었어."
 
 # game/code/d14/d14s03.rpy:67
 translate korean d14s03_f45188ac:
@@ -134,7 +134,7 @@ translate korean d14s03_f45188ac:
 translate korean d14s03_d331cc40:
 
     # sy "If we're doing this, I wanna do it right. I want this to be our own little sanctuary where we can be totally free."
-    sy "하려면 제대로 해야지. 이 아파트는 우리의 작은 안식처로 만들고 싶어. 정말 편하고 걱정 없이 쉴 수 있는 곳으로 말야."
+    sy "하려면 제대로 해야지. 이 아파트는 우리의 작은 안식처로 만들고 싶어. 정말 편하고 걱정 없이 쉴 수 있는 곳으로 말이야."
 
 # game/code/d14/d14s03.rpy:73
 translate korean d14s03_ec856a21:
@@ -146,7 +146,7 @@ translate korean d14s03_ec856a21:
 translate korean d14s03_9fed9b52:
 
     # sy "Alright! Now that's what I'm talking about!"
-    sy "좋아! 내가 하려던 말이 그거야!"
+    sy "좋아! 바로 그거지!"
 
 # game/code/d14/d14s03.rpy:78
 translate korean d14s03_5a5a8d7f:
@@ -182,7 +182,7 @@ translate korean d14s03_dfaead54:
 translate korean d14s03_225c5810:
 
     # arj "It's thick enough and there are enough things beneath us that I doubt anything could get in that way."
-    arj "충분히 두껍기도 하고 우리 아래엔 뭐가 많으니까. 바닥을 뚫진 못할 거야."
+    arj "충분히 두껍기도 하고 우리 아래엔 뭐가 많으니까. 바닥을 뚫진 못 할 거야."
 
 # game/code/d14/d14s03.rpy:149
 translate korean d14s03_3656a527:
@@ -200,13 +200,13 @@ translate korean d14s03_bde22f89:
 translate korean d14s03_d8e31878:
 
     # mc "I'm not getting anything. No bars."
-    mc "뭐 오는 게 하나도 없는데. 막대도 없어."
+    mc "하나도 안 잡히는데. 안테나가 한 칸도 안 떠."
 
 # game/code/d14/d14s03.rpy:157
 translate korean d14s03_c9420c08:
 
     # arj "What did you think? I have already checked it."
-    arj "어때? 이미 확인했다구."
+    arj "어때? 난 이미 확인했지."
 
 # game/code/d14/d14s03.rpy:160
 translate korean d14s03_27ee7842:
@@ -224,7 +224,7 @@ translate korean d14s03_43e25933:
 translate korean d14s03_7f8d9890:
 
     # sy "Christ no, I got enough bills already. I'm mooching off of the neighbor's connection."
-    sy "세상에 안 했어. 이미 영수증은 넘친다구요. 옆집에 빌붙고 있는 처지라구."
+    sy "세상에, 안 했지. 내야 할 요금만 해도 넘친다고요. 옆집 와이파이에 빌붙고 있는 처지라고."
 
 # game/code/d14/d14s03.rpy:167
 translate korean d14s03_7d07c531:
@@ -242,7 +242,7 @@ translate korean d14s03_a8c695d6:
 translate korean d14s03_a839fcff:
 
     # mc "And they gave it to you for free?"
-    mc "그래서 옆집에서 꽁짜로 쓰게 해 줬다?"
+    mc "그래서 옆집에서 공짜로 쓰게 해 줬다?"
 
 # game/code/d14/d14s03.rpy:174
 translate korean d14s03_ac1d2edb:
@@ -254,7 +254,7 @@ translate korean d14s03_ac1d2edb:
 translate korean d14s03_d9b303be:
 
     # mc "...Your neighbor's a dude, isn't he?"
-    mc "... 옆집에 사는 녀석, 남자지?"
+    mc "...옆집 사람, 남자지?"
 
 # game/code/d14/d14s03.rpy:178
 translate korean d14s03_64f93bd8:
@@ -272,31 +272,31 @@ translate korean d14s03_7c08bd96:
 translate korean d14s03_06f1cf7e:
 
     # mc "*Deep sigh* Man... It takes a week of talking in tongues to realize how much you took talking freely for granted."
-    mc "*깊은 한숨* 진짜... 일주일 동안 노심초사했더니, 자유롭게 말하는 게 얼마나 소중한 건지 절실히 느껴지네."
+    mc "*깊은 한숨* 진짜... 일주일 내내 빙빙 돌려 말하고 나니까, 자유롭게 말하는 게 얼마나 소중한 건지 절실히 느껴지네."
 
 # game/code/d14/d14s03.rpy:191
 translate korean d14s03_b3cdd353:
 
     # sy "Well, now anytime you want to tell Fetish Locator to go fuck itself, you know the place."
-    sy "그래, 페티시 로케이터 좆 까라고 말하고 싶으면, 지금인 거 알지."
+    sy "그래, 앞으로 페티시 로케이터한테 좆 까라고 하고 싶을 땐, 어디로 오면 되는지 알겠지?"
 
 # game/code/d14/d14s03.rpy:194
 translate korean d14s03_bdb89fd2:
 
     # mc "*Chuckles* So what's next?{w} We got our base of operations going, now we need a plan to actually take Fetish Locator..."
-    mc "*빙그레* 그래서 다음은 뭐야?{w} 이제 작전 기지도 마련했겠다, 페티시 로케이터를 처리하고..."
+    mc "*낄낄* 그래서 다음은 뭐야?{w} 이제 작전 기지도 마련했겠다, 페티시 로케이터를..."
 
 # game/code/d14/d14s03.rpy:198
 translate korean d14s03_5f1c483b:
 
     # mc "...for all their gold doubloons?"
-    mc "... 금고를 털 계획을 세워야겠지?"
+    mc "...탈탈 털어서 금화를 몽땅 챙길 계획을 세워야겠지?"
 
 # game/code/d14/d14s03.rpy:200
 translate korean d14s03_0590d925:
 
     # mc "..down."
-    mc ".. 꺼 버릴 계획을 세워야겠지."
+    mc "..무너뜨릴 계획을 세워야겠지."
 
 # game/code/d14/d14s03.rpy:203
 translate korean d14s03_122e3166:
@@ -308,19 +308,19 @@ translate korean d14s03_122e3166:
 translate korean d14s03_cdd40f16:
 
     # sy "We have a couple of ideas though."
-    sy "몇 개 안이 있긴 해."
+    sy "생각해 둔 게 몇 가지 있긴 해."
 
 # game/code/d14/d14s03.rpy:207
 translate korean d14s03_deb80f57:
 
     # sy "We can follow the money for one thing."
-    sy "한 가지는 돈을 쫓는 거."
+    sy "하나는 돈의 흐름을 추적하는 거."
 
 # game/code/d14/d14s03.rpy:208
 translate korean d14s03_d23931ce:
 
     # sy "We tried to look up any info about the company, but there's literally nothing about it that we can find."
-    sy "회사에 관한 정보를 찾아 보려고 했는데, 찾을 수 있는 게 뭐 하나 없었어."
+    sy "회사에 관한 정보를 찾아보려고 했는데, 찾을 수 있는 게 뭐 하나 없었어."
 
 # game/code/d14/d14s03.rpy:211
 translate korean d14s03_33a32690:
@@ -416,7 +416,7 @@ translate korean d14s03_c73713cc:
 translate korean d14s03_92809638:
 
     # mc "Well, I was swimming and just chilling, as you do, when she came out of nowhere in jet-ski and was like, \"Come with me if you want to live\" and—"
-    mc "음, 수영을 하면서 쉬고 있었어, 너희처럼 말야. 그런데 걔가 갑자기 제트 스키를 타고 나타나선, \"살고 싶다면 나랑 같이 가는 게 좋을 거야\" 하는 식으로—"
+    mc "음, 다들 그러듯이 수영하면서 쉬고 있었는데, 걔가 갑자기 제트 스키를 타고 나타나선, \"살고 싶으면 따라와\" 하는 식으로—"
 
 # game/code/d14/d14s03.rpy:250
 translate korean d14s03_edfdd2e2:
@@ -548,13 +548,13 @@ translate korean d14s03_66ed3567:
 translate korean d14s03_f4620406:
 
     # sy "She told you to get into your friend's laptop? How did she even get those passwords?"
-    sy "걔가 너한테 네 친구 노트북 까 보라고 했다고? 거기에 비밀번호도 줬고?"
+    sy "걔가 너한테 네 친구 노트북을 까 보라고 했다고? 그 비밀번호는 대체 어떻게 구했대?"
 
 # game/code/d14/d14s03.rpy:300
 translate korean d14s03_8d96159c:
 
     # mc "No clue. I wasn't into spying on him, but I had to be sure."
-    mc "단서가 없었어. 염탐하고 싶진 않았지만, 확인은 해야 돼서 봤는데 말이지."
+    mc "나도 몰라. 걔를 염탐하고 싶진 않았지만, 확인은 해야 했으니까."
 
 # game/code/d14/d14s03.rpy:301
 translate korean d14s03_b01b24da:
@@ -578,25 +578,25 @@ translate korean d14s03_f58b4551:
 translate korean d14s03_b87cb7d0:
 
     # sy "Oh, damn."
-    sy "아, 망할."
+    sy "아, 씨."
 
 # game/code/d14/d14s03.rpy:312
 translate korean d14s03_9a52994b:
 
     # mc "Yeah. Other than some more unrelated smut, there wasn't a whole lot of incriminating evidence there thankfully."
-    mc "그렇지. 확실한 증거도 아니고 야한 사진만 있는 거니까. 다행히도 범인이라는 증거는 충분하지 않았다는 거지."
+    mc "그렇지. 다행히 상관없는 야한 물건 말고는 걔가 범인이라고 할 만한 증거는 별로 없었어."
 
 # game/code/d14/d14s03.rpy:315
 translate korean d14s03_f9f2f229:
 
     # sy "Maybe he has another laptop? Maybe he doesn't store anything about Fetish Locator on his laptop?"
-    sy "다른 노트북을 가지고 있었던 거라면? 자기 노트북에 페티시 로케이터에 관한 모든 자료를 저장해 둔 게 아니라면?"
+    sy "노트북이 하나 더 있는 거라면? 아니면 페티시 로케이터 관련 자료는 노트북에 아예 안 두는 거라면?"
 
 # game/code/d14/d14s03.rpy:316
 translate korean d14s03_40fa7b18:
 
     # sy "There could be plenty of reasons for him to not have anything on his laptop."
-    sy "자기 노트북에 전부 저장해 둘 이유는 없을 테니까."
+    sy "노트북에 아무것도 없을 이유야 얼마든지 있잖아."
 
 # game/code/d14/d14s03.rpy:320
 translate korean d14s03_f1b59ca0:
@@ -620,7 +620,7 @@ translate korean d14s03_84dd92e0:
 translate korean d14s03_4d838391:
 
     # sy "I'm sorry."
-    sy "유감이야."
+    sy "미안."
 
 # game/code/d14/d14s03.rpy:329
 translate korean d14s03_2492fc8f:
@@ -644,19 +644,19 @@ translate korean d14s03_123df60d:
 translate korean d14s03_4c8b08a9:
 
     # mc "If it was a decoy laptop, he wouldn't have had all of that in there. He wouldn't have needed to."
-    mc "그 노트북이 위장이었다면, 노트북에 죄다 저장하지 않은 건 설명이 돼. 그럴 필요가 없으니까."
+    mc "위장용 노트북이었다면 그런 것까지 다 넣어 두진 않았겠지. 그럴 필요가 없으니까."
 
 # game/code/d14/d14s03.rpy:339
 translate korean d14s03_b1238959:
 
     # mc "And... Speaking as someone that knows Pete, let's just say that he isn't the sharpest knife in the drawer."
-    mc "그리고... 피트에 관해 아는 사람으로서 말하자면, 피트가 장본인일 가능성은 지극히 낮다고 말할게."
+    mc "그리고... 피트를 아는 사람으로서 말하자면, 걔가 머리가 썩 잘 돌아가는 편은 아니라고만 해 두자."
 
 # game/code/d14/d14s03.rpy:340
 translate korean d14s03_1228d21b:
 
     # mc "He's a good enough dude, but I doubt he'd be able to set up something like this if he wanted to."
-    mc "피트는 괜찮은 녀석이고, 뭘 꾸미고 준비할 머리는 없어."
+    mc "좋은 녀석이긴 한데, 일부러 하려고 해도 이런 걸 꾸밀 머리는 없을 거야."
 
 # game/code/d14/d14s03.rpy:342
 translate korean d14s03_bbd3f0f5:
@@ -668,13 +668,13 @@ translate korean d14s03_bbd3f0f5:
 translate korean d14s03_bd82ae40:
 
     # sy "I still don't trust him though. Hana must've had {i}some{/i} reason to suspect him, right?"
-    sy "그래도 난 여전히 못 믿겠어. 하나가 걜 의심하는 {i}이유{/i}가 있을 거야 아냐?"
+    sy "그래도 난 여전히 못 믿겠어. 하나가 걜 의심한 데는 {i}무슨{/i} 이유가 있을 거 아냐?"
 
 # game/code/d14/d14s03.rpy:345
 translate korean d14s03_d44b38a6:
 
     # sy "But I dunno. Maybe it's a red herring."
-    sy "그치만 나도 그 이유는 모르니까. 허풍일 수도 있고."
+    sy "그치만 모르지. 일부러 흘린 미끼일 수도 있고."
 
 # game/code/d14/d14s03.rpy:348
 translate korean d14s03_cc098f1b:
@@ -692,7 +692,7 @@ translate korean d14s03_b2b9e19d:
 translate korean d14s03_1c977341:
 
     # arj "For all you know, she could've lied about everything right?"
-    arj "네가 지금까지 알고 있는 게 전부 하나의 거짓말일 수도 있잖아?"
+    arj "네가 아는 거 전부 하나가 지어낸 거짓말일 수도 있잖아?"
 
 # game/code/d14/d14s03.rpy:355
 translate korean d14s03_3b7ed30d:
@@ -710,7 +710,7 @@ translate korean d14s03_f01d4d48:
 translate korean d14s03_2b882098:
 
     # mc "True. But at the same time. She's doing this for someone else that's in the VIP Program—"
-    mc "그럴 수도 있지. 그리고 하나가 VIP 계획에 들어가 있는 사람을 위해 이 일을 벌였다면—"
+    mc "그럴 수도 있지. 하지만 하나는 VIP 계획에 들어가 있는 다른 사람을 위해서 이러는 거니까—"
 
 # game/code/d14/d14s03.rpy:362
 translate korean d14s03_b227e870:
@@ -806,7 +806,7 @@ translate korean d14s03_5cd10a47:
 translate korean d14s03_1b32bebf:
 
     # sy "And Hana is her girlfriend that's trying to take down Fetish Locator?"
-    sy "그리고 하나는 자기 여자 친구를 위해 페티시 로케이터의 돈을 따내려고 한다?"
+    sy "그리고 하나는 자기 여자 친구를 위해 페티시 로케이터를 무너뜨리려고 한다?"
 
 # game/code/d14/d14s03.rpy:411
 translate korean d14s03_a87a337b:
@@ -836,13 +836,13 @@ translate korean d14s03_a0583639:
 translate korean d14s03_f9f5de8a:
 
     # sy "Plus, a jet-ski and a boat? She must be loaded!"
-    sy "거기에, 제트 스키에 배? 당연히 걔도 껴야지!"
+    sy "게다가 제트 스키에 배까지? 걔 분명 엄청 부자겠다!"
 
 # game/code/d14/d14s03.rpy:420
 translate korean d14s03_8a536ec5:
 
     # sy "I say we try and get her in on this. We'd have a better chance at taking this thing down if we work together."
-    sy "꼬셔 보자구. 함께하면 페티시 로케이터를 무너뜨릴 가능성도 높아지는 거야."
+    sy "꼬셔 보자. 함께하면 페티시 로케이터를 무너뜨릴 가능성도 높아지는 거야."
 
 # game/code/d14/d14s03.rpy:423
 translate korean d14s03_209ad492:
@@ -890,7 +890,7 @@ translate korean d14s03_12ecc5dc:
 translate korean d14s03_3589bc38:
 
     # arj "That might work. We can always just wrap his hand up in aluminum as well."
-    arj "그러면 되겠네. 그리고 손목엔 항상 알루미늄을 감아 두면 돼."
+    arj "그러면 되겠네. 여차하면 손을 알루미늄 포일로 감싸 버려도 되고."
 
 # game/code/d14/d14s03.rpy:448
 translate korean d14s03_f081eae0:
@@ -902,13 +902,13 @@ translate korean d14s03_f081eae0:
 translate korean d14s03_65c58212:
 
     # mc "Iona is in the VIP Program, so she might be down to help as well."
-    mc "아이오나는 VIP 계획에 들어와 있으니까, 기꺼이 돕겠지."
+    mc "아이오나도 VIP 계획에 들어가 있으니까, 도와줄지도 몰라."
 
 # game/code/d14/d14s03.rpy:454
 translate korean d14s03_252e1ad7:
 
     # mc "Iona is in the retention program, so she might also be down to help."
-    mc "아이오나는 유지 계획에 포함되어 있으니까, 기꺼이 도울 거야."
+    mc "아이오나도 유지 계획에 들어가 있으니까, 도와줄지도 몰라."
 
 # game/code/d14/d14s03.rpy:455
 translate korean d14s03_6b0db4aa:
@@ -920,19 +920,19 @@ translate korean d14s03_6b0db4aa:
 translate korean d14s03_4153d0dd:
 
     # mc "We got her as the bartender for the party though, so we can talk to her about it there if we get the chance."
-    mc "파티엔 바텐더 일 때문에 오니까, 기회가 있을 때 이 건에 관해서 말을 꺼내 보자구."
+    mc "파티엔 바텐더 일 때문에 오니까, 기회가 있을 때 이 건에 관해서 말을 꺼내 보자."
 
 # game/code/d14/d14s03.rpy:459
 translate korean d14s03_2db8edec:
 
     # sy "Oh, nice. I'll try and suss her out then, see if she vibes."
-    sy "오, 좋았어. 내가 가서 분위기 좀 살펴 볼게."
+    sy "오, 좋았어. 내가 가서 분위기 좀 살펴볼게."
 
 # game/code/d14/d14s03.rpy:462
 translate korean d14s03_7c8e8364:
 
     # mc "Great. Uh... What else?"
-    mc "훌륭해. 어... 그리고 또 누가가 있더라?"
+    mc "좋네. 어... 그리고 또 누가가 있더라?"
 
 # game/code/d14/d14s03.rpy:467
 translate korean d14s03_30ed6de8:
@@ -974,7 +974,7 @@ translate korean d14s03_d4a0aef3:
 translate korean d14s03_5a0f7c9a:
 
     # mc "He's her...I don't actually know what he does, to be honest, but he works for her and/or with her. One of the two."
-    mc "걘 리사의... 솔직히 무슨 일을 하는 진 모르겠네. 리사를 돕는 건지, 리사랑 같이 일하는 건지 말야. 둘 중 하나야."
+    mc "걘 리사의... 솔직히 무슨 일을 하는진 모르겠네. 리사를 돕는 건지, 리사랑 같이 일하는 건지 말야. 둘 중 하나야."
 
 # game/code/d14/d14s03.rpy:484
 translate korean d14s03_1ffcdf8e:
@@ -992,7 +992,7 @@ translate korean d14s03_44d99162:
 translate korean d14s03_85e52eb2:
 
     # mc "Told me how he was getting blackmailed."
-    mc "자기가 협박 받고 있다고 말을 하더라고."
+    mc "자기가 협박받고 있다고 말을 하더라고."
 
 # game/code/d14/d14s03.rpy:491
 translate korean d14s03_3575ca3d:
@@ -1016,7 +1016,7 @@ translate korean d14s03_1e1f13d0:
 translate korean d14s03_eb926bca:
 
     # mc "I doubt he'd get in the way of anything. He seems really nice."
-    mc "걔가 방해가 되진 않을 거야. 착해 보였다구."
+    mc "걔가 방해가 되진 않을 거야. 착해 보였어."
 
 # game/code/d14/d14s03.rpy:501
 translate korean d14s03_42faa0d2:
@@ -1028,7 +1028,7 @@ translate korean d14s03_42faa0d2:
 translate korean d14s03_827f67cc:
 
     # sy "Am, maybe you should try to keep him away from the girls."
-    sy "앰, 여자애들한테서 걘 떼어 놓자구."
+    sy "앰, 여자애들한테서 걘 떼어 놓자."
 
 # game/code/d14/d14s03.rpy:507
 translate korean d14s03_09c1093b:
@@ -1088,7 +1088,7 @@ translate korean d14s03_505bbfd4:
 translate korean d14s03_81d4a624:
 
     # sy "So, we have to contact Hana and get her on our side."
-    sy "그러면, 하나한테 연락을 해서 우리 쪽으로 끌어들어야지."
+    sy "그러면, 하나한테 연락해서 우리 쪽으로 끌어들여야지."
 
 # game/code/d14/d14s03.rpy:534
 translate korean d14s03_44bbf952:
@@ -1106,7 +1106,7 @@ translate korean d14s03_728f1e1f:
 translate korean d14s03_76d72f35:
 
     # sy "We need to try and get some other people to help out as well. Is that the plan then?"
-    sy "도와줄 만한 다른 사람한테도 접촉해 보고 말이지. 현 시점엔 이게 계획이지?"
+    sy "도와줄 만한 다른 사람한테도 접촉해 보고 말이지. 현시점엔 이게 계획이지?"
 
 # game/code/d14/d14s03.rpy:541
 translate korean d14s03_cf789c07:
@@ -1136,7 +1136,7 @@ translate korean d14s03_ee15e4de:
 translate korean d14s03_b6c3a1af:
 
     # sy "Well, not you getting your dick chopped off, of course, but this secret, undercover plotting stuff is kinda fun, not gonna lie."
-    sy "그러니까, 네 자지 안 털리자고 이러는 거잖아. 그리고 솔직히 이 비밀스럽고 은밀한 계획 세우기도 재미있단 말야."
+    sy "그러니까, 물론 네 자지가 잘리는 게 재밌다는 건 아니고, 솔직히 이렇게 몰래 작전 짜는 게 좀 재밌긴 하잖아."
 
 # game/code/d14/d14s03.rpy:555
 translate korean d14s03_c36db152:
@@ -1154,7 +1154,7 @@ translate korean d14s03_f1aa0f09:
 translate korean d14s03_82737367:
 
     # sy "What? You're just gonna leave us to clean all of this up on our lonesome while you go galavant around with some tramp!?"
-    sy "뭐라? 네가 무슨 놈팡이랑 놀아나는 동안 우리보고 이 난장판을 치우란 말이더냐!?"
+    sy "뭐라? 네가 웬 헤픈 계집이랑 놀아나는 동안 우리끼리 이 난장판을 치우란 말이더냐!?"
 
 # game/code/d14/d14s03.rpy:564
 translate korean d14s03_d422e9c4:
@@ -1172,7 +1172,7 @@ translate korean d14s03_757bdedb:
 translate korean d14s03_98d6fe27:
 
     # arj "I love you. I'll talk to you later."
-    arj "사랑해. 있다 보자."
+    arj "사랑해. 이따 보자."
 
 # game/code/d14/d14s03.rpy:586
 translate korean d14s03_3a820bc3:
@@ -1196,7 +1196,7 @@ translate korean d14s03_99b77881:
 translate korean d14s03_4d13e5ea:
 
     # mc "Oh fuck off."
-    mc "아, 하여간."
+    mc "아, 꺼져."
 
 # game/code/d14/d14s03.rpy:612
 translate korean d14s03_3a820bc3_1:
@@ -1280,7 +1280,7 @@ translate korean d14s03_e843f07b:
 translate korean d14s03_329188e9:
 
     # sy "Hey, do you remember that escort that you had to-"
-    sy "야, 네가 샀던 동반 기억하냐-"
+    sy "야, 네가 샀던 에스코트 기억하냐-"
 
 # game/code/d14/d14s03.rpy:655
 translate korean d14s03_f49fff8f:
@@ -1292,25 +1292,25 @@ translate korean d14s03_f49fff8f:
 translate korean d14s03_f88bc6b4:
 
     # sy "Maybe we can call her in for the party as well?"
-    sy "파티에 부를 수 있지?"
+    sy "그 사람도 파티에 부르면 어때?"
 
 # game/code/d14/d14s03.rpy:660
 translate korean d14s03_991adfdb:
 
     # mc "She's real fucking expensive though."
-    mc "진짜 졸라게 비싸긴 할 테지만 부를 수야 있겠지."
+    mc "근데 그 여자 진짜 존나 비싸."
 
 # game/code/d14/d14s03.rpy:663
 translate korean d14s03_91070ee1:
 
     # sy "Well, it's your money now for a chance at a big payoff with the treasure."
-    sy "그러면, 상 타려면 지금 투자해야지."
+    sy "뭐, 상 타려면 지금 투자해야지."
 
 # game/code/d14/d14s03.rpy:665
 translate korean d14s03_8332e70d:
 
     # sy "Well, it's your money or your dick."
-    sy "그러면, 돈이냐 자지냐 골라."
+    sy "뭐, 돈이냐 자지냐 골라."
 
 # game/code/d14/d14s03.rpy:668
 translate korean d14s03_96977121:
@@ -1340,7 +1340,7 @@ translate korean d14s03_8f40fb46:
 translate korean d14s03_5cbc709f:
 
     # mc "Actually, I have to go do a thing right now as well."
-    mc "그데 실은 지금 당장 해야 하는 일이 있어서."
+    mc "근데 실은 지금 당장 가 봐야 할 데가 있어서."
 
 # game/code/d14/d14s03.rpy:687
 translate korean d14s03_b5aa17f4:
@@ -1352,7 +1352,7 @@ translate korean d14s03_b5aa17f4:
 translate korean d14s03_cdbe6865:
 
     # mc "I may or may not have set up a date in like...25 minutes."
-    mc "데이트가 있기도 한 거 같기도 하고 아닌 것 같기도 해서... 25분 뒤에."
+    mc "그게... 25분쯤 뒤에 데이트를 잡았을지도 모르고."
 
 # game/code/d14/d14s03.rpy:692
 translate korean d14s03_dfd35b12:
@@ -1400,7 +1400,7 @@ translate korean d14s03_8e7aff00:
 translate korean d14s03_06817bbf:
 
     # sy "Alright, loverboy, you go do that then."
-    sy "알겠어, 사랑꾼, 그러면 가서 데이트 잘하시라구."
+    sy "알겠어, 사랑꾼, 그러면 가서 데이트 잘하시라."
 
 # game/code/d14/d14s03.rpy:709
 translate korean d14s03_2f7b856e:
@@ -1424,7 +1424,7 @@ translate korean d14s03_0419d335:
 translate korean d14s03_b8b5a7eb:
 
     # mc "It'll probably start any minute. We should get going."
-    mc "바틴 언제든지 바로 시작할 수 있으니까. 이제 가야지."
+    mc "파티 곧 시작할 거야. 이제 가야지."
 
 # game/code/d14/d14s03.rpy:719
 translate korean d14s03_67339978:
